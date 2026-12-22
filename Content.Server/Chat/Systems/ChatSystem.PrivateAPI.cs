@@ -47,21 +47,26 @@ public sealed partial class ChatSystem
 
         // get the entity's apparent name (if no override provided).
         string name;
+        var rankMarkup = string.Empty; // #Cythisiax Added - faction-colored rank in front of the name
+        string shownName; // #Cythisiax Added - the name without that rank
         if (nameOverride != null)
         {
             name = nameOverride;
+            shownName = name; // #Cythisiax Added
         }
         else
         {
             var nameEv = new TransformSpeakerNameEvent(source, Name(source));
             RaiseLocalEvent(source, nameEv);
             name = nameEv.VoiceName;
+            (rankMarkup, shownName) = nameEv.SplitRank(); // #Cythisiax Added
             // Check for a speech verb override
             if (nameEv.SpeechVerb != null && ProtoMan.Resolve(nameEv.SpeechVerb, out var proto))
                 speech = proto;
         }
 
-        var messageName = ChatNameLinks ? $"[textlink=\"{FormattedMessage.EscapeStringParameter(name)}\" entity=\"{GetNetEntity(source)}\" entitynamecolor=\"true\"]" : FormattedMessage.EscapeText(name);
+        // #Cythisiax Edited - was name, the rank now goes in front in its faction color
+        var messageName = rankMarkup + (ChatNameLinks ? $"[textlink=\"{FormattedMessage.EscapeStringParameter(shownName)}\" entity=\"{GetNetEntity(source)}\" entitynamecolor=\"true\"]" : FormattedMessage.EscapeText(shownName));
 
         // #Cythisiax Edited - font overrides and the language wrap are in Content.FT14 ChatSystem.Language.F14.cs
         var (wrappedMessage, wrap) = BuildSayWrap(source, speech, messageName, message, language);
@@ -123,20 +128,25 @@ public sealed partial class ChatSystem
         string nameIdentity = FormattedMessage.EscapeText(nameOverride ?? Identity.Name(source, EntityManager));
         // get the entity's name by voice (if no override provided).
         string name;
+        string markupName; // #Cythisiax Added - the same name with its rank in the faction color, for chat only
         if (nameOverride != null)
         {
             name = nameOverride;
+            markupName = FormattedMessage.EscapeText(name); // #Cythisiax Added
         }
         else
         {
             var nameEv = new TransformSpeakerNameEvent(source, Name(source));
             RaiseLocalEvent(source, nameEv);
             name = nameEv.VoiceName;
+            // #Cythisiax Added - faction-colored rank
+            var (rankMarkup, shownName) = nameEv.SplitRank();
+            markupName = rankMarkup + FormattedMessage.EscapeText(shownName);
         }
         name = FormattedMessage.EscapeText(name);
 
         var wrappedMessage = Loc.GetString("chat-manager-entity-whisper-wrap-message",
-            ("entityName", name), ("message", FormattedMessage.EscapeText(message)));
+            ("entityName", markupName), ("message", FormattedMessage.EscapeText(message))); // #Cythisiax Edited - was name
 
         var wrappedobfuscatedMessage = Loc.GetString("chat-manager-entity-whisper-wrap-message",
             ("entityName", nameIdentity), ("message", FormattedMessage.EscapeText(obfuscatedMessage)));
@@ -168,7 +178,7 @@ public sealed partial class ChatSystem
             }
 
             // #Cythisiax Edited - everyone else gets their own copy, in Content.FT14 ChatSystem.Language.F14.cs
-            SendWhisperCopy(session, data, listener, source, message, obfuscatedMessage, name, nameIdentity, language, whisperWrap, fontType, color);
+            SendWhisperCopy(session, data, listener, source, message, obfuscatedMessage, markupName, nameIdentity, language, whisperWrap, fontType, color);
         }
 
         _replay.RecordServerMessage(new ChatMessage(ChatChannel.Whisper, message, wrappedMessage, GetNetEntity(source), null, MessageRangeHideChatForReplay(range)));

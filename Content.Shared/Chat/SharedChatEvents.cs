@@ -3,6 +3,7 @@ using Content.Shared.Radio;
 using Content.Shared.Speech;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
+using Robust.Shared.Utility; // #Cythisiax Added - rank prefix coloring
 
 namespace Content.Shared.Chat;
 
@@ -16,6 +17,19 @@ public sealed class TransformSpeakerNameEvent : EntityEventArgs, IInventoryRelay
     public EntityUid Sender;
     public string VoiceName;
     public ProtoId<SpeechVerbPrototype>? SpeechVerb;
+
+    // #Cythisiax Added - faction rank already at the front of VoiceName ("1SG John Doe") and its faction color
+    public string? RankPrefix;
+    public Color? RankColor;
+
+    // #Cythisiax Added - the rank as colored markup, and the name left after it. No rank or color: empty and the whole name
+    public (string RankMarkup, string Name) SplitRank()
+    {
+        if (RankPrefix == null || RankColor is not { } color || !VoiceName.StartsWith(RankPrefix + " "))
+            return (string.Empty, VoiceName);
+
+        return ($"[color={color.ToHex()}]{FormattedMessage.EscapeText(RankPrefix)}[/color] ", VoiceName[(RankPrefix.Length + 1)..]);
+    }
 
     public TransformSpeakerNameEvent(EntityUid sender, string name)
     {

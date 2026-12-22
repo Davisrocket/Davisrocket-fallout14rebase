@@ -9,7 +9,7 @@ public sealed partial class CCVars
     /// Turns the directional sun shadow overlay on or off live on the client.
     /// </summary>
     public static readonly CVarDef<bool> SunShadowsEnabled =
-        CVarDef.Create("ft14.sun_shadows_enabled", true, CVar.CLIENTONLY);
+        CVarDef.Create("ft14.sun_shadows_enabled", true, CVar.CLIENTONLY | CVar.ARCHIVE);
 
     /// <summary>
     /// Scales how dark sun and moon shadows appear on the outdoor floor.

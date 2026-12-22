@@ -197,7 +197,19 @@ public sealed partial class MisfitsCryoPodSystem : EntitySystem
             TryComp<BloodstreamComponent>(patientForReagents, out var patientBloodstream) &&
             _solutionContainerSystem.TryGetSolution(patientForReagents, patientBloodstream.BloodSolutionName, out _, out var chemSolution))
         {
-            patientReagents = BuildReadouts(chemSolution);
+            // #Cythisiax Fixed - Wizden keeps blood and drugs in one solution; list only what is not the patient's own blood
+            var drugs = new Solution();
+            foreach (var (reagentId, quantity) in chemSolution.Contents)
+            {
+                var isBlood = false;
+                foreach (var (bloodReagent, _) in patientBloodstream.BloodReferenceSolution.Contents)
+                    isBlood |= bloodReagent.Prototype == reagentId.Prototype;
+
+                if (!isBlood)
+                    drugs.AddReagent(reagentId, quantity);
+            }
+
+            patientReagents = BuildReadouts(drugs);
         }
 
         FixedPoint2 chamberMaxVol = FixedPoint2.Zero;

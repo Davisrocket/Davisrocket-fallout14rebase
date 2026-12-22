@@ -54,12 +54,11 @@ namespace Content.Client.UserInterface.Controls
             var stretch = _cfg.GetCVar(CCVars.ViewportStretch);
             var renderScaleUp = _cfg.GetCVar(CCVars.ViewportScaleRender);
             var fixedFactor = _cfg.GetCVar(CCVars.ViewportFixedScaleFactor);
-            var verticalFit = _cfg.GetCVar(CCVars.ViewportVerticalFit);
             var filterMode = _cfg.GetCVar(CCVars.ViewportScalingFilterMode);
 
             if (stretch)
             {
-                var snapFactor = CalcSnappingFactor();
+                var snapFactor = CalcBorderlessSnap(); // #Cythisiax Edited - was CalcSnappingFactor()
                 if (snapFactor == null)
                 {
                     // Did not find a snap, enable stretching.
@@ -70,7 +69,8 @@ namespace Content.Client.UserInterface.Controls
                         "bilinear" => ScalingViewportStretchMode.Bilinear,
                         _ => ScalingViewportStretchMode.Nearest
                     };
-                    Viewport.IgnoreDimension = verticalFit ? ScalingViewportIgnoreDimension.Horizontal : ScalingViewportIgnoreDimension.None;
+                    // #Cythisiax Fixed - the view always covers the window, no black borders
+                    Viewport.IgnoreDimension = FillDimension();
 
                     if (renderScaleUp)
                     {

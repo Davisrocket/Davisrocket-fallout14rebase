@@ -274,11 +274,13 @@ public sealed partial class GraphicsTab : Control
 
     private sealed class OptionIntegerScaling : BaseOptionCVar<int>
     {
+        private const int SnapMargin = 64; // #Cythisiax Added - it used the setting's default, which is off now
+
         private readonly CheckBox _checkBox;
 
         protected override int Value
         {
-            get => _checkBox.Pressed ? CCVars.ViewportSnapToleranceMargin.DefaultValue : 0;
+            get => _checkBox.Pressed ? SnapMargin : 0; // #Cythisiax Edited
             set => _checkBox.Pressed = (value != 0);
         }
 

@@ -299,7 +299,7 @@
 - type: latheRecipe
   id: BlueprintIncineratorEighties
   result: N14Incinerator
-  category: N14BlueprintEightiesWeaponsT5
+  categories: [N14BlueprintEightiesWeaponsT5]
   requiresBlueprint: true
   applyMaterialDiscount: false
   availableFaction:
@@ -330,16 +330,16 @@
 - type: latheRecipe
   id: BlueprintEightiesFlamerAmmo
   result: N14EnrichedFlamerFuel
-  category: N14BlueprintEightiesAmmoT4
+  categories: [N14BlueprintEightiesAmmoT4]
   requiresBlueprint: true
   applyMaterialDiscount: false
   availableFaction:
   - Eighties
   completetime: 4
   materials:
-    Lead: 10
-    N14Brass: 5
-    N14Gunpowder: 5
+    Steel: 1000
+    Plastic: 200
+    N14Gunpowder: 200
 - type: latheRecipe
   id: BlueprintEightiesAmmoBox308
   result: N14AmmoBox308
@@ -575,19 +575,6 @@
     Lead: 20
     N14Gunpowder: 20
 - type: latheRecipe
-  id: BlueprintEightiesAmmo40mm
-  result: N14CartridgeGrenade40mm
-  categories: [N14BlueprintEightiesAmmoT4]
-  requiresBlueprint: true
-  applyMaterialDiscount: false
-  availableFaction:
-  - Eighties
-  completetime: 5
-  materials:
-    Steel: 200
-    N14Gunpowder: 20
-    Plastic: 10
-- type: latheRecipe
   id: BlueprintEightiesMagazineBox20gauge
   result: MagazineBox20gauge
   categories: [N14BlueprintEightiesAmmoT4]
@@ -600,17 +587,6 @@
     Steel: 200
     N14Gunpowder: 20
     Plastic: 10
-- type: latheRecipe 
-  category: N14BlueprintEightiesAmmoT4
-  requiresBlueprint: true
-  applyMaterialDiscount: false
-  availableFaction:
-  - Eighties
-  completetime: 4
-  materials:
-    Lead: 10
-    N14Brass: 5
-    N14Gunpowder: 5
 
 # t1 armor
 

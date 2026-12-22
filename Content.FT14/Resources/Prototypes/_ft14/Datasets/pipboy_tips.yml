@@ -1,0 +1,6 @@
+# Tips shown on the Pip-Boy home screen
+- type: localizedDataset
+  id: F14PipBoyTips
+  values:
+    prefix: f14-pipboy-tips-
+    count: 103

@@ -5,6 +5,7 @@ using System.Text;
 using Content.Client._ft14.Lobby;
 using Content.Shared._ft14.Roles;
 using Content.Shared._ft14.Traits;
+using Content.Shared.GameTicking;
 using Content.Shared.Humanoid.Prototypes;
 using Content.Shared.Preferences;
 using Content.Shared.Traits;
@@ -193,8 +194,8 @@ public sealed partial class HumanoidProfileEditor
     }
 
     /// <summary>
-    /// Whether the character qualifies for a perk with any of the jobs they have enabled. The played job and playtime
-    /// are only known at spawn, where the final check runs.
+    /// Whether the character qualifies for a perk with their top priority job (the fallback job if none is enabled).
+    /// The played job and playtime are only known at spawn, where the final check runs.
     /// </summary>
     private bool PerkRequirementsMet(TraitPrototype trait, out FormattedMessage? reason)
     {
@@ -202,10 +203,13 @@ public sealed partial class HumanoidProfileEditor
         if (Profile is not { } profile || trait.Requirements.Count == 0)
             return true;
 
-        var jobs = profile.JobPriorities
-            .Where(kv => kv.Value != JobPriority.Never)
-            .Select(string? (kv) => kv.Key.Id)
-            .DefaultIfEmpty(null);
+        // judging by any enabled job let a character pick another faction's pets
+        var enabled = profile.JobPriorities.Where(kv => kv.Value != JobPriority.Never).ToList();
+        var top = enabled.Count == 0 ? JobPriority.Never : enabled.Max(kv => kv.Value);
+        var jobs = enabled
+            .Where(kv => kv.Value == top)
+            .Select(kv => kv.Key.Id)
+            .DefaultIfEmpty(GameTicker.FallbackOverflowJob.Id);
         foreach (var job in jobs)
         {
             if (TraitRequirementGate.TryMet(trait, TraitRequirementGate.ForProfile(job, profile, null), _entManager, _prototypeManager, out reason))

@@ -8,6 +8,8 @@
   description: A hamburger bun. Round and convenient to hold.
   components:
   - type: Edible
+  - type: Item
+    heldPrefix: bun # #Cythisiax Fixed - bun was invisible in hand
   - type: Sprite
     sprite: Objects/Consumable/Food/burger.rsi
     layers:
@@ -44,6 +46,7 @@
           Quantity: 3
   - type: Item
     sprite: Objects/Consumable/Food/burger.rsi
+    heldPrefix: burger # #Cythisiax Fixed - burgers were invisible in hand
 
 # Custom Burger Example
 

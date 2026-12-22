@@ -41,6 +41,7 @@
     sprite: _ft14/Objects/Consumable/Food/bay_trash.rsi
     state: cakewrap
   - type: Item
+    heldPrefix: packet # #Cythisiax Fixed - wrapper was invisible in hand
 
 # Snacks
 - type: entity
@@ -119,6 +120,7 @@
     sprite: _ft14/Objects/Consumable/Food/bay_food_ee.rsi
     state: lunacake
   - type: Item
+    heldPrefix: packet # #Cythisiax Fixed - wrapper was invisible in hand
 
 - type: entity
   parent: FoodSnackBase

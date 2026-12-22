@@ -10,3 +10,29 @@
   sprites:
   - sprite: _ft14/Mobs/Customization/face.rsi
     state: warboypaint
+
+# fork marking: crow's feet
+- type: marking
+  id: FaceCrowRight
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/crows_feet.rsi
+    state: crow_r
+
+# fork marking: crow's feet
+- type: marking
+  id: FaceCrowLeft
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/crows_feet.rsi
+    state: crow_l

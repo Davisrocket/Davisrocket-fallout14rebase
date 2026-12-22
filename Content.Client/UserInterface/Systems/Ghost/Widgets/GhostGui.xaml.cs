@@ -1,4 +1,5 @@
 using Content.Client.Eui;
+using Content.Client.Ghost; // #Cythisiax Added - return to round button
 using Content.Client.Stylesheets;
 using Content.Client.UserInterface.Systems.Ghost.Controls;
 using Content.Client.UserInterface.Systems.Ghost.Controls.Roles;
@@ -31,6 +32,7 @@ public sealed partial class GhostGui : UIWidget
 
         GhostWarpButton.OnPressed += _ => RequestWarpsPressed?.Invoke();
         ReturnToBodyButton.OnPressed += _ => ReturnToBodyPressed?.Invoke();
+        ReturnToRoundButton.OnPressed += _ => IoCManager.Resolve<IEntityManager>().System<GhostSystem>().ReturnToRound(); // #Cythisiax Fixed - return to round button
         GhostRolesButton.OnPressed += _ => GhostRolesPressed?.Invoke();
         GhostRolesButton.OnPressed += _ => GhostRolesButton.StyleClasses.Remove(StyleClass.Negative);
     }

@@ -197,6 +197,7 @@ namespace Content.Client.PDA
             ActivateMusicButton.Visible = state.CanPlayMusic;
             ShowUplinkButton.Visible = state.HasUplink;
             LockUplinkButton.Visible = state.HasUplink;
+            UpdatePipBoy(state); // #Cythisiax Fixed - Pip-Boy look (Content.FT14 partial)
         }
 
         public void UpdateAvailablePrograms(List<(EntityUid, CartridgeComponent)> programs)
@@ -249,6 +250,8 @@ namespace Content.Client.PDA
                 item.OnInstallButtonPressed += uid => OnInstallButtonPressed?.Invoke(uid);
                 ProgramList.AddChild(item);
             }
+
+            StylePipBoyPrograms(); // #Cythisiax Fixed - Pip-Boy look
 
             //Add a filler item to the last row when it only contains one item
             if (programs.Count % 2 == 0)
@@ -325,6 +328,12 @@ namespace Content.Client.PDA
         protected override void Draw(DrawingHandleScreen handle)
         {
             base.Draw(handle);
+
+            if (_pipBoy) // #Cythisiax Fixed - Pip-Boys show battery power instead of shift time
+            {
+                UpdatePipBoyBattery();
+                return;
+            }
 
             var stationTime = _gameTiming.CurTime.Subtract(_gameTicker.RoundStartTimeSpan);
 

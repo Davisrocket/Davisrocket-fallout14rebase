@@ -1451,3 +1451,41 @@
     - ClothingBeltRevolver
   exclusive: true
   customColorTint: true
+# #Cythisiax Fixed - fork loadout that was missing from the port
+- type: loadout
+  id: LoadoutClothingOuterNCRPouchedVestDesert
+  dummyEntity: N14ClothingOuterNCRPouchedVestDesert
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCadet
+        - NCRSoldier
+        - NCRPrivateFirstClass
+        - NCRWS
+        - NCREngineer
+        - NCRMedic
+        - NCRNCO
+        - NCRFirstSergeant
+        - NCRHeavyTrooper
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRCommander
+        - NCRMajor
+        - NCRDoctor
+        - NCRRO
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: NCRSoldier
+        time: 12000
+- type: f14LoadoutGear
+  id: LoadoutClothingOuterNCRPouchedVestDesert
+  items:
+    - N14ClothingOuterNCRPouchedVestDesert
+  exclusive: true
+  customColorTint: true

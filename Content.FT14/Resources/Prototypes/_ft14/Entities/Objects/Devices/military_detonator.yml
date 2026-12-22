@@ -8,6 +8,9 @@
   - type: Sprite
     sprite: _ft14/Objects/Devices/military_detonator.rsi
     state: icon
+  # #Cythisiax Fixed - no held sprite in this rsi, use the signaller's so hands don't show ERROR
+  - type: Item
+    sprite: Objects/Devices/signaller.rsi
   - type: WirelessNetwork
     range: 75
   - type: EmitSoundOnUse

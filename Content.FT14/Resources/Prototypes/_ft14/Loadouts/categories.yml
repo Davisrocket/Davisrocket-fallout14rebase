@@ -19,6 +19,7 @@
   minLimit: 0
   maxLimit: 99
   loadouts:
+    - MisfitsLoadoutFollowerBeanbagShotgun # #Cythisiax Fixed - missing fork loadout
     - ClothingBeltMilitary
     - ClothingBeltMountie
     - ClothingBeltNCRBandolier

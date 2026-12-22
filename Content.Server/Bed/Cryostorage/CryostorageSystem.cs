@@ -192,7 +192,21 @@ public sealed partial class CryostorageSystem : SharedCryostorageSystem
 
                 _stationJobs.TryRemovePlayerJobs(uniqueStation, userId.Value, stationJobs);
             }
+
+            // #Cythisiax Fixed - leaving through cryo or a bunker frees the character to rejoin this round
+            var lockName = name;
+            if (Mind.TryGetMind(ent.Owner, out _, out var lockMind)
+                && !string.IsNullOrWhiteSpace(lockMind.CharacterName))
+            {
+                lockName = lockMind.CharacterName;
+            }
+            EntityManager.System<Content.Server._ft14.JobSlotReclaim.MisfitsJobSlotReclaimSystem>()
+                .ClearLockFor(userId.Value, lockName);
         }
+
+        // #Cythisiax Fixed - the slot is already freed, don't let a later death free it twice
+        EntityManager.System<Content.Server._ft14.JobSlotReclaim.MisfitsJobSlotReclaimSystem>()
+            .ClearMobTracking(ent.Owner);
 
         _audio.PlayPvs(cryostorageComponent.RemoveSound, ent);
 

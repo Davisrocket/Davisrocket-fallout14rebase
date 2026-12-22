@@ -129,6 +129,7 @@ namespace Content.Client.Lobby.UI
 
             ResetButton.OnPressed += args =>
             {
+                DiscardBodyScaleEdits(); // #Cythisiax Fixed - Reset left the height and weight sliders where they were
                 SetProfile((HumanoidCharacterProfile?)_preferencesManager.Preferences?.SelectedCharacter, _preferencesManager.Preferences?.SelectedCharacterIndex);
             };
 

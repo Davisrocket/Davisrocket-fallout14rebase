@@ -62,6 +62,7 @@
     - F14LoadoutRoles
     - F14LoadoutBackpacks
     - F14LoadoutNewCanaan
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 
 - type: roleLoadout
@@ -87,6 +88,7 @@
     - F14LoadoutRoles
     - F14LoadoutBackpacks
     - F14LoadoutNewCanaan
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 
 - type: roleLoadout
@@ -112,4 +114,5 @@
     - F14LoadoutRoles
     - F14LoadoutBackpacks
     - F14LoadoutNewCanaan
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14

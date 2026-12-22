@@ -5,6 +5,7 @@
   minLimit: 0
   maxLimit: 1
   loadouts:
+    - LoadoutClothingOuterNCRPouchedVestDesert # #Cythisiax Fixed - missing fork loadout
     - N14LoadoutOuterGhostSheet
     - N14LoadoutOuterJacketLettermanRed
     - N14LoadoutOuterJacketLettermanBrown

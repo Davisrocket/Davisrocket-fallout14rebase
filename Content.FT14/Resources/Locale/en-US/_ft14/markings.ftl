@@ -16,3 +16,8 @@ marking-tribalpaintarmwrap_l_arm = Arm Wrap (Left)
 marking-tribalpaintarmwrap_r_arm = Arm Wrap (Right)
 marking-tribalpaintlegwrap_l_leg = Leg Wrap (Left)
 marking-tribalpaintlegwrap_r_leg = Leg Wrap (Right)
+
+marking-FaceCrowRight = Crow's Feet (Right)
+marking-FaceCrowRight-crow_r = Crow's Feet (Right)
+marking-FaceCrowLeft = Crow's Feet (Left)
+marking-FaceCrowLeft-crow_l = Crow's Feet (Left)

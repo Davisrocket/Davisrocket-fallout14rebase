@@ -19,7 +19,8 @@ namespace Content.Shared.Movement.Components
         public const float DefaultWeightlessAcceleration = 1f;
 
         // friction
-        public const float DefaultAcceleration = 20f;
+        // #Cythisiax Fixed - fork mobs sped up and turned at 8, Wizden 20 made everyone and every mob feel far faster. Top speeds are unchanged.
+        public const float DefaultAcceleration = 8f;
         public const float DefaultFriction = 2.5f;
         public const float DefaultFrictionNoInput = 2.5f;
         public const float DefaultMinimumFrictionSpeed = 0.005f;

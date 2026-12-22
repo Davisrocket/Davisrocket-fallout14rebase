@@ -73,7 +73,7 @@
   - type: Injurable
     damageContainer: Biological
   - type: DamageOverlay
-  - type: RadiationReceiver
+  # #Cythisiax Removed - RadiationReceiver: fork animals and NPCs took no radiation damage, species and pets add it themselves
   - type: Stamina
   - type: StunVisuals
   - type: MobState

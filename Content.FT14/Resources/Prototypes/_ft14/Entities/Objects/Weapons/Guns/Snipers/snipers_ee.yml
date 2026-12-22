@@ -8,6 +8,9 @@
   description: A weapon for hunting, or endless trench warfare. Uses .30 rifle ammo.
   suffix: Empty
   components:
+  - type: SpeedModifiedOnWield # old wield slowdown
+    walkModifier: 0.8
+    sprintModifier: 0.8
   - type: BallisticAmmoProvider
     proto:
 
@@ -18,5 +21,8 @@
   description: A weapon for hunting, or endless trench warfare. Uses .30 rifle rubber ammo.
   suffix: Non-Lethal
   components:
+  - type: SpeedModifiedOnWield # old wield slowdown
+    walkModifier: 0.8
+    sprintModifier: 0.8
   - type: BallisticAmmoProvider
     proto: CartridgeLightRifleRubber

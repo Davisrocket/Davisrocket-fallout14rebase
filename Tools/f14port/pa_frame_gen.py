@@ -69,8 +69,10 @@ SLOTS = [
     ("RightLeg", "pa-part-leg-right", "LegRight", "LegRight", "leg-right", 0.15, "icon-leg"),
 ]
 # #Cythisiax Edited - HandheldLight, ItemToggle and ItemTogglePointLight dropped: they would fight PowerArmorHelmetLight
-HELMET_COPY = ["PointLight", "SwitchableNightVision", "ThermalVision"]
-HELMET_DROP_FIELDS = {"HandheldLight": ["blinkingBehaviourId", "radiatingBehaviourId"]}
+# #Cythisiax Fixed - welding protection and the tactical map come across too; a netsync: false lamp never reached clients
+HELMET_COPY = ["PointLight", "SwitchableNightVision", "ThermalVision",
+               "EyeProtection", "WastelandMap", "WastelandMapAction", "UserInterface"]
+HELMET_DROP_FIELDS = {"PointLight": ["netsync"], "WastelandMapAction": ["requiredSlot"]}
 
 
 # ---------------------------------------------------------------- yaml

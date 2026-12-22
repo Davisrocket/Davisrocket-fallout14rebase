@@ -81,8 +81,9 @@
   - type: Clickable
   - type: InteractionOutline
   - type: MovementSpeedModifier
-    baseWalkSpeed: 3
-    baseSprintSpeed: 5
+    # 90% of a person on foot, the speed of the old worn suit. Part speedMultipliers are relative to this.
+    baseWalkSpeed: 2.7
+    baseSprintSpeed: 4.5
   - type: Fixtures
     fixtures:
       fix1:

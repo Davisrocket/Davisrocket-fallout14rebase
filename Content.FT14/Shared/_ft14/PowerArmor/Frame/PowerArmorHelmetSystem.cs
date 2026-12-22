@@ -1,7 +1,9 @@
 // #Cythisiax Added - Power armour frame: helmet lamp and night vision granted to the pilot.
 using Content.Shared._ft14.Overlays.Switchable;
+using Content.Shared._ft14.WastelandMap;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Components;
+using Content.Shared.Eye.Blinding.Systems;
 using Content.Shared.Popups;
 using Content.Shared.Toggleable;
 using Robust.Shared.Audio;
@@ -11,8 +13,9 @@ using Robust.Shared.Network;
 namespace Content.Shared._ft14.PowerArmor.Frame;
 
 /// <summary>
-/// Gives the pilot the helmet's lamp toggle and night vision while a working helmet is fitted. It does not subscribe to
-/// the frame events itself, <see cref="PowerArmorEnergySystem"/> calls <see cref="Refresh"/> and <see cref="Revoke"/>.
+/// Gives the pilot the helmet's lamp toggle, tactical map, welding protection and night vision while a working helmet is
+/// fitted. It does not subscribe to the frame events itself, <see cref="PowerArmorEnergySystem"/> calls
+/// <see cref="Refresh"/> and <see cref="Revoke"/>.
 /// Night vision: the pilot is not wearing the helmet, so the pilot gets a mob-vision SwitchableNightVision copied from
 /// the helmet's one, and loses it again when the helmet goes or the pilot leaves.
 /// </summary>
@@ -24,6 +27,7 @@ public sealed partial class PowerArmorHelmetSystem : EntitySystem
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private INetManager _net = default!;
     [Dependency] private PowerArmorEnergySystem _energy = default!;
+    [Dependency] private SharedUserInterfaceSystem _ui = default!;
 
     private static readonly SoundSpecifier LightOnSound = new SoundPathSpecifier("/Audio/Items/flashlight_on.ogg");
     private static readonly SoundSpecifier LightOffSound = new SoundPathSpecifier("/Audio/Items/flashlight_off.ogg");
@@ -34,6 +38,16 @@ public sealed partial class PowerArmorHelmetSystem : EntitySystem
 
         // The action lives in the helmet's action container, so the event is raised on the helmet part.
         SubscribeLocalEvent<PowerArmorHelmetLightComponent, ToggleActionEvent>(OnToggleLight);
+        SubscribeLocalEvent<PowerArmorPilotComponent, GetEyeProtectionEvent>(OnPilotEyeProtection);
+    }
+
+    /// <summary>
+    /// The pilot does not wear the helmet, so ask the fitted one to shield their eyes from welding.
+    /// </summary>
+    private void OnPilotEyeProtection(EntityUid uid, PowerArmorPilotComponent comp, GetEyeProtectionEvent args)
+    {
+        if (comp.Frame is { } frame && _energy.TryGetIntactPart(frame, PowerArmorPartSlot.Helmet, out var helmet))
+            RaiseLocalEvent(helmet.Owner, args);
     }
 
     /// <summary>
@@ -107,6 +121,13 @@ public sealed partial class PowerArmorHelmetSystem : EntitySystem
             _actions.SetToggled(light.ActionEntity, false);
         }
 
+        if (TryComp<WastelandMapActionComponent>(helmet, out var map))
+        {
+            var mapAction = map.ActionEntity;
+            if (_actions.AddAction(pilot, ref mapAction, map.Action, helmet))
+                marker.MapAction = mapAction;
+        }
+
         if (TryComp<SwitchableNightVisionComponent>(helmet, out var helmetVision)
             && !HasComp<SwitchableNightVisionComponent>(pilot))
         {
@@ -138,11 +159,18 @@ public sealed partial class PowerArmorHelmetSystem : EntitySystem
         if (marker.LightAction is { } action)
             DropAction(pilot, action);
 
+        if (marker.MapAction is { } openMap)
+            DropAction(pilot, openMap);
+
+        if (marker.Helmet is { } mapHelmet && !TerminatingOrDeleted(mapHelmet))
+            _ui.CloseUi(mapHelmet, WastelandMapUiKey.Key, pilot);
+
         if (marker.AddedNightVision)
             RemComp<SwitchableNightVisionComponent>(pilot);
 
         marker.Helmet = null;
         marker.LightAction = null;
+        marker.MapAction = null;
         marker.AddedNightVision = false;
     }
 

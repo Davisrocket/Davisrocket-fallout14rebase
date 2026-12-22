@@ -981,6 +981,9 @@
   id: N14WeaponSniper556Tribal
   description: A surprisingly decent piece of a gun for being made by tribals, with an internal magazine this semi automatic rifle is rustic but trusty. chambered in 5.56mm.
   components:
+  - type: SpeedModifiedOnWield # old wield slowdown
+    walkModifier: 0.8
+    sprintModifier: 0.8
   - type: Clothing
     sprite: _ft14/Objects/Weapons/Guns/Rifles/tribalrifle.rsi
   - type: Sprite
@@ -1014,6 +1017,9 @@
   id: N14WeaponSniper556TribalUpgraded
   description: A surprisingly decent piece of a gun for being made by tribals, with an internal magazine this semi automatic rifle is rustic but trusty. chambered in 5.56mm.
   components:
+  - type: SpeedModifiedOnWield # old wield slowdown
+    walkModifier: 0.8
+    sprintModifier: 0.8
   - type: Clothing
     sprite: _ft14/Objects/Weapons/Guns/Rifles/tribalrifle2.rsi
   - type: Sprite

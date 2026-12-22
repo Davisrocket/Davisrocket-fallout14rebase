@@ -103,7 +103,7 @@ public sealed partial class PowerArmorFrameSystem
         }
 
         _ui.SetUiState(ent.Owner, PowerArmorFrameUiKey.Key,
-            new PowerArmorFrameUiState(slots, ent.Comp.DockedStation != null, _vehicle.HasOperator(ent.Owner), core, charge));
+            new PowerArmorFrameUiState(slots, ent.Comp.DockedStation != null, _vehicle.HasOperator(ent.Owner), core, charge, ent.Comp.Coreless));
     }
 
     private void OnUiSlot(Entity<PowerArmorFrameComponent> ent, ref PowerArmorSlotMessage args)

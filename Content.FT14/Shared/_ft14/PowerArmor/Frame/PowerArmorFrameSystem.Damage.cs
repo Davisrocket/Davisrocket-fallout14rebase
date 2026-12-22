@@ -1,10 +1,12 @@
 // #Cythisiax Added - Power armour frame damage routing, speed and HUD alert.
+using Content.Shared._ft14.Medical.Targeting;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Systems;
 using Content.Shared.Effects;
 using Content.Shared.FixedPoint;
 using Content.Shared.Movement.Systems;
 using Content.Shared.Rounding;
+using Content.Shared.Throwing;
 using Robust.Shared.Player;
 
 namespace Content.Shared._ft14.PowerArmor.Frame;
@@ -14,6 +16,9 @@ public sealed partial class PowerArmorFrameSystem
     [Dependency] private SharedColorFlashEffectSystem _color = default!;
 
     private const int AlertLevels = 5;
+
+    // Frames hit by a thrown thing this tick. As on a person, that lands on a random part.
+    private readonly HashSet<EntityUid> _thrownAt = new();
 
     // Biological and internal damage skips the parts and goes straight to the pilot.
     private static readonly HashSet<string> BypassTypes = new()
@@ -28,6 +33,8 @@ public sealed partial class PowerArmorFrameSystem
     private void InitializeDamage()
     {
         SubscribeLocalEvent<PowerArmorFrameComponent, DamageModifyEvent>(OnDamageModify);
+        SubscribeLocalEvent<PowerArmorFrameComponent, DamageDealtEvent>(OnUnresistedDamage);
+        SubscribeLocalEvent<PowerArmorFrameComponent, ThrowHitByEvent>(OnFrameThrowHit);
         SubscribeLocalEvent<PowerArmorFrameComponent, RefreshMovementSpeedModifiersEvent>(OnRefreshSpeed);
     }
 
@@ -45,13 +52,17 @@ public sealed partial class PowerArmorFrameSystem
                 if (slot is PowerArmorPartSlot.LeftLeg or PowerArmorPartSlot.RightLeg)
                     multiplier *= ent.Comp.BrokenLegSpeedMultiplier;
 
+                // A wrecked heavy part still weighs the same, so breaking it never speeds the frame up.
+                multiplier *= MathF.Min(part.Value.Comp.SpeedMultiplier, 1f);
                 continue;
             }
 
             multiplier *= part.Value.Comp.SpeedMultiplier;
         }
 
-        if (!ent.Comp.Powered)
+        if (ent.Comp.Coreless)
+            multiplier = MathF.Min(multiplier, ent.Comp.CorelessSpeedMultiplier);
+        else if (!ent.Comp.Powered)
             multiplier *= ent.Comp.UnpoweredSpeedMultiplier;
 
         args.ModifySpeed(multiplier);
@@ -79,8 +90,60 @@ public sealed partial class PowerArmorFrameSystem
         return PowerArmorPartSlot.Torso;
     }
 
+    private void OnFrameThrowHit(Entity<PowerArmorFrameComponent> ent, ref ThrowHitByEvent args)
+    {
+        _thrownAt.Add(ent.Owner);
+    }
+
     /// <summary>
-    /// The frame never takes damage itself. The server picks a hit location, lets the part (or the bare frame) soak
+    /// An aimed attack hits the part aimed at, the same as on a person. Attackers that cannot aim, thrown things and
+    /// damage from no one roll <see cref="PowerArmorFrameComponent.HitWeights"/>.
+    /// </summary>
+    private PowerArmorPartSlot PickSlot(Entity<PowerArmorFrameComponent> ent, EntityUid? origin)
+    {
+        if (_thrownAt.Remove(ent.Owner) || origin is not { } attacker)
+            return RollSlot(ent.Comp);
+
+        // A frame punching with its own fist aims with its pilot.
+        if (HasComp<PowerArmorFrameComponent>(attacker) && _vehicle.GetOperatorOrNull(attacker) is { } driver)
+            attacker = driver;
+
+        // Hitscan damage comes from the gun, so look at whoever holds it too.
+        if (!TryComp<F14TargetingComponent>(attacker, out var aim) &&
+            (!TryComp(attacker, out TransformComponent? xform) || !TryComp(xform.ParentUid, out aim)))
+            return RollSlot(ent.Comp);
+
+        return aim.Zone switch
+        {
+            F14TargetZone.Head => PowerArmorPartSlot.Helmet,
+            F14TargetZone.ArmLeft or F14TargetZone.HandLeft => PowerArmorPartSlot.LeftArm,
+            F14TargetZone.ArmRight or F14TargetZone.HandRight => PowerArmorPartSlot.RightArm,
+            F14TargetZone.LegLeft or F14TargetZone.FootLeft => PowerArmorPartSlot.LeftLeg,
+            F14TargetZone.LegRight or F14TargetZone.FootRight => PowerArmorPartSlot.RightLeg,
+            _ => PowerArmorPartSlot.Torso,
+        };
+    }
+
+    /// <summary>
+    /// Damage that ignores resistances (.50 AP, gauss) never raises <see cref="DamageModifyEvent"/>, and
+    /// <see cref="OnDamageModify"/> empties everything else, so only that damage arrives here. As with the old worn
+    /// suit it goes straight through to the pilot.
+    /// </summary>
+    private void OnUnresistedDamage(Entity<PowerArmorFrameComponent> ent, ref DamageDealtEvent args)
+    {
+        if (!_net.IsServer || !args.AnyPositive || _vehicle.GetOperatorOrNull(ent.Owner) is not { } pilot)
+            return;
+
+        _damageable.TryChangeDamage(pilot,
+            args.Damage,
+            ignoreResistances: true,
+            interruptsDoAfters: args.InterruptsDoAfters,
+            origin: args.Origin,
+            ignoreGlobalModifiers: true);
+    }
+
+    /// <summary>
+    /// The frame never takes damage itself. The server picks the hit location, lets the part (or the bare frame) soak
     /// its share and sends the rest to the pilot. Clients only zero the damage and wait for the server.
     /// </summary>
     private void OnDamageModify(Entity<PowerArmorFrameComponent> ent, ref DamageModifyEvent args)
@@ -99,7 +162,7 @@ public sealed partial class PowerArmorFrameSystem
         if (args.Origin != null)
             _color.RaiseEffect(Color.Red, new List<EntityUid> { ent.Owner }, Filter.Pvs(ent.Owner, entityManager: EntityManager));
 
-        var slot = RollSlot(ent.Comp);
+        var slot = PickSlot(ent, args.Origin);
         var hasPart = TryGetPart(ent.Owner, slot, out var part);
         var intact = hasPart && !part!.Value.Comp.Broken && GetIntegrity(part.Value) > FixedPoint2.Zero;
 

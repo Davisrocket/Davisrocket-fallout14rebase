@@ -79,7 +79,8 @@ public sealed partial class PowerArmorEnergySystem : EntitySystem
     {
         var pilot = _vehicle.GetOperatorOrNull(ent.Owner);
 
-        if (pilot != null && _powerCell.TryGetBatteryFromSlot(ent.Owner, out var battery))
+        // A core left in a coreless frame is not drained.
+        if (!ent.Comp.Coreless && pilot != null && _powerCell.TryGetBatteryFromSlot(ent.Owner, out var battery))
         {
             var rate = ent.Comp.BaseDrawRate
                        + (ent.Comp.LightOn ? ent.Comp.LightDrawRate : 0f)
@@ -127,6 +128,12 @@ public sealed partial class PowerArmorEnergySystem : EntitySystem
     {
         if (_net.IsClient)
             return;
+
+        if (ent.Comp.Coreless)
+        {
+            SetPowered(ent, true, pilot);
+            return;
+        }
 
         var hasCore = false;
         var charge = 0f;
@@ -241,12 +248,16 @@ public sealed partial class PowerArmorEnergySystem : EntitySystem
 
     private void OnInsertAttempt(EntityUid uid, PowerArmorFrameComponent comp, ref ItemSlotInsertAttemptEvent args)
     {
-        if (args.Cancelled || !IsCoreSlot(uid, args.Slot) || !_vehicle.HasOperator(uid))
+        if (args.Cancelled || !IsCoreSlot(uid, args.Slot))
+            return;
+
+        // Coreless frames take no core; one already inside can still be taken out.
+        if (!comp.Coreless && !_vehicle.HasOperator(uid))
             return;
 
         args.Cancelled = true;
         if (args.User is { } user)
-            _popup.PopupClient(Loc.GetString("pa-energy-core-locked"), uid, user);
+            _popup.PopupClient(Loc.GetString(comp.Coreless ? "pa-energy-core-unneeded" : "pa-energy-core-locked"), uid, user);
     }
 
     private void OnEjectAttempt(EntityUid uid, PowerArmorFrameComponent comp, ref ItemSlotEjectAttemptEvent args)

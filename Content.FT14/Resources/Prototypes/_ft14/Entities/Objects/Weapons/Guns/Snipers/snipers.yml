@@ -324,6 +324,9 @@
   id: N14WeaponSniper556VarmintRifle
   description: A pre-war low-power bolt action rifle, originally designed to hunt small animals. This gun also works fine on anything human-sized. Uses 5.56 ammo.
   components:
+  - type: SpeedModifiedOnWield # old wield slowdown
+    walkModifier: 0.8
+    sprintModifier: 0.8
   - type: Tag
     tags:
     - VarmintRifle
@@ -693,6 +696,9 @@
   id: N14WeaponSniperRatslayer
   description: A varmint rifle fitted with an integrated suppressor, scope, and camouflage paint. Found cached in the Broc Flower Cave. Whisper-quiet and surgically accurate. Whoever left it there was good at their job.
   components:
+  - type: SpeedModifiedOnWield # old wield slowdown
+    walkModifier: 0.8
+    sprintModifier: 0.8
   - type: Clothing
     sprite: _ft14/Objects/Weapons/Guns/Snipers/ratslayer.rsi
     slots:

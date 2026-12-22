@@ -7,6 +7,9 @@
   id: WeaponSubMachineGunC20rHoS
   description: This heavily worn submachine gun is engraved with the words, "Remember Mars".
   components:
+    - type: SpeedModifiedOnWield # old wield slowdown
+      walkModifier: 0.9
+      sprintModifier: 0.9
     - type: StealTarget
       stealGroup:
 

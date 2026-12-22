@@ -1,4 +1,5 @@
 // #Cythisiax Added - Power armour pilots act with their own hands, not through the frame.
+using Content.Shared._ft14.WastelandMap;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Components;
 using Content.Shared.Inventory.VirtualItem;
@@ -37,6 +38,7 @@ public sealed partial class PowerArmorFrameSystem
         base.Update(frameTime);
 
         UpdateUi();
+        _thrownAt.Clear(); // a throw that did no damage must not scatter the next hit
 
         // Combat mode, aiming and interacting all turn the pilot, who is hidden inside the frame. Hand that turn to the
         // frame. The pilot's world rotation stays the same, so the mouse rotator keeps working from the right angle.
@@ -154,7 +156,12 @@ public sealed partial class PowerArmorFrameSystem
         if (args.Handled || args.User != ent.Owner || ent.Comp.Frame is not { } frame || args.Target == frame)
             return;
 
-        if (!_interaction.CanAccess(frame, args.Target))
+        // The fitted helmet's tactical map is a window on the part itself, which sits in one of the frame's containers.
+        var ownMap = TryComp<PowerArmorPartComponent>(args.Target, out var part) &&
+                     part.Frame == frame &&
+                     HasComp<WastelandMapComponent>(args.Target);
+
+        if (!ownMap && !_interaction.CanAccess(frame, args.Target))
             return;
 
         args.Handled = true;

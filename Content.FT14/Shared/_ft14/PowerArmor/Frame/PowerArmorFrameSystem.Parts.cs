@@ -136,8 +136,9 @@ public sealed partial class PowerArmorFrameSystem
             return;
         }
 
-        // A welder on a docked, empty frame repairs the most damaged fitted part.
-        if (!IsDockedAndEmpty(ent) || !TryGetMostDamagedPart(ent.Owner, out var damaged))
+        // A welder repairs the most damaged fitted part, docked or out in the field. As with the old suits,
+        // the wearer cannot weld their own armor.
+        if (_vehicle.GetOperatorOrNull(ent.Owner) == args.User || !TryGetMostDamagedPart(ent.Owner, out var damaged))
             return;
 
         if (!TryComp<RepairableComponent>(damaged.Value.Owner, out var repairable) ||
@@ -338,6 +339,9 @@ public sealed partial class PowerArmorFrameSystem
             var key = part.Value.Comp.Broken ? "pa-frame-examine-slot-broken" : "pa-frame-examine-slot-fitted";
             args.PushMarkup(Loc.GetString(key, ("slot", Loc.GetString(SlotKey(slot))), ("part", part.Value.Owner)));
         }
+
+        if (ent.Comp.Coreless)
+            args.PushMarkup(Loc.GetString("pa-frame-examine-coreless"));
 
         if (NeedsTraining(ent))
             args.PushMarkup(Loc.GetString("pa-frame-examine-needs-training"));

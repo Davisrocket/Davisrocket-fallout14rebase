@@ -46,6 +46,18 @@ public sealed partial class PlayTimeTrackingSystem : EntitySystem
                && _jobWhitelist.IsWhitelisted(user, job);
     }
 
+    // #Cythisiax Added - job requirements for a player, without the playtime ones if their whitelist skips those
+    private bool MeetsJobRequirements(NetUserId user, JobPrototype job, IReadOnlyDictionary<string, TimeSpan> playTimes)
+    {
+        var profile = (HumanoidCharacterProfile?) _preferencesManager.GetPreferences(user).SelectedCharacter;
+        if (!WhitelistBypassesTimers(user, job.ID))
+            return JobRequirements.TryRequirementsMet(job, playTimes, out _, EntityManager, ProtoMan, profile);
+
+        var requirements = JobRequirements.WithoutTimers(_roles.GetRoleRequirements(job));
+        return JobRequirements.TrySpeciesAllowed(job, profile, ProtoMan, out _)
+               && JobRequirements.TryRequirementsMet(requirements, playTimes, out _, EntityManager, ProtoMan, profile);
+    }
+
     public override void Initialize()
     {
         base.Initialize();
@@ -257,10 +269,10 @@ public sealed partial class PlayTimeTrackingSystem : EntitySystem
             playTimes = new Dictionary<string, TimeSpan>();
         }
 
-        if (WhitelistBypassesTimers(player.UserId, job)) // #Cythisiax Added
-            return true;
-
         var requirements = _roles.GetRoleRequirements(job);
+        if (WhitelistBypassesTimers(player.UserId, job)) // #Cythisiax Fixed - skips playtime only, not sex or species
+            requirements = JobRequirements.WithoutTimers(requirements);
+
         return JobRequirements.TryRequirementsMet(
             requirements,
             playTimes,
@@ -313,10 +325,7 @@ public sealed partial class PlayTimeTrackingSystem : EntitySystem
 
         foreach (var job in ProtoMan.EnumeratePrototypes<JobPrototype>())
         {
-            if (WhitelistBypassesTimers(player.UserId, job.ID)) // #Cythisiax Added
-                continue;
-
-            if (!JobRequirements.TryRequirementsMet(job, playTimes, out _, EntityManager, ProtoMan, (HumanoidCharacterProfile?) _preferencesManager.GetPreferences(player.UserId).SelectedCharacter))
+            if (!MeetsJobRequirements(player.UserId, job, playTimes)) // #Cythisiax Fixed - whitelist skips playtime only
                 roles.Add(job.ID);
         }
 
@@ -338,11 +347,8 @@ public sealed partial class PlayTimeTrackingSystem : EntitySystem
 
         for (var i = 0; i < jobs.Count; i++)
         {
-            if (WhitelistBypassesTimers(userId, jobs[i])) // #Cythisiax Added
-                continue;
-
             if (ProtoMan.Resolve(jobs[i], out var job)
-                && JobRequirements.TryRequirementsMet(job, playTimes, out _, EntityManager, ProtoMan, (HumanoidCharacterProfile?) _preferencesManager.GetPreferences(userId).SelectedCharacter))
+                && MeetsJobRequirements(userId, job, playTimes)) // #Cythisiax Fixed - whitelist skips playtime only
             {
                 continue;
             }

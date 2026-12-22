@@ -14,6 +14,7 @@
         - CaesarLegionLegionnaireWarrior
         - CaesarLegionLegionnaireVeteran
         - CaesarLegionAuxilia
+        - CaesarLegionHoundmaster
         - CaesarLegionVexillarius
         - CaesarLegionVeteranDecanus
         - CaesarLegionForgemaster
@@ -44,6 +45,7 @@
         - CaesarLegionLegionnaireWarrior
         - CaesarLegionLegionnaireVeteran
         - CaesarLegionAuxilia
+        - CaesarLegionHoundmaster
         - CaesarLegionVexillarius
         - CaesarLegionVeteranDecanus
         - CaesarLegionPrimeDecanus
@@ -74,6 +76,7 @@
         - CaesarLegionLegionnaireWarrior
         - CaesarLegionLegionnaireVeteran
         - CaesarLegionAuxilia
+        - CaesarLegionHoundmaster
         - CaesarLegionVexillarius
         - CaesarLegionVeteranDecanus
         - CaesarLegionPrimeDecanus
@@ -192,6 +195,7 @@
         - CaesarLegionLegionnaireWarrior
         - CaesarLegionLegionnaireVeteran
         - CaesarLegionAuxilia
+        - CaesarLegionHoundmaster
         - CaesarLegionVexillarius
         - CaesarLegionVeteranDecanus
         - CaesarLegionPrimeDecanus

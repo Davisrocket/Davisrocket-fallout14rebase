@@ -64,7 +64,7 @@
     - CaesarLegionLegionnaireVeteran
     - CaesarLegionLegionnaireWarrior
     - CaesarLegionLegionnaireRecruit
-# pending-ref:     - CaesarLegionHoundmaster
+    - CaesarLegionHoundmaster
     - CaesarLegionAuxilia
     - CaesarLegionTempleGuard
     - Overseer
@@ -123,7 +123,7 @@
     - CaesarLegionLegionnaireVeteran
     - CaesarLegionLegionnaireWarrior
     - CaesarLegionLegionnaireRecruit
-# pending-ref:     - CaesarLegionHoundmaster
+    - CaesarLegionHoundmaster
     - CaesarLegionAuxilia
     - CaesarLegionTempleGuard
     - Overseer
@@ -176,7 +176,7 @@
     - CaesarLegionLegionnaireVeteran
     - CaesarLegionLegionnaireWarrior
     - CaesarLegionLegionnaireRecruit
-# pending-ref:     - CaesarLegionHoundmaster
+    - CaesarLegionHoundmaster
     - CaesarLegionAuxilia
     - CaesarLegionTempleGuard
     - Overseer

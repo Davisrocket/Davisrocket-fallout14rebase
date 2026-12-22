@@ -75,6 +75,8 @@
   id: MobSkeletonPerson
   name: Urist McBones
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 0
   - type: Damageable
     damageModifierSet: Skeleton
   - type: Injurable

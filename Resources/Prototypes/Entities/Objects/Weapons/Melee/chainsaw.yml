@@ -15,6 +15,7 @@
     sprite: Objects/Weapons/Melee/chainsaw.rsi
     state: icon
   - type: MeleeWeapon
+    heavyStaminaCost: 15 # #Cythisiax Fixed - wide swing stamina cost from the old server
     autoAttack: true
     angle: 0
     wideAnimationRotation: -135

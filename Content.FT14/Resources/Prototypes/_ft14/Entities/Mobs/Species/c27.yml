@@ -141,6 +141,7 @@
   # #Misfits Add (Phase F) - Innate melee buff: chassis fist hits noticeably harder than a
   # human punch (spec calls for melee buff to make the slow speed worth it).
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     soundHit:
       collection: MetalThud
     angle: 0

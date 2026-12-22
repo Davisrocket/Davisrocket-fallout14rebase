@@ -220,6 +220,7 @@
       - ReagentId: AmmoniaBlood
         Quantity: 600
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     soundHit:
       collection: AlienClaw
     angle: 30

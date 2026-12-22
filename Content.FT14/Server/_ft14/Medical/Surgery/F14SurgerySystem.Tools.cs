@@ -199,7 +199,7 @@ public sealed partial class F14SurgerySystem
             MetaData(item),
             message,
             Loc.GetString("f14-surgery-tool-examine-text"),
-            "/Textures/Objects/Specific/Medical/Surgery/scalpel.rsi/scalpel.png",
+            "/Textures/Interface/VerbIcons/scissors.svg.236dpi.png", // packaged builds have no loose files inside an rsi
             Loc.GetString("f14-surgery-tool-examine-message"));
     }
 }

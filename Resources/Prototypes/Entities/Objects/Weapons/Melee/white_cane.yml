@@ -11,6 +11,7 @@
     size: Normal
     sprite: Objects/Weapons/Melee/white_cane.rsi
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: 45
     damage:
       types:

@@ -10,6 +10,8 @@
   id: MobOniBase
   abstract: true
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 0
   - type: Speech
     speechSounds: Baritone
   - type: Oni # melee hits with fists and held weapons get these modifiers, see Content.FT14/Server/_ft14/Oni

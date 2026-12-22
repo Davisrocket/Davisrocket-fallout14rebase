@@ -42,6 +42,8 @@
   id: DrinkBottleGlassBaseFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   # #Cythisiax Added - fork parity: bottle can be turned into a molotov
   - type: MolotovConvertible
   - type: Tag
@@ -98,6 +100,8 @@
   id: DrinkAbsintheBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -127,6 +131,8 @@
   id: DrinkBlueCuracaoBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -191,6 +197,8 @@
   id: DrinkCognacBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -239,6 +247,8 @@
   id: DrinkGinBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -261,6 +271,8 @@
   id: DrinkGildlagerBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -283,6 +295,8 @@
   id: DrinkCoffeeLiqueurBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   # #Cythisiax Added - fork parity: bottle can be turned into a molotov
   - type: MolotovConvertible
     wickOffset: "0,-0.0625"
@@ -331,6 +345,8 @@
   id: DrinkPatronBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -357,6 +373,8 @@
   name: Warlock's Velvet bottle
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -383,6 +401,8 @@
   id: DrinkRumBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -405,6 +425,8 @@
   id: DrinkTequilaBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -427,6 +449,8 @@
   id: DrinkVermouthBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -449,6 +473,8 @@
   id: DrinkVodkaBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -471,6 +497,8 @@
   id: DrinkWhiskeyBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -498,6 +526,8 @@
   id: DrinkWineBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   # #Cythisiax Added - fork parity: bottle can be turned into a molotov
   - type: MolotovConvertible
     wickOffset: "0,0.03125"
@@ -548,6 +578,8 @@
   name: beer growler  # beer it is. coffee. beer? coff-ee? be-er? c-o... b-e
   description: An alcoholic beverage made from malted grains, hops, yeast, and water. XL growler bottle.
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   # #Cythisiax Added - fork parity: bottle can be turned into a molotov
   - type: MolotovConvertible
     wickOffset: "0,-0.0625"
@@ -617,6 +649,8 @@
   id: DrinkBeerBottleFull
   suffix: Full
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:
@@ -655,6 +689,8 @@
   name: small sake bottle
   description: The regret of the next morning seems to be nipping on the bottle too.
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Solution
     solution:
       reagents:

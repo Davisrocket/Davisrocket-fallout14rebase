@@ -11,6 +11,7 @@
     sprite: _ft14/Objects/Weapons/Melee/home_run_bat_ee.rsi
     state: icon
   - type: MeleeWeapon
+    heavyStaminaCost: 15 # #Cythisiax Fixed - wide swing stamina cost from the old server
     damage:
       types:
         Blunt: 11

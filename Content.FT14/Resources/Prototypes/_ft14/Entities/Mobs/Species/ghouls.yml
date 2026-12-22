@@ -5,6 +5,8 @@
   parent: [F14AppearanceGhoul, BaseSpeciesMobOrganic]
   categories: [ HideSpawnMenu ]
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 0
   - type: Icon
     sprite: _ft14/Mobs/Species/Ghoul/parts.rsi
     state: full
@@ -61,6 +63,8 @@
   parent: [F14AppearanceGhoulGlowing, BaseSpeciesMobOrganic]
   categories: [ HideSpawnMenu ]
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 0
   - type: Icon
     sprite: _ft14/Mobs/Species/GhoulGlowing/parts.rsi
     state: full
@@ -106,4 +110,3 @@
   - type: RadiationSource
     intensity: 0.5
     slope: 0.25
-

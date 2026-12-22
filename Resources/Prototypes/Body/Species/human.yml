@@ -19,28 +19,28 @@
       limit: 1
       required: false
     enum.HumanoidVisualLayers.LArm:
-      limit: 1
+      limit: 2 # #Cythisiax Fixed - old server limit, for the restored wrist, nail and limb markings
       required: false
     enum.HumanoidVisualLayers.RArm:
-      limit: 1
+      limit: 2 # #Cythisiax Fixed - old server limit, for the restored wrist, nail and limb markings
       required: false
     enum.HumanoidVisualLayers.LHand:
-      limit: 1
+      limit: 3 # #Cythisiax Fixed - old server limit, for the restored wrist, nail and limb markings
       required: false
     enum.HumanoidVisualLayers.RHand:
-      limit: 1
+      limit: 3 # #Cythisiax Fixed - old server limit, for the restored wrist, nail and limb markings
       required: false
     enum.HumanoidVisualLayers.LLeg:
-      limit: 1
+      limit: 2 # #Cythisiax Fixed - old server limit, for the restored wrist, nail and limb markings
       required: false
     enum.HumanoidVisualLayers.RLeg:
-      limit: 1
+      limit: 2 # #Cythisiax Fixed - old server limit, for the restored wrist, nail and limb markings
       required: false
     enum.HumanoidVisualLayers.LFoot:
-      limit: 1
+      limit: 2 # #Cythisiax Fixed - old server limit, for the restored wrist, nail and limb markings
       required: false
     enum.HumanoidVisualLayers.RFoot:
-      limit: 1
+      limit: 2 # #Cythisiax Fixed - old server limit, for the restored wrist, nail and limb markings
       required: false
     enum.HumanoidVisualLayers.Tail:
       limit: 0
@@ -94,6 +94,8 @@
   id: MobHuman
   name: Urist McHands
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 0
   # #Cythisiax Removed - GhoulifyOnRadiationDeath, radiation kills people instead of turning them into ghouls
   # #Cythisiax Added - default Wastelander faction as in the fork MobHuman, so hostile wasteland NPCs target players and clones that never ran a job special
   - type: NpcFactionMember

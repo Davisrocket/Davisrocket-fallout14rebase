@@ -67,6 +67,7 @@
     sprite: Objects/Misc/fire_extinguisher.rsi
     size: Normal
   - type: MeleeWeapon
+    heavyStaminaCost: 7.5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: 180
     damage:
       types:

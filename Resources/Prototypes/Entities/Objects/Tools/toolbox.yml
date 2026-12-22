@@ -23,6 +23,7 @@
     shape:
     - 0,0,7,4
   - type: MeleeWeapon
+    heavyStaminaCost: 7.5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     damage:
       types:
         Blunt: 12

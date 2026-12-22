@@ -18,6 +18,7 @@ using Content.Shared.Inventory;
 using Content.Shared.Item;
 using Content.Shared.Preferences.Loadouts;
 using Content.Shared.Roles;
+using Content.Shared.Silicons.Borgs.Components;
 using Content.Shared.Storage;
 using Content.Shared.Storage.EntitySystems;
 using Robust.Shared.Map;
@@ -60,6 +61,10 @@ public sealed partial class F14LoadoutGearSystem : EntitySystem
 
         // #Cythisiax Fixed - robot slot roles offer C-27 gear only; protectrons, handies and the like get none (issue 216)
         if (roleProto.F14LoadoutSpecies != null && !HasComp<MisfitsC27Component>(ev.Mob))
+            return;
+
+        // #Cythisiax Fixed - other robot bodies (Mr Gutsy, Eyebot) get no clothing on any role, only C-27s wear the sheet
+        if (HasComp<BorgChassisComponent>(ev.Mob) && !HasComp<MisfitsC27Component>(ev.Mob))
             return;
 
         // #Cythisiax Fixed - a role whose Loadout was never saved got no gear at all, not even the defaults its groups

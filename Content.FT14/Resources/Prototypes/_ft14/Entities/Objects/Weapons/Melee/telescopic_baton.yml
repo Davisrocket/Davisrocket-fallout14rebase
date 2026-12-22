@@ -40,6 +40,7 @@
   - type: KnockdownOnHit
     duration: 1.5
   - type: MeleeWeapon
+    heavyStaminaCost: 5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     attackRate: 0.8 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.25 seconds per attack
     bluntStaminaDamageFactor: 1.5
     angle: 40

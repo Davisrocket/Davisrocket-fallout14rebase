@@ -38,6 +38,7 @@
       map: ["enum.SolutionContainerLayers.Fill"]
       visible: false
   - type: MeleeWeapon
+    heavyStaminaCost: 5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: -135
     damage:
       types:

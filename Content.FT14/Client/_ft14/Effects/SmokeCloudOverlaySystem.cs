@@ -2,7 +2,6 @@
 // every smoke entity still exists and still blocks sight, we just hide its sprite and paint the cloud ourselves
 
 using System.Numerics;
-using Content.Client.Chemistry.Visualizers;
 using Content.Shared.Chemistry.Components;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
@@ -43,10 +42,7 @@ public sealed partial class SmokeCloudOverlaySystem : EntitySystem
 
     private void OnStartup(Entity<SmokeComponent> ent, ref ComponentStartup args)
     {
-        // #Cythisiax Added - foam also carries SmokeComponent in Wizden, keep its own sprite
-        if (HasComp<FoamVisualsComponent>(ent.Owner))
-            return;
-
+        // #Cythisiax Fixed - foam carries SmokeComponent too and gets the cloud look, as on the old server
         _born[ent.Owner] = _timing.CurTime;
 
         // the old sprite is hidden, the shader cloud replaces it
@@ -121,8 +117,7 @@ internal sealed class SmokeCloudOverlay : Overlay
         var query = _entMan.EntityQueryEnumerator<SmokeComponent, TransformComponent, SpriteComponent>();
         while (query.MoveNext(out var uid, out var smoke, out var xform, out var sprite))
         {
-            // #Cythisiax Added - foam is not drawn as a cloud
-            if (xform.MapID != args.MapId || _entMan.HasComponent<FoamVisualsComponent>(uid))
+            if (xform.MapID != args.MapId)
                 continue;
 
             // work out which tile of which grid this puff sits on

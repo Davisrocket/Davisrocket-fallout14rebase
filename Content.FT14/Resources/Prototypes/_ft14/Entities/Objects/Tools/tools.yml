@@ -272,6 +272,7 @@
     - Slicing
     speedModifier: 1.0
   - type: MeleeWeapon
+    heavyStaminaCost: 20 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: -135
     damage:
       types:

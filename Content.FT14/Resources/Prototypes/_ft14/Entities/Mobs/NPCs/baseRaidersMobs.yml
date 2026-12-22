@@ -53,6 +53,7 @@
       HealHealthFraction: !type:Single 0.5
     # #Cythisiax Removed - Prying component, it let raiders pry a door just by activating it
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     hidden: true
     soundHit:
       collection: Punch

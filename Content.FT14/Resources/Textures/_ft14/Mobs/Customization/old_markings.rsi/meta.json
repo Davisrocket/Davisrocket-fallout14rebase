@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Sprites originally from Paradise Station (https://github.com/ParadiseSS13/Paradise). Monochromatic version made by: DayOS (https://github.com/Day-OS). Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/7bc5666e9e12ef31dcfdc9bd4b68831b34811bc6, Edited and expanded by Skubman (github: angelofallars). Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/639227c952a8012a88288257140166ca7419385d, edited & single eyebrow/nosetip/glabella created by Skubman (github: angelofallars). made by nope_ingeneer. Sprites by angelofallars (github). Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/d6acf1ddd9c8b7c038bfbacea03545889c9181c8, bracelet_arm/watch_colorable originally from Aurorastation edited by Skubman (github: angelofallars).",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "l_arm-primary",
+      "directions": 4
+    },
+    {
+      "name": "l_arm-secondary",
+      "directions": 4
+    },
+    {
+      "name": "l_arm-tertiary",
+      "directions": 4
+    },
+    {
+      "name": "l_hand",
+      "directions": 4
+    },
+    {
+      "name": "l_leg-primary",
+      "directions": 4
+    },
+    {
+      "name": "l_leg-secondary",
+      "directions": 4
+    },
+    {
+      "name": "l_foot",
+      "directions": 4
+    },
+    {
+      "name": "r_arm-primary",
+      "directions": 4
+    },
+    {
+      "name": "r_arm-secondary",
+      "directions": 4
+    },
+    {
+      "name": "r_arm-tertiary",
+      "directions": 4
+    },
+    {
+      "name": "r_hand",
+      "directions": 4
+    },
+    {
+      "name": "r_leg-primary",
+      "directions": 4
+    },
+    {
+      "name": "r_leg-secondary",
+      "directions": 4
+    },
+    {
+      "name": "r_foot",
+      "directions": 4
+    },
+    {
+      "name": "l_arm-1",
+      "directions": 4
+    },
+    {
+      "name": "l_arm-2",
+      "directions": 4
+    },
+    {
+      "name": "l_hand-1",
+      "directions": 4
+    },
+    {
+      "name": "l_hand-2",
+      "directions": 4
+    },
+    {
+      "name": "l_leg-1",
+      "directions": 4
+    },
+    {
+      "name": "l_leg-2",
+      "directions": 4
+    },
+    {
+      "name": "l_foot-1",
+      "directions": 4
+    },
+    {
+      "name": "l_foot-2",
+      "directions": 4
+    },
+    {
+      "name": "r_arm-1",
+      "directions": 4
+    },
+    {
+      "name": "r_arm-2",
+      "directions": 4
+    },
+    {
+      "name": "r_hand-1",
+      "directions": 4
+    },
+    {
+      "name": "r_hand-2",
+      "directions": 4
+    },
+    {
+      "name": "r_leg-1",
+      "directions": 4
+    },
+    {
+      "name": "r_leg-2",
+      "directions": 4
+    },
+    {
+      "name": "r_foot-1",
+      "directions": 4
+    },
+    {
+      "name": "r_foot-2",
+      "directions": 4
+    },
+    {
+      "name": "stud_l",
+      "directions": 4
+    },
+    {
+      "name": "stud_r",
+      "directions": 4
+    },
+    {
+      "name": "heavy_l",
+      "directions": 4
+    },
+    {
+      "name": "heavy_r",
+      "directions": 4
+    },
+    {
+      "name": "drop_l",
+      "directions": 4
+    },
+    {
+      "name": "drop_r",
+      "directions": 4
+    },
+    {
+      "name": "drop_colored_tone_1_l",
+      "directions": 4
+    },
+    {
+      "name": "drop_colored_tone_2_l",
+      "directions": 4
+    },
+    {
+      "name": "drop_colored_tone_1_r",
+      "directions": 4
+    },
+    {
+      "name": "drop_colored_tone_2_r",
+      "directions": 4
+    },
+    {
+      "name": "drop_long_tone_1_l",
+      "directions": 4
+    },
+    {
+      "name": "drop_long_tone_2_l",
+      "directions": 4
+    },
+    {
+      "name": "drop_long_tone_1_r",
+      "directions": 4
+    },
+    {
+      "name": "drop_long_tone_2_r",
+      "directions": 4
+    },
+    {
+      "name": "crescent_l",
+      "directions": 4
+    },
+    {
+      "name": "crescent_r",
+      "directions": 4
+    },
+    {
+      "name": "bangle_l",
+      "directions": 4
+    },
+    {
+      "name": "bangle_r",
+      "directions": 4
+    },
+    {
+      "name": "hoop_l",
+      "directions": 4
+    },
+    {
+      "name": "hoop_r",
+      "directions": 4
+    },
+    {
+      "name": "hoop_mini_l",
+      "directions": 4
+    },
+    {
+      "name": "hoop_mini_r",
+      "directions": 4
+    },
+    {
+      "name": "cross_l",
+      "directions": 4
+    },
+    {
+      "name": "cross_r",
+      "directions": 4
+    },
+    {
+      "name": "cross_saint_peter_l",
+      "directions": 4
+    },
+    {
+      "name": "cross_saint_peter_r",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_tone_1_l",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_tone_2_l",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_tone_1_r",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_tone_2_r",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_long_tone_1_l",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_long_tone_2_l",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_long_tone_1_r",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_long_tone_2_r",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_double_tone_1_l",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_double_tone_2_l",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_double_tone_3_l",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_double_tone_1_r",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_double_tone_2_r",
+      "directions": 4
+    },
+    {
+      "name": "gemstone_double_tone_3_r",
+      "directions": 4
+    },
+    {
+      "name": "dangle_tone_1_l",
+      "directions": 4
+    },
+    {
+      "name": "dangle_tone_2_l",
+      "directions": 4
+    },
+    {
+      "name": "dangle_tone_1_r",
+      "directions": 4
+    },
+    {
+      "name": "dangle_tone_2_r",
+      "directions": 4
+    },
+    {
+      "name": "dangle_long_tone_1_l",
+      "directions": 4
+    },
+    {
+      "name": "dangle_long_tone_2_l",
+      "directions": 4
+    },
+    {
+      "name": "dangle_long_tone_1_r",
+      "directions": 4
+    },
+    {
+      "name": "dangle_long_tone_2_r",
+      "directions": 4
+    },
+    {
+      "name": "eight_l",
+      "directions": 4
+    },
+    {
+      "name": "eight_r",
+      "directions": 4
+    },
+    {
+      "name": "crystal_tone_1_l",
+      "directions": 4
+    },
+    {
+      "name": "crystal_tone_2_l",
+      "directions": 4
+    },
+    {
+      "name": "crystal_tone_1_r",
+      "directions": 4
+    },
+    {
+      "name": "crystal_tone_2_r",
+      "directions": 4
+    },
+    {
+      "name": "crystal_long_tone_1_l",
+      "directions": 4
+    },
+    {
+      "name": "crystal_long_tone_2_l",
+      "directions": 4
+    },
+    {
+      "name": "crystal_long_tone_1_r",
+      "directions": 4
+    },
+    {
+      "name": "crystal_long_tone_2_r",
+      "directions": 4
+    },
+    {
+      "name": "bindi",
+      "directions": 4
+    },
+    {
+      "name": "fullblush",
+      "directions": 4
+    },
+    {
+      "name": "cheekspot_r",
+      "directions": 4
+    },
+    {
+      "name": "cheekspot_l",
+      "directions": 4
+    },
+    {
+      "name": "chesire_r",
+      "directions": 4
+    },
+    {
+      "name": "chesire_l",
+      "directions": 4
+    },
+    {
+      "name": "ear_r",
+      "directions": 4
+    },
+    {
+      "name": "ear_l",
+      "directions": 4
+    },
+    {
+      "name": "eyebrow_r",
+      "directions": 4
+    },
+    {
+      "name": "eyebrow_l",
+      "directions": 4
+    },
+    {
+      "name": "eyebrows",
+      "directions": 4
+    },
+    {
+      "name": "eyecorner_r",
+      "directions": 4
+    },
+    {
+      "name": "eyecorner_l",
+      "directions": 4
+    },
+    {
+      "name": "eyelash_r",
+      "directions": 4
+    },
+    {
+      "name": "eyelash_l",
+      "directions": 4
+    },
+    {
+      "name": "eyestripe",
+      "directions": 4
+    },
+    {
+      "name": "lipcorner_r",
+      "directions": 4
+    },
+    {
+      "name": "lipcorner_l",
+      "directions": 4
+    },
+    {
+      "name": "glabella",
+      "directions": 4
+    },
+    {
+      "name": "lowercheek_r",
+      "directions": 4
+    },
+    {
+      "name": "lowercheek_l",
+      "directions": 4
+    },
+    {
+      "name": "nosetape",
+      "directions": 4
+    },
+    {
+      "name": "nosetip",
+      "directions": 4
+    },
+    {
+      "name": "nosestripe",
+      "directions": 4
+    },
+    {
+      "name": "unibrow",
+      "directions": 4
+    },
+    {
+      "name": "neck_f",
+      "directions": 4
+    },
+    {
+      "name": "neck_m",
+      "directions": 4
+    },
+    {
+      "name": "neck_thick_f",
+      "directions": 4
+    },
+    {
+      "name": "neck_thick_m",
+      "directions": 4
+    },
+    {
+      "directions": 4,
+      "name": "iron_jaw"
+    },
+    {
+      "name": "lips",
+      "directions": 4
+    },
+    {
+      "name": "blush",
+      "directions": 4
+    },
+    {
+      "name": "nail_polish_r",
+      "directions": 4
+    },
+    {
+      "name": "nail_polish_l",
+      "directions": 4
+    },
+    {
+      "name": "bracelet_r",
+      "directions": 4
+    },
+    {
+      "name": "bracelet_l",
+      "directions": 4
+    },
+    {
+      "name": "bracelet_arm_r",
+      "directions": 4
+    },
+    {
+      "name": "bracelet_arm_l",
+      "directions": 4
+    },
+    {
+      "name": "watch_r",
+      "directions": 4
+    },
+    {
+      "name": "watch_l",
+      "directions": 4
+    },
+    {
+      "name": "watch_silver_r",
+      "directions": 4
+    },
+    {
+      "name": "watch_silver_l",
+      "directions": 4
+    },
+    {
+      "name": "watch_gold_r",
+      "directions": 4
+    },
+    {
+      "name": "watch_gold_l",
+      "directions": 4
+    },
+    {
+      "name": "watch_holo_r",
+      "directions": 4,
+      "delays": [
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          2
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          2
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          2
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "watch_holo_l",
+      "directions": 4,
+      "delays": [
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          2
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          2
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          2
+        ],
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "watch_leather_r",
+      "directions": 4
+    },
+    {
+      "name": "watch_leather_l",
+      "directions": 4
+    },
+    {
+      "name": "watch_colorable_r_tone_1",
+      "directions": 4
+    },
+    {
+      "name": "watch_colorable_r_tone_2",
+      "directions": 4
+    },
+    {
+      "name": "watch_colorable_l_tone_1",
+      "directions": 4
+    },
+    {
+      "name": "watch_colorable_l_tone_2",
+      "directions": 4
+    }
+  ]
+}

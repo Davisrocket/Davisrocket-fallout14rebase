@@ -79,6 +79,7 @@
       Heat:
         collection: MetalLaserImpact
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     soundHit:
       collection: Punch
     damage:

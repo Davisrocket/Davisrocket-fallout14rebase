@@ -10,6 +10,7 @@
   - type: Execution
     doAfterDuration: 4.0
   - type: MeleeWeapon
+    heavyStaminaCost: 5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     attackRate: 1.5
     damage:
       types:

@@ -212,6 +212,7 @@ namespace Content.Client.Options.UI.Tabs
             AddButton(ContentKeyFunctions.RotateObjectClockwise);
             AddButton(ContentKeyFunctions.RotateObjectCounterclockwise);
             AddButton(ContentKeyFunctions.FlipObject);
+            AddButton(Content.Shared._ft14.OfferItem.OfferItemKeyFunctions.OfferItem); // #Cythisiax Added - offer held item
 
             // #Cythisiax Added - gun keybinds
             AddHeader("ui-options-header-combat");

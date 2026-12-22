@@ -34,6 +34,7 @@
   - type: Carriable
   # #Cythisiax Added - surgery: every species can be operated on
   - type: F14SurgeryTarget
+  - type: OfferItem # #Cythisiax Added - fork parity: offer held items to each other
   - type: DamageVisuals
     thresholds: [ 10, 20, 30, 50, 70, 100 ]
     targetLayers:

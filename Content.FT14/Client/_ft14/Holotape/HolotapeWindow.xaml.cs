@@ -115,6 +115,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
     {
         RobustXamlLoader.Load(this);
         InitializeCommandPrompt();
+        InitializeOverwatch();
 
         // Apply terminal-style backgrounds programmatically
         // #Cythisiax Changed - moved to the shared theme colours
@@ -159,6 +160,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
     protected override void FrameUpdate(FrameEventArgs args)
     {
         base.FrameUpdate(args);
+        SyncOverwatchFeedEye();
         if (_scrollHistoryFrames-- > 0) _commandScroll.VScrollTarget = float.MaxValue;
     }
 
@@ -219,7 +221,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
         _hasNotebook = notes != null;
 
         // Show/hide tab bar depending on whether this terminal has a notebook, links, or database
-        TabBar.Visible = _hasNotebook || _hasLinkSource || _hasDatabase;
+        TabBar.Visible = _hasNotebook || _hasLinkSource || _hasDatabase || _hasOverwatch;
         NotesTabButton.Visible = _hasNotebook;
 
         if (notes == null)
@@ -247,7 +249,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
         LinksTabButton.Visible = _hasLinkSource;
 
         // Update tab bar visibility: show if notebook OR links OR database present
-        TabBar.Visible = _hasNotebook || _hasLinkSource || _hasDatabase;
+        TabBar.Visible = _hasNotebook || _hasLinkSource || _hasDatabase || _hasOverwatch;
 
         LinksList.RemoveAllChildren();
 
@@ -310,6 +312,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
         NotesPanel.Visible = false;
         LinksPanel.Visible = false;
         DatabasePanel.Visible = false;
+        OverwatchPanel.Visible = false;
     }
 
     private void SwitchToNotesTab()
@@ -319,6 +322,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
         NotesPanel.Visible = true;
         LinksPanel.Visible = false;
         DatabasePanel.Visible = false;
+        OverwatchPanel.Visible = false;
 
         // Request fresh notes from server
         OnRequestNotes?.Invoke();
@@ -332,6 +336,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
         NotesPanel.Visible = false;
         LinksPanel.Visible = true;
         DatabasePanel.Visible = false;
+        OverwatchPanel.Visible = false;
     }
 
     // #Misfits Add - Switch to the DATABASE tab showing the faction-shared knowledge base
@@ -342,6 +347,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
         NotesPanel.Visible = false;
         LinksPanel.Visible = false;
         DatabasePanel.Visible = true;
+        OverwatchPanel.Visible = false;
 
         // Reset to folder list root and request a fresh state from the server
         _dbView = DbView.FolderList;
@@ -460,7 +466,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
         _hasDatabase = state != null;
 
         DatabaseTabButton.Visible = _hasDatabase;
-        TabBar.Visible = _hasNotebook || _hasLinkSource || _hasDatabase;
+        TabBar.Visible = _hasNotebook || _hasLinkSource || _hasDatabase || _hasOverwatch;
 
         if (state == null)
         {

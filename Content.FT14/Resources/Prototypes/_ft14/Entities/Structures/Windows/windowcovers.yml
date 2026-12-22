@@ -4,6 +4,8 @@
   name: barricade
   description: A makeshift barricade.
   components:
+    # can be hit through a door on the same tile
+    - type: F14DoorCover
     - type: CanBuildWindowOnTop
     - type: Sprite
       netsync: false

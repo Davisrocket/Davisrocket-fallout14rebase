@@ -33,6 +33,8 @@
   parent: [ BaseBarricade, StructureHealthBarrier ]
   id: Barricade
   components:
+  # #Cythisiax Fixed - can be hit through a door on the same tile
+  - type: F14DoorCover
   - type: Construction
     graph: Barricade
     node: barricadefull
@@ -82,6 +84,8 @@
     mode: SnapgridCenter
 #A bunch of this is taken straight from dirwindows and there is a chance that I may have fucked something up. Probably not though
   components:
+  # #Cythisiax Fixed - can be hit through a door on the same tile
+  - type: F14DoorCover
   - type: Sprite
     sprite: Structures/barricades.rsi
     state: barricade_directional

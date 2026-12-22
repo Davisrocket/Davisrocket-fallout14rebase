@@ -5,6 +5,7 @@ using Content.Shared.Interaction;
 using Content.Shared.Inventory.Events;
 using Content.Shared.Radiation.Components;
 using Content.Shared.Radiation.Systems;
+using Content.Shared.UserInterface; // #Cythisiax Added
 using Robust.Server.Audio;
 using Robust.Server.GameObjects;
 using Robust.Server.Player;
@@ -38,6 +39,11 @@ public sealed partial class GeigerSystem : SharedGeigerSystem
     {
         if (args.Handled || !args.Complex || geiger.Comp.AttachedToSuit)
             return;
+
+        // #Cythisiax Fixed - a Pip-Boy has a counter in it, and this took the press meant for its screen, so it flashed shut
+        if (HasComp<ActivatableUIComponent>(geiger))
+            return;
+
         args.Handled = true;
 
         SetEnabled(geiger, !geiger.Comp.IsEnabled);

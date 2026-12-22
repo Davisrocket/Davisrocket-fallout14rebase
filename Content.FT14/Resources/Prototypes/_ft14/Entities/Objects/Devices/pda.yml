@@ -82,17 +82,21 @@
     - MisfitsPipBoy
   - type: CartridgeLoader
     diskSpace: 12 # #Cythisiax Fixed - the default 8 ran out before the map, which is 10th on this list
-    preinstalled:
-      - CrewManifestCartridge
-      - NotekeeperCartridge
-      - NewsReaderCartridge
-# pending-ref:       - NanoChatCartridge
-      - PipBoyContactsCartridge   # #Misfits Add - PipBoy Contacts: contact management, SOS beacon
-      - PipBoyGroupsCartridge     # #Misfits Add - PipBoy Groups: group chat, waypoints, map tracking
-      - PipBoyDirectoryCartridge  # #Misfits Add - PipBoy Directory: network listing, dead drops
-      - PipBoySettingsCartridge   # #Misfits Add - PipBoy Settings: visibility, status, password lock
-      - PipBoyRadioCartridge      # #F14 Add - Pip-Boy Radio: opens the jukebox player
-      - MisfitsWastelandMapCartridge  # #Misfits Change - Pip-Boy shared faction map program
+  # #Cythisiax Fixed - Wizden fills programs like this, the old preinstalled list was ignored
+  - type: EntityTableContainerFill
+    containers:
+      preinstalled-program-container: !type:AllSelector
+        children:
+        - id: CrewManifestCartridge
+        - id: NotekeeperCartridge
+        - id: NewsReaderCartridge
+# pending-ref:         - id: NanoChatCartridge
+        - id: PipBoyContactsCartridge   # #Misfits Add - PipBoy Contacts: contact management, SOS beacon
+        - id: PipBoyGroupsCartridge     # #Misfits Add - PipBoy Groups: group chat, waypoints, map tracking
+        - id: PipBoyDirectoryCartridge  # #Misfits Add - PipBoy Directory: network listing, dead drops
+        - id: PipBoySettingsCartridge   # #Misfits Add - PipBoy Settings: visibility, status, password lock
+        - id: PipBoyRadioCartridge      # #F14 Add - Pip-Boy Radio: opens the jukebox player
+        - id: MisfitsWastelandMapCartridge  # #Misfits Change - Pip-Boy shared faction map program
 
 - type: entity
   parent: N14BasePipboy
@@ -248,17 +252,20 @@
       whitelist:
         tags:
         - Write
-  - type: CartridgeLoader
-    preinstalled:
-      - CrewManifestCartridge
-      - NotekeeperCartridge
-      - NewsReaderCartridge
-# pending-ref:       - NanoChatCartridge
-      - PipBoyContactsCartridge
-      - PipBoyGroupsCartridge
-      - PipBoyDirectoryCartridge
-      - PipBoySettingsCartridge
-      - MisfitsWastelandMapCartridge
+  # #Cythisiax Fixed - Wizden fills programs like this, the old preinstalled list was ignored
+  - type: EntityTableContainerFill
+    containers:
+      preinstalled-program-container: !type:AllSelector
+        children:
+        - id: CrewManifestCartridge
+        - id: NotekeeperCartridge
+        - id: NewsReaderCartridge
+# pending-ref:         - id: NanoChatCartridge
+        - id: PipBoyContactsCartridge
+        - id: PipBoyGroupsCartridge
+        - id: PipBoyDirectoryCartridge
+        - id: PipBoySettingsCartridge
+        - id: MisfitsWastelandMapCartridge
   - type: PdaBorderColor
     borderColor: "#7C5D00"
   - type: HealthAnalyzer
@@ -279,17 +286,20 @@
       whitelist:
         tags:
         - Write
-  - type: CartridgeLoader
-    preinstalled:
-      - CrewManifestCartridge
-      - NotekeeperCartridge
-      - NewsReaderCartridge
-# pending-ref:       - NanoChatCartridge
-      - PipBoyContactsCartridge
-      - PipBoyGroupsCartridge
-      - PipBoyDirectoryCartridge
-      - PipBoySettingsCartridge
-      - MisfitsWastelandMapCartridge
+  # #Cythisiax Fixed - Wizden fills programs like this, the old preinstalled list was ignored
+  - type: EntityTableContainerFill
+    containers:
+      preinstalled-program-container: !type:AllSelector
+        children:
+        - id: CrewManifestCartridge
+        - id: NotekeeperCartridge
+        - id: NewsReaderCartridge
+# pending-ref:         - id: NanoChatCartridge
+        - id: PipBoyContactsCartridge
+        - id: PipBoyGroupsCartridge
+        - id: PipBoyDirectoryCartridge
+        - id: PipBoySettingsCartridge
+        - id: MisfitsWastelandMapCartridge
   - type: PdaBorderColor
     borderColor: "#7C5D00"
   - type: HealthAnalyzer

@@ -54,11 +54,14 @@
       enum.PdaVisuals.PdaType: !type:String pda-science
   - type: Icon
     state: pda-science
-  - type: CartridgeLoader
-    preinstalled:
-     - CrewManifestCartridge
-     - NotekeeperCartridge
-     - NewsReaderCartridge
-# pending-ref:      - GlimmerMonitorCartridge
-# pending-ref:      - NanoChatCartridge
-# pending-ref:      - PsiWatchCartridge
+  # #Cythisiax Fixed - Wizden fills programs like this, the old preinstalled list was ignored
+  - type: EntityTableContainerFill
+    containers:
+      preinstalled-program-container: !type:AllSelector
+        children:
+        - id: CrewManifestCartridge
+        - id: NotekeeperCartridge
+        - id: NewsReaderCartridge
+# pending-ref:         - id: GlimmerMonitorCartridge
+# pending-ref:         - id: NanoChatCartridge
+# pending-ref:         - id: PsiWatchCartridge

@@ -483,6 +483,11 @@ namespace Content.Server.Database
         /*
          * Insert extra data here like custom descriptions or colors or whatever.
          */
+
+        // #Cythisiax Added - custom name, description and tint of the item, null for the normal ones
+        public string? CustomName { get; set; }
+        public string? CustomDescription { get; set; }
+        public string? CustomColorTint { get; set; }
     }
 
     #endregion

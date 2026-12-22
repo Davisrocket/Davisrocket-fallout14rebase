@@ -13,8 +13,8 @@
   - type: Damageable
   - type: Injurable # what keeps the damage; the part system adds it anyway
   - type: Repairable
-    fuelCost: 10
-    doAfterDelay: 6
+    fuelCost: 2 # six parts together cost about what one old suit did
+    doAfterDelay: 3
     qualityNeeded: Welding
   - type: StaticPrice
     price: 250
@@ -32,7 +32,7 @@
     size: Normal
   - type: PowerArmorPart
     slot: Helmet
-    maxIntegrity: 50
+    maxIntegrity: 150 # aimed shots always land here, so it needs more than its share of random hits
   - type: Tag
     tags:
     - PowerArmorPart

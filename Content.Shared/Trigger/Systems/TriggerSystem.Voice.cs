@@ -170,7 +170,7 @@ public sealed partial class TriggerSystem
     /// </summary>
     public void FinishRecording(Entity<TriggerOnVoiceComponent> ent, EntityUid source, string message)
     {
-        ent.Comp.KeyPhrase = message;
+        ent.Comp.KeyPhrase = message.TrimEnd('.'); // #Cythisiax Edited - chat adds a full stop, which isn't part of the phrase
         ent.Comp.IsRecording = false;
         Dirty(ent);
 

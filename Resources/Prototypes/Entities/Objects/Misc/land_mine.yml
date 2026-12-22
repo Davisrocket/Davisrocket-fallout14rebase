@@ -61,11 +61,19 @@
 
 - type: entity
   id: LandMineKickUnarmed
-  name: kick mine
+  # #Cythisiax Edited - was a kick mine that disconnected whoever stepped on it. The old server's concussion mine instead
+  name: concussion mine
+  description: A low-yield pressure plate that delivers a sharp concussive blow to the feet. Hurts, but won't delimb or kill you.
   parent: BaseLandMine
   components:
-  - type: GhostKickOnTrigger
+  - type: DamageOnTrigger
     targetUser: true
+    damage:
+      types:
+        Blunt: 15
+  - type: KnockdownOnTrigger
+    targetUser: true
+    knockdownAmount: 3
   - type: DeleteOnTrigger
 
 - type: entity

@@ -22,6 +22,8 @@
   - type: MovementSpeedModifier
     baseWalkSpeed: 3
     baseSprintSpeed: 5
+  # #Cythisiax Added - moved here from MobDamageable so only species take radiation, not every mob
+  - type: RadiationReceiver
   # #Cythisiax Fixed - fork parity: every species knows English. Without it players had no language component and understood everything.
   - type: LanguageKnowledge
     speaks:
@@ -32,6 +34,7 @@
   - type: Carriable
   # #Cythisiax Added - surgery: every species can be operated on
   - type: F14SurgeryTarget
+  - type: OfferItem # #Cythisiax Added - fork parity: offer held items to each other
   - type: DamageVisuals
     thresholds: [ 10, 20, 30, 50, 70, 100 ]
     targetLayers:

@@ -453,7 +453,6 @@
     - TapeRecorder
     # Explosives - Misfits Add
     - N14LandMine        # Anti-Personnel Mine
-    - LandMineKick       # Concussion Mine (non-lethal)
     - LandMineExplosive  # Explosive Mine (~4 tile radius)
     - LandMineModular    # Modular Mine (empty casing, add payload)
     - N14ModularGrenade

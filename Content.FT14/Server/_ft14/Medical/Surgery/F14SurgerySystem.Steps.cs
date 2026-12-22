@@ -4,6 +4,7 @@ using Content.Shared._ft14.CCVar;
 using Content.Shared._ft14.Medical.Surgery;
 using Content.Shared._ft14.Special;
 using Content.Shared.Body;
+using Content.Shared.Body.Systems;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Prototypes;
@@ -31,6 +32,7 @@ public readonly record struct F14SurgeryStepDoneEvent(
 public sealed partial class F14SurgerySystem
 {
     [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private BloodstreamSystem _bloodstream = default!;
     [Dependency] private SharedDoAfterSystem _doAfter = default!;
     [Dependency] private MobStateSystem _mobState = default!;
     [Dependency] private RotateToFaceSystem _rotateToFace = default!;
@@ -244,6 +246,11 @@ public sealed partial class F14SurgerySystem
 
         EndSound(tool);
         ApplyMarks(part, step);
+
+        // Cauterizing an incision shut also stops the bleeding.
+        if ((step.Remove & F14SurgeryMarks.Incision) != 0)
+            _bloodstream.TryModifyBleedAmount((body, null), -100f);
+
         DoAction(user, body, part, surgery, step);
         ApplyUncleanHands(user, body);
         ApplyContamination(user, body, held, step);

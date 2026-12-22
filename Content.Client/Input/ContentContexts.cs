@@ -122,6 +122,7 @@ namespace Content.Client.Input
             human.AddFunction(GunKeyFunctions.EjectMagazine);
             human.AddFunction(GunKeyFunctions.ToggleBoltAction);
             foreach (var key in Content.Shared._ft14.Input.F14TargetingKeyFunctions.All) human.AddFunction(key); // #Cythisiax Added - limb targeting keys
+            human.AddFunction(Content.Shared._ft14.OfferItem.OfferItemKeyFunctions.OfferItem); // #Cythisiax Added - offer held item
 
             var ghost = contexts.New("ghost", "human");
             ghost.AddFunction(EngineKeyFunctions.MoveUp);

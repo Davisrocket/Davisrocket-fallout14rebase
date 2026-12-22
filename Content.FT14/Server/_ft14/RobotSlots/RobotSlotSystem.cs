@@ -4,6 +4,7 @@ using System.Text.RegularExpressions;
 using Content.Server.EUI;
 using Content.Server.GameTicking;
 using Content.Server.Players.JobWhitelist;
+using Content.Server._ft14.Robot;
 using Content.Shared.Station.Systems; // #Cythisiax Edited - Wizden moved station spawning to Shared
 using Content.Shared._ft14.Chat;
 using Content.Shared._ft14.RobotSlots;
@@ -35,6 +36,8 @@ public sealed partial class RobotSlotSystem : EntitySystem
     [Dependency] private StationSpawningSystem _spawning = default!;
     [Dependency] private Content.Server.Station.Systems.ServerStationJobsSystem _stationJobs = default!;
     [Dependency] private ServerGameTicker _ticker = default!;
+    [Dependency] private MetaDataSystem _meta = default!;
+    [Dependency] private RobotCallsignSystem _callsign = default!;
 
     // Same letters the character editor allows in a name
     private static readonly Regex RestrictedNameRegex = new(@"[^a-zA-Z-'0-9 '\-]");
@@ -51,7 +54,7 @@ public sealed partial class RobotSlotSystem : EntitySystem
     private RobotBodyOverride? _bodyOverride;
 
     // The choice whose extras still need putting on the body once it exists
-    private (RobotSlotPrototype Slot, RobotSlotChoice Choice)? _finishing;
+    private (RobotSlotPrototype Slot, RobotSlotChoice Choice, string Name)? _finishing;
 
     public override void Initialize()
     {
@@ -171,7 +174,7 @@ public sealed partial class RobotSlotSystem : EntitySystem
             return character;
 
         var choice = pending.Slot.AllChoices[pending.Index];
-        _finishing = (pending.Slot, choice);
+        _finishing = (pending.Slot, choice, pending.Name);
 
         if (choice.Species is { } species && _proto.HasIndex(species))
         {
@@ -212,7 +215,7 @@ public sealed partial class RobotSlotSystem : EntitySystem
     /// <summary>
     /// Called by the game ticker once the body exists, puts on the picked body's own gear, extras and faction badge.
     /// </summary>
-    public void FinishSpawn(EntityUid mob)
+    public void FinishSpawn(EntityUid mob, JobPrototype job, EntityUid station)
     {
         if (_finishing is not { } finishing)
             return;
@@ -220,9 +223,17 @@ public sealed partial class RobotSlotSystem : EntitySystem
         _finishing = null;
 
         if (finishing.Choice.StartingGear is { } gear)
+        {
             _spawning.EquipStartingGear(mob, gear);
+            // #Cythisiax Fixed - this gear's ID tag comes after the job's tags were named, so it stayed blank (bug 201)
+            _spawning.SetPdaAndIdCardData(mob, finishing.Name, job, station);
+        }
 
         ApplyChoiceExtras(mob, finishing.Slot, finishing.Choice);
+
+        // The call sign component names the body itself, put back the name picked on the popup so the manifest matches
+        if (Name(mob) != finishing.Name)
+            _meta.SetEntityName(mob, finishing.Name);
     }
 
     /// <summary>
@@ -279,31 +290,32 @@ public sealed partial class RobotSlotSystem : EntitySystem
             if (choice.Name is { } nameId)
                 label = Loc.GetString(nameId);
 
-            // Bodies with a call sign get named by that, so there is nothing to type
-            var canName = !choice.Components.ContainsKey("RobotCallsign");
-            var suggested = string.Empty;
-            if (canName)
+            if (!names.TryGetValue(i, out var suggested))
             {
-                if (!names.TryGetValue(i, out var known))
-                {
-                    known = RandomName(choice, character);
-                    names[i] = known;
-                }
-
-                suggested = known;
+                suggested = RandomName(choice, character);
+                names[i] = suggested;
             }
 
-            entries.Add(new RobotSlotPickerEntry(i, label, preview, suggested, canName));
+            entries.Add(new RobotSlotPickerEntry(i, label, preview, suggested));
         }
 
         return entries;
     }
 
     /// <summary>
-    /// A fresh name for this body, from the body's own name list if it has one, otherwise the robot species' naming rules.
+    /// A fresh name for this body: a call sign, or one from the body's own name list if it has one, otherwise the robot
+    /// species' naming rules.
     /// </summary>
     public string RandomName(RobotSlotChoice choice, HumanoidCharacterProfile character)
     {
+        if (choice.Components.TryGetComponent("RobotCallsign", out var comp)
+            && comp is RobotCallsignComponent callsign
+            && _proto.TryIndex(callsign.Words, out var words)
+            && words.Values.Count > 0)
+        {
+            return _callsign.MakeCallsign(callsign.Format, words.Values);
+        }
+
         if (choice.NameDataset is { } datasetId
             && _proto.TryIndex(datasetId, out var dataset)
             && dataset.Values.Count > 0)
@@ -343,7 +355,7 @@ public sealed partial class RobotSlotSystem : EntitySystem
 
     private HumanoidCharacterProfile MakeRobotProfile(HumanoidCharacterProfile character, ProtoId<SpeciesPrototype> species, string name)
     {
-        // Faction robots are stock bodies, the only personal thing they keep is the name they typed.
+        // Faction robots are stock bodies, the only personal things they keep are the name they typed and their pronouns.
         // Their look, size, flavor text and custom species name all reset to the robot's defaults.
         // Personal robot looks are only for the wastelander robot jobs picked in character setup.
         var robotDefaults = HumanoidCharacterProfile.DefaultWithSpecies(species);
@@ -352,7 +364,6 @@ public sealed partial class RobotSlotSystem : EntitySystem
             .WithCharacterAppearance(robotDefaults.Appearance)
             .WithSex(robotDefaults.Sex)
             .WithVoice(_proto.Index(species).DefaultSoundsBySex[(int) robotDefaults.Sex]) // #Cythisiax Fixed - the robot kept the character's human voice
-            .WithGender(robotDefaults.Gender)
             .WithFlavorText(string.Empty)
             .WithName(name); // #Cythisiax Edited - Wizden profiles have no height, width or custom species name
     }

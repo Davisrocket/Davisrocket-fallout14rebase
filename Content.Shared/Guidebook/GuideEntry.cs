@@ -41,6 +41,9 @@ public partial class GuideEntry
 
     [DataField] public bool RuleEntry;
 
+    // #Cythisiax Added - keeps this guide and its children out of the guide list. Links can still open it.
+    [DataField] public bool HideInMenu;
+
     /// <summary>
     ///     Priority for sorting top-level guides when shown in a tree / table of contents.
     ///     If the guide is the child of some other guide, the order simply determined by the order of children in <see cref="Children"/>.

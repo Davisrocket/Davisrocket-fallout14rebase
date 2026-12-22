@@ -144,7 +144,11 @@
     - id: ClothingHeadBandBotany
     - id: ChemistryBottleRobustHarvest
       prob: 0.3
-    - id: ClothingBeltPlantFilled
+    # #Cythisiax Edited - tools loose in the locker, as on the old server, players missed them inside the belt
+    - id: ClothingBeltPlant
+    - id: HydroponicsToolMiniHoe
+    - id: HydroponicsToolSpade
+    - id: HydroponicsToolClippers
     - id: PlantBag ##Some maps don't have nutrivend
     - id: BoxMouthSwab
     - id: Dropper

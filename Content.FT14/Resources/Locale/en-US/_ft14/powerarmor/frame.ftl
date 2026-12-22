@@ -15,8 +15,8 @@ pa-frame-window-core-insert = Click to insert a held core
 pa-frame-window-dock = Dock at station
 pa-frame-window-undock = Undock
 pa-frame-window-status-docked = Docked. Parts can be fitted and removed.
-pa-frame-window-status-undocked = Not docked. Dock at a power armor station to change parts.
-pa-frame-window-status-piloted = Someone is inside. They must get out to dock or change parts.
+pa-frame-window-status-undocked = Not docked. Only the helmet comes off without a power armor station.
+pa-frame-window-status-piloted = Someone is inside. Only they can take the helmet off.
 pa-frame-slot-helmet = helmet
 pa-frame-slot-torso = torso
 pa-frame-slot-arm-left = left arm
@@ -41,6 +41,7 @@ pa-frame-popup-part-repaired = The { $part } is working again.
 
 pa-frame-examine-docked = It is docked at a station.
 pa-frame-examine-undocked = It is not docked.
+pa-frame-examine-pilot = { $pilot } is inside.
 pa-frame-examine-slot-empty = The { $slot } slot is empty.
 pa-frame-examine-slot-fitted = The { $slot } slot holds { $part }.
 pa-frame-examine-slot-broken = The { $slot } slot holds { $part }, which is [color=red]broken[/color].

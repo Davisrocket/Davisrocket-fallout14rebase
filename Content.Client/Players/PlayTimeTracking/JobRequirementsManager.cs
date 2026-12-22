@@ -151,11 +151,12 @@ public sealed partial class JobRequirementsManager : ISharedPlaytimeManager
         if (!JobRequirements.TrySpeciesAllowed(job, profile, _prototypes, out reason))
             return false;
 
-        if (job.JobWhitelistBypassesRoleTimers && _jobWhitelists.Contains(job.ID))
-            return true;
-
         // Check other role requirements
         var reqs = _entManager.System<SharedRoleSystem>().GetRoleRequirements(job);
+        // #Cythisiax Fixed - a job whitelist skipped every requirement, including sex, instead of just playtime
+        if (job.JobWhitelistBypassesRoleTimers && _jobWhitelists.Contains(job.ID))
+            reqs = JobRequirements.WithoutTimers(reqs);
+
         if (!CheckRoleRequirements(reqs, profile, out reason))
             return false;
 

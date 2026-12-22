@@ -95,7 +95,7 @@ public sealed partial class PowerArmorFrameComponent : Component
     [DataField]
     public float FitDelay = 3f;
 
-    /// <summary>Seconds to remove a part at a station.</summary>
+    /// <summary>Seconds to remove a part at a station, or the helmet anywhere.</summary>
     [DataField]
     public float RemoveDelay = 3f;
 
@@ -103,17 +103,17 @@ public sealed partial class PowerArmorFrameComponent : Component
     [DataField]
     public float DockDelay = 2f;
 
-    /// <summary>Core drain in watts while someone is inside.</summary>
+    /// <summary>Core drain in watts while someone is inside. A full 5000 J core lasts about 3.5 hours with everything on.</summary>
     [DataField, AutoNetworkedField]
-    public float BaseDrawRate = 1.2f;
+    public float BaseDrawRate = 0.36f;
 
     /// <summary>Extra drain in watts while the helmet light is on.</summary>
     [DataField, AutoNetworkedField]
-    public float LightDrawRate = 0.3f;
+    public float LightDrawRate = 0.02f;
 
     /// <summary>Extra drain in watts while climate control is on.</summary>
     [DataField, AutoNetworkedField]
-    public float ClimateDrawRate = 0.5f;
+    public float ClimateDrawRate = 0.02f;
 
     /// <summary>The station this frame is docked at. Set by the frame system.</summary>
     [DataField, AutoNetworkedField]

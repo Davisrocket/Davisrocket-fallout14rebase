@@ -188,7 +188,7 @@ public sealed partial class ChatUIController : UIController
         _net.RegisterNetMessage<MsgChatMessage>(OnChatMessage);
         _net.RegisterNetMessage<MsgDeleteChatMessagesBy>(OnDeleteChatMessagesBy);
         SubscribeNetworkEvent<DamageForceSayEvent>(OnDamageForceSay);
-        _config.OnValueChanged(CCVars.ChatEnableColorName, (value) => { _chatNameColorsEnabled = value; });
+        _config.OnValueChanged(CCVars.ChatEnableColorName, (value) => { _chatNameColorsEnabled = value; ChatNameColorsEnabled = value; }); // #Cythisiax Fixed - the option now reaches name links without a restart
         _chatNameColorsEnabled = _config.GetCVar(CCVars.ChatEnableColorName);
         ChatNameColorsEnabled = _chatNameColorsEnabled;
         _speechBubbleRoot = new LayoutContainer();
@@ -832,11 +832,15 @@ public sealed partial class ChatUIController : UIController
     public void ProcessChatMessage(ChatMessage msg, bool speechBubble = true)
     {
         // color the name unless it's something like "the old man"
-        if ((msg.Channel == ChatChannel.Local || msg.Channel == ChatChannel.Whisper) && _chatNameColorsEnabled)
+        // #Cythisiax Edited - names are white unless the player turned name colors on; a rank keeps its faction color
+        if (msg.Channel == ChatChannel.Local || msg.Channel == ChatChannel.Whisper)
         {
+            var nameColor = Color.White.ToHex();
             var grammar = _ent.GetComponentOrNull<GrammarComponent>(_ent.GetEntity(msg.SenderEntity));
-            if (grammar != null && grammar.ProperNoun == true)
-                msg.WrappedMessage = SharedChatSystem.InjectTagInsideTag(msg, "Name", "color", GetNameColor(SharedChatSystem.GetStringInsideTag(msg, "Name")));
+            if (_chatNameColorsEnabled && grammar != null && grammar.ProperNoun == true)
+                nameColor = GetNameColor(SharedChatSystem.GetStringInsideTag(msg, "Name"));
+
+            msg.WrappedMessage = SharedChatSystem.InjectTagInsideTag(msg, "Name", "color", nameColor);
         }
 
         // Color any words chosen by the client.

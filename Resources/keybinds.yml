@@ -299,6 +299,9 @@ binds:
 - function: FlipObject
   type: State
   key: F
+- function: OfferItem # #Cythisiax Added - offer the held item, shares F with flip like the fork's key
+  type: State
+  key: F
 - function: TextCursorLeft
   type: State
   key: Left

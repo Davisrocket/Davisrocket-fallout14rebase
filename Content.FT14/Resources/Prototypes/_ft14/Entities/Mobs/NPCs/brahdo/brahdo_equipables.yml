@@ -12,9 +12,11 @@
     - state: icon-cloth
   - type: Clothing
     sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle.rsi
+    # #Cythisiax Fixed - each layer names its own rsi, without it the icon rsi was used and showed an error
     clothingVisuals:
       outerClothing:
-      - state: base
+      - sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle.rsi
+        state: base
     slots:
     - outerClothing
   - type: Tag
@@ -78,7 +80,8 @@
     sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle.rsi
     clothingVisuals:
       outerClothing:
-      - state: base
+      - sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle.rsi
+        state: base
         color: '#2b2201'
     slots:
     - outerClothing
@@ -132,6 +135,10 @@
     - state: icon-cloth
   - type: Clothing
     sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-followers.rsi
+    clothingVisuals:
+      outerClothing:
+      - sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-followers.rsi
+        state: base
 
 - type: entity
   parent: ClothingBrahdoSaddle_ArmorBase
@@ -141,6 +148,10 @@
   components:
   - type: Clothing
     sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-legion.rsi
+    clothingVisuals:
+      outerClothing:
+      - sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-legion.rsi
+        state: base
   - type: Sprite
     layers:
     - state: icon-saddle
@@ -159,6 +170,10 @@
   components:
   - type: Clothing
     sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-legionMedic.rsi
+    clothingVisuals:
+      outerClothing:
+      - sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-legionMedic.rsi
+        state: base
   - type: Sprite
     layers:
     - state: icon-saddle
@@ -176,6 +191,10 @@
   components:
   - type: Clothing
     sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-ncr.rsi
+    clothingVisuals:
+      outerClothing:
+      - sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-ncr.rsi
+        state: base
   - type: Sprite
     layers:
     - state: icon-saddle
@@ -191,6 +210,10 @@
   components:
   - type: Clothing
     sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-ncrMedic.rsi
+    clothingVisuals:
+      outerClothing:
+      - sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-ncrMedic.rsi
+        state: base
   - type: Sprite
     layers:
     - state: icon-saddle
@@ -205,6 +228,10 @@
   components:
   - type: Clothing
     sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-tribe.rsi
+    clothingVisuals:
+      outerClothing:
+      - sprite: _ft14/Clothing/Animal/Brahdo/Armor/saddle-tribe.rsi
+        state: base
   - type: Sprite
     layers:
     - state: icon-saddle

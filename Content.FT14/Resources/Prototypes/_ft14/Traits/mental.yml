@@ -98,7 +98,7 @@
         - CaesarLegionLegionnaireVeteran
         - CaesarLegionLegionnaireWarrior
         - CaesarLegionLegionnaireRecruit
-# pending-ref:         - CaesarLegionHoundmaster
+        - CaesarLegionHoundmaster
         - CaesarLegionAuxilia
         - CaesarLegionTempleGuard
         - VaultSecurity

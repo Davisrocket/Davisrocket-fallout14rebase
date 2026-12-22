@@ -400,6 +400,9 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler, IA
         if (!_entries.TryGetValue(id, out var entry))
             return null;
 
+        if (entry.HideInMenu) // #Cythisiax Added - hidden guides stay out of the list, with their children
+            return null;
+
         if (!addedEntries.Add(id))
         {
             // TODO GUIDEBOOK Maybe allow duplicate entries?

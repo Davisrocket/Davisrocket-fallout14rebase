@@ -1,4 +1,4 @@
-﻿# MARK: Guns
+# MARK: Guns
 
 # - type: latheRecipe
 #   id: N14WeaponPistol10mmPipe
@@ -263,19 +263,6 @@
     Steel: 800
     N14Gunpowder: 500
     Lead: 200
-
-# Misfits Add - concussion mine; spring mechanism, no explosive charge, non-lethal
-- type: latheRecipe
-  id: LandMineKick
-  icon:
-    sprite: _ft14/Objects/Misc/landmine.rsi
-    state: landmine-inactive
-  result: LandMineKick
-  category: N14Weapons
-  completetime: 12
-  materials:
-    Steel: 500
-    N14Iron: 200
 
 # Misfits Add - explosive mine; large charge, ~4 tile radius
 - type: latheRecipe

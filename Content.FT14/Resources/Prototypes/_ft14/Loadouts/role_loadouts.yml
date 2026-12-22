@@ -787,6 +787,7 @@
     - N14LoadoutMelee
     - F14LoadoutBackpacks
     - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - faction tab (cloaks) was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionLegate

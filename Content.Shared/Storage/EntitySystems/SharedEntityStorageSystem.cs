@@ -9,6 +9,7 @@ using Content.Shared.Interaction;
 using Content.Shared.Lock;
 using Content.Shared.Movement.Events;
 using Content.Shared.Popups;
+using Content.Shared.Stacks; // #Cythisiax Added - crate autostacking
 using Content.Shared.Storage.Components;
 using Content.Shared.Tools.Systems;
 using Content.Shared.Verbs;
@@ -41,6 +42,7 @@ public abstract partial class SharedEntityStorageSystem : EntitySystem
     [Dependency] private WeldableSystem _weldable = default!;
     [Dependency] private EntityWhitelistSystem _whitelistSystem = default!;
     [Dependency] private ActionBlockerSystem _actionBlocker = default!;
+    [Dependency] private SharedStackSystem _stack = default!; // #Cythisiax Added - crate autostacking
 
     public const string ContainerName = "entity_storage";
 
@@ -308,6 +310,20 @@ public abstract partial class SharedEntityStorageSystem : EntitySystem
 
         // TODO: This should be done automatically for all containers
         _joints.RecursiveClearJoints(toInsert);
+
+        // #Cythisiax Added - fork parity: closing a crate merges stacks into the ones already inside
+        if (TryComp<StackComponent>(toInsert, out var stack))
+        {
+            foreach (var ent in component.Contents.ContainedEntities)
+            {
+                _stack.TryMergeStacks((toInsert, stack), ent, out _);
+
+                // The whole stack was merged, nothing left to insert.
+                if (stack.Count == 0)
+                    return true;
+            }
+        }
+
         if (!_container.Insert(toInsert, component.Contents))
             return false;
 

@@ -174,3 +174,67 @@
     interfaces:
       enum.StorageUiKey.Key:
         type: StorageBoundUserInterface
+
+# #Cythisiax Added - old loadout clothing that was never ported
+- type: entity
+  parent: N14ClothingOuterNCRVestDesert
+  id: N14ClothingOuterNCRVestpaddedWebDesert
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/falloutNCRwebvest.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/falloutNCRwebvest.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.825
+        Slash: 0.825
+        Piercing: 0.775
+        Heat: 0.775
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+  - type: Storage
+    grid:
+    - 0,0,2,1
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+
+- type: entity
+  parent: N14ClothingOuterNCRVestDesert
+  id: N14ClothingOuterNCRVeteranArmorDesert
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/falloutNCRplatevest.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/falloutNCRplatevest.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.8
+        Slash: 0.8
+        Piercing: 0.75
+        Heat: 0.75
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+
+- type: entity
+  parent: N14ClothingOuterNCRCombatArmor
+  id: N14ClothingOuterNCRCombatVeteranArmorDesert
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/falloutcombatNCRmk2.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/falloutcombatNCRmk2.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.725
+        Slash: 0.725
+        Piercing: 0.675
+        Heat: 0.675

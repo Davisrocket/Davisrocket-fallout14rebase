@@ -5,6 +5,9 @@
   minLimit: 0
   maxLimit: 1
   loadouts:
+    - LoadoutMaskBoSMidwestLiner # #Cythisiax Added - missing old loadout
+    - LoadoutMaskBoSMidwestLinerBlack # #Cythisiax Added - missing old loadout
+    - LoadoutMaskBoSMidwestLinerElite # #Cythisiax Added - missing old loadout
     - ClothingMaskBat
     - ClothingMaskBear
     - ClothingMaskBee

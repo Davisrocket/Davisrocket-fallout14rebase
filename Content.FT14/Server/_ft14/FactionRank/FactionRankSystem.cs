@@ -547,7 +547,8 @@ public sealed partial class FactionRankSystem : EntitySystem
             return;
 
         args.VoiceName = $"{rank.Prefix} {args.VoiceName}";
-        // #Cythisiax Edited - Wizden TransformSpeakerNameEvent has no RankPrefix/RankColor fields; the prefix in VoiceName carries the rank
+        args.RankPrefix = rank.Prefix;
+        args.RankColor = rank.Color;
     }
 
     private void OnExamined(Entity<InventoryComponent> ent, ref ExaminedEvent args)

@@ -32,7 +32,7 @@
     size: Normal
   - type: PowerArmorPart
     slot: Helmet
-    maxIntegrity: 50
+    maxIntegrity: 150 # aimed shots always land here, so it needs more than its share of random hits
   - type: Tag
     tags:
     - PowerArmorPart

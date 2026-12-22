@@ -86,3 +86,5 @@
       - !type:MovementSpeedModifier # #Cythisiax Changed - 3% faster, down from the buffed 5%
         walkSpeedModifier: 1.03
         sprintSpeedModifier: 1.03
+        type: Add # #Cythisiax Fixed - boost time stacks each tick, as on the old server
+        effectProto: F14DrugSpeedBoostStatusEffect

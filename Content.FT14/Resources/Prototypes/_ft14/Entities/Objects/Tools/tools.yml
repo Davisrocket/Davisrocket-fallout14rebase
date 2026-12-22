@@ -257,7 +257,7 @@
     kinds:
       BoneSaw: 0.6
     startSound:
-      path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+      path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg # #Cythisiax Fixed - hand saws cut, no motor whirr
   - type: Utensil
     types:
     - Knife
@@ -308,6 +308,8 @@
   - type: F14SurgeryTool
     kinds:
       BoneSaw: 0.8
+    startSound: # #Cythisiax Fixed - this one is powered, keep the whirr
+      path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
   - type: Sprite
     state: advanced
   - type: Item

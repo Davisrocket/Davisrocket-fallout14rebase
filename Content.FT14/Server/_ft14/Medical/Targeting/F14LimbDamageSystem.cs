@@ -132,6 +132,37 @@ public sealed partial class F14LimbDamageSystem : EntitySystem
         return _limbQuery.TryComp(organ, out var limb) ? Total(limb) : FixedPoint2.Zero;
     }
 
+    /// <summary>A copy of the damage on each hurt limb, null for a body without limb damage.</summary>
+    public Dictionary<F14TargetZone, Dictionary<ProtoId<DamageTypePrototype>, FixedPoint2>>? GetZoneDamage(EntityUid body)
+    {
+        if (!_enabled || !_targetingQuery.HasComp(body))
+            return null;
+
+        var result = new Dictionary<F14TargetZone, Dictionary<ProtoId<DamageTypePrototype>, FixedPoint2>>();
+        for (var zone = F14TargetZone.Head; zone <= F14TargetZone.FootRight; zone++)
+        {
+            // The groin is the torso.
+            if (zone == F14TargetZone.Groin
+                || !TryGetOrgan(body, zone, out var organ, out _)
+                || !_limbQuery.TryComp(organ, out var limb))
+            {
+                continue;
+            }
+
+            var damage = new Dictionary<ProtoId<DamageTypePrototype>, FixedPoint2>();
+            foreach (var (type, value) in limb.Damage)
+            {
+                if (value > FixedPoint2.Zero)
+                    damage.Add(type, value);
+            }
+
+            if (damage.Count > 0)
+                result.Add(zone, damage);
+        }
+
+        return result;
+    }
+
     private void OnBodyMapInit(Entity<BodyComponent> ent, ref MapInitEvent args)
     {
         // Every species that can be operated on has limbs worth aiming at.

@@ -54,6 +54,7 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
         if (!float.IsNaN(state.Temperature))
             PopulateTemperature(state.TargetEntity, state.Temperature);
         Content.Client._ft14.Medical.Targeting.F14LimbAnalyzerDoll.Show(this, state.TargetEntity, state.ScanMode); // #Cythisiax Added - limb status of the scanned patient
+        Content.Client._ft14.Medical.Targeting.F14LimbAnalyzerValues.Show(this, state.TargetEntity, state.ScanMode, state.Limbs); // #Cythisiax Added - limb damage values
     }
 
     /// <summary>

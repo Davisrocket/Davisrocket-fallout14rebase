@@ -87,7 +87,7 @@
   kinds:
     BoneSaw: 0.35
   startSound:
-    path: /Audio/_ft14/Medical/Surgery/saw.ogg
+    path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg # #Cythisiax Fixed - hand saws cut, no motor whirr
 
 - type: f14SurgeryToolProfile
   id: F14SurgeryToolCautery
@@ -174,7 +174,7 @@
   kinds:
     BoneSaw: 1
   startSound:
-    path: /Audio/_ft14/Medical/Surgery/saw.ogg
+    path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg # #Cythisiax Fixed - hand saws cut, no motor whirr
 
 - type: f14SurgeryToolProfile
   id: F14SurgeryToolSawImprov
@@ -183,7 +183,7 @@
   kinds:
     BoneSaw: 0.5
   startSound:
-    path: /Audio/_ft14/Medical/Surgery/saw.ogg
+    path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg # #Cythisiax Fixed - hand saws cut, no motor whirr
 
 - type: f14SurgeryToolProfile
   id: F14SurgeryToolSawElectric

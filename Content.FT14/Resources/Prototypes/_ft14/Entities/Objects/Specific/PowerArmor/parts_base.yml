@@ -13,8 +13,8 @@
   - type: Damageable
   - type: Injurable # what keeps the damage; the part system adds it anyway
   - type: Repairable
-    fuelCost: 10
-    doAfterDelay: 6
+    fuelCost: 2 # six parts together cost about what one old suit did
+    doAfterDelay: 3
     qualityNeeded: Welding
   - type: StaticPrice
     price: 250

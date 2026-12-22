@@ -15,6 +15,9 @@ namespace Content.Shared._ft14.PowerArmor.Frame;
 
 public sealed partial class PowerArmorFrameSystem
 {
+    // The helmet being taken off right now, so its container lets it go while the pilot is inside.
+    private EntityUid? _helmetComingOff;
+
     private void InitializeParts()
     {
         SubscribeLocalEvent<PowerArmorFrameComponent, EntInsertedIntoContainerMessage>(OnPartInserted);
@@ -115,14 +118,26 @@ public sealed partial class PowerArmorFrameSystem
         if (!TryGetSlot(args.Container.ID, out _) || TerminatingOrDeleted(ent.Owner))
             return;
 
-        // No pulling pieces off a suit someone is wearing.
-        if (_vehicle.HasOperator(ent.Owner))
+        // No pulling pieces off a suit someone is wearing, except the pilot taking off their own helmet.
+        if (_vehicle.HasOperator(ent.Owner) && _helmetComingOff != args.EntityUid)
             args.Cancel();
     }
 
-    private bool IsDockedAndEmpty(Entity<PowerArmorFrameComponent> frame)
+    /// <summary>
+    /// Parts are changed on an empty frame docked at a station. The helmet also comes off and goes on anywhere, and the
+    /// pilot can do that from inside. Returns the reason it can't be done, or null if it can.
+    /// </summary>
+    private string? GetPartChangeProblem(Entity<PowerArmorFrameComponent> frame, EntityUid user, PowerArmorPartSlot slot)
     {
-        return frame.Comp.DockedStation != null && !_vehicle.HasOperator(frame.Owner);
+        var helmet = slot == PowerArmorPartSlot.Helmet;
+
+        if (_vehicle.GetOperatorOrNull(frame.Owner) is { } pilot && !(helmet && pilot == user))
+            return "pa-frame-popup-piloted";
+
+        if (!helmet && frame.Comp.DockedStation == null)
+            return "pa-frame-popup-not-docked";
+
+        return null;
     }
 
     private void OnFrameInteractUsing(Entity<PowerArmorFrameComponent> ent, ref InteractUsingEvent args)
@@ -172,15 +187,9 @@ public sealed partial class PowerArmorFrameSystem
 
     private void StartFit(Entity<PowerArmorFrameComponent> frame, EntityUid user, Entity<PowerArmorPartComponent> part)
     {
-        if (frame.Comp.DockedStation == null)
+        if (GetPartChangeProblem(frame, user, part.Comp.Slot) is { } problem)
         {
-            _popup.PopupClient(Loc.GetString("pa-frame-popup-not-docked"), frame.Owner, user);
-            return;
-        }
-
-        if (_vehicle.HasOperator(frame.Owner))
-        {
-            _popup.PopupClient(Loc.GetString("pa-frame-popup-piloted"), frame.Owner, user);
+            _popup.PopupClient(Loc.GetString(problem), frame.Owner, user);
             return;
         }
 
@@ -207,7 +216,8 @@ public sealed partial class PowerArmorFrameSystem
 
         args.Handled = true;
 
-        if (!IsDockedAndEmpty(ent) || !TryComp<PowerArmorPartComponent>(used, out var part))
+        if (!TryComp<PowerArmorPartComponent>(used, out var part) ||
+            GetPartChangeProblem(ent, args.User, part.Slot) != null)
             return;
 
         if (TryGetPart(ent.Owner, part.Slot, out _) ||
@@ -224,15 +234,12 @@ public sealed partial class PowerArmorFrameSystem
 
         args.Verbs.Add(PartsWindowVerb(ent.Owner, args.User));
 
-        if (!IsDockedAndEmpty(ent))
-            return;
-
         var user = args.User;
         var frame = ent;
 
         foreach (var slot in PowerArmorFrameComponent.AllSlots)
         {
-            if (!TryGetPart(ent.Owner, slot, out var part))
+            if (GetPartChangeProblem(ent, user, slot) != null || !TryGetPart(ent.Owner, slot, out var part))
                 continue;
 
             var captured = slot;
@@ -248,7 +255,7 @@ public sealed partial class PowerArmorFrameSystem
 
     private void StartRemove(Entity<PowerArmorFrameComponent> frame, EntityUid user, PowerArmorPartSlot slot)
     {
-        if (!IsDockedAndEmpty(frame) || !TryGetPart(frame.Owner, slot, out _))
+        if (GetPartChangeProblem(frame, user, slot) != null || !TryGetPart(frame.Owner, slot, out _))
             return;
 
         var args = new DoAfterArgs(EntityManager, user, frame.Comp.RemoveDelay, new PowerArmorRemovePartDoAfterEvent(slot),
@@ -267,12 +274,16 @@ public sealed partial class PowerArmorFrameSystem
 
         args.Handled = true;
 
-        if (!IsDockedAndEmpty(ent) ||
+        if (GetPartChangeProblem(ent, args.User, args.Slot) != null ||
             !TryGetPart(ent.Owner, args.Slot, out var part) ||
             !_container.TryGetContainer(ent.Owner, PowerArmorFrameComponent.ContainerId(args.Slot), out var container))
             return;
 
-        if (!_container.Remove(part.Value.Owner, container))
+        _helmetComingOff = args.Slot == PowerArmorPartSlot.Helmet ? part.Value.Owner : null;
+        var removed = _container.Remove(part.Value.Owner, container);
+        _helmetComingOff = null;
+
+        if (!removed)
             return;
 
         _hands.PickupOrDrop(args.User, part.Value.Owner);

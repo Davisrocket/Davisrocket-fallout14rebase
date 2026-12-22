@@ -27,7 +27,14 @@ public sealed class PowerArmorFrameBoundUserInterface(EntityUid owner, Enum uiKe
         base.UpdateState(state);
 
         if (state is PowerArmorFrameUiState frameState)
-            _window?.ShowState(frameState, EntMan, HeldSlots());
+            _window?.ShowState(frameState, EntMan, HeldSlots(), IsPilot());
+    }
+
+    private bool IsPilot()
+    {
+        return PlayerManager.LocalEntity is { } player
+               && EntMan.TryGetComponent<PowerArmorPilotComponent>(player, out var pilot)
+               && pilot.Frame == Owner;
     }
 
     // The slots the parts in the player's hands would fit, so the window can point them out.

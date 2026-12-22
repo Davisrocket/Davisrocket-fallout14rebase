@@ -32,18 +32,12 @@ public sealed class RobotSlotPickerEntry
     public string? PreviewPrototype;
     public string SuggestedName;
 
-    /// <summary>
-    /// False when this body gets a call sign as its name, so there is no name to type.
-    /// </summary>
-    public bool CanName;
-
-    public RobotSlotPickerEntry(int index, string label, string? previewPrototype, string suggestedName, bool canName)
+    public RobotSlotPickerEntry(int index, string label, string? previewPrototype, string suggestedName)
     {
         Index = index;
         Label = label;
         PreviewPrototype = previewPrototype;
         SuggestedName = suggestedName;
-        CanName = canName;
     }
 }
 

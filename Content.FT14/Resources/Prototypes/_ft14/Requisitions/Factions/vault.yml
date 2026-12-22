@@ -80,6 +80,8 @@
       value: 1000
     - item: N14MaterialHideGecko
       value: 4000
+    - item: N14MaterialHideGeckoGolden
+      value: 5000
     - item: N14MaterialHideGeckoFire
       value: 6000
     - item: N14MaterialRadscorpionTail

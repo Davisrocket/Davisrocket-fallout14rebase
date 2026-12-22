@@ -28,6 +28,24 @@ public sealed partial class DamageableSystem
         return modifierSet;
     }
 
+    // #Cythisiax Added - lets repeating heals skip anybody who has nothing to heal
+    /// <summary>
+    ///     Whether this damage only heals, and only heals types the entity has none of.
+    /// </summary>
+    public bool CanSkipHeal(Entity<DamageableComponent?> ent, DamageSpecifier damage)
+    {
+        if (damage.AnyPositive() || !_damageableQuery.Resolve(ent, ref ent.Comp, false))
+            return false;
+
+        foreach (var type in damage.DamageDict.Keys)
+        {
+            if (ent.Comp.Damage.DamageDict.TryGetValue(type, out var current) && current > FixedPoint2.Zero)
+                return false;
+        }
+
+        return true;
+    }
+
     /// <summary>
     ///     Directly sets the damage in a damageable component.
     /// </summary>

@@ -365,8 +365,9 @@ public sealed partial class SnowCoverSystem : EntitySystem
         foreach (var key in _pruneScratch)
             _heats.Remove(key);
 
-        var query = EntityQueryEnumerator<InputMoverComponent, TransformComponent>();
-        while (query.MoveNext(out var uid, out _, out var xform))
+        // #Cythisiax Fixed - active movers only, so sleeping NPCs are left alone until they wake
+        var query = EntityQueryEnumerator<ActiveInputMoverComponent, InputMoverComponent, TransformComponent>();
+        while (query.MoveNext(out var uid, out _, out _, out var xform))
         {
             if (xform.MapUid is not { } mapUid ||
                 !TryComp<SnowCoverComponent>(mapUid, out var cover) ||

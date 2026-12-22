@@ -49,6 +49,10 @@ public sealed partial class CMUZLevelsSystem
     private readonly Dictionary<EntityUid, (EntityUid Viewer, int Depth)> _probeEyeIndex = new();
     private readonly Dictionary<EntityUid, Dictionary<ICommonSession, int>> _extraViewerProbeSubscribers = new();
     private readonly HashSet<EntityUid> _movedViewerProbeEyes = new();
+
+    // #Cythisiax Added - what each viewer's last search was based on, so one standing still isn't searched again and again
+    private static readonly TimeSpan IdleProbeRefreshRate = TimeSpan.FromSeconds(1);
+    private readonly Dictionary<EntityUid, (EntityUid? Map, Vector2i Tile, Vector2 Offset, bool LookUp, TimeSpan Expires)> _probeSearches = new();
     private readonly HashSet<EntityUid> _viewSubscriptionViewers = new();
     private readonly Dictionary<(EntityUid View, ICommonSession Session), EntityUid?> _viewProbeSubscriptions = new();
     private readonly CMUZLevelOpeningCache _zOpeningCache = new();
@@ -136,11 +140,32 @@ public sealed partial class CMUZLevelsSystem
 
         if (_gameTiming.CurTime >= _nextZLevelViewerUpdate)
         {
+            // #Cythisiax Edited - zero means something asked for everyone to be searched right now
+            var force = _nextZLevelViewerUpdate == TimeSpan.Zero;
             _nextZLevelViewerUpdate = _gameTiming.CurTime + _zLevelViewerUpdateRate;
             ReconcileViewSubscriptions();
             var query = EntityQueryEnumerator<CMUZLevelViewerComponent, TransformComponent>();
-            while (query.MoveNext(out var uid, out _, out _))
+            while (query.MoveNext(out var uid, out var viewer, out var xform))
+            {
+                // #Cythisiax Added - only search again after changing tile or view, or once a second
+                var pos = _transform.GetWorldPosition(xform);
+                var tile = new Vector2i((int) MathF.Floor(pos.X), (int) MathF.Floor(pos.Y));
+                var offset = GetViewerProbeOffset(uid);
+                if (!force &&
+                    _probeSearches.TryGetValue(uid, out var last) &&
+                    last.Map == xform.MapUid &&
+                    last.Tile == tile &&
+                    last.Offset == offset &&
+                    last.LookUp == viewer.LookUp &&
+                    _gameTiming.CurTime < last.Expires)
+                {
+                    UpdateProbeEyes(uid, viewer, pos, offset);
+                    continue;
+                }
+
+                _probeSearches[uid] = (xform.MapUid, tile, offset, viewer.LookUp, _gameTiming.CurTime + IdleProbeRefreshRate);
                 QueueProbeRefresh(uid);
+            }
         }
 
         if (_pendingProbeViewers.Count == 0) return;
@@ -254,7 +279,11 @@ public sealed partial class CMUZLevelsSystem
         var count = 0;
         foreach (var (depth, eye) in probes)
         {
-            _transform.SetWorldPosition(eye, GetProbeWorldPosition(viewer, depth, globalPos, eyeOffset));
+            // #Cythisiax Edited - what gets sent goes by chunk, so the eye only has to follow in half tile steps
+            var target = GetProbeWorldPosition(viewer, depth, globalPos, eyeOffset);
+            if (Vector2.DistanceSquared(_transform.GetWorldPosition(eye), target) >= 0.25f)
+                _transform.SetWorldPosition(eye, target);
+
             SyncZLevelEye(viewerUid, eye);
             count++;
         }
@@ -296,6 +325,7 @@ public sealed partial class CMUZLevelsSystem
         QueueDeleteViewerProbeEyes(ent);
         _extraViewerProbeSubscribers.Remove(ent);
         _movedViewerProbeEyes.Remove(ent);
+        _probeSearches.Remove(ent); // #Cythisiax Added
         _viewSubscriptionViewers.Remove(ent);
         _invalidatedProbeViewers.Remove(ent);
         foreach (var (key, origin) in _viewProbeSubscriptions.ToArray())

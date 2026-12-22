@@ -30,16 +30,25 @@ public abstract partial class SatiationSystem : EntitySystem
     /// <inheritdoc/>
     public override void Update(float frameTime)
     {
+        // #Cythisiax Fixed - these times are seconds or minutes apart, so a few checks a second is enough
+        if (_timing.CurTick.Value % 6 != 0)
+            return;
+
         var query = EntityQueryEnumerator<SatiationComponent>();
         while (query.MoveNext(out var uid, out var component))
         {
             var entity = new Entity<SatiationComponent>(uid, component);
             foreach (var satiation in component.Satiations.Values)
             {
+                // #Cythisiax Fixed - look the prototype up only when something is due
+                var alertDue = _timing.CurTime >= satiation.NextAlertUpdateTime;
+                if (!alertDue && _timing.CurTime < satiation.NextChangeRateModUpdateTime)
+                    continue;
+
                 if (!ProtoMan.Resolve(satiation.Prototype, out var proto))
                     continue;
 
-                if (_timing.CurTime >= satiation.NextAlertUpdateTime)
+                if (alertDue)
                 {
                     UpdateAlerts(entity, satiation, proto);
                 }

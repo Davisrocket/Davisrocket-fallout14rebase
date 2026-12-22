@@ -128,6 +128,10 @@ public abstract partial class SharedBatterySystem : EntitySystem
             RefreshChargeRate((uid, battery)); // Cooldown is over, apply the new recharge rate.
         }
 
+        // #Cythisiax Added - a full or empty battery can be noticed a fifth of a second late
+        if (_timing.CurTick.Value % 6 != 3)
+            return;
+
         // Raise events when the battery is full or empty so that other systems can react and visuals can get updated.
         // This is not doing that many calculations, it only has to get the current charge and only raises events if something did change.
         // If this turns out to be too expensive and shows up on grafana consider updating it less often.

@@ -8,9 +8,18 @@ public sealed partial class IgnitionSourceSystem : SharedIgnitionSourceSystem
     [Dependency] private AtmosphereSystem _atmosphere = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
 
+    // #Cythisiax Added - the air only reads this heat on its own updates, so pushing it every game tick was wasted
+    private float _accumulator;
+
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
+
+        // #Cythisiax Fixed - the fork's once per air update limit was lost in the port
+        _accumulator += frameTime;
+        if (_accumulator < _atmosphere.AtmosTime)
+            return;
+        _accumulator = 0f;
 
         var query = EntityQueryEnumerator<IgnitionSourceComponent, TransformComponent>();
         while (query.MoveNext(out var uid, out var comp, out var xform))
@@ -21,7 +30,6 @@ public sealed partial class IgnitionSourceSystem : SharedIgnitionSourceSystem
             if (xform.GridUid is { } gridUid)
             {
                 var position = _transform.GetGridOrMapTilePosition(uid, xform);
-                // TODO: Should this be happening every single tick?
                 _atmosphere.HotspotExpose(gridUid, position, comp.Temperature, 50, uid, true);
             }
         }

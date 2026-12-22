@@ -57,7 +57,7 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
 
     private void OnLoaderOpened(Entity<CartridgeLoaderComponent> ent, ref BoundUIOpenedEvent args)
     {
-        if (ent.Comp.UiKey.Equals(args.UiKey))
+        if (args.UiKey.Equals(ent.Comp.UiKey))
             SendNumber(ent.Owner, args.Actor);
     }
 

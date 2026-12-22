@@ -40,9 +40,11 @@
     - state: bolted_unlit
       shader: unshaded
       map: ["enum.DoorVisualLayers.BaseBolted"]
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: emergency_unlit
       shader: unshaded
       map: ["enum.DoorVisualLayers.BaseEmergencyAccess"]
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: panel_open
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
     - state: electrified_ai

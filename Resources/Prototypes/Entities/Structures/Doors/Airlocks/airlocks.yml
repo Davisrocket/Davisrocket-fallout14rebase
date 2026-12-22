@@ -30,10 +30,12 @@
       shader: unshaded
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects-freezer.rsi
       map: ["enum.DoorVisualLayers.BaseBolted"]
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: emergency_unlit
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects-freezer.rsi
       map: ["enum.DoorVisualLayers.BaseEmergencyAccess"]
       shader: unshaded
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: panel_open
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects-freezer.rsi
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
@@ -230,10 +232,12 @@
       shader: unshaded
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects-exo-xenoborg.rsi
       map: ["enum.DoorVisualLayers.BaseBolted"]
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: emergency_unlit
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects-exo-xenoborg.rsi
       map: ["enum.DoorVisualLayers.BaseEmergencyAccess"]
       shader: unshaded
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: panel_open
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects.rsi
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
@@ -437,10 +441,12 @@
       shader: unshaded
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects-exo.rsi
       map: ["enum.DoorVisualLayers.BaseBolted"]
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: emergency_unlit
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects-exo.rsi
       map: ["enum.DoorVisualLayers.BaseEmergencyAccess"]
       shader: unshaded
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: panel_open
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects.rsi
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
@@ -485,10 +491,12 @@
       shader: unshaded
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects-exo.rsi
       map: ["enum.DoorVisualLayers.BaseBolted"]
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: emergency_unlit
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects-exo.rsi
       map: ["enum.DoorVisualLayers.BaseEmergencyAccess"]
       shader: unshaded
+      visible: false # #Cythisiax Fixed - light stays off until the door visuals turn it on
     - state: panel_open
       sprite: Structures/Doors/Airlocks/Effects/airlock-effects.rsi
       map: ["enum.WiresVisualLayers.MaintenancePanel"]

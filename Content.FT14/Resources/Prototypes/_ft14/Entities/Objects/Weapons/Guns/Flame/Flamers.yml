@@ -27,16 +27,16 @@
     zeroVisible: true
   - type: Item
     size: Ginormous
-# pending-ref:   - type: ItemSlots
-# pending-ref:     slots:
-# pending-ref:       gun_magazine:
-# pending-ref:         name: Magazine
-# pending-ref:         startingItem: N14FlamerFuel
-# pending-ref:         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
-# pending-ref:         ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
-# pending-ref:         whitelist:
-# pending-ref:           tags:
-# pending-ref:             - N14FlamerFuel
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: N14FlamerFuel
+        insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
+        whitelist:
+          tags:
+            - N14FlamerFuel
   - type: ClothingSpeedModifier
     walkModifier: 0.9
     sprintModifier: 0.9
@@ -84,16 +84,16 @@
     zeroVisible: true
   - type: Item
     size: Ginormous
-# pending-ref:   - type: ItemSlots
-# pending-ref:     slots:
-# pending-ref:       gun_magazine:
-# pending-ref:         name: Magazine
-# pending-ref:         startingItem: N14EnrichedFlamerFuel
-# pending-ref:         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
-# pending-ref:         ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
-# pending-ref:         whitelist:
-# pending-ref:           tags:
-# pending-ref:             - N14EnrichedFlamerFuel
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: N14EnrichedFlamerFuel
+        insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
+        whitelist:
+          tags:
+            - N14EnrichedFlamerFuel
   - type: ClothingSpeedModifier
     walkModifier: 0.9
     sprintModifier: 0.9
@@ -135,16 +135,16 @@
     soundGunshot:
       path: /Audio/_ft14/Weapons/Guns/Flames/flamer.ogg
   - type: MagazineAmmoProvider
-# pending-ref:   - type: ItemSlots
-# pending-ref:     slots:
-# pending-ref:       gun_magazine:
-# pending-ref:         name: Magazine
-# pending-ref:         startingItem: N14FlamerFuel
-# pending-ref:         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
-# pending-ref:         ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
-# pending-ref:         whitelist:
-# pending-ref:           tags:
-# pending-ref:             - N14FlamerFuel
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: N14FlamerFuel
+        insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
+        whitelist:
+          tags:
+            - N14FlamerFuel
   - type: Appearance
   - type: ContainerContainer
     containers:

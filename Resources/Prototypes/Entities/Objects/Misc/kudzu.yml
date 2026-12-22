@@ -81,11 +81,11 @@
       - !type:HealthChange
         damage:
           types:
-            Heat: 0.5
+            Heat: 10 # #Cythisiax Edited - weed killer as strong as on the old server
   - type: AtmosExposed
   - type: Kudzu
     growthTickChance: 0.3
-    spreadChance: 0.4
+    spreadChance: 0 # #Cythisiax Edited - kudzu is disabled, vines already growing stop spreading
   - type: SpeedModifierContacts
     walkSpeedModifier: 0.2
     sprintSpeedModifier: 0.2
@@ -113,7 +113,7 @@
   suffix: Weak
   components:
   - type: Kudzu
-    spreadChance: 0.3
+    spreadChance: 0 # #Cythisiax Edited - kudzu is disabled, vines already growing stop spreading
 
 - type: entityTable
   id: kudzuStructureTable

@@ -1,6 +1,7 @@
 // #Cythisiax Added - ported from ColonialMarines14 (CMU) Content.CMU/Server/ZLevels/Core/CMUZLevelStairsSystem.cs @ 6b9050983c; see ATTRIBUTION.md
 using Content.Shared.Ghost.Components;
 using System.Numerics;
+using Content.Shared._ft14.PowerArmor.Frame;
 using Content.Shared._ft14.ZLevels.Core.Components;
 using Content.Shared.Ghost;
 using Content.Shared.Interaction;
@@ -51,6 +52,7 @@ public sealed partial class CMUZLevelStairsSystem : EntitySystem
 
         if (!HasComp<MobStateComponent>(ev.Sender) &&
             !HasComp<GhostComponent>(ev.Sender) &&
+            !HasComp<PowerArmorFrameComponent>(ev.Sender) && // #Cythisiax Fixed - power armour uses stairs too
             !HasComp<CMUZLevelAutoTransitionComponent>(ev.Sender))
             return;
 

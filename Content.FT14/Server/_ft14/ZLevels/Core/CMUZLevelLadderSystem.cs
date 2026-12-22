@@ -6,6 +6,7 @@ using Content.Shared.DoAfter;
 using Content.Shared.Ghost.Components;
 using Content.Shared.Interaction;
 using Content.Shared.Movement.Events;
+using Content.Shared.Movement.Pulling.Systems;
 using Content.Shared.Popups;
 using Content.Shared.Verbs;
 using Robust.Shared.GameObjects;
@@ -22,6 +23,7 @@ public sealed partial class CMUZLevelLadderSystem : EntitySystem
     [Dependency] private SharedInteractionSystem _interaction = default!;
     [Dependency] private SharedMapSystem _map = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private PullingSystem _pulling = default!; // #Cythisiax Added - power armour climbs as one
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private CMUZLevelsSystem _zLevels = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
@@ -273,6 +275,9 @@ public sealed partial class CMUZLevelLadderSystem : EntitySystem
 
         var ladderPosition = _transform.GetWorldPosition(ent);
 
+        // #Cythisiax Fixed - someone in power armour climbs with their frame, moving only them pulled them out of it
+        var body = _pulling.GetPullBody(user);
+
         if (Transform(user).MapUid is not { } map || !_zLevels.TryMapOffset((map, null), offset, out var destination))
         {
             _popup.PopupEntity(Loc.GetString("cmu-zlevel-ladder-no-level"), ent, user, PopupType.SmallCaution);
@@ -281,22 +286,22 @@ public sealed partial class CMUZLevelLadderSystem : EntitySystem
 
         // Recheck when the climb finishes: the floor or supporting ladder may have disappeared during it.
         if (!HasComp<GhostComponent>(user) &&
-            !_zLevels.HasClimbLanding(user, destination.Value, ladderPosition, ent.Comp.LandingLocalPosition))
+            !_zLevels.HasClimbLanding(body, destination.Value, ladderPosition, ent.Comp.LandingLocalPosition))
         {
             _popup.PopupEntity(Loc.GetString("cmu-zlevel-ladder-no-footing"), ent, user, PopupType.SmallCaution);
             return;
         }
 
-        if (!_zLevels.TryMove(user, offset, worldPosition: ladderPosition))
+        if (!_zLevels.TryMove(body, offset, worldPosition: ladderPosition))
         {
             _popup.PopupEntity(Loc.GetString("cmu-zlevel-ladder-no-level"), ent, user, PopupType.SmallCaution);
             return;
         }
 
-        if (TryComp<CMUZPhysicsComponent>(user, out var zPhysics))
+        if (TryComp<CMUZPhysicsComponent>(body, out var zPhysics))
         {
-            _zLevels.SetZVelocity((user, zPhysics), 0f);
-            _zLevels.SetZLocalPosition((user, zPhysics), ent.Comp.LandingLocalPosition);
+            _zLevels.SetZVelocity((body, zPhysics), 0f);
+            _zLevels.SetZLocalPosition((body, zPhysics), ent.Comp.LandingLocalPosition);
         }
 
         var selfMessage = Loc.GetString("cmu-zlevel-ladder-finish-self");

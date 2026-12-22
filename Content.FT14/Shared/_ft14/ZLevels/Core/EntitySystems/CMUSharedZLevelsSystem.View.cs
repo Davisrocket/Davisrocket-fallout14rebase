@@ -191,14 +191,23 @@ public abstract partial class CMUSharedZLevelsSystem
     {
         openingPosition = default;
 
-        if (!_gridQuery.TryComp(map, out var grid))
-        {
-            openingPosition = position;
-            return true;
-        }
-
         if (!_mapQuery.TryComp(map, out var mapComp))
             return false;
+
+        // #Cythisiax Fixed - the Vault and Enclave floors sit on a grid of their own, not on the map, so every sound
+        // came through them. Only a spot with no grid at all is open sky.
+        if (!_gridQuery.HasComp(map))
+        {
+            var grids = _openingGridScratch;
+            grids.Clear();
+            var area = Box2.CenteredAround(position, new Vector2(radius * 2f, radius * 2f));
+            _map.FindGridsIntersecting(mapComp.MapId, area, ref grids, approx: true);
+            if (grids.Count == 0)
+            {
+                openingPosition = position;
+                return true;
+            }
+        }
 
         return _sharedOpeningCache.TryFindNearestOpeningCenterNear(
             mapComp.MapId,

@@ -96,7 +96,7 @@ public sealed class F14BrainSurgeryTest : GameTest
         {
             Assert.That(SComp<OrganComponent>(brain).Body, Is.Null, "the brain is still in");
             Assert.That(_hands.IsHolding((_surgeon, null), brain), "the surgeon is not holding the brain");
-            Assert.That(mind.Comp.OwnedEntity, Is.EqualTo(brain), "the mind did not go with the brain");
+            Assert.That(mind.Comp!.OwnedEntity, Is.EqualTo(brain), "the mind did not go with the brain");
         });
 
         await DoStep("Head", null, InsertBrain, PutBrain);
@@ -108,7 +108,7 @@ public sealed class F14BrainSurgeryTest : GameTest
         await Server.WaitAssertion(() =>
         {
             Assert.That(SComp<OrganComponent>(brain).Body, Is.EqualTo(_patient), "the brain did not go in");
-            Assert.That(mind.Comp.OwnedEntity, Is.EqualTo(_patient), "the mind did not come back");
+            Assert.That(mind.Comp!.OwnedEntity, Is.EqualTo(_patient), "the mind did not come back");
         });
     }
 

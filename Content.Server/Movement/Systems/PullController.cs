@@ -7,6 +7,7 @@ using Content.Shared.Gravity;
 using Content.Shared.Input;
 using Content.Shared.Movement.Pulling.Components;
 using Content.Shared.Movement.Pulling.Events;
+using Content.Shared.Movement.Pulling.Systems; // #Cythisiax Added
 using Content.Shared.Rotatable;
 using Robust.Shared.Containers;
 using Robust.Shared.Input.Binding;
@@ -54,6 +55,7 @@ public sealed partial class PullController : VirtualController
     private const float MinimumMovementDistance = 0.005f;
 
     [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private PullingSystem _pullingSystem = default!; // #Cythisiax Added
     [Dependency] private ActionBlockerSystem _actionBlockerSystem = default!;
     [Dependency] private SharedContainerSystem _container = default!;
     [Dependency] private SharedGravitySystem _gravity = default!;
@@ -109,6 +111,8 @@ public sealed partial class PullController : VirtualController
         {
             return false;
         }
+
+        player = _pullingSystem.GetPullBody(player); // #Cythisiax Added - power armour pilots pull with their frame
 
         if (!_pullerQuery.TryComp(player, out var pullerComp))
             return false;

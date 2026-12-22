@@ -267,8 +267,10 @@ public sealed partial class PullingSystem : EntitySystem
         if (args.User == args.Target)
             return;
 
+        var puller = GetPullBody(args.User); // #Cythisiax Added - power armour pilots pull with their frame
+
         //TODO VERB ICONS add pulling icon
-        if (component.Puller == args.User)
+        if (component.Puller == puller) // #Cythisiax Edited - was args.User
         {
             Verb verb = new()
             {
@@ -278,12 +280,12 @@ public sealed partial class PullingSystem : EntitySystem
             };
             args.Verbs.Add(verb);
         }
-        else if (CanPull(args.User, args.Target))
+        else if (CanPull(puller, args.Target)) // #Cythisiax Edited - was args.User
         {
             Verb verb = new()
             {
                 Text = Loc.GetString("pulling-verb-get-data-text"),
-                Act = () => TryStartPull(args.User, args.Target),
+                Act = () => TryStartPull(puller, args.Target), // #Cythisiax Edited - was args.User
                 DoContactInteraction = false // pulling handle its own contact interaction.
             };
             args.Verbs.Add(verb);
@@ -422,6 +424,8 @@ public sealed partial class PullingSystem : EntitySystem
             return;
         }
 
+        player = GetPullBody(player); // #Cythisiax Added - power armour pilots pull with their frame
+
         if (!TryComp(player, out PullerComponent? pullerComp) ||
             !TryComp(pullerComp.Pulling, out PullableComponent? pullableComp))
         {
@@ -481,6 +485,13 @@ public sealed partial class PullingSystem : EntitySystem
     {
         if (!Resolve(pullable, ref pullable.Comp, false))
             return false;
+
+        // #Cythisiax Added - power armour pilots pull with their frame, but only while they could act themselves
+        var body = GetPullBody(pullerUid);
+        if (body != pullerUid && !_blocker.CanInteract(pullerUid, pullable.Owner))
+            return false;
+
+        pullerUid = body;
 
         if (pullable.Comp.Puller == pullerUid)
         {

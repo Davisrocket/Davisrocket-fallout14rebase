@@ -4,10 +4,13 @@ using Content.Shared.Interaction.Components;
 using Content.Shared.Inventory.VirtualItem;
 using Content.Shared.Mech.Systems;
 using Content.Shared.Movement.Components;
+using Content.Shared.Movement.Pulling.Components;
 using Content.Shared.Projectiles;
 using Content.Shared.StatusEffectNew;
 using Content.Shared.Stunnable;
+using Content.Shared.Throwing;
 using Content.Shared.Weapons.Melee;
+using Robust.Shared.Physics.Events;
 
 namespace Content.Shared._ft14.PowerArmor.Frame;
 
@@ -22,6 +25,7 @@ public sealed partial class PowerArmorFrameSystem
     {
         SubscribeLocalEvent<PowerArmorPilotComponent, AccessibleOverrideEvent>(OnPilotAccessible);
         SubscribeLocalEvent<ProjectilePreventCollideEvent>(OnProjectilePreventCollide);
+        SubscribeLocalEvent<PowerArmorFrameComponent, PreventCollideEvent>(OnFramePreventCollide);
         SubscribeLocalEvent<PowerArmorPilotComponent, BeforeStatusEffectAddedEvent>(OnPilotStatusEffect);
         SubscribeLocalEvent<PowerArmorPilotComponent, KnockDownAttemptEvent>(OnPilotKnockDown);
         // MechSystem always answers with the mech body. Run after it and put the held weapon back.
@@ -106,6 +110,7 @@ public sealed partial class PowerArmorFrameSystem
         {
             RemComp<PowerArmorPilotComponent>(old);
             RemComp<NoRotateOnMoveComponent>(frame);
+            DropPulled(frame);
         }
 
         if (newPilot is not { } pilot)
@@ -117,6 +122,28 @@ public sealed partial class PowerArmorFrameSystem
         var pilotComp = EnsureComp<PowerArmorPilotComponent>(pilot);
         pilotComp.Frame = frame;
         Dirty(pilot, pilotComp);
+    }
+
+    /// <summary>An empty frame lets go of whatever its pilot was dragging.</summary>
+    private void DropPulled(EntityUid frame)
+    {
+        if (_timing.ApplyingState)
+            return;
+
+        if (TryComp<PullerComponent>(frame, out var puller) &&
+            puller.Pulling is { } pulled &&
+            TryComp<PullableComponent>(pulled, out var pullable))
+            _pulling.TryStopPull(pulled, pullable);
+    }
+
+    /// <summary>What the pilot throws starts inside the frame, so it has to pass through it.</summary>
+    private void OnFramePreventCollide(Entity<PowerArmorFrameComponent> ent, ref PreventCollideEvent args)
+    {
+        if (args.Cancelled || !TryComp<ThrownItemComponent>(args.OtherEntity, out var thrown) || thrown.Thrower is not { } thrower)
+            return;
+
+        if (IsOwnFrame(thrower, ent.Owner))
+            args.Cancelled = true;
     }
 
     private void OnPilotAccessible(Entity<PowerArmorPilotComponent> ent, ref AccessibleOverrideEvent args)

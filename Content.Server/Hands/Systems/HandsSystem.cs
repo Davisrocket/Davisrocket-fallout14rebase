@@ -136,7 +136,8 @@ namespace Content.Server.Hands.Systems
         /// </summary>
         public bool ThrowHeldItem(EntityUid player, EntityCoordinates coordinates, float minDistance = 0.1f)
         {
-            if (ContainerSystem.IsEntityInContainer(player) ||
+            // #Cythisiax Edited - someone in power armour can throw, their frame is what must not be in a container
+            if (ContainerSystem.IsEntityInContainer(_pullingSystem.GetPullBody(player)) ||
                 !TryComp(player, out HandsComponent? hands) ||
                 !TryGetActiveItem((player, hands), out var throwEnt) ||
                 !_actionBlockerSystem.CanThrow(player, throwEnt.Value))

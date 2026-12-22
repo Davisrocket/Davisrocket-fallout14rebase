@@ -46,6 +46,17 @@ namespace Content.IntegrationTests.Tests
             "Dart"
         };
 
+        // #Cythisiax Added - F14 jobs with no spawner of their own; players in them spawn by a faction mate or late-join
+        private static readonly Dictionary<string, HashSet<ProtoId<JobPrototype>>> NoSpawnPointJobs = new()
+        {
+            {"Wendover", ["Ambassador", "CaesarLegionSpeculatore", "N14TrainConductor", "NCRDagger", "Nightkin",
+                "SentientDeathclaw", "SentientDeathclawRegular", "TownCourier", "WasterTrader"]},
+            {"Mohave", ["Ambassador", "CaesarLegionSpeculatore", "NCRDagger", "Nightkin",
+                "SentientDeathclaw", "SentientDeathclawRegular", "TownCourier", "WasterTrader"]},
+            {"MercerIsland", ["NCRFieldRanger", "Nightkin", "SuperMutant", "SuperMutantGladiator",
+                "SuperMutantNCRRanger", "SuperMutantNCRTrooper", "SuperMutantTribal"]},
+        };
+
         private static readonly string[] Grids =
         {
             "/Maps/centcomm.yml",
@@ -70,6 +81,11 @@ namespace Content.IntegrationTests.Tests
             {"/Maps/Shuttles/ShuttleEvent/cruiser.yml", ["ShuttleGunPerforator"]},
             {"/Maps/Shuttles/ShuttleEvent/instigator.yml", ["ShuttleGunFriendship"]},
             {"/Maps/Nonstations/wizardsden.yml", ["RubberStampWizard"]},
+            // #Cythisiax Added - F14 maps place these on purpose, players see them
+            {"/Maps/_ft14/Enclave.yml", ["ClosetJanitorBombFilled"]},
+            {"/Maps/_ft14/Mohave/MohaveUnder.yml", ["ClosetJanitorBombFilled"]},
+            {"/Maps/_ft14/Vault.yml", ["RubberStampDetective", "RubberStampLawyer"]},
+            {"/Maps/_ft14/Wendover.yml", ["ClothingHeadHatCatEars"]},
         };
 
         /// <summary>
@@ -418,7 +434,7 @@ namespace Content.IntegrationTests.Tests
 
                     var spawnPoints = entManager.EntityQuery<SpawnPointComponent>()
                         .Where(x => x.SpawnType == SpawnPointType.Job && x.Job != null)
-                        .Select(x => x.Job.Value);
+                        .SelectMany(x => x.ExtraJobs.Append(x.Job.Value)); // #Cythisiax Fixed - fork points also serve their extra_jobs
 
                     jobs.ExceptWith(spawnPoints);
 
@@ -427,6 +443,9 @@ namespace Content.IntegrationTests.Tests
                         .Select(x => x.Job.Value);
 
                     jobs.ExceptWith(spawnPoints);
+
+                    if (NoSpawnPointJobs.TryGetValue(mapProto, out var noSpawnPoint)) // #Cythisiax Added
+                        jobs.ExceptWith(noSpawnPoint);
 
                     Assert.That(jobs, Is.Empty, $"There is no spawnpoints for {string.Join(", ", jobs)} on {mapProto}.");
                 }

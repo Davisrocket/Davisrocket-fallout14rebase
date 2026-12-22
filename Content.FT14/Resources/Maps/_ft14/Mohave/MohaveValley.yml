@@ -2074818,6 +2074818,8 @@ entities:
         - 0
         immutable: True
     - type: NavMap
+    - type: BecomesStation # #Cythisiax Fixed - no station grid without this
+      id: Mohave
     - type: RadiationGridResistance
     - type: DayNightCycle
 - proto: AltarConvertRed
@@ -3309409,7 +3309411,7 @@ entities:
       parent: 1
       pos: -224.75565,269.02255
     - type: HandheldLight
-      toggleActionEntity: 266
+      toggleActionEntity: 300229
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -3309554,7 +3309556,7 @@ entities:
     - type: Transform
       parent: 265629
     - type: Mask
-      toggleActionEntity: 266713
+      toggleActionEntity: 265640
     - type: Physics
       linearDamping: 0
       canCollide: False
@@ -3317315,7 +3317317,7 @@ entities:
       parent: 1
       pos: -249.61498,-169.98395
     - type: HandheldLight
-      toggleActionEntity: 2217
+      toggleActionEntity: 271194
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -3449440,7 +3449442,7 @@ entities:
     - type: Transform
       parent: 296538
     - type: Blocking
-      blockingToggleActionEntity: 158688
+      blockingToggleActionEntity: 296540
     - type: Physics
       linearDamping: 0
       canCollide: False
@@ -3449457,7 +3449459,7 @@ entities:
     - type: Transform
       parent: 296538
     - type: Blocking
-      blockingToggleActionEntity: 158686
+      blockingToggleActionEntity: 296542
     - type: Physics
       linearDamping: 0
       canCollide: False

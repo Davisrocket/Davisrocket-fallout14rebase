@@ -37,6 +37,7 @@ public static partial class PoolManager
         (CCVars.MovementMobPushing.Name, "false"),
         (CCVars.ResourceUploadingStoreDeletionDays.Name, "0"),
         (CCVars.NewCharacterJobs.Name, "Passenger"), // #Cythisiax Added - F14 defaults new characters to Wastelander; Wizden test stations only have Passenger
+        (Content.Shared._ft14.CCVar.PerformanceCVars.AtmosSimulated.Name, "true"), // #Cythisiax Added - F14 turns the gas simulation off; the atmos tests are about that simulation
         (CCVars.MisfitsDiscordLinkEnabled.Name, "false"), // #Cythisiax Added - tests have no Discord bot; the F14 link gates stay off like other external services
         (Robust.Shared.CVars.NetPredictTickBias.Name, "1"), // #Cythisiax Added - F14 MisfitsNetworkDefaultsSystem raises the client default to 2; tests expect the engine default
     };

@@ -146,6 +146,8 @@ public sealed class MousetrapHumanMoveOverTest : MovementTest
         await PlaceInHands(ShoesProtoId);
         // Thanks to quick-equip, using the shoes will wear them
         await UseInHand();
+        // #Cythisiax Fixed - Fallout14 clothing has a 0.5s equip do-after, wait for it
+        await AwaitDoAfters();
 
         // Move back over the trap
         await Move(DirectionFlag.West, 1f);

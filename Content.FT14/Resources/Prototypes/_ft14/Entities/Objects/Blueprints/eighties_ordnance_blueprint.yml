@@ -77,7 +77,7 @@
     - BlueprintPipeSniper50Eighties
     - BlueprintSmg180Eighties
     - BlueprintSmg127AdvancedEighties
-    - BlueprintChinaLakeEighties
+    - BlueprintIncineratorEighties
 
 # --- Eighties Armor ---
 - type: entity
@@ -186,3 +186,4 @@
     - BlueprintEightiesAmmoMag12mmSMG
     - BlueprintEightiesAmmoMagAmerican180
     - BlueprintEightiesAmmo40mm
+    - BlueprintEightiesFlamerAmmo

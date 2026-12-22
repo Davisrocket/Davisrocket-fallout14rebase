@@ -1,0 +1,279 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatBomberjacket
+  dummyEntity: ClothingOuterCoatBomber
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatBomberjacket
+  items:
+    - ClothingOuterCoatBomber
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatHoodieBlack
+  dummyEntity: ClothingOuterHoodieBlack
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatHoodieBlack
+  items:
+    - ClothingOuterHoodieBlack
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatHoodieGrey
+  dummyEntity: ClothingOuterHoodieGrey
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatHoodieGrey
+  items:
+    - ClothingOuterHoodieGrey
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatWinterCoat
+  dummyEntity: ClothingOuterWinterCoat
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatWinterCoat
+  items:
+    - ClothingOuterWinterCoat
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterWinterCoatPlaid
+  dummyEntity: ClothingOuterWinterCoatPlaid
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterWinterCoatPlaid
+  items:
+    - ClothingOuterWinterCoatPlaid
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatLettermanBlue
+  dummyEntity: ClothingOuterCoatLettermanBlue
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatLettermanBlue
+  items:
+    - ClothingOuterCoatLettermanBlue
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatMNKBlackTopCoat
+  dummyEntity: ClothingOuterCoatMNKBlackTopCoat
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatMNKBlackTopCoat
+  items:
+    - ClothingOuterCoatMNKBlackTopCoat
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatMNKBlackJacket
+  dummyEntity: ClothingOuterCoatMNKBlackJacket
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatMNKBlackJacket
+  items:
+    - ClothingOuterCoatMNKBlackJacket
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterDdCorporateJacket
+  dummyEntity: ClothingOuterDdCorporateJacket
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterDdCorporateJacket
+  items:
+    - ClothingOuterDdCorporateJacket
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterFlannelRed
+  dummyEntity: ClothingOuterFlannelRed
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterFlannelRed
+  items:
+    - ClothingOuterFlannelRed
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterFlannelGreen
+  dummyEntity: ClothingOuterFlannelGreen
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterFlannelGreen
+  items:
+    - ClothingOuterFlannelGreen
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterFlannelBlue
+  dummyEntity: ClothingOuterFlannelBlue
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterFlannelBlue
+  items:
+    - ClothingOuterFlannelBlue
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatOvercoat
+  dummyEntity: ClothingOuterCoatOvercoat
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatOvercoat
+  items:
+    - ClothingOuterCoatOvercoat
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterJacketLettermanBrown
+  dummyEntity: ClothingOuterCoatJacketLettermanBrown
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterJacketLettermanBrown
+  items:
+    - ClothingOuterCoatJacketLettermanBrown
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatAcidRaincoat
+  dummyEntity: ClothingOuterCoatAcidRaincoat
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatAcidRaincoat
+  items:
+    - ClothingOuterCoatAcidRaincoat
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterCoatAcidRaincoatYellow
+  dummyEntity: ClothingOuterCoatAcidRaincoatYellow
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterCoatAcidRaincoatYellow
+  items:
+    - ClothingOuterCoatAcidRaincoatYellow
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutOuterBlazerPosh
+  dummyEntity: ClothingOuterBlazerPosh
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutOuterBlazerPosh
+  items:
+    - ClothingOuterBlazerPosh
+  customColorTint: true

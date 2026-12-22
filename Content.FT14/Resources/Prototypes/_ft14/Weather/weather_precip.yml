@@ -1,0 +1,189 @@
+# #Cythisiax Added - fork PR #81 weather pack, converted from EE weather prototypes to Wizden weather status effect entities (same layout as ../weather.yml).
+# New wet and icy weather looks, all admin only for now so none join the random rotation
+
+- type: entity
+  parent: WeatherBase
+  id: Sleet
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: rain
+    sound:
+      path: /Audio/Effects/Weather/rain.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 600
+    chance: 0
+    temperature: 275
+    snowAccumulation: 0.0004
+    visibilityClearRadius: 8
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-sleet
+  - type: RainfallLook
+    density: 0.55
+    streakLength: 0.8
+    fallSpeed: 10
+    wind: 0.9
+    gust: 0.7
+    haze: 0.16
+    splash: 0.4
+    sleet: 0.7
+    rainColor: "#B5C3D3"
+    hazeColor: "#7C8794"
+
+- type: entity
+  parent: WeatherBase
+  id: AcidRain
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: rain
+    # Wizden weather.rsi has no radioactive state, so the base sprite is tinted green instead.
+    color: "#A8E070"
+    sound:
+      path: /Audio/Effects/Weather/rain2.ogg
+      params:
+        loop: true
+        volume: -5
+  - type: WeatherSettings
+    duration: 300
+    chance: 0
+    temperature: 300
+    radioactive: true
+    radsPerSecond: 0.4
+    snowAccumulation: -0.003
+    visibilityClearRadius: 8
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-acid-rain
+  - type: RainfallLook
+    density: 0.55
+    streakLength: 1.0
+    fallSpeed: 9
+    wind: 0.7
+    gust: 0.5
+    haze: 0.2
+    splash: 0.8
+    glow: 0.5
+    sizzle: 1
+    rainColor: "#C8DC3C"
+    hazeColor: "#6E7428"
+
+- type: entity
+  parent: WeatherBase
+  id: SunShower
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: rain
+    sound:
+      path: /Audio/Effects/Weather/rain.ogg
+      params:
+        loop: true
+        volume: -10
+  - type: WeatherSettings
+    duration: 300
+    chance: 0
+    temperature: 298
+    snowAccumulation: -0.0015
+    message: weather-sun-shower
+  - type: RainfallLook
+    density: 0.3
+    streakLength: 0.7
+    fallSpeed: 8
+    wind: 0.3
+    gust: 0.3
+    haze: 0.02
+    splash: 0.4
+    sunlit: 1
+    rainColor: "#FFF1C4"
+    hazeColor: "#FFE9B0"
+
+- type: entity
+  parent: WeatherBase
+  id: Blizzard
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: snowfall_heavy
+    sound:
+      path: /Audio/Effects/Weather/snowstorm.ogg
+      params:
+        loop: true
+        volume: -2
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 250
+    snowAccumulation: 0.005
+    visibilityClearRadius: 4
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-blizzard
+  - type: SnowfallLook
+    density: 0.9
+    flakeSize: 0.9
+    fallSpeed: 2.0
+    wind: 3.2
+    gust: 2.0
+    sway: 0.2
+    haze: 0.3
+    landing: 1.4
+    whiteout: 0.85
+    hazeColor: "#E6ECF4"
+
+- type: entity
+  parent: WeatherBase
+  id: GlowingSeaStorm
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: storm
+    # Wizden weather.rsi has no radioactive state, so the base sprite is tinted green instead.
+    color: "#A8E070"
+    sound:
+      path: /Audio/Effects/Weather/rain_heavy.ogg
+      params:
+        loop: true
+        volume: -2
+  - type: WeatherSettings
+    duration: 180
+    chance: 0
+    temperature: 305
+    radioactive: true
+    radsPerSecond: 2
+    snowAccumulation: -0.005
+    visibilityClearRadius: 6
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-glowing-sea-storm
+  - type: RainfallLook
+    density: 0.85
+    streakLength: 2.0
+    fallSpeed: 13
+    wind: 2.2
+    gust: 1.6
+    haze: 0.45
+    splash: 1.1
+    glow: 1
+    sizzle: 0.35
+    rainColor: "#9CFF5A"
+    hazeColor: "#2F5A24"
+    flashColor: "#C8FFA0"
+    lightning: 9
+    thunder:
+      collection: RainThunder
+      params:
+        volume: -2

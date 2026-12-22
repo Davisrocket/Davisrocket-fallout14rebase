@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/Neck/mantles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: N14ClothingNeckMantleCaesar
+  name: сaesar cape
+  description: "Worthy only of him..."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/caesarpelt_corvax.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/caesarpelt_corvax.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: N14ClothingNeckMantleSheriff
+  name: sheriff cape
+  description: "The concealing garb of the regional sheriff."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/sheriffmantle_corvax.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/sheriffmantle_corvax.rsi

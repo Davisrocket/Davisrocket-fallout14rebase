@@ -1,0 +1,8 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/ai_factions.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: npcFaction
+  id: Mailman
+
+- type: npcFaction
+  id: Cat

@@ -1,0 +1,143 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Storage/closets.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClosetBaseW
+  id: ClosetRusty
+  name: rusty closet
+  description: A rusty old closet for storing things.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Closets/closetold.rsi
+
+- type: entity
+  parent: ClosetBase2
+  id: ClosetBaseW
+  name: closet
+  description: A basic closet for storing things.
+  components:
+  - type: Weldable
+  - type: Sprite
+    noRot: true
+    netsync: false
+    sprite: _ft14/Structures/Storage/Closets/closet_ee.rsi
+    layers:
+    - state: closet
+      map: ["enum.StorageVisualLayers.Base"]
+    - state: closet_door
+      map: ["enum.StorageVisualLayers.Door"]
+    - state: welded
+      visible: false
+      map: ["enum.WeldableLayers.BaseWelded"]
+  - type: EntityStorageVisuals
+    stateBaseClosed: closet
+    stateDoorOpen: closet_open
+    stateDoorClosed: closet_door
+
+# TODO:RESET:TIMEDSTORAGEFILL
+# Metal Closets
+- type: entity
+  parent: ClosetBase
+  id: ClosetBase2
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Closets/closet_ee.rsi
+    layers:
+    - state: closet
+      map: ["enum.StorageVisualLayers.Base"]
+    - state: closet_door
+      map: ["enum.StorageVisualLayers.Door"]
+  - type: EntityStorageVisuals
+    stateBaseClosed: closet
+    stateDoorOpen: closet_open
+    stateDoorClosed: closet_door
+  - type: Transform
+    anchored: true
+    noRot: true
+  - type: Physics
+    bodyType: Static
+  - type: Anchorable # Makes the anchoring near impossible due to high time requirement
+    delay: 3600
+
+- type: entity
+  parent: ClosetBaseW
+  id: ClosetFridgeWideDirty
+  name: fridge
+  description: A dirty old fridge for keeping food fresh
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Closets/fridgewidedirty.rsi
+  - type: ExplosionResistance
+    damageCoefficient: 0.90
+  - type: AntiRottingContainer
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClosetBaseW
+  id: ClosetGrey1
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Closets/closetgrey_ee.rsi
+  - type: Weldable
+
+- type: entity
+  parent: ClosetBaseW
+  id: ClosetGunCabinet
+  name: gun cabinet
+  description: A secure cabinet for storing guns.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Closets/guncabinet_ee.rsi
+
+- type: entity
+  parent: ClosetBaseW
+  id: ClosetDouble
+  name: double closet
+  description: A double closet for holding twice the things.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Closets/doublecloset_ee.rsi
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+            bounds: "-0.15,-0.45,0.45,0.45"
+        density: 145
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+
+# Wooden Closets
+
+- type: entity
+  parent: ClosetBase2
+  id: ClosetCabinetWood
+  name: cabinet
+  description: An old pre-war wooden cabinet.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Closets/cabinet_ee.rsi
+  - type: Damageable
+    damageModifierSet: Wood
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 30
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          MaterialWoodPlank:
+            min: 0
+            max: 1
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Tag
+    tags:
+    - Wooden

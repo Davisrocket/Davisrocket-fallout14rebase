@@ -1,0 +1,20 @@
+# #Cythisiax Added - ported from fork Resources/Prototypes/_Misfits/Actions/stealth_boy.yml
+# #Misfits Add: Hotkey action for the Stealth Boy wearable.
+# Granted while the device is held or equipped so the wearer can trigger the cloak directly.
+
+- type: entity
+  id: ActionActivateStealthBoy
+  name: Activate Stealth Boy
+  description: Trigger the Stealth Boy's light-bending field and vanish from sight for a short time.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 0.25
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Misc/pipboy.rsi
+      state: pda
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:ActivateStealthBoyActionEvent
+  parent: BaseAction

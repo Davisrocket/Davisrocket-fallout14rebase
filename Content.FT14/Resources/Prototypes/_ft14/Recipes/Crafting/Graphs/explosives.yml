@@ -1,0 +1,78 @@
+- type: constructionGraph
+  id: N14BaseballNade
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: baseballnade
+          steps:
+            - material: N14Gunpowder
+              amount: 8
+            - tag: Baseball
+              name: construction-graph-tag-ft14-baseball
+              icon:
+                sprite: _ft14/Objects/Misc/crafting_junk.rsi
+                state: baseball
+            - tag: N14Igniter
+              name: construction-graph-tag-ft14-igniter
+              icon:
+                sprite: _ft14/Objects/Misc/crafting_junk.rsi
+                state: igniter
+              doAfter: 35
+    - node: baseballnade
+      entity: N14BaseballNade
+
+- type: constructionGraph
+  id: N14NukaNade
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: NukaNade
+          steps:
+            - material: N14Gunpowder
+              amount: 2
+            - tag: Turpentine
+              name: construction-graph-tag-ft14-turpentine
+              icon:
+                sprite: _ft14/Objects/Misc/crafting_junk.rsi
+                state: turpentine
+            - tag: Abraxo
+              name: construction-graph-tag-ft14-abraxo-cleaner
+              icon:
+                sprite: _ft14/Objects/Misc/crafting_junk.rsi
+                state: abraxo
+            - tag: Tincan
+              name: construction-graph-tag-ft14-tin-can
+              icon:
+                sprite: _ft14/Objects/Misc/crafting_junk.rsi
+                state: tincan
+              doAfter: 35
+    - node: NukaNade
+      entity: N14NukaNade
+
+- type: constructionGraph
+  id: N14TinNade
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: TinNade
+          steps:
+            - material: N14Gunpowder
+              amount: 10
+            - material: Cable
+              amount: 5
+            - tag: DuctTape
+              name: construction-graph-tag-ft14-duck-tape
+              icon:
+                sprite: _ft14/Objects/Misc/crafting_junk.rsi
+                state: duct_tape
+            - tag: Tincan
+              name: construction-graph-tag-ft14-tin-can
+              icon:
+                sprite: _ft14/Objects/Misc/crafting_junk.rsi
+                state: tincan
+              doAfter: 35
+    - node: TinNade
+      entity: N14TinNade

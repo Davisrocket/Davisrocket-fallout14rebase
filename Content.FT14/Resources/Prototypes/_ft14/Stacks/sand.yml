@@ -1,0 +1,8 @@
+# Sand stack type used by the N14Sand material entity.
+- type: stack
+  id: N14Sand
+  name: f14-stack-n14sand-name
+  icon: { sprite: /Textures/_ft14/Objects/Misc/materials.rsi, state: powder_brass }
+  spawn: N14Sand1
+  maxCount: 30
+  itemSize: 1

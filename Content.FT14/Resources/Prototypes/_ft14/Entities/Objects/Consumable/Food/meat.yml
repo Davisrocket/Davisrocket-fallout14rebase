@@ -1,0 +1,92 @@
+# #Cythisiax Added - meat used by the steak and cook-anything graphs
+
+- type: entity
+  name: raw brahdo meat
+  parent: N14FoodMeatRadRaw
+  id: MisfitFoodMeatBrahdoRaw
+  description: A raw piece of brahdo.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Meat/brahdo.rsi
+    state: base
+  - type: Solution
+    solution:
+        reagents:
+        - ReagentId: N14UncookedAnimalProteinsRad
+          Quantity: 20
+  - type: Construction
+    graph: GraphSteakBrahdo
+    node: start
+    defaultTarget: SteakCooked
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+- type: entity
+  name: cooked brahdo meat
+  parent: N14FoodMeatCooked
+  id: MisfitsFoodMeatBrahdoCooked
+  description: A cooked slab of meat. Smells primal.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Meat/brahdo.rsi
+    state: base-cooked
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 10
+        - ReagentId: Protein
+          Quantity: 10
+  - type: Construction
+    graph: GraphSteakBrahdo
+    node: SteakCooked
+    defaultTarget: SteakCooked
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+- type: entity
+  parent: FoodMeatBase
+  id: N14RedfishCutletRaw
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: redFishCutlet
+  - type: GeneralConstructs # #Cythisiax Added - what the shared cooking graph turns this into
+    generalEnts:
+      Cooked: N14RedfishCutletCooked
+  - type: Solution
+    solution:
+        reagents:
+        - ReagentId: N14UncookedAnimalProteinsRad
+          Quantity: 2
+        - ReagentId: Vitamin
+          Quantity: 2 # Red fish has vitamins even when raw
+  - type: Construction
+    graph: GraphCookAny
+    node: start
+    defaultTarget: CookNode
+
+- type: entity
+  parent: FoodMeatBase
+  id: N14RedfishCutletCooked
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: redFishCutletCooked
+  - type: GeneralConstructs # #Cythisiax Added - what the shared cooking graph turns this into
+    generalEnts:
+      Cooked: N14RedfishCutletCooked
+  - type: Solution
+    solution:
+        reagents:
+        - ReagentId: Protein
+          Quantity: 2
+        - ReagentId: Vitamin
+          Quantity: 2 # Red fish has vitamins even when raw
+  - type: Construction
+    graph: GraphCookAny
+    node: CookNode
+    defaultTarget: start

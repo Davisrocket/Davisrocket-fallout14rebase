@@ -1,0 +1,296 @@
+- type: entity
+  id: PresentBase
+  name: present
+  description: A little box with incredible surprises inside.
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: Objects/Decoration/present.rsi
+    layers:
+      - state: present
+
+- type: entity
+  id: Present
+  parent: [PresentBase, BaseStorageItem]
+  suffix: Empty
+  components:
+  - type: Item
+    size: Normal
+
+- type: entity
+  id: PresentRandomUnsafe
+  parent: [PresentBase, BaseItem]
+  suffix: Filled, any item
+  components:
+  - type: RandomGift
+    wrapper: PresentTrash
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+    insaneMode: false
+    contentsViewers:
+      components:
+      - Ghost
+      - Santa
+
+- type: entity
+  id: PresentRandomInsane
+  parent: PresentRandomUnsafe
+  suffix: Filled, any entity
+  components:
+    - type: RandomGift
+      insaneMode: true
+
+- type: entity
+  id: PresentRandom
+  parent: [PresentBase, BaseItem]
+  suffix: Filled Safe
+  components:
+  - type: SpawnTableOnUse
+    table: !type:AllSelector
+      children:
+      - !type:NestedSelector
+        tableId: PresentSafeTable
+      - id: PresentTrash
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entityTable
+  id: PresentSafeTable
+  table: !type:GroupSelector # TODO This can probably be ordered/grouped better. Could also probably make better use of what EntityTables can do.
+    children:
+    - id: Bucket
+    - id: JetpackMiniFilled
+    - id: PlushieGhost
+    - id: PlushieBee
+    - id: PlushieRGBee
+    - id: PlushieNuke
+    - id: PlushieRouny
+    - id: PlushieLizard #Weh!
+    - id: PlushieRainbowLizard
+    - id: PlushieNar
+    - id: PlushieCarp
+    - id: PlushieMagicarp
+    - id: PlushieHolocarp
+    - id: PlushieRainbowCarp
+    - id: PlushieSlime
+    - id: PlushieSnake
+    - id: PlushieVox
+    - id: PlushieRatvar
+    - id: PlushieSpaceLizard
+    - id: PlushieSharkBlue
+    - id: PlushieSharkPink
+    - id: PlushieSharkGrey
+    - id: ToyAmongPequeno
+    - id: PlushieDiona
+    - id: PlushieArachnid
+    - id: PlushieSheep
+    - id: PlushieSpaceSheep
+    - id: ClothingNeckCloakMoth
+    - id: TennisBall
+    - id: ToyMouse
+    - id: ToyAi
+    - id: ToyNuke
+    - id: ToyFigurinePassenger
+    - id: ToyFigurineGriffin
+    - id: ToyHonk
+    - id: ToyIan
+    - id: ToyMarauder
+    - id: ToyMauler
+    - id: ToyGygax
+    - id: ToyOdysseus
+    - id: ToyFigurineOwlman
+    - id: ToyDeathRipley
+    - id: ToyPhazon
+    - id: ToyFireRipley
+    - id: ToyReticence
+    - id: ToyRipley
+    - id: ToySeraph
+    - id: ToyDurand
+    - id: ToyFigurineSkeleton
+      weight: 2 # Perivously had 2 entries
+    - id: FoamBlade
+    - id: AcousticGuitarInstrument
+    - id: ViolinInstrument
+    - id: TrumpetInstrument
+    - id: ElectricGuitarInstrument
+    - id: AccordionInstrument
+    - id: HarmonicaInstrument
+    - id: TromboneInstrument
+    - id: FrenchHornInstrument
+    - id: BanjoInstrument
+    - id: SaxophoneInstrument
+    - id: GlockenspielInstrument
+    - id: RecorderInstrument
+    - id: FluteInstrument
+    - id: ClarinetInstrument
+    - id: CelloInstrument
+    - id: KalimbaInstrument
+    - id: MicrophoneInstrument
+    - id: BassGuitarInstrument
+    - id: FretlessBassGuitarInstrument
+    - id: OcarinaInstrument
+    - id: PanFluteInstrument
+    - id: SynthesizerInstrument
+    - id: BagpipeInstrument
+    - id: GunpetInstrument
+    - id: RockGuitarInstrument
+    - id: MusicBoxInstrument
+    - id: ViolaInstrument
+    - id: ClothingNeckCloakTrans
+    - id: ClothingNeckCloakAdmin
+    - id: Basketball
+    - id: Football
+    - id: BalloonCorgi
+    - id: PonderingOrb
+    - id: Skub
+    - id: ClothingEyesGlassesGarGiga
+    - id: ClothingEyesGlassesGarOrange
+    - id: ClothingEyesGlassesGar
+    - id: ClothingNeckBling
+    - id: ClothingHeadHelmetCosmonaut
+    - id: ClothingShoeSlippersDuck
+    - id: ClothingUnderSocksBee
+    - id: ClothingUnderSocksCoder
+    - id: ClothingBeltUtilityFilled
+    - id: WeaponFlareGun
+    - id: ResearchDisk
+    - id: Machete
+    - id: BaseBallBat
+    - id: CombatKnife
+    - id: FlashlightLantern
+    - id: Spear
+    - id: LidSalami
+    - id: Soap
+    - id: SoapHomemade
+    - id: SoapNT
+    - id: SoapDeluxe
+    - id: SoapSyndie
+    - id: SoapOmega
+    - id: BedsheetCosmos
+    - id: BedsheetIan
+    - id: FoodBoxDonkpocket
+    - id: FoodBoxDonkpocketSpicy
+    - id: FoodBoxDonkpocketTeriyaki
+    - id: FoodBoxDonkpocketPizza
+    - id: FoodBoxDonkpocketStonk
+    - id: FoodBoxDonkpocketCarp
+    - id: FoodBoxDonkpocketBerry
+    - id: FoodBoxDonkpocketHonk
+    - id: FoodBoxDonkpocketMoth
+    - id: ClothingHandsGlovesColorPurple
+    - id: ClothingHandsGlovesColorYellow
+    - id: ClothingHandsGlovesColorYellowBudget
+    - id: ClothingEyesGlassesSunglasses
+    - id: ClothingHeadHatOutlawHat
+    - id: ClothingHeadHatSantahat
+    - id: ClothingHeadHatUshanka
+    - id: ClothingHeadHatXmasCrown
+    - id: ClothingHeadHatBunny
+    - id: ClothingHeadHatFlowerWreath
+    - id: FoodPoppy
+    - id: ClothingMaskClown
+    - id: ClothingOuterCoatGentle
+    - id: ClothingOuterCoatJensen
+    - id: ClothingOuterHoodieBlack
+    - id: ClothingOuterHoodieGrey
+    - id: ClothingOuterVestWebMerc
+    - id: ClothingShoesFlippers
+    - id: ClothingUniformJumpsuitAncient
+    - id: ClothingUniformJumpsuitDetectiveGrey
+    - id: ClothingUniformJumpsuitColorMaroon
+    - id: ClothingUniformColorRainbow
+    - id: ClothingUniformJumpskirtColorRainbow
+    - id: ClothingUniformOveralls
+    - id: ClothingUniformJumpskirtDetectiveGrey
+    - id: ClothingUniformJumpskirtColorMaroon
+    - id: ClothingUniformJumpskirtJanimaid
+    - id: PersonalAI
+    - id: DiceBag
+    - id: CrayonBox
+    - id: ClothingHeadHatCatEars
+    - id: ClothingHeadHatDogEars
+    - id: ToySword
+    - id: RevolverCapGun
+    - id: Ash
+    - id: Coal1
+    - id: MiningDrill
+    - id: CowToolboxFilled
+    - id: ClothingUniformJumpsuitEngineeringHazard
+    - id: Bola
+    - id: GlowstickGreen
+    - id: GlowstickBlue
+    - id: GlowstickPurple
+    - id: GlowstickRed
+    - id: GlowstickYellow
+    - id: ToyRubberDuck
+    - id: BalloonSyn
+    - id: RGBStaff
+
+- type: entity
+  id: PresentRandomCoal
+  parent: [PresentBase, BaseItem]
+  suffix: Filled Coal
+  components:
+  - type: SpawnTableOnUse
+    table: !type:AllSelector
+      children:
+      - !type:GroupSelector
+        children:
+        - id: Coal1
+        - id: Coal5
+          weight: 0.4
+        - id: Coal10
+          weight: 0.2
+        - id: Coal15
+          weight: 0.1
+      - id: PresentTrash
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  id: PresentRandomCash
+  parent: [PresentBase, BaseItem]
+  suffix: Filled Cash
+  components:
+  - type: SpawnTableOnUse
+    table: !type:AllSelector
+      children:
+      - !type:GroupSelector
+        children:
+        - id: SpaceCash
+          weight: 1
+        - id: SpaceCash10
+          weight: 10
+        - id: SpaceCash100
+          weight: 50
+        - id: SpaceCash500
+          weight: 100
+        - id: SpaceCash1000
+          weight: 1
+        - id: SpaceCash2500
+          weight: 0.4
+        - id: SpaceCash5000
+          weight: 0.2
+        - id: SpaceCash10000
+          weight: 0.1
+        - id: SpaceCash1000000
+          weight: 0.0001
+      - id: PresentTrash
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  id: PresentTrash
+  categories: [ HideSpawnMenu ]
+  parent: BaseItem
+  name: wrapping paper
+  description: Carefully folded, taped, and tied with a bow. Then ceremoniously ripped apart and tossed on the floor.
+  components:
+  - type: Sprite
+    sprite: Objects/Decoration/present.rsi
+    layers:
+      - state: unwrapped
+  - type: Tag
+    tags:
+    - Trash
+  - type: SpaceGarbage

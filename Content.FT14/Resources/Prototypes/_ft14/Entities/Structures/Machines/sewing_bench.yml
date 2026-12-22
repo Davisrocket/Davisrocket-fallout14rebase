@@ -1,0 +1,180 @@
+# #Cythisiax Added - Town rep proposal. A sewing bench for Wendover that turns cloth into suits, dresses,
+# coats and hats, so people have a reason to come to town to trade. No power needed, like the other workbenches
+
+- type: entity
+  parent: N14WorkbenchBase
+  id: MisfitsWorkbenchSewing
+  name: sewing bench
+  description: An old pre-war sewing machine bolted to a workbench, with bolts of cloth and a box of patterns. Feed it cloth to make clothes.
+  components:
+    - type: Construction # #Cythisiax Added - lets it be rebuilt from the board in the town blueprint crate
+      graph: MisfitsWorkbenchSewing
+      node: WorkbenchSewing
+    - type: Sprite
+      state: armorbench
+    - type: Lathe
+      idleState: icon
+      runningState: icon
+    - type: LatheStaticRecipes # #Cythisiax Fixed - Wizden lathes ignore staticRecipes, so the fork's recipe list lives here
+      recipes:
+        - MisfitsSewUniformJumpsuitSuitAristocratic
+        - MisfitsSewUniformJumpsuitSuitAristocraticTuxedo
+        - MisfitsSewUniformJumpsuitSuitRegal
+        - MisfitsSewUniformJumpsuitSuitStriped
+        - MisfitsSewUniformJumpsuitSuitVictorianVest
+        - MisfitsSewUniformJumpsuitSuitVictorianRedVest
+        - MisfitsSewUniformJumpsuitSuitBlueBlazer
+        - MisfitsSewUniformJumpsuitSuitRolledSleeves
+        - MisfitsSewUniformJumpskirtSuitBlueBlazer
+        - MisfitsSewUniformJumpskirtDressEvening
+        - MisfitsSewUniformJumpskirtDressVictorianBlack
+        - MisfitsSewUniformJumpskirtDressVictorianRed
+        - MisfitsSewUniformJumpskirtDressLacyGown
+        - MisfitsSewUniformJumpskirtDressFormalRed
+        - MisfitsSewUniformJumpskirtDressBlackAndGold
+        - MisfitsSewUniformJumpskirtDressTea
+        - MisfitsSewUniformJumpskirtDressLong
+        - MisfitsSewUniformJumpskirtDressSundress
+        - MisfitsSewUniformJumpsuitManagerSuit
+        - MisfitsSewUniformJumpsuitBlueSuit
+        - MisfitsSewUniformJumpskirtDressBlack
+        - MisfitsSewUniformJumpskirtDressBlue
+        - MisfitsSewOuterSuitJacket
+        - MisfitsSewOuterCoatVictorian
+        - MisfitsSewOuterCoatVictorianRed
+        - MisfitsSewOuterVest
+        - MisfitsSewOuterTownCoat
+        - MisfitsSewOuterCoatDuster
+        - MisfitsSewHeadHatTophat
+        - MisfitsSewHeadHatBowlerHat
+        - MisfitsSewHeadHatFedoraBrown
+        - MisfitsSewHeadHatFedoraGrey
+
+# #Cythisiax Added - the sewing bench board. One sits in the town blueprint crate so town can rebuild
+# the bench if it gets wrecked. Without the board nobody can build one
+
+- type: Tag
+  id: MisfitsSewingBenchBoard
+
+- type: entity
+  parent: BaseItem
+  id: MisfitsSewingBenchBoard
+  name: sewing bench board
+  description: The guts of a pre-war sewing machine, a motor, a needle bar and a wad of patterns. Bolt it to a bench with some cloth to make a sewing bench.
+  components:
+    - type: Sprite
+      sprite: _ft14/Overlay/Objects/Misc/module.rsi
+      state: blank_mod
+    - type: Item
+      size: Small
+    - type: Tag
+      tags:
+        - MisfitsSewingBenchBoard
+
+# #Cythisiax Fixed - the build used to need everything at once, steel, cloth, board and wrench all on you
+# before the ghost would even start, so it never got built. Now 10 steel makes a frame and the rest goes in one at a time
+
+- type: constructionGraph
+  id: MisfitsWorkbenchSewing
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: WorkbenchSewingFrame
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: Steel
+              amount: 10
+              doAfter: 5
+
+    - node: WorkbenchSewingFrame
+      actions:
+        - !type:AppearanceChange
+      entity: MisfitsWorkbenchSewingFrame
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: SheetSteel1
+              amount: 10
+            - !type:DeleteEntity {}
+          steps:
+            - tool: Prying
+              doAfter: 3
+        - to: WorkbenchSewingBoard
+          steps:
+            - tag: MisfitsSewingBenchBoard
+              icon:
+                sprite: _ft14/Overlay/Objects/Misc/module.rsi
+                state: blank_mod
+              name: construction-graph-tag-ft14-sewing-bench-board
+              doAfter: 2
+
+    - node: WorkbenchSewingBoard
+      actions:
+        - !type:AppearanceChange
+      entity: MisfitsWorkbenchSewingFrame
+      edges:
+        - to: WorkbenchSewingCloth
+          steps:
+            - material: Cloth
+              amount: 10
+              doAfter: 3
+
+    - node: WorkbenchSewingCloth
+      actions:
+        - !type:AppearanceChange
+      entity: MisfitsWorkbenchSewingFrame
+      edges:
+        - to: WorkbenchSewing
+          steps:
+            - tool: Anchoring
+              doAfter: 4
+
+    - node: WorkbenchSewing
+      entity: MisfitsWorkbenchSewing
+
+# #Cythisiax Added - the half built sewing bench you add the board and cloth to
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14WorkbenchBase
+  id: MisfitsWorkbenchSewingFrame
+  name: sewing bench frame
+  description: A sewing bench that's still being put together.
+  components:
+    - type: Sprite
+      sprite: _ft14/Structures/Misc/workbenches.rsi
+      layers:
+        - state: armorbenchframe0
+          map: ["enum.ConstructionVisuals.Layer"]
+    - type: Appearance
+    - type: GenericVisualizer
+      visuals:
+        enum.ConstructionVisuals.Key:
+          enum.ConstructionVisuals.Layer:
+            WorkbenchSewingFrame: {state: armorbenchframe1}
+            WorkbenchSewingBoard: {state: armorbenchframe2}
+            WorkbenchSewingCloth: {state: armorbenchframe4}
+    - type: Construction
+      graph: MisfitsWorkbenchSewing
+      node: WorkbenchSewingFrame
+      defaultTarget: WorkbenchSewing
+
+- type: construction
+  id: MisfitsWorkbenchSewing
+  graph: MisfitsWorkbenchSewing
+  startNode: start
+  targetNode: WorkbenchSewing
+  category: construction-category-machines
+  icon:
+    sprite: _ft14/Structures/Misc/workbenches.rsi
+    state: armorbench
+  offset: 0.5, 0
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false # #Cythisiax Fixed - recipes are hidden by default here, so this makes the bench show in the G menu

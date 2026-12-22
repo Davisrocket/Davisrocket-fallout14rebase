@@ -1,0 +1,24 @@
+- type: flavor
+  id: vinegar
+  flavorType: Complex
+  description: flavor-complex-vinegar
+
+- type: flavor
+  id: tart
+  flavorType: Complex
+  description: flavor-complex-tart
+
+- type: flavor
+  id: medicinal
+  flavorType: Complex
+  description: flavor-complex-medicinal
+
+- type: flavor
+  id: floral
+  flavorType: Complex
+  description: flavor-complex-floral
+
+- type: flavor
+  id: crisp
+  flavorType: Complex
+  description: flavor-complex-crisp

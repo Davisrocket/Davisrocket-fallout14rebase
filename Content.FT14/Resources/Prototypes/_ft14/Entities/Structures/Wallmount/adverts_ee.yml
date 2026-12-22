@@ -1,0 +1,22 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Wallmount/adverts.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseSign
+  id: SignBase # for non directional signs otherwise remove snapCardinals: true
+  abstract: true
+  components:
+  - type: WallMount
+    arc: 360
+  - type: Sprite
+    drawdepth: Overdoors
+    sprite: _ft14/Structures/Wallmounts/signs_32x32_ee.rsi
+    state: bar
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]

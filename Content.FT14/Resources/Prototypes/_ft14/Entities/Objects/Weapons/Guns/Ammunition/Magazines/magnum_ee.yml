@@ -1,0 +1,16 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Weapons/Guns/Ammunition/Magazines/magnum.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: MagazineMagnumSubMachineGunPractice
+  name: "Vector magazine (.45 magnum practice)"
+  parent: BaseMagazineMagnumSubMachineGun
+  components:
+  - type: BallisticAmmoProvider
+    proto: CartridgeMagnumPractice
+  - type: Sprite
+    layers:
+    - state: practice
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]

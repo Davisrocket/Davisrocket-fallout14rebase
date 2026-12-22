@@ -1,0 +1,60 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Weapons/Melee/telescopic_baton.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: TelescopicBaton
+  parent: BaseItem
+  name: telescopic baton
+  description: A compact and harmless personal defense weapon. Sturdy enough to knock the feet out from under attackers.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/telebaton_ee.rsi
+    layers:
+    - state: icon
+      map: [ "enum.TelescopicBatonVisuals.Layer" ]
+  - type: Item
+    size: Small
+  - type: ItemToggle
+    soundActivate:
+      path: /Audio/Weapons/telescopicon.ogg
+      params:
+        volume: -2
+    soundDeactivate:
+      path: /Audio/Weapons/telescopicoff.ogg
+      params:
+        volume: -2
+  - type: ComponentToggler
+    components:
+    - type: DisarmMalus
+      malus: 0.6
+  - type: ItemToggleMeleeWeapon
+    activatedDamage:
+      types:
+        Blunt: 12
+  - type: ItemToggleDamageOtherOnHit
+  - type: ItemToggleSize
+    activatedSize: Normal
+  - type: UseDelay
+    delay: 2
+  - type: TelescopicBaton
+  - type: KnockdownOnHit
+    duration: 1.5
+  - type: MeleeWeapon
+    attackRate: 0.8 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.25 seconds per attack
+    bluntStaminaDamageFactor: 1.5
+    angle: 40
+    damage:
+      types:
+        Blunt: 1
+  - type: DamageOtherOnHit
+    staminaCost: 6
+    damage:
+      types:
+        Blunt: 1
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.TelescopicBatonVisuals.State:
+        enum.TelescopicBatonVisuals.Layer:
+          true: {state: icon}
+          false: {state: icon-off}

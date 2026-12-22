@@ -1,0 +1,35 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/Uniforms/jumpskirts.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpskirtClerk
+  name: clerk's dress skirt
+  description: A modest dress skirt for the person with the power to notarize anything.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/clerk.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/clerk.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpskirtChiefJustice
+  name: chief justice's jumpskirt
+  description: A fancy black jumpskirt with a lace cravat to make it even more fancy. Proper judicial attire.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/cj.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/cj.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpskirtProsecutor
+  name: prosecutor's dress skirt
+  description: A red suit and skirt with a fancy cravat. Perfect for a prosecutor.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/prosecutorred.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/prosecutorred.rsi

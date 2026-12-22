@@ -1,0 +1,19 @@
+# #Cythisiax Added - power armour frame: climate control toggle. The helmet lamp reuses ActionToggleLight and night vision reuses ToggleSwitchableNightVision.
+- type: entity
+  parent: BaseToggleAction
+  id: ActionPowerArmorToggleClimate
+  name: Toggle climate control
+  description: Seals the armour's air supply and runs the cabin climate control. Uses fusion core power.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 1
+    itemIconStyle: NoItem
+  - type: Sprite
+    sprite: Interface/Actions/actions_mecha.rsi
+    layers:
+    - state: mech_internals_off
+      map: [ "enum.ActionVisuals.Icon" ]
+    - state: mech_internals_on
+      map: [ "enum.ActionVisuals.IconToggled" ]
+      visible: false

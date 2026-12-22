@@ -1,0 +1,99 @@
+// #Cythisiax Added - pixel snapped terrain seam blend overlay using existing tile textures
+// runs in normal lit mode so day night lighting lamps and shadows match the floor tiles underneath
+// UV2 goes from 0,0 at southwest to 1,1 at northeast inside each tile quad
+// vertex color packs r as 8 bit neighbor mask g as wrapped tile x and b as wrapped tile y
+
+uniform highp float blendWidth;
+uniform highp float blendSoftness;
+
+const highp float ART = 32.0;
+
+highp float hash12(highp vec2 p) {
+    highp vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.x + p3.y) * p3.z);
+}
+
+highp float periodicValueNoise(highp vec2 p, highp float period) {
+    highp vec2 i = floor(p);
+    highp vec2 f = fract(p);
+    f = f * f * (3.0 - 2.0 * f);
+
+    highp vec2 i00 = mod(i, period);
+    highp vec2 i10 = mod(i + vec2(1.0, 0.0), period);
+    highp vec2 i01 = mod(i + vec2(0.0, 1.0), period);
+    highp vec2 i11 = mod(i + vec2(1.0, 1.0), period);
+
+    highp float a = hash12(i00);
+    highp float b = hash12(i10);
+    highp float c = hash12(i01);
+    highp float d = hash12(i11);
+    return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+}
+
+void fragment() {
+    // pull out packed neighbor data and reset vertex tint so texture colors stay untouched
+    highp vec4 data = MODULATE;
+    MODULATE = vec4(1.0);
+
+    highp float m = floor(data.r * 255.0 + 0.5);
+    highp float nN = mod(m, 2.0);
+    highp float nE = mod(floor(m / 2.0), 2.0);
+    highp float nS = mod(floor(m / 4.0), 2.0);
+    highp float nW = mod(floor(m / 8.0), 2.0);
+    highp float cNE = mod(floor(m / 16.0), 2.0);
+    highp float cSE = mod(floor(m / 32.0), 2.0);
+    highp float cSW = mod(floor(m / 64.0), 2.0);
+    highp float cNW = mod(floor(m / 128.0), 2.0);
+
+    highp float tileX = floor(data.g * 255.0 + 0.5);
+    highp float tileY = floor(data.b * 255.0 + 0.5);
+
+    highp vec2 px = clamp(floor(UV2 * ART), vec2(0.0), vec2(31.0));
+
+    // distance in art pixels from any active higher priority neighbor side or corner
+    highp float d = 99.0;
+    if (nN > 0.5) { d = min(d, 31.0 - px.y); }
+    if (nE > 0.5) { d = min(d, 31.0 - px.x); }
+    if (nS > 0.5) { d = min(d, px.y); }
+    if (nW > 0.5) { d = min(d, px.x); }
+
+    // soften concave bends where two touching cardinal sides share the same higher terrain
+    if (nN > 0.5 && nE > 0.5) { d = min(d, ((31.0 - px.x) + (31.0 - px.y)) * 0.62); }
+    if (nN > 0.5 && nW > 0.5) { d = min(d, (px.x + (31.0 - px.y)) * 0.62); }
+    if (nS > 0.5 && nE > 0.5) { d = min(d, ((31.0 - px.x) + px.y) * 0.62); }
+    if (nS > 0.5 && nW > 0.5) { d = min(d, (px.x + px.y) * 0.62); }
+
+    // compact outer diagonal corners so L shapes do not leave square nibs
+    if (cNE > 0.5) { d = min(d, length(vec2(31.0 - px.x, 31.0 - px.y)) + 1.5); }
+    if (cSE > 0.5) { d = min(d, length(vec2(31.0 - px.x, px.y)) + 1.5); }
+    if (cSW > 0.5) { d = min(d, length(vec2(px.x, px.y)) + 1.5); }
+    if (cNW > 0.5) { d = min(d, length(vec2(px.x, 31.0 - px.y)) + 1.5); }
+
+    if (d > blendWidth + 3.0) {
+        discard;
+    }
+
+    // continuous periodic world pixel noise keeps edges organic and prevents tile boundary seams
+    highp vec2 wpx = vec2(tileX, tileY) * ART + px;
+    highp float nMed = periodicValueNoise(wpx / 8.0, 1024.0);
+    highp float nCoarse = periodicValueNoise(wpx / 4.0, 2048.0);
+    highp float nFine = hash12(mod(wpx, 8192.0));
+    highp float n = nCoarse * 0.50 + nMed * 0.30 + nFine * 0.20;
+    highp float reach = blendWidth * (0.28 + 0.96 * n);
+
+    highp float rim = mix(0.25, 2.2, clamp(blendSoftness, 0.0, 1.0));
+    highp float alpha = clamp((reach - d) / rim + 0.5, 0.0, 1.0);
+
+    // sparse single pixel grit specks just outside the main rim
+    if (alpha < 0.01 && d < reach + 1.5 && nFine > 0.87) {
+        alpha = 0.72;
+    }
+
+    if (alpha <= 0.01) {
+        discard;
+    }
+
+    highp vec4 tex = zTexture(UV);
+    COLOR = vec4(tex.rgb, tex.a * alpha);
+}

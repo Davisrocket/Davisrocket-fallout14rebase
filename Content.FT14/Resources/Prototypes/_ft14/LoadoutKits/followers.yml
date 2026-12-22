@@ -1,0 +1,19 @@
+# #Cythisiax Added - Followers loadout list so the bean bag shotgun and recharger pistol show on the Loadout sheet, they were only in the old loadout list and the sheet never showed them
+- type: loadoutKit
+  id: Followers
+  jobTiers:
+    FollowerDirector: 1
+    FollowerHead: 1
+    FollowerDoctor: 1
+    FollowerGuard: 1
+    FollowerVolunteer: 1
+    SuperMutantFollowerDoctor: 1 # #Cythisiax Fixed - super mutant followers never saw the tracker in their loadout
+  parent: Default
+  sections:
+  - name: Followers sidearms
+    entries:
+    - { id: N14WeaponShotgun, slot: Primary, tier: 1, jobs: [FollowerDirector, FollowerHead, FollowerDoctor, FollowerGuard, FollowerVolunteer] }
+    - { id: N14WeaponLaserPistolRecharger, slot: Secondary, tier: 1, jobs: [FollowerDirector, FollowerHead, FollowerDoctor, FollowerGuard, FollowerVolunteer] }
+    # the bean bag rounds that go with the shotgun
+    - { id: MisfitsMagazineBox12GaugeBeanbag, slot: Misc, tier: 1, jobs: [FollowerDirector, FollowerHead, FollowerDoctor, FollowerGuard, FollowerVolunteer] }
+    - { id: FollowersCasualtyTracker, slot: Misc, tier: 1 }

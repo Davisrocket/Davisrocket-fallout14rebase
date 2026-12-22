@@ -1,0 +1,12 @@
+humanoid-profile-editor-robot-model-mr-handy-zax = Z.A.X
+humanoid-profile-editor-robot-model-protectron-police-zax = Z.A.X Police
+humanoid-profile-editor-robot-model-protectron-builder-zax = Z.A.X Builder
+humanoid-profile-editor-robot-model-protectron-fire-zax = Z.A.X Firefighter
+humanoid-profile-editor-robot-model-mr-gutsy-zax = Z.A.X
+humanoid-profile-editor-robot-model-assaultron-zax = Z.A.X
+humanoid-profile-editor-robot-model-assaultron-tesla-zax = Z.A.X Tesla
+humanoid-profile-editor-robot-model-sentrybot-zax = Z.A.X Minigun
+humanoid-profile-editor-robot-model-sentrybot-laser-zax = Z.A.X Laser Gatling
+humanoid-profile-editor-robot-model-robobrain-zax = Z.A.X
+humanoid-profile-editor-robot-model-robobrain-laser-zax = Z.A.X Laser
+humanoid-profile-editor-robot-model-c27-zax = Z.A.X Chassis

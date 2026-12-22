@@ -1,0 +1,81 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/Uniforms/jumpsuits.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformMailCarrier
+  name: mail carrier's uniform
+  description: Enemy of dogs everywhere.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/mailman_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/mailman_nyano.rsi
+  - type: ClothingAddFaction
+    faction: Mailman
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitTshirtJeans
+  name: white t-shirt and jeans
+  description: Even in space, this combo is still in style.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/tshirtjeans_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/tshirtjeans_nyano.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitMantis
+  name: mantis' uniform
+  description: Modeled after an ancient infantry uniform, this uniform has superior mobility for tense situations.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/mantis_uniform_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/mantis_uniform_nyano.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformSkirtMantis
+  name: mantis' jumpskirt
+  description: Adapted from an ancient infantry uniform, this jumpskirt has superior mobility for tense situations.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/mantis_jumpskirt_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/mantis_jumpskirt_nyano.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSecSummer
+  name: summer security uniform
+  description: A loose-fitting and casual variant of the standard security uniform.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/summer_security_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/summer_security_nyano.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitExplorer
+  name: explorer's uniform
+  description: A rugged set of overalls for trekking across the stars.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/explorer_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/explorer_nyano.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformTShirtKhakiPants
+  name: drab t-shirt and khaki pants
+  description: Some drab but functional clothing.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/tshirt_khaki_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/tshirt_khaki_nyano.rsi

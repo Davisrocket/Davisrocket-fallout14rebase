@@ -1,0 +1,139 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Body/Parts/skeleton.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: LeftArmSkeleton
+  name: "left skeleton arm"
+  parent: [PartSkeleton, OrganBaseArmLeft]
+  components:
+    - type: Sprite
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "l_arm"
+    - type: Icon
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "l_arm"
+    - type: VisualOrgan
+      data:
+        sprite: Mobs/Species/Skeleton/parts.rsi
+    - type: VisualOrganMarkings
+      markingData:
+        group: Human
+- type: entity
+  id: RightArmSkeleton
+  name: "right skeleton arm"
+  parent: [PartSkeleton, OrganBaseArmRight]
+  components:
+    - type: Sprite
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "r_arm"
+    - type: Icon
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "r_arm"
+    - type: VisualOrgan
+      data:
+        sprite: Mobs/Species/Skeleton/parts.rsi
+    - type: VisualOrganMarkings
+      markingData:
+        group: Human
+- type: entity
+  id: LeftHandSkeleton
+  name: "left skeleton hand"
+  parent: [PartSkeleton, OrganBaseHandLeft]
+  components:
+    - type: Sprite
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "l_hand"
+    - type: Icon
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "l_hand"
+    - type: VisualOrgan
+      data:
+        sprite: Mobs/Species/Skeleton/parts.rsi
+    - type: VisualOrganMarkings
+      markingData:
+        group: Human
+- type: entity
+  id: RightHandSkeleton
+  name: "right skeleton hand"
+  parent: [PartSkeleton, OrganBaseHandRight]
+  components:
+    - type: Sprite
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "r_hand"
+    - type: Icon
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "r_hand"
+    - type: VisualOrgan
+      data:
+        sprite: Mobs/Species/Skeleton/parts.rsi
+    - type: VisualOrganMarkings
+      markingData:
+        group: Human
+- type: entity
+  id: LeftLegSkeleton
+  name: "left skeleton leg"
+  parent: [PartSkeleton, OrganBaseLegLeft]
+  components:
+    - type: Sprite
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "l_leg"
+    - type: Icon
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "l_leg"
+    - type: VisualOrgan
+      data:
+        sprite: Mobs/Species/Skeleton/parts.rsi
+    - type: VisualOrganMarkings
+      markingData:
+        group: Human
+- type: entity
+  id: RightLegSkeleton
+  name: "right skeleton leg"
+  parent: [PartSkeleton, OrganBaseLegRight]
+  components:
+    - type: Sprite
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "r_leg"
+    - type: Icon
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "r_leg"
+    - type: VisualOrgan
+      data:
+        sprite: Mobs/Species/Skeleton/parts.rsi
+    - type: VisualOrganMarkings
+      markingData:
+        group: Human
+- type: entity
+  id: LeftFootSkeleton
+  name: "left skeleton foot"
+  parent: [PartSkeleton, OrganBaseFootLeft]
+  components:
+    - type: Sprite
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "l_foot"
+    - type: Icon
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "l_foot"
+    - type: VisualOrgan
+      data:
+        sprite: Mobs/Species/Skeleton/parts.rsi
+    - type: VisualOrganMarkings
+      markingData:
+        group: Human
+- type: entity
+  id: RightFootSkeleton
+  name: "right skeleton foot"
+  parent: [PartSkeleton, OrganBaseFootRight]
+  components:
+    - type: Sprite
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "r_foot"
+    - type: Icon
+      sprite: Mobs/Species/Skeleton/parts.rsi
+      state: "r_foot"
+    - type: VisualOrgan
+      data:
+        sprite: Mobs/Species/Skeleton/parts.rsi
+    - type: VisualOrganMarkings
+      markingData:
+        group: Human

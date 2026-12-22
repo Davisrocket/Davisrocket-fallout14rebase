@@ -1,0 +1,21 @@
+# #Cythisiax Added - New Canaan loadout list for the lobby Loadout sheet. Only the jobs' own starting pieces
+# that the normal loadouts do not already offer. The pistol and Bible stay in the starting bag.
+- type: loadoutKit
+  id: NewCanaan
+  jobTiers:
+    NewCanaaniteCitizen: 1
+    NewCanaaniteConvert: 1
+    NewCanaanitePriest: 1
+  parent: Default
+  sections:
+  # starting gear of all three jobs
+  - name: New Canaan basics
+    entries:
+    - { id: MisfitsClothingHeadsetNewCanaan, slot: Radio }
+    - { id: ClothingBackpackSatchelLeather, slot: Backpack }
+  # starting gear of the priest
+  - name: Priest
+    jobs: [NewCanaanitePriest]
+    entries:
+    - { id: ClothingUniformJumpsuitMonasticRobeDark, slot: Uniform }
+    - { id: ClothingNeckCrucifixGold, slot: Neck }

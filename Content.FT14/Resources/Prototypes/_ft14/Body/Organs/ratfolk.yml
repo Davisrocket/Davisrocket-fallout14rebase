@@ -1,0 +1,159 @@
+- type: entity
+  id: N14BaseRatFolkOrgan
+  parent: OrganBaseOrganic
+  abstract: true
+  components:
+  - type: Sprite
+    netsync: false
+    sprite: _ft14/Mobs/Species/Ratfolk/organs.rsi
+  - type: Extractable
+    grindableSolutionName: organ
+
+- type: entity
+  id: N14OrganRatFolkBrain
+  parent: [OrganBaseBrain, N14BaseRatFolkOrgan]
+  name: brain
+  description: "Dreams of nothing but cheese."
+  components:
+  - type: Sprite
+    state: brain
+  - type: Input
+    context: "ghost"
+  - type: InputMover
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 0
+    baseSprintSpeed: 0
+  - type: GhostOnMove
+  - type: Brain
+
+- type: entity
+  id: N14OrganRatFolkEyes
+  parent: [OrganBaseEyes, N14BaseRatFolkOrgan]
+  name: eyes
+  description: "Red and bright. A bit unnerving, to be honest."
+  components:
+  - type: Sprite
+    layers:
+    - state: eyeball-l
+    - state: eyeball-r
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: N14OrganRatFolkTongue
+  parent: N14BaseRatFolkOrgan
+  name: tongue
+  description: "No one can hear them squeak now."
+  components:
+  - type: Sprite
+    state: tongue
+  - type: Organ
+
+- type: entity
+  id: N14OrganRatFolkAppendix
+  parent: N14BaseRatFolkOrgan
+  name: appendix
+  components:
+  - type: Sprite
+    layers:
+    - state: appendix
+    - state: appendix-inflamed
+      visible: false
+  - type: Organ
+
+- type: entity
+  id: N14OrganRatFolkEars
+  parent: N14BaseRatFolkOrgan
+  name: ears
+  description: "All the better to hear you with."
+  components:
+  - type: Sprite
+    state: ears
+  - type: Organ
+
+- type: entity
+  id: N14OrganRatFolkLungs
+  parent: [OrganBaseLungs, N14BaseRatFolkOrgan]
+  name: lungs
+  description: "Why anyone would hold this is beyond any rational thought."
+  components:
+  - type: Sprite
+    layers:
+    - state: lung-l
+    - state: lung-r
+  - type: Lung
+  - type: Metabolizer
+    removeEmpty: true
+    solutionOnBody: false
+    solution: "Lung"
+    metabolizerTypes: [Human]
+    groups:
+    - id: Gas
+      rateModifier: 100.0
+
+- type: entity
+  id: N14OrganRatFolkHeart
+  parent: [OrganBaseHeart, N14BaseRatFolkOrgan]
+  name: heart
+  description: "Cheesed to meet you."
+  components:
+  - type: Sprite
+    state: heart-on
+  - type: Metabolizer
+    maxReagents: 2
+    metabolizerTypes: [Human]
+    groups:
+    - id: Medicine
+    - id: Poison
+    - id: Narcotic
+    - id: N14Virus # Corvax-Change
+
+- type: entity
+  id: N14OrganRatFolkStomach
+  parent: [OrganBaseStomach, N14BaseRatFolkOrgan]
+  name: stomach
+  description: "A lot bigger than you'd thought it'd be."
+  components:
+  - type: Sprite
+    state: stomach
+  - type: Stomach
+  # The stomach metabolizes stuff like foods and drinks.
+  # TODO: Have it work off of the ent's solution container, and move this
+  # to intestines instead.
+  - type: Metabolizer
+    # mm yummy
+    maxReagents: 3
+    metabolizerTypes: [Human]
+    groups:
+    - id: Food
+    - id: Drink
+
+- type: entity
+  id: N14OrganRatFolkLiver
+  parent: [OrganBaseLiver, N14BaseRatFolkOrgan]
+  name: liver
+  description: "Pairing suggestion: cheddar and rice."
+  components:
+  - type: Sprite
+    state: liver
+  - type: Metabolizer # The liver metabolizes certain chemicals only, like alcohol.
+    maxReagents: 1
+    metabolizerTypes: [Human]
+    groups:
+    - id: Alcohol
+      rateModifier: 0.1 # removes alcohol very slowly along with the stomach removing it as a drink
+
+- type: entity
+  id: N14OrganRatFolkKidneys
+  parent: [OrganBaseKidneys, N14BaseRatFolkOrgan]
+  name: kidneys
+  description: "Small and spongy looking."
+  components:
+  - type: Sprite
+    layers:
+    - state: kidney-l
+    - state: kidney-r
+  - type: Metabolizer
+    maxReagents: 5
+    metabolizerTypes: [Human]
+    removeEmpty: true

@@ -1,0 +1,11 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Back/backpacks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingBackpack
+  id: ClothingBackpackRobotics
+  name: robotics backpack
+  description: A sturdy backpack to store all the tools and parts.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/robotics_ee.rsi

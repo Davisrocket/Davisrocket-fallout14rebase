@@ -1,0 +1,193 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Fun/toys.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieArachne
+  name: Arachne plushie
+  description: A plushie of an Arachne, a half human, half spider creature. Why does it look familiar?
+  components:
+  # #Cythisiax Fixed - Wizden BasePlushie has no sprite; restore the fork's _ft14/Objects/Fun/toys_ee.rsi
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/toys.rsi
+    state: plushie_arachne
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Voice/Human/womanlaugh.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Voice/Human/female_sigh.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Voice/Human/womanlaugh.ogg
+  - type: Edible
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Voice/Human/femalescream_4.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Voice/Human/femalescream_2.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/Voice/Human/femalescream_5.ogg
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieSlips
+  name: janitor plushie
+  description: The silent cleaner, the one that you dont hear say "Weh"!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/toys_ee.rsi
+    state: plushie_slips
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/_ft14/Effects/silence_ee.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/_ft14/Effects/silence_ee.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/_ft14/Effects/silence_ee.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/_ft14/Effects/silence_ee.ogg
+  - type: Tag
+    tags:
+    - Soap
+  - type: Slippery
+    slipData:
+      launchForwardsMultiplier: 0.5
+      stunTime: 0.7
+      knockdownTime: 0.7
+  - type: StepTrigger
+    intersectRatio: 0.2
+  - type: CollisionWake
+    enabled: false
+  - type: Physics
+    bodyType: Dynamic
+  - type: Fixtures
+    fixtures:
+      slips:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.4,-0.3,0.4,0.3"
+        layer:
+        - SlipLayer
+        hard: false
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.4,-0.3,0.4,0.3"
+        density: 10
+        mask:
+        - ItemMask
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieDeer
+  name: deer plushie
+  description: A stuffed toy that resembles a deer!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/toys_ee.rsi
+    state: deer
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieAbductor
+  name: abductor plushie
+  description: A stuffed toy that resembles an abductor!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/toys_ee.rsi
+    state: abductor
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieBlueFox
+  name: blue fox plushie
+  description: A cute plushie that look like a blue foxxo!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/foxplushie_ee.rsi
+    state: blue
+
+- type: entity
+  parent: BasePlushieCat
+  id: PlushieCatWhite
+  name: white cat plushie
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/catplushie_ee.rsi
+    state: white
+
+## Cheapo Figurines
+
+- type: entity
+  name: The Throngler
+  parent: ToyHammer
+  id: ThronglerToy
+  suffix: Toy
+  description: Why would you make this?
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Melee/Throngler2.rsi
+    state: icon
+  - type: StaminaDamageOnHit
+    damage: 0.8
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    attackRate: 10 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used .1 seconds per attack
+    damage:
+      types:
+        Blunt: 0
+    soundHit:
+      path: /Audio/Effects/explosion_small1.ogg
+    soundNoDamage:
+      path: /Audio/Effects/explosion_small1.ogg
+  - type: Item
+    size: Ginormous
+    sprite: Objects/Weapons/Melee/Throngler-in-hand.rsi
+  - type: DisarmMalus
+    malus: 0
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieMort
+  name: morty plushie
+  description: A plushie of the lovely Morty. It's a resilient, yet sensitive type of plush.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/toys_ee.rsi
+    state: mortplush
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieMechanicalIdol
+  name: Mechanical Idol Plushie
+  description: "It has no eyes, but you feel watched by it at all times. Electronic devices whir and hum within its presence..."
+  components:
+  # #Cythisiax Fixed - Wizden BasePlushie has no sprite; restore the fork's _ft14/Objects/Fun/toys_ee.rsi
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/toys.rsi
+    state: plushie_mechanicalidol
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Effects/PowerSink/electric.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Effects/PowerSink/electric.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/metal_break4.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/Effects/metal_slam3.ogg
+ ## - type: PopupOnInteract
+ ##   popup: "The Mechanical Idol seems to try to align with something in the sky..."
+  - type: Edible
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Effects/metal_break3.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Effects/metal_thud1.ogg

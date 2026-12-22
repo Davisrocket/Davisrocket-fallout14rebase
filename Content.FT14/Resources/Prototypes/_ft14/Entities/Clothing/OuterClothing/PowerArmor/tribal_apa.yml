@@ -1,0 +1,25 @@
+# #Cythisiax Commented - whole file: old PA suit retired for the PA frame (user, 2026-12-21). Old ids migrate to frames in Resources/migration.yml.
+# # #Misfits Add - Tribal APA: APA MK I power armor reskin for the Ug-Qualtoth tribal faction.
+# # Inherits ALL APA MK I mechanics: Armor, ExplosionResistance, Reflect, PowerArmorIntegrity, ToggleableClothing.
+# # Only Sprite/Clothing paths and the toggled head prototype are overridden.
+#
+# # --- Tribal APA Suit ---
+# - type: entity
+#   parent: N14ClothingOuterPowerArmorAdvanced1
+#   id: N14ClothingOuterPowerArmorTribalAPA
+#   name: tribal advanced power armor
+#   description: APA Mk I power armor repainted in desert colors, letters in a local tribal dialect have been engraved carefully by chisel and bones of beasts from various hunts have been inlaid into these grooves. It is still fully functional, but how is it maintained?
+#   components:
+#   - type: Sprite
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/tribal_apa.rsi
+#   - type: Clothing
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/tribal_apa.rsi
+#     equipDelay: 3
+#     unequipDelay: 6
+#   - type: ToggleableClothing
+#     # Override only to point head at the tribal helmet; gloves/shoes/back unchanged from APA MK I
+#     clothingPrototypes:
+#       head: N14ClothingHeadHelmetPowerArmorTribalAPA
+#       gloves: N14ClothingPAGauntletsDark
+#       shoes: N14ClothingPABootsDark
+#       powersystems: N14ClothingPowerSystemsBack # #Cythisiax Edited - power systems ride in their own hidden slot

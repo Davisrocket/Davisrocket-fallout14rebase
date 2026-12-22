@@ -1,0 +1,444 @@
+- type: entity
+  parent: Dresser
+  id: N14Dresser
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Furniture/np13_misc.rsi
+    state: dresser
+
+- type: entity
+  parent: BaseStructure
+  id: N14GrandfatherClock
+  name: grandfather clock
+  description: An old pre-war clock. Looks grand.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Furniture/np13_misc.rsi
+    state: grand_clock
+
+# Televisions
+- type: entity
+  parent: BaseStructure
+  id: N14Television
+  name: television
+  description: An old pre-war television.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Furniture/televisions.rsi
+    state: wood_tv
+
+- type: entity
+  parent: N14Television
+  id: N14TelevisionCabinetOpen
+  components:
+  - type: Sprite
+    state: cabinet_tv
+
+- type: entity
+  parent: N14Television
+  id: N14TelevisionRadking
+  description: A Radking brand television.
+  components:
+  - type: Sprite
+    state: radking_tv
+
+- type: entity
+  parent: N14Television
+  id: N14TelevisionRedwood
+  description: A television in a redwood cabinet.
+  components:
+  - type: Sprite
+    state: redwood_tv
+
+- type: entity
+  parent: N14Television
+  id: N14TelevisionTube
+  description: An old pre-war tube television.
+  components:
+  - type: Sprite
+    state: tube_tv
+
+- type: entity
+  parent: N14Television
+  id: N14TelevisionSmall
+  description: A television in a small case.
+  components:
+  - type: Sprite
+    state: small_tv
+    drawdepth: SmallObjects
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.10,-0.10,0.10,0.10"
+        density: 100
+        mask:
+        - TabletopMachineMask
+
+- type: entity
+  parent: N14TelevisionSmall
+  id: N14TelevisionTiny
+  description: A tiny television.
+  components:
+  - type: Sprite
+    state: tiny_tv
+
+# Washroom
+- type: entity
+  parent: N14DecorFloorBase
+  id: N14Shower
+  name: shower
+  description: Wash off that scum...wait, then there would be nothing left.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Decoration/world.rsi
+    snapCardinals: false
+    state: shower
+    # drawdepth: Overdoors
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Anchorable
+  - type: Physics
+    bodyType: Static
+  - type: Transform
+    anchored: true
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 80
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+    - trigger: !type:DamageTrigger
+        damage: 40
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+  - type: AmbientSound
+    enabled: false
+    volume: -8
+    range: 8
+    sound:
+      path: /Audio/Ambience/Objects/drain.ogg
+
+- type: entity
+  parent: SeatBase
+  id: N14Toilet
+  name: toilet
+  description: Waste not, want not
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Decoration/world.rsi
+    state: toilet
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Anchorable
+  - type: Physics
+    bodyType: Static
+  - type: Transform
+    anchored: true
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 80
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+    - trigger: !type:DamageTrigger
+        damage: 40
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+  - type: AmbientSound
+    enabled: false
+    volume: -8
+    range: 8
+    sound:
+      path: /Audio/Ambience/Objects/drain.ogg
+  - type: SecretStash
+    secretStashName: secret-stash-part-toilet
+  - type: ContainerContainer
+    containers:
+      stash: !type:ContainerSlot {}
+  # #Cythisiax Edited - the solutions are solution entities (Wizden has no SolutionContainerManager in prototypes,
+  # and a filled child's own "toilet" Solution clashed with the ported one)
+  - type: SolutionManager
+    solutions:
+    - F14SolutionN14ToiletDrainBuffer
+    - F14SolutionN14Toilet
+
+  - type: DumpableSolution
+    solution: drainBuffer
+
+- type: entity
+  parent: N14Toilet
+  id: N14ToiletWater
+  suffix: filled water
+  components:
+  # #Cythisiax Edited - gives fake dirty water now (used to be clean water)
+  # #Cythisiax Edited - own "toilet" solution entity (with the base's 250u) beside the base drain buffer
+  - type: SolutionManager
+    solutions:
+    - F14SolutionN14ToiletDrainBuffer
+    - F14SolutionN14ToiletWater
+  - type: SolutionRegeneration
+    solution: toilet
+    generated:
+      reagents:
+      - ReagentId: MisfitsWaterDirtyPlacebo
+        Quantity: 2
+
+# #Cythisiax Added - clean water toilet for places with real plumbing (Vault, Enclave)
+- type: entity
+  parent: N14ToiletWater
+  id: N14ToiletWaterClean
+  suffix: filled clean water
+  components:
+  # #Cythisiax Edited - own "toilet" solution entity (with the base's 250u) beside the base drain buffer
+  - type: SolutionManager
+    solutions:
+    - F14SolutionN14ToiletDrainBuffer
+    - F14SolutionN14ToiletWaterClean
+  - type: SolutionRegeneration
+    solution: toilet
+    generated:
+      reagents:
+      - ReagentId: Water
+        Quantity: 2
+
+
+- type: entity
+  parent: N14Toilet
+  id: N14ToiletDirty
+  suffix: filled dirty water
+  components:
+  # #Cythisiax Edited - own "toilet" solution entity (with the base's 250u) beside the base drain buffer
+  - type: SolutionManager
+    solutions:
+    - F14SolutionN14ToiletDrainBuffer
+    - F14SolutionN14ToiletDirty
+  - type: SolutionRegeneration
+    solution: toilet
+    generated:
+      reagents:
+      - ReagentId: WaterDirty
+        Quantity: 3
+      - ReagentId: GastroToxin
+        Quantity: 1
+
+
+- type: entity
+  parent: N14Toilet
+  id: N14ToiletIrradiated
+  suffix: filled rad water
+  components:
+  # #Cythisiax Edited - own "toilet" solution entity (with the base's 250u) beside the base drain buffer
+  - type: SolutionManager
+    solutions:
+    - F14SolutionN14ToiletDrainBuffer
+    - F14SolutionN14ToiletIrradiated
+  - type: SolutionRegeneration
+    solution: toilet
+    generated:
+      reagents:
+      - ReagentId: WaterIrradiated
+        Quantity: 3
+      - ReagentId: GastroToxin
+        Quantity: 1
+
+
+- type: entity
+  parent: N14Shower
+  id: N14Sink
+  name: sink
+  description: Waste not, want not
+  components:
+  - type: Sprite
+    state: sink
+  - type: SolutionContainerManager
+    solutions:
+      drainBuffer:
+        maxVol: 100
+      tank:
+        maxVol: 200
+
+  - type: DrainableSolution
+    solution: tank
+  - type: ReagentTank
+  - type: DumpableSolution
+    solution: drainBuffer
+
+- type: entity
+  parent: N14Sink
+  id: N14SinkFilledWater
+  suffix: filled water
+  components:
+  # #Cythisiax Edited - gives fake dirty water now (used to be clean water)
+  - type: SolutionContainerManager
+    solutions:
+      drainBuffer:
+        maxVol: 200
+      tank:
+        reagents:
+        - ReagentId: MisfitsWaterDirtyPlacebo
+          Quantity: 200
+  - type: SolutionRegeneration
+    solution: tank
+    generated:
+      reagents:
+      - ReagentId: MisfitsWaterDirtyPlacebo
+        Quantity: 1
+
+# #Cythisiax Added - clean water sink for places with real plumbing (Vault, Enclave)
+- type: entity
+  parent: N14SinkFilledWater
+  id: N14SinkFilledWaterClean
+  suffix: filled clean water
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drainBuffer:
+        maxVol: 200
+      tank:
+        reagents:
+        - ReagentId: Water
+          Quantity: 200
+  - type: SolutionRegeneration
+    solution: tank
+    generated:
+      reagents:
+      - ReagentId: Water
+        Quantity: 1
+
+- type: entity
+  parent: N14Sink
+  id: N14SinkFilledWaterDirty
+  suffix: filled water dirty
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drainBuffer:
+        maxVol: 200
+      tank:
+        reagents:
+        - ReagentId: WaterDirty
+          Quantity: 200
+  - type: SolutionRegeneration
+    solution: tank
+    generated:
+      reagents:
+      - ReagentId: WaterDirty
+        Quantity: 1
+
+- type: entity
+  parent: N14Sink
+  id: N14SinkFilledWaterIrradiated
+  suffix: filled water irradiated
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drainBuffer:
+        maxVol: 200
+      tank:
+        reagents:
+        - ReagentId: WaterIrradiated
+          Quantity: 200
+  - type: SolutionRegeneration
+    solution: tank
+    generated:
+      reagents:
+      - ReagentId: WaterIrradiated
+        Quantity: 1
+
+# #Cythisiax Added - the toilets' solutions, from the base's SolutionContainerManager and the filled toilets' fills
+- type: entity
+  parent: Solution
+  id: F14SolutionN14ToiletDrainBuffer
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: drainBuffer
+    solution:
+      maxVol: 500
+
+- type: entity
+  parent: Solution
+  id: F14SolutionN14Toilet
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: toilet
+    solution:
+      maxVol: 250
+
+- type: entity
+  parent: Solution
+  id: F14SolutionN14ToiletWater
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: toilet
+    solution:
+      maxVol: 250
+      reagents:
+      - ReagentId: MisfitsWaterDirtyPlacebo
+        Quantity: 200
+
+- type: entity
+  parent: Solution
+  id: F14SolutionN14ToiletWaterClean
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: toilet
+    solution:
+      maxVol: 250
+      reagents:
+      - ReagentId: Water
+        Quantity: 200
+
+- type: entity
+  parent: Solution
+  id: F14SolutionN14ToiletDirty
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: toilet
+    solution:
+      maxVol: 250
+      reagents:
+      - ReagentId: WaterDirty
+        Quantity: 180
+      - ReagentId: GastroToxin
+        Quantity: 20
+
+- type: entity
+  parent: Solution
+  id: F14SolutionN14ToiletIrradiated
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: toilet
+    solution:
+      maxVol: 250
+      reagents:
+      - ReagentId: WaterIrradiated
+        Quantity: 180
+      - ReagentId: GastroToxin
+        Quantity: 20

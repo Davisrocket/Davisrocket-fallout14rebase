@@ -1,0 +1,79 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Markers/Spawners/Random/boxes.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: MarkerBase
+  id: RandomAmmoBox
+  name: random ammo box spawner
+  suffix: 15%
+  components:
+    - type: Sprite
+      layers:
+        - state: red
+        - sprite: _ft14/Overlay/Objects/Storage/boxes.rsi
+          state: shellslug
+    - type: RandomSpawner
+      offset: 0
+      prototypes:
+        - BoxMagazinePistolCaselessRiflePractice
+        - BoxMagazineCaselessRifleRubber
+        - BoxMagazineLightRiflePractice
+        - BoxMagazineCaselessRifleRubber
+        - BoxMagazineLightRifleRubber
+        - MagazineBoxMagnumPractice
+        - BoxMagazineMagnumSubMachineGunPractice
+        - BoxMagazineMagnumSubMachineGunRubber
+        - BoxMagazinePistolPractice
+        - BoxMagazinePistolRubber
+        - BoxMagazinePistolHighCapacityPractice
+        - BoxMagazinePistolHighCapacityRubber
+        - BoxMagazinePistolSubMachineGunPractice
+        - BoxMagazinePistolSubMachineGunRubber
+        - BoxMagazineShotgunBeanbag
+        - BoxBeanbag
+        - BoxShotgunFlare
+        - BoxShotgunPractice
+        - BoxShellTranquilizer
+        - BoxMagazineCaselessRifleRubber
+        - BoxMagazineCaselessRifleRubber
+        - BoxMagazineRiflePractice
+        - BoxMagazineCaselessRifleRubber
+        - BoxMagazineRifleRubber
+        - BoxMagazineCaselessRifleRubber
+        - BoxMagazinePistolCaselessRiflePractice
+        - BoxMagazinePistolCaselessRiflePractice
+        - BoxMagazineCaselessRifleRubber
+        - BoxMagazinePistolCaselessRiflePractice
+        - BoxMagazineCaselessRifleRubber
+        - BoxMagazinePistolCaselessRiflePractice
+        - BoxMagazineCaselessRifleRubber
+        - BoxMagazineUniversalMagnumPractice
+        - BoxMagazineUniversalMagnumRubber
+        - MagazineBoxSpecialRubber
+        - MagazineBoxSpecialPractice
+      chance: 0.15
+      rarePrototypes:
+        - BoxMagazinePistolCaselessRifle
+        - BoxMagazineLightRifle
+        - MagazineBoxMagnum
+        - BoxMagazineMagnumSubMachineGun
+        - BoxMagazinePistolSubMachineGunTopMounted
+        - BoxMagazinePistol
+        - BoxMagazinePistolHighCapacity
+        - BoxMagazinePistolSubMachineGun
+        - BoxMagazineShotgun
+        - BoxMagazineShotgunSlug
+        - BoxMagazineShotgunIncendiary
+        - BoxLethalshot
+        - BoxShotgunSlug
+        - BoxShotgunIncendiary
+        - BoxMagazineRifle
+        - BoxMagazineCaselessRifleRubber
+# pending-ref:         - BoxShellSoulbreaker
+        - BoxMagazineUniversalMagnum
+        - BoxSpeedLoaderLightRifle
+        - MagazineBoxSpecial
+        - MagazineBoxSpecialIncendiary
+        - MagazineBoxSpecialUranium
+        - MagazineBoxSpecialMindbreaker
+      rareChance: 0.015

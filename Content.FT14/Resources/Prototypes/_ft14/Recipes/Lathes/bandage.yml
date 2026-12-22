@@ -1,0 +1,19 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Recipes/Lathes/bandage.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: NCClothingBandageNCR
+  result: NCClothingBandageNCRRecruit
+  category: N14Identification
+  completetime: 5
+  materials:
+    Cloth: 200
+
+#Misfits Change /Comment-out/: BoS bandage entity was removed.
+#- type: latheRecipe
+#  id: NCClothingBandageBoS
+#  result: NCClothingBandageBoSRecruit
+#  category: N14Identification
+#  completetime: 5
+#  materials:
+#    Cloth: 200

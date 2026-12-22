@@ -1,0 +1,71 @@
+- type: job
+  id: NCRNCO
+  tier: NCRANCO # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false
+  jobWhitelistBypassesRoleTimers: true
+  weight: 50
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-ncr-nco
+  overwatchCategory: OverwatchNcrNcos
+  description: job-description-ncr-nco
+  playTimeTracker: NCRSquadLeader
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # T5 faction timelock (16h NCR)
+    department: NCR
+    time: 16h
+  - !type:RoleTimeRequirement
+    role: NCRWeaponSpecialist
+    time: 4h
+  startingGear: NCRNCOGear
+  icon: "JobIconNcrSerg"
+  supervisors: job-supervisors-ncr-nco
+  alwaysUseSpawner: true
+  access:
+  - NCR
+  - NCRSGT
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - NCR
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinNCRCorporal}
+    - {pin: ClothingNeckPinNCRSergeant, hours: 20}
+    - {pin: ClothingNeckPinNCRStaffSergeant, hours: 40}
+    - {pin: ClothingNeckPinNCRSergeant1st, hours: 60}
+    - {pin: ClothingNeckPinNCRMasterSergeant, hours: 80}
+    - {pin: ClothingNeckPinNCR1stSergeant, hours: 100}
+
+- type: startingGear
+  id: NCRNCOGear
+  equipment:
+    wallet: N14Wallet
+    ears: MisfitsClothingHeadsetNCRCommand
+    back: N14ClothingBackpackNCR
+    hands: N14ClothingHandsGlovesCombat
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    outerClothing: MisfitsNCRHeavyCombatArmor # T5 armor (0.70/0.65)
+    pocket1: NCRSGTloadoutkits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away
+    pocket2: RadioHandheld
+    id: N14IDNCRDogtagNCO
+  innerClothingSkirt: N14ClothingOfficerUniformNCRDesert
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryNCR
+    - SyndicateWhistle
+
+- type: playTimeTracker
+  id: NCRSquadLeader

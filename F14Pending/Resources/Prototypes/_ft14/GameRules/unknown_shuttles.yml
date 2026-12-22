@@ -1,0 +1,9 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/GameRules/unknown_shuttles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseUnknownShuttleRule
+  id: UnknownShuttleDisasterEvacPod
+  components:
+  - type: LoadMapRule
+    preloadedGrid: DisasterEvacPod

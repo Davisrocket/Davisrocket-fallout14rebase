@@ -1,0 +1,106 @@
+# #Misfits Change - Great Khan single-role Minor Faction.
+
+- type: job
+  id: GreatKhan
+  setPreference: true
+  name: job-name-great-khan
+  description: job-description-great-khan
+  playTimeTracker: GreatKhan
+  whitelisted: false # #Misfits Change - open Great Khan role to normal character setup.
+  requirements:
+  - !type:MinPlayersRequirement
+    min: 0
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:RoleTimeRequirement
+    role: Wastelander
+    time: 8h
+  startingGear: GreatKhanGear
+  alwaysUseSpawner: true
+  icon: "JobIconKhan"
+  supervisors: job-supervisors-great-khan
+  canBeAntag: false
+  # #Cythisiax Added - Khans join the GreatKhans faction so they can plant banners and hold ground
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - GreatKhans
+      - Wastelander
+
+# #Cythisiax Added - Chief Khan, the one leader and representative of the Great Khans
+- type: job
+  id: ChiefKhan
+  setPreference: true
+  weight: 60
+  name: job-name-chief-khan
+  description: job-description-chief-khan
+  playTimeTracker: ChiefKhan
+  # #Cythisiax Changed - whitelist only now. Khans Representatives on Discord get it on their own, everyone else
+  # asks in #apply-for-whitelist. Having the whitelist skips the 10 hour wait, like other faction leaders
+  whitelisted: true
+  jobWhitelistBypassesRoleTimers: true
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:RoleTimeRequirement
+    role: GreatKhan
+    time: 10h
+  startingGear: ChiefKhanGear
+  alwaysUseSpawner: true
+  icon: "JobIconKhan"
+  supervisors: job-supervisors-chief-khan
+  canBeAntag: false
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - GreatKhans
+      - Wastelander
+    - type: SpeechFontOverride
+      fontSizeBonus: 4
+
+- type: startingGear
+  id: ChiefKhanGear
+  parent: GreatKhanGear
+  equipment:
+    id: MisfitsKhansChiefIDCard
+    outerClothing: N14ClothingOuterKhanbatCombatArmorMK2
+
+- type: playTimeTracker
+  id: ChiefKhan
+
+- type: startingGear
+  id: GreatKhanGear
+  equipment:
+    wallet: N14Wallet
+    id: MisfitsKhansIDCard
+    head: MisfitsClothingHeadKhanHelmet
+    eyes: MisfitsEyesGlassesSunglassesBig
+    outerClothing: MisfitsClothingOuterKhansJacket
+    jumpsuit: M14ClothingUniformKhansUniform
+    shoes: MisfitsMilitarySteelTippedBoots
+    ears: MisfitsClothingHeadsetWastelandScrap
+    suitstorage: N14WeaponSMGGreaseGun
+    back: M14OldSatchel
+    belt: ClothingBeltMilitary
+  storage:
+    back:
+    - N14BoxPlasticFilledRaider
+    - MisfitsClothingHeadRedBandana
+    # #Cythisiax Added - Khans are the chem dealers now, every one starts with some stock to sell or hand out
+    - N14Jet
+    - N14Jet
+    - N14Psycho
+    belt:
+    - Magazine45SubMachineGun
+    - Magazine45SubMachineGun
+
+- type: playTimeTracker
+  id: GreatKhan

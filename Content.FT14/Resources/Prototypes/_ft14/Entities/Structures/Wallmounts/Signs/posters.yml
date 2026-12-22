@@ -1,0 +1,12 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Structures/Wallmounts/Signs/posters.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandGotWood
+  name: "Got Wood?"
+  description: "A grimy old advert for a seedy lumber company, the West Virginia Lumber Company. You have no idea how many drugs their marketing department had to be on to approve this kind of advertisement."
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/misc_deltav.rsi
+    state: woodygotwood

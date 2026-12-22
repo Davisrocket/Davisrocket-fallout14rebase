@@ -1,0 +1,70 @@
+# #Misfits Add - Enclave NCO role (Sergeant through Master Sergeant).
+
+- type: job
+  id: EnclaveNCO
+  tier: EnclaveNCO # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  jobWhitelistBypassesRoleTimers: false # #Cythisiax Changed - Enclave ranks past Enlisted unlock on Enclave hours only, no skipping
+  whitelisted: true # #Cythisiax Added - every Enclave job needs a whitelist, recruiting and roster promotions hand it out
+  weight: 105
+  displayWeight: 123
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-enclave-nco
+  description: job-description-enclave-nco
+  playTimeTracker: EnclaveNCO
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # #Misfits Tweak
+    department: Enclave
+    time: 8h
+  startingGear: EnclaveNCOGear
+  icon: "JobIconEnclaveNCO"
+  supervisors: job-supervisors-enclave-nco
+  alwaysUseSpawner: true
+  accessGroups:
+  - EnclaveNCO
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+      - Wastelander
+    - type: ReplacementAccent
+      accent: n14Enclave
+    - type: PowerArmorProficiency
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinEnclaveSergeant}
+    - {pin: ClothingNeckPinEnclaveStaffSergeant, hours: 20}
+    - {pin: ClothingNeckPinEnclaveSFC, hours: 40}
+    - {pin: ClothingNeckPinEnclaveMasterSergeant, hours: 60}
+    - {pin: ClothingNeckPinEnclaveSergeantMajor, hours: 80}
+
+- type: startingGear
+  id: EnclaveNCOGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatEnclavePeacekeeperCap
+    back: N14ClothingBackpackMilitary
+    jumpsuit: N14ClothingUniformJumpsuitEnclave
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: N14ClothingOuterPowerArmorAdvanced2
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own and the old ones blocked that slot
+    # #Cythisiax Fixed - no starting gloves since the power armor puts on its own and the old ones blocked that slot
+    belt: ClothingBeltMilitary
+    ears: N14ClothingHeadsetEnclave
+    pocket1: EnclaveSoldierloadoutkits
+    id: N14EnclaveTrooperPipboy
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: EnclaveNCO

@@ -1,0 +1,9 @@
+- type: entity
+  id: N14ClothingHandsButcherableLeather
+  parent: ClothingHandsButcherable
+  abstract: true
+  components:
+  - type: ToolRefinable
+    refineResult:
+    - id: N14MaterialLeather1
+      amount: 1

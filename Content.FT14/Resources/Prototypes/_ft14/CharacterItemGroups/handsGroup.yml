@@ -1,0 +1,32 @@
+# #Cythisiax Edited - loadouts.py: EE characterItemGroup -> Wizden loadoutGroup
+- type: loadoutGroup
+  id: N14LoadoutHands
+  name: f14-loadout-group-N14LoadoutHands
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+    - N14LoadoutHandsGlovesCloth
+    - N14LoadoutHandsGlovesLeather
+    - N14LoadoutHandsGlovesFur
+    - N14LoadoutHandsGlovesBlackLeather
+    - N14LoadoutHandsGlovesDriver
+    - MisfitsLoadoutHandsGlovesDriver
+    - MisfitsLoadoutHandsBlackBiker
+    - MisfitsLoadoutHandsBrownBiker
+    - MisfitsLoadoutHandsMountie
+    - MisfitsLoadoutHandsCombat
+    - MisfitsLoadoutHandsPatrol
+    - MisfitsLoadoutHandsNCR
+    - MisfitsLoadoutHandsTribal
+    - MisfitsLoadoutHandsKhanTribalGloves
+    - N14LoadoutHandsGlovesNitrile
+    - N14LoadoutHandsGlovesNitrilePurple
+    - N14GoliathFistLeader
+    - N14MeleeHandsSpikedBrassKnuckleSpecial
+    - N14GoliathFistLeaderChief
+    - ClothingSuperMutantTribalGloves
+    - LoadoutClothingHandsGlovesNCR
+    - MisfitsLoadoutSuperMutantBlackGloves
+    - MisfitsLoadoutSuperMutantFollowerGloves
+    - MisfitsLoadoutSuperMutantGloves
+    - MisfitsLoadoutSuperMutantScavengedGloves

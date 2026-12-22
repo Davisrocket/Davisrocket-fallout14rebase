@@ -1,0 +1,128 @@
+# Wartable / Tactical Map
+- type: entity
+  parent: N14BaseMachinePowered
+  id: N14BrotherhoodTacticalmap # wartable
+  name: Tactical Map
+  description: A tactical map often used by the Brotherhood for planning missions.
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+            radius: 0.65
+        density: 1000
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: Sprite
+    drawdepth: Objects
+    sprite: _ft14/Structures/Machines/wartable.rsi
+    snapCardinals: true
+    offset: 0, -0.2
+    layers:
+    - state: wartable_off
+    - state: wartable_on
+      map: ["enum.PowerDeviceVisualLayers.Powered"]
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        enum.PowerDeviceVisualLayers.Powered:
+          true: {visible: true}
+          false: {visible: false}
+  - type: Appearance
+  # #Misfits Change - BOS tactical war table using the Brotherhood shared map feed.
+  # tacticalFeed: Brotherhood means annotations and blips are shared with:
+  #   - BOS power armor helmets (powerarmorhelmet.yml in _Nuclear14 and Corvax)
+  #   - Any Pip-Boy with a BOS holotag inserted (MisfitsWastelandMapCartridge via WastelandMapCartridgeSystem)
+  # If adding new BOS map consumers, set tacticalFeed: Brotherhood on their WastelandMap component.
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Tactical Map - Wendover
+    # #Misfits Fix - Use the corrected Wendover AABB so faction blips align with the rendered map image.
+    worldBounds: "-220,-336,588,290" # #Cythisiax Edited - matches the trimmed and centred map picture
+    tacticalFeed: Brotherhood
+    trackBrotherhoodHolotags: true
+    communicationsJobs:
+    - BoSWestElderCommander
+    - BoSMidPaladinCommander
+    - BoSHeadKnight
+    - BoSWestScribe
+    - BoSArchivist
+  - type: OverwatchConsole
+    monitorTitle: overwatch-monitor-title-bos
+    trackedTags:
+    - IdCardBrotherhood
+  - type: AccessReader
+    access: [["BOS"]] # #Misfits Add - Overwatch feeds require base Brotherhood access
+  - type: ActivatableUI
+    key: enum.WastelandMapUiKey.Key
+  - type: ActivatableUIRequiresPower
+  - type: ActivatableUIRequiresAccess
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
+  # End Misfits Change
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 1000000000
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          N14BrotherhoodTacticalmapBroken:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+
+- type: entity
+  parent: N14BrotherhoodTacticalmap
+  id: N14BrotherhoodTacticalmapBroken
+  name: Tactical Map
+  description: A broken tactical map often used by the Brotherhood for planning missions.
+  suffix: broken
+  components:
+  - type: Sprite
+    layers:
+    - state: wartable_broken
+  # #Misfits Tweak - Repurposed as NCR tactical map terminal (all ranks).
+  # Overrides the parent's Brotherhood-feed WastelandMap with an NCR feed.
+  # Changed from NCRCaptain-only to base NCR access so every NCR role
+  # (Recruit through Captain, Rangers, Doctors, etc.) can use the map.
+  # All NCR dogtags inherit IdCardNCR from N14IDNCRDogtag, so every NCR
+  # member appears as a blip on the feed regardless of who opens it.
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: NCR Tactical Map - Wendover
+    # #Misfits Fix - Use the corrected Wendover AABB so NCR blips align with the rendered map image.
+    worldBounds: "-220,-336,588,290" # #Cythisiax Edited - matches the trimmed and centred map picture
+    tacticalFeed: NCR
+    communicationsJobs:
+    - NCRCommander
+    - NCRExecutiveOfficer
+    - NCRPlatoonLeader
+    - NCRRO
+    - NCRProvost
+    - NCRMilitaryPoliceCaptain
+  - type: OverwatchConsole
+    monitorTitle: overwatch-monitor-title-ncr
+    trackedTags:
+    - IdCardNCR
+  - type: AccessReader
+    access: [["NCR"]] # #Misfits Tweak - was [["NCRCaptain"]], opened to all NCR
+  - type: ActivatableUIRequiresAccess
+  # End Misfits Add
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 1
+            max: 3
+      - !type:DoActsBehavior
+        acts: ["Destruction"]

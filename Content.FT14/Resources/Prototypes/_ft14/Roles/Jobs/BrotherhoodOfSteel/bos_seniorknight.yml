@@ -1,0 +1,60 @@
+- type: job
+  id: BoSMidKnight
+  tier: BoSKnights # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  weight: 70
+  overrideConsoleVisibility: true
+  canBeAntag: false
+  name: job-name-bos-mid-knight
+  overwatchCategory: OverwatchBosKnight
+  description: job-description-bos-mid-knight
+  playTimeTracker: BoSMidKnight
+  requirements:
+  - !type:SpeciesRequirement # BoS does not accept Ghouls or Glowing Ghouls
+    species:
+    - Human
+  - !type:DepartmentTimeRequirement
+    department: BrotherhoodOfSteel
+    time: 16h
+  - !type:RoleTimeRequirement
+    role: BoSKnight
+    time: 8h
+  startingGear: BoSMidKnightGear
+  alwaysUseSpawner: true
+  icon: "JobIconBosMKnight" # Corvax-Change
+  supervisors: job-supervisors-bos-mid-knight
+  accessGroups:
+  - BOSSeniorKnight
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - BrotherhoodOfSteel
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Senior Knight
+    prefix: Sr. Kn.
+    color: "#3B72BF"
+
+- type: startingGear
+  id: BoSMidKnightGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: M14ClothingUniformBrotherhoodSeniorKnight  #Misfits Change /Tweak/: New consolidated BoS gear
+    back: N14ClothingBackpackMilitary
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatCapkhighBoS
+    pocket1: BoSBrotherhoodSeniorKnightKits
+    hands: N14ClothingHandsGlovesCombat
+    id: N14IDBrotherhoodOfSteelHolotagSeniorKnight
+    ears: N14ClothingHeadsetBrotherhoodOfSteel
+    belt: ClothingBeltBoSWebbing
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: BoSMidKnight

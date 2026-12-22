@@ -1,0 +1,48 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_NF/Recipes/Lathes/security.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: WeaponRifleNovaliteC1
+  parent: BaseWeaponRecipeLong
+  result: WeaponRifleNovaliteC1
+  materials:
+    Steel: 2500
+    Plasteel: 1200
+    Plastic: 1500
+
+- type: latheRecipe # novalite mag
+  id: MagazineNovaliteC1
+  parent: BaseAmmoRecipe
+  result: MagazineNovaliteC1
+  materials:
+    Steel: 245 # 20 [Steel per empty mag] + 15 [bullets] * 15 [Steel per bullet]
+
+- type: latheRecipe # novalite mag empty
+  id: MagazineNovaliteC1Empty
+  parent: BaseEmptyAmmoRecipe
+  result: MagazineNovaliteC1Empty
+  materials:
+    Steel: 20
+
+- type: latheRecipe
+  id: SpeedLoaderRifleHeavy
+  parent: BaseAmmoRecipe
+  result: SpeedLoaderRifleHeavy
+  materials:
+    Steel: 140 # 25 [Steel per empty mag] + 8 [bullets] * 15 [Steel per bullet]
+
+- type: latheRecipe
+  id: WeaponRifleGestio
+  parent: BaseWeaponRecipeLong
+  result: WeaponRifleGestio
+  materials:
+    Steel: 2500
+    Plasteel: 1200
+    Plastic: 1500
+
+- type: latheRecipe # gestio mag
+  id: MagazineLightRifleLowCapacity
+  parent: BaseAmmoRecipe
+  result: MagazineLightRifleLowCapacity
+  materials:
+    Steel: 245 # 20 [Steel per empty mag] + 15 [bullets] * 15 [Steel per bullet]

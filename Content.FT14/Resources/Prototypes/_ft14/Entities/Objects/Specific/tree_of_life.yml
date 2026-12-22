@@ -1,0 +1,159 @@
+# #Cythisiax Added - items for the Tree of Life offerings and the hunt rework
+
+# Paid out by the tree. Heals more than the tribe's usual brews
+- type: entity
+  parent: BaseHealingItem
+  id: TreeOfLifeHealingRoot
+  name: Tree of Life root
+  description: A pale root grown by the Tree of Life. Chewed and packed into a wound, it knits flesh and cools burns.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: aloe3
+  - type: Item
+    size: Small
+  - type: Healing
+    damageContainers:
+    - Biological
+    damage:
+      types:
+        Poison: -10
+        Blunt: -10.0
+        Slash: -10.0
+        Piercing: -10.0
+        Heat: -5.0
+        Shock: -5.0
+        Cold: -5.0
+        Caustic: -5.0
+    bloodlossModifier: -5
+    delay: 3
+
+# Dropped by hunt prey. Offer it at the tree
+- type: entity
+  parent: BaseItem
+  id: TribalHuntTrophy
+  name: hunt trophy
+  description: A claw taken from prey the tribe ran down together. The Tree of Life accepts these as offerings.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: bone_claw
+  - type: Item
+    size: Tiny
+
+# The tribal toxin. Pour it into a spear or arrow that holds poison
+- type: entity
+  parent: BaseChemistryEmptyBottle
+  id: TreeOfLifeWillowSapBottle
+  name: willow sap bottle
+  description: Bitter sap bled from the Tree of Life. Coat a spear with it and whatever you stick goes slow and sick.
+  components:
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: WillowSap
+          Quantity: 30
+
+# #Cythisiax Added - named trophies for each kind of prey, all still count as hunt trophies at the tree
+
+- type: entity
+  parent: TribalHuntTrophy
+  id: TribalHuntTrophyFeralDog
+  name: feral dog fang
+  description: A yellowed fang pulled from a feral dog. Cheap prey, but the tribe counts every kill.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: bone_2
+
+- type: entity
+  parent: TribalHuntTrophy
+  id: TribalHuntTrophyMolerat
+  name: molerat claw
+  description: A stubby digging claw from a molerat. Good for the tree and not much else.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: bone_claw
+    color: "#C8B89A"
+
+- type: entity
+  parent: TribalHuntTrophy
+  id: TribalHuntTrophyGecko
+  name: gecko tooth
+  description: A small sharp tooth from a gecko. Hunters string them on a cord.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: bone_3
+    color: "#B9D9B0"
+
+- type: entity
+  parent: TribalHuntTrophy
+  id: TribalHuntTrophyRadscorpion
+  name: radscorpion stinger
+  description: A glowing stinger cut from a radscorpion tail. Still sticky with venom, handle with care.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: chitin_1
+    color: "#9BE08A"
+
+- type: entity
+  parent: TribalHuntTrophy
+  id: TribalHuntTrophyGoldenGecko
+  name: golden gecko fang
+  description: A bright fang from a golden gecko. Rare enough that the elders ask for it by name.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: bone_claw
+    color: "#FFD54A"
+
+- type: entity
+  parent: TribalHuntTrophy
+  id: TribalHuntTrophyMirelurk
+  name: mirelurk shell shard
+  description: A chunk of thick mirelurk shell. The tribe says it still smells of the swamp.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: chitin_3
+
+- type: entity
+  parent: TribalHuntTrophy
+  id: TribalHuntTrophyYaoguai
+  name: yao guai fang
+  description: A big curved fang from a yao guai. Only a proper hunting party brings one home.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: bone_3
+    color: "#D8C9A8"
+  - type: Item
+    size: Small
+
+- type: entity
+  parent: TribalHuntTrophy
+  id: TribalHuntTrophyNightstalker
+  name: nightstalker fang
+  description: A dark fang from a nightstalker, taken in the dead of night. Cold to the touch.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: bone_2
+    color: "#6E5A8C"
+
+- type: entity
+  parent: TribalHuntTrophy
+  id: TribalHuntTrophyDeathclaw
+  name: deathclaw talon
+  description: A huge black talon taken from a deathclaw. Few hunters ever carry one home. The Tree of Life values it above all other trophies.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: bone_claw
+    color: "#5A1A1A"
+  - type: Item
+    size: Small

@@ -1,0 +1,47 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/Neck/ties.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckTieWhite
+  name: white tie
+  description: An ivory-white tie.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Ties/whitetie_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Ties/whitetie_deltav.rsi
+    renderLayer: innerNeck
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckTieBlack
+  name: black tie
+  description: A charcoal-black tie.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Ties/blacktie_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Ties/blacktie_deltav.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckTieBrown
+  name: brown tie
+  description: A chocolate-brown tie.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Ties/browntie_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Ties/browntie_deltav.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckTieBlue
+  name: blue tie
+  description: A cerulean-blue tie.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Ties/bluetie_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Ties/bluetie_deltav.rsi

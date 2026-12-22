@@ -1,0 +1,28 @@
+- type: reagent
+  id: blackgoo
+  name: reagent-name-blackgoo
+  group: Toxins
+  desc: reagent-desc-blackgoo
+  physicalDesc: reagent-physical-desc-gloopy
+  flavor: sour
+  color: "#212121"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 1.0
+      effects:
+      # #Cythisiax Commented - the fork never wrote these messageKeys' texts (no FTL defines them); restore once written
+#       - !type:AmbientDrugFlavorText
+#         cooldownId: blackgooMisfitsAmbient
+#         cooldown: 55
+#         messageKeys:
+#         - misfits-chem-blackgoo-1
+#         - misfits-chem-blackgoo-2
+#         - misfits-chem-blackgoo-3
+#         - misfits-chem-blackgoo-4
+#         - misfits-chem-blackgoo-5
+#         - misfits-chem-blackgoo-6
+#         - misfits-chem-blackgoo-7
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 1

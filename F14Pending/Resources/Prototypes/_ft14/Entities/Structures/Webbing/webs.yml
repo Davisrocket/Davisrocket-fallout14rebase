@@ -1,0 +1,70 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Structures/Webbing/webs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: CocoonedHumanoid
+  name: cocooned humanoid
+  description: Unlucky.
+  placement:
+    mode: SnapgridCenter
+    snap:
+      - Wall
+  components:
+  - type: Sprite
+    layers:
+      - sprite: _ft14/Structures/cocoon_nyano.rsi
+        state: cocoon_large1
+        map: [ "enum.DamageStateVisualLayers.Base" ]
+  - type: RandomSprite
+    available:
+      - enum.DamageStateVisualLayers.Base:
+          cocoon_large1: ""
+      - enum.DamageStateVisualLayers.Base: #your guess for why randomsprite requires an arbitrary layer is as good as mine friend
+          cocoon_large2: ""
+      - enum.DamageStateVisualLayers.Base:
+          cocoon_large3: ""
+  - type: Cocoon
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Transform
+    noRot: true
+  - type: Damageable
+    damageModifierSet: Web
+  - type: Destructible
+    f14Thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 40
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.25,-0.4,0.25,0.1"
+        density: 20
+        mask:
+        - SmallMobMask
+        layer:
+        - SmallMobLayer
+  - type: Physics
+    bodyType: Dynamic
+  - type: Pullable
+  - type: AntiRottingContainer
+  - type: ItemSlots
+    slots:
+      body_slot:
+        name: Body
+        locked: true
+        ejectOnBreak: true
+  - type: ToolRefinable
+    refineResult:
+    - id: MaterialWebSilk1
+      amount: 1
+      prob: 0.5 #This doesn't cost hunger so should at least make it not worth it time-wise
+    refineTime: 12s
+  - type: Appearance
+  - type: ContainerContainer
+    containers:
+      body_slot: !type:ContainerSlot
+  parent: BaseSlicingRefinableButchering

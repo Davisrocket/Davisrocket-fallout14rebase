@@ -1,0 +1,96 @@
+- type: htnCompound
+  id: N14HostileCompound
+  followerFollow: N14FollowHostileCompound
+  followerPassive: N14PassiveHostileCompound
+  followerNeutral: N14NeutralHostileCompound
+  branches:
+    # #Cythisiax Added - an admin's attack order beats everything else
+    - tasks:
+        - !type:HTNCompoundTask
+          task: NPCOrderedAttackCompound
+    # #Cythisiax Added - hurt mobs that opted in run away from the threat. Mobs with no FleeHealthFraction on their blackboard never do.
+    # If there is nowhere to run this branch is skipped and the mob fights on.
+    - preconditions:
+        - !type:SelfHealthBelowPrecondition
+          thresholdKey: FleeHealthFraction
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:UtilityOperator
+            proto: NearbyMeleeTargets
+        - !type:HTNPrimitiveTask
+          operator: !type:PickRetreatPointOperator
+            targetKey: Target
+            retreatKey: FleeCoordinates
+            distanceKey: FleeDistance
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            pathfindInPlanning: false
+            removeKeyOnFinish: true
+            targetKey: FleeCoordinates
+            rangeKey: MovementRangeClose
+    - tasks:
+        - !type:HTNCompoundTask
+          task: N14MeleeCombatCompound
+    # #Cythisiax Added - march along a waypoint route when there's nobody to fight
+    - tasks:
+        - !type:HTNCompoundTask
+          task: NPCRouteMarchCompound
+# Same as the base version, but without idle walking around & about
+
+- type: htnCompound
+  id: N14FollowHostileCompound
+  branches:
+    - tasks:
+        - !type:HTNCompoundTask
+          task: N14MeleeCombatCompound
+    - tasks:
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:CoordinatesNotInRangePrecondition
+              targetKey: FollowTarget
+              rangeKey: FollowRange
+          operator: !type:MoveToOperator
+            pathfindInPlanning: false
+            targetKey: FollowTarget
+            rangeKey: FollowCloseRange
+            removeKeyOnFinish: false
+    - tasks:
+        - !type:HTNCompoundTask
+          task: FollowerWanderCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: HoldPositionCompound
+
+- type: htnCompound
+  id: N14PassiveHostileCompound
+  branches:
+    - tasks:
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:CoordinatesNotInRangePrecondition
+              targetKey: FollowTarget
+              rangeKey: FollowRange
+          operator: !type:MoveToOperator
+            pathfindInPlanning: false
+            targetKey: FollowTarget
+            rangeKey: FollowCloseRange
+            removeKeyOnFinish: false
+    - tasks:
+        - !type:HTNCompoundTask
+          task: FollowerWanderCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: HoldPositionCompound
+
+- type: htnCompound
+  id: N14NeutralHostileCompound
+  branches:
+    - tasks:
+        - !type:HTNCompoundTask
+          task: N14OrderedMeleeCombatCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: OrderedFollowCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: IdleCompound

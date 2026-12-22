@@ -1,0 +1,1007 @@
+# #Cythisiax Added - Wizden port component map (Fallout14 -> Wizden). Generated from worktree and source scan.
+# Scope: components used in F14Pending prototypes, absent from Wizden code (Content.*/RobustToolbox), and whose class lives outside fork folders (_Misfits, _N14, _NC, _f14, _ft14, _Nuclear14).
+# Fork-only components (class lives in a fork folder) are excluded here; see component_map.md.
+
+StorageFill:
+  uses: 521
+  source: "Content.Shared/Storage/Components/StorageFillComponent.cs"
+  action: convert
+  to: "EntityTableContainerFill"
+  fieldMap:
+    "contents": "containers.storagebase -> !type:AllSelector children (EntitySpawnEntry id->EntSelector id, amount->amount, prob->prob)"
+    "fillOnMapInit": "no field; ContainerFill always fills on MapInit (only 1 fork use sets false: _Nuclear14/Entities/Structures/Decoration/junk_piles.yml N14JunkPileBase)"
+    "EntitySpawnEntry.orGroup": "-> !type:GroupSelector (not mechanical, needsReview where used)"
+    "EntitySpawnEntry.maxAmount": "dropped (no Wizden field), log"
+  notes: "Wizden target: Content.Shared/Containers/EntityTableContainerFillComponent.cs (Containers = Dictionary<string, EntityTableSelector>). Storage id is StorageComponent.ContainerId = \"storagebase\" (Content.Shared/Storage/StorageComponent.cs:20). Real Wizden usage: Resources/Prototypes/Body/Animals/animal.yml:47 (EntityTableContainerFill with containers: body_organs: !type:AllSelector children:). Child id/amount/prob shape verified in Content.Shared/EntityTable/EntitySelectors/EntSelector.cs (Id, Amount NumberSelector accepts bare int) and EntityTableSelector.cs (Prob). BEHAVIOUR GAP: fork StorageFill uses StorageSystem.Insert() with grid-fit checks (Content.Server/Storage/EntitySystems/StorageSystem.Fill.cs); ContainerFill inserts straight into the container and does not grid-check, so items can overfill a backpack. Also EntityTableContainerFill has Sort (sort by size) which partially helps. Fork-only orGroup/maxAmount need manual mapping. The 521 uses are almost all backpack/locker fills, so mechanical conversion covers most of them. Shitmed-only ids in the fork examples must be stripped or ported."
+  example:
+    before: |
+        - type: StorageFill
+          contents:
+            - id: Hemostat
+            - id: SawElectric # Shitmed Change
+            - id: Drill
+            - id: ClothingMaskSterile # Corvax-Change
+    after: |
+        - type: EntityTableContainerFill
+          containers:
+            storagebase: !type:AllSelector
+              children:
+              - id: Hemostat      # Shitmed-only id; strip or port before use
+              - id: SawElectric   # Shitmed-only id; strip or port before use
+              - id: Drill         # Shitmed-only id; strip or port before use
+              - id: ClothingMaskSterile
+
+Food:
+  uses: 141
+  source: "Content.Server/Nutrition/Components/FoodComponent.cs"
+  action: convert
+  to: "Edible"
+  fieldMap:
+    "delay": "delay (float s -> TimeSpan; verify bare-number format)"
+    "forceFeedDelay": "forceFeedDelay (float s -> TimeSpan)"
+    "solution/Solution": "Solution (same default-ish name 'food')"
+    "trash/Trash": "trash (List<EntProtoId>)"
+    "transferAmount": "transferAmount (FixedPoint2)"
+    "utensil/utensilRequired": "utensil / utensilRequired"
+    "requiresSpecialDigestion": "requiresSpecialDigestion"
+    "useSound": "useSound"
+    "eatMessage": "-> EdiblePrototype.message (prototype field, not component)"
+    "requiredStomachs": "dropped (no Wizden field), log"
+    "popupOnEat": "dropped, log"
+  notes: "Wizden: Content.Shared/Nutrition/Components/EdibleComponent.cs. The component references an EdiblePrototype (default IngestionSystem.Food); prototypes live in Resources/Prototypes/Nutrition/edible.yml. Use edible: Food for food items and edible: Drink for drinks. Edible needs a Solution with the same name (usually 'food') as the fork. Verify the delay/forceFeedDelay TimeSpan YAML format before mass-converting. 141 uses."
+  example:
+    before: |
+        - type: Food
+          delay: 5
+          forceFeedDelay: 6
+          popupOnEat: true
+    after: |
+        - type: Edible
+          delay: 5          # verify TimeSpan format
+          forceFeedDelay: 6
+          # popupOnEat dropped (no Wizden field), logged
+
+Mail:
+  uses: 92
+  source: "Content.Client/Nyanotrasen/Mail/MailComponent.cs"
+  action: needsNative
+  to: "none (Nyanotrasen mail system)"
+  fieldMap: {}
+  notes: "Client-side component of the Nyanotrasen mail-delivery system. No Wizden equivalent. Strip with log or port the feature. 92 uses."
+
+SliceableFood:
+  uses: 78
+  source: "Content.Server/Nutrition/Components/SliceableFoodComponent.cs"
+  action: needsNative
+  to: "none (Wizden has no Sliceable component)"
+  fieldMap:
+    "slice": "-"
+    "sound": "-"
+    "count": "-"
+    "sliceTime": "-"
+    "spawnOffset": "-"
+  notes: "Wizden has no SliceableFoodComponent or SliceableComponent (checked by name). Needs a native slicing feature or a simple stack-based substitute. 78 uses."
+
+HumanoidAppearance:
+  uses: 53
+  source: "Content.Shared/Humanoid/HumanoidAppearanceComponent.cs"
+  action: needsReview
+  to: "species layers (BaseSpeciesLayers) + HideableHumanoidLayers"
+  fieldMap:
+    "baseLayers": "Sprite layers on the species base (Resources/Prototypes/Body/species_appearance.yml)"
+    "hideLayersOnEquip": "HideableHumanoidLayersComponent (Content.Shared/Humanoid/HideableHumanoidLayersComponent.cs)"
+    "undergarmentTop/Bottom": "no Wizden equivalent found (needsNative if kept)"
+  notes: "Wizden has no HumanoidAppearanceComponent (player appearance lives in HumanoidProfileComponent). Species layer rebuild is a per-species task. 53 uses."
+
+BodyPart:
+  uses: 40
+  source: "Content.Shared/Body/Part/BodyPartComponent.cs"
+  action: needsNative
+  to: "none (Wizden body parts differ)"
+  fieldMap:
+    "slotId": "-"
+    "minIntegrity": "-"
+    "canAttachChildren": "-"
+    "healingTime/selfHealingAmount": "-"
+  notes: "No BodyPartComponent in Wizden (Content.Shared/Body). The fork body/organ model needs a native port or a redesign. 40 uses."
+
+LanguageKnowledge:
+  uses: 32
+  source: "Content.Server/Language/LanguageKnowledgeComponent.cs"
+  action: needsNative
+  to: "none (Wizden language system absent)"
+  fieldMap:
+    "speaks": "-"
+    "understands": "-"
+  notes: "Wizden has no LanguageKnowledgeComponent (only Speech/RatvarianLanguageComponent.cs). Needs a native language feature. 32 uses."
+
+Vinyl:
+  uses: 30
+  source: "Content.Shared/_Goobstation/StationRadio/Components/VinylComponent.cs"
+  action: strip
+  to: "none"
+  fieldMap: {}
+  notes: "Goobstation StationRadio feature, not in Wizden. Strip and log. 30 uses."
+
+CPRTraining:
+  uses: 24
+  source: "Content.Server/Medical/CPR/CPRTrainingComponent.cs"
+  action: needsNative
+  to: "none (no CPR in Wizden)"
+  fieldMap: {}
+  notes: "No CPR component in Wizden (checked by filename). Needs native port or strip. 24 uses."
+
+WaveMob:
+  uses: 20
+  source: "Content.Server/GameTicking/Rules/Components/WaveMobComponent.cs"
+  action: strip
+  to: "none"
+  fieldMap: {}
+  notes: "Wave-mob game-rule spawner from the fork; no Wizden equivalent. Strip and log. 20 uses."
+
+ToggleableLightVisuals:
+  uses: 16
+  source: "Content.Client/Toggleable/ToggleableLightVisualsComponent.cs"
+  action: convert
+  to: "ToggleableVisuals"
+  fieldMap:
+    "spriteLayer": "spriteLayer (same)"
+    "inhandVisuals": "inhandVisuals (same type)"
+    "clothingVisuals": "clothingVisuals (same type)"
+  notes: "Wizden: Content.Client/Toggleable/ToggleableVisualsComponent.cs. Field names and types match 1:1. Client-only component. Real Wizden usage: Resources/Prototypes/Entities/Clothing/Head/base_clothinghead.yml:62-63. Check that the entity has the Wizden toggle component (ItemToggle or similar) that drives ToggleableVisuals. 16 uses."
+  example:
+    before: |
+        - type: ToggleableLightVisuals
+          spriteLayer: null
+          inhandVisuals: {}
+          clothingVisuals: {}
+    after: |
+        - type: ToggleableVisuals
+          spriteLayer: null
+          inhandVisuals: {}
+          clothingVisuals: {}
+
+Sharp:
+  uses: 16
+  source: "Content.Server/Kitchen/Components/SharpComponent.cs"
+  action: needsReview
+  to: "none found"
+  fieldMap: {}
+  notes: "Kitchen butchery marker from the fork (Content.Server/Kitchen). No Wizden class found. Map to Wizden butchering if present or strip. 16 uses."
+
+SurgeryTool:
+  uses: 15
+  source: "Content.Shared/_Shitmed/Surgery/Tools/SurgeryToolComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+EmbedPassiveDamage:
+  uses: 15
+  source: "Content.Shared/Projectiles/EmbedPassiveDamageComponent.cs"
+  action: needsReview
+  to: "Wizden embed/projectile damage (verify)"
+  fieldMap: {}
+  notes: "No EmbedPassiveDamageComponent in Wizden. Check Wizden's embed/projectile components. 15 uses."
+
+Hypospray:
+  uses: 14
+  source: "Content.Shared/Chemistry/Components/HyposprayComponent.cs"
+  action: needsReview
+  to: "Injector"
+  fieldMap:
+    "solutionName": "solutionName (InjectorComponent.SolutionName)"
+    "transferAmount": "CurrentTransferAmount"
+    "onlyAffectsMobs": "IgnoreMobs (inverse)"
+    "injectOnly": "AllowedModes / ActiveModeProtoId (verify)"
+    "selfInjectionDelay/otherInjectionDelay": "dropped, log"
+  notes: "Wizden: Content.Shared/Chemistry/Components/InjectorComponent.cs. Note the inverted onlyAffectsMobs -> ignoreMobs. Injector modes differ. Example fork usage: _Misfits/Catalog/Fills/Items/helix9.yml:16. 14 uses."
+
+ClothingAddFaction:
+  uses: 13
+  source: "Content.Shared/Nyanotrasen/NPC/Components/Faction/ClothingAddFactionComponent.cs"
+  action: needsReview
+  to: "Wizden NPC faction (NpcFactionMember) on clothing (verify)"
+  fieldMap: {}
+  notes: "Nyanotrasen faction-on-equip component. Wizden NPC faction handling differs. 13 uses."
+
+HitscanBatteryAmmoProvider:
+  uses: 12
+  source: "Content.Shared/Weapons/Ranged/Components/HitscanBatteryAmmoProviderComponent.cs"
+  action: needsReview
+  to: "BatteryAmmoProvider (hitscan unknown)"
+  fieldMap:
+    "proto": "fork uses HitscanPrototype type; Wizden BatteryAmmoProvider takes an EntProtoId"
+  notes: "Fork HitscanPrototype has no Wizden counterpart found in this pass; decide whether hitscan ammo is needed or convert to a projectile prototype. 12 uses."
+
+OnUseTimerTrigger:
+  uses: 12
+  source: "Content.Shared/Explosion/Components/OnUseTimerTriggerComponent.cs"
+  action: convert
+  to: "TriggerOnUse + TimerTrigger"
+  fieldMap:
+    "(component)": "-> two components: TriggerOnUse (starts the chain) and TimerTrigger"
+    "delay": "TimerTrigger.delay (float s -> TimeSpan)"
+    "delayOptions": "TimerTrigger.delayOptions"
+    "initialBeepDelay": "TimerTrigger.initialBeepDelay"
+    "beepInterval": "TimerTrigger.beepInterval"
+    "beepSound": "TimerTrigger.beepSound"
+    "examinable": "TimerTrigger.examinable"
+    "useVerbInstead/startOnStick/allowToggleStartOnStick": "dropped, log (no Wizden equivalent)"
+  notes: "Wizden: Content.Shared/Trigger/Components/TimerTriggerComponent.cs and Content.Shared/Trigger/Components/Triggers/TriggerOnUseComponent.cs. Real Wizden usage: Resources/Prototypes/Entities/Mobs/NPCs/animals.yml:759-765 (grenade penguin). Verify that the fork's ExplodeOnTrigger chain maps to the Wizden trigger key ('timer' KeyOut) on the target entity. 12 uses."
+  example:
+    before: |
+        - type: OnUseTimerTrigger
+          delay: 8
+          initialBeepDelay: 0
+          beepInterval: 1
+          beepSound:
+            path: /Audio/Machines/Nuke/general_beep.ogg
+            params:
+              volume: -2
+    after: |
+        - type: TriggerOnUse
+        - type: TimerTrigger
+          delay: 8
+          initialBeepDelay: 0
+          beepInterval: 1
+          beepSound:
+            path: /Audio/Machines/Nuke/general_beep.ogg
+            params:
+              volume: -2
+
+TimedStorageFill:
+  uses: 11
+  source: "Content.Server/Spawners/Components/TimedStorageFill.cs"
+  action: needsReview
+  to: "EntityTableContainerFill + timer (verify)"
+  fieldMap:
+    "contents": "containers.storagebase (see StorageFill)"
+    "minimumSeconds/maximumSeconds": "timer (no direct field)"
+  notes: "Timed spawn into storage. Contents map like StorageFill, but the timer has no Wizden direct equivalent. 11 uses."
+
+ProjectileBatteryAmmoProvider:
+  uses: 11
+  source: "Content.Shared/Weapons/Ranged/Components/ProjectileBatteryAmmoProviderComponent.cs"
+  action: convert
+  to: "BatteryAmmoProvider"
+  fieldMap:
+    "proto": "proto (same, EntProtoId)"
+    "fireCost": "fireCost (same)"
+  notes: "Wizden: Content.Shared/Weapons/Ranged/Components/BatteryAmmoProviderComponent.cs (Prototype with DataField proto, FireCost). Real Wizden usage: Resources/Prototypes/Entities/Debugging/debug_sweps.yml:18-20. Hitscan variant is separate (see HitscanBatteryAmmoProvider). 11 uses."
+  example:
+    before: |
+        - type: ProjectileBatteryAmmoProvider
+          proto: BulletBigPlasma
+          fireCost: 100
+    after: |
+        - type: BatteryAmmoProvider
+          proto: BulletBigPlasma
+          fireCost: 100
+
+CMAutomatedVendor:
+  uses: 10
+  source: "Content.Shared/_RMC/Vendors/CMAutomatedVendorComponent.cs"
+  action: needsNative
+  to: "none (RMC vendor stack)"
+  fieldMap: {}
+  notes: "RMC vendor with authority tiers and blueprints. Wizden VendingMachine does not cover this. Port natively or strip. 10 uses."
+
+WirelessNetworkConnection:
+  uses: 9
+  source: "Content.Server/DeviceNetwork/Components/WirelessNetworkComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+StepTriggerImmune:
+  uses: 8
+  source: "Content.Shared/StepTrigger/Components/StepTriggerImmuneComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+ClusterGrenade:
+  uses: 8
+  source: "Content.Server/Explosion/Components/ClusterGrenadeComponent.cs"
+  action: needsNative
+  to: "none"
+  fieldMap: {}
+  notes: "Cluster grenade system from the fork. No Wizden equivalent. 8 uses."
+
+Cautery:
+  uses: 8
+  source: "Content.Shared/_Shitmed/Surgery/Tools/CauteryComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+BoneSaw:
+  uses: 8
+  source: "Content.Shared/_Shitmed/Surgery/Tools/BoneSawComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+StaminaDamageResistance:
+  uses: 7
+  source: "Content.Shared/Stunnable/StaminaDamageResistanceComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+GeneralConstructs:
+  uses: 7
+  source: "Content.Shared/Construction/Components/GeneralConstructsComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Hunger:
+  uses: 7
+  source: "Content.Shared/Nutrition/Components/HungerComponent.cs"
+  action: needsReview
+  to: "Satiation (Hunger type)"
+  fieldMap:
+    "hungerThresholdAlerts": "SatiationCounterAlert / Satiation thresholds (key set differs)"
+    "starvationDamage/recoveryDamage": "SatiationDamage component"
+    "hungerAlertCategory": "alert category (verify)"
+  notes: "Wizden has no HungerComponent. Hunger is a SatiationTypePrototype (Hunger) on SatiationComponent, configured via satiations: Hunger: thresholds: (see Resources/Prototypes/Body/Satiation/Hunger/hunger.yml and Body/species_base.yml:176). Thresholds use different enum keys, so this is not mechanical. 7 uses."
+
+Scalpel:
+  uses: 7
+  source: "Content.Shared/_Shitmed/Surgery/Tools/ScalpelComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+PacifismBlocked:
+  uses: 6
+  source: "Content.Server/Explosion/Components/PacifismBlockedComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Carriable:
+  uses: 5
+  source: "Content.Server/Carrying/CarriableComponent.cs"
+  action: needsNative
+  to: "none (no carry component in Wizden)"
+  fieldMap:
+    "freeHandsRequired": "-"
+    "pickupDuration": "-"
+  notes: "Carry-system component. No Wizden class found by name. 5 uses."
+
+ThermalVision:
+  uses: 5
+  source: "Content.Shared/Overlays/Switchable/ThermalVisionComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Thirst:
+  uses: 5
+  source: "Content.Shared/Nutrition/Components/ThirstComponent.cs"
+  action: needsReview
+  to: "Satiation (Thirst type)"
+  fieldMap:
+    "thresholds": "satiations.Thirst.thresholds (key names differ)"
+    "dehydrationDamage/recoveryDamage": "SatiationDamage"
+    "baseDecayRate/startingThirst": "Satiation decay/start values (verify)"
+  notes: "Same mapping as Hunger: Satiation with SatiationTypePrototype Thirst (Resources/Prototypes/Body/Satiation/Thirst/thirst.yml). 5 uses."
+
+Drink:
+  uses: 5
+  source: "Content.Shared/Nutrition/Components/DrinkComponent.cs"
+  action: convert
+  to: "Edible (edible: Drink)"
+  fieldMap:
+    "solution": "Solution (keep 'food' or 'drink' name)"
+    "ignoreEmpty": "destroyOnEmpty (inverse-ish: ignoreEmpty true -> destroyOnEmpty false)"
+  notes: "Wizden has no DrinkComponent. Drinks are Edible with edible: Drink and destroyOnEmpty: false. Real example: Resources/Prototypes/Entities/Objects/Consumable/Drinks/drinks_base.yml:18-20 (DrinkBase) plus Openable + PressurizedSolution for cartons/bottles. Verify ignoreEmpty semantics per entity. 5 uses."
+  example:
+    before: |
+        - type: Drink
+          solution: food
+        - type: Openable
+    after: |
+        - type: Edible
+          edible: Drink
+          destroyOnEmpty: false
+        - type: Openable
+
+WelderRefinable:
+  uses: 5
+  source: "Content.Server/Construction/Components/WelderRefinableComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+MovementBodyPart:
+  uses: 4
+  source: "Content.Shared/Movement/Components/MovementBodyPartComponent.cs"
+  action: needsNative
+  to: "none"
+  fieldMap:
+    "walkSpeed/sprintSpeed/acceleration": "-"
+  notes: "Per-body-part movement speed. Wizden has no equivalent. 4 uses."
+
+FootstepVolumeModifier:
+  uses: 4
+  source: "Content.Shared/Traits/Assorted/Components/FootstepVolumeModifierComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+DamageUserOnTrigger:
+  uses: 4
+  source: "Content.Server/Damage/Components/DamageUserOnTriggerComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+PowerCellVisuals:
+  uses: 4
+  source: "Content.Client/PowerCell/PowerCellVisualsComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+SurgeryTarget:
+  uses: 4
+  source: "Content.Shared/_Shitmed/Surgery/SurgeryTargetComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+Hemostat:
+  uses: 4
+  source: "Content.Shared/_Shitmed/Surgery/Tools/HemostatComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+Tweezers:
+  uses: 4
+  source: "Content.Shared/_Shitmed/Surgery/Tools/TweezersComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+SmoothEdge:
+  uses: 4
+  source: "Content.Shared/IconSmoothing/SmoothEdgeComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Gibbable:
+  uses: 3
+  source: "Content.Shared/Gibbing/Components/GibbableComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Eyes:
+  uses: 3
+  source: "Content.Shared/_Shitmed/Body/Organ/EyesComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+Heart:
+  uses: 3
+  source: "Content.Shared/_Shitmed/Body/Organ/HeartComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+Liver:
+  uses: 3
+  source: "Content.Shared/_Shitmed/Body/Organ/LiverComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+TraitSpeedModifier:
+  uses: 3
+  source: "Content.Shared/Traits/Assorted/Components/TraitSpeedModifierComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+ProfessionalChef:
+  uses: 3
+  source: "Content.Server/Nyanotrasen/Kitchen/Components/ProfessionalChefComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "Vendored-fork feature (Nyanotrasen). No Wizden class found by name. Decide strip vs port per use."
+
+CP14BiomeSpawner:
+  uses: 3
+  source: "Content.Server/_CP14/BiomeSpawner/Components/CP14BiomeSpawnerComponent.cs"
+  action: strip
+  to: "none"
+  fieldMap: {}
+  notes: "_CP14 biome spawner. Not in Wizden. Strip and log. 3 uses."
+
+Log:
+  uses: 3
+  source: "Content.Server/Botany/Components/LogComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+BoneGel:
+  uses: 3
+  source: "Content.Shared/_Shitmed/Surgery/Tools/BoneGelComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+Drill:
+  uses: 3
+  source: "Content.Shared/_Shitmed/Surgery/Tools/DrillComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+MinigunToggle:
+  uses: 3
+  source: "Content.Shared/Item/ItemToggle/Components/MinigunToggleComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+InteractionVerbs:
+  uses: 3
+  source: "Content.Shared/InteractionVerbs/InteractionVerbsComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+FactionRequirement:
+  uses: 3
+  source: "Content.Server/Objectives/Components/FactionRequirementComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+DeadModifier:
+  uses: 3
+  source: "Content.Shared/Traits/Assorted/Components/DeadModifierComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+CP14StationAdditionalMap:
+  uses: 2
+  source: "Content.Server/_CP14/StationDungeonMap/CP14StationAdditionalMapComponent.cs"
+  action: strip
+  to: "none"
+  fieldMap: {}
+  notes: "_CP14 station map additions. Strip and log. 2 uses."
+
+RandomMetadataExcluded:
+  uses: 2
+  source: "Content.Server/RandomMetadata/RandomMetadataExcludedComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+LayingDown:
+  uses: 2
+  source: "Content.Shared/Standing/LayingDownComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+ActionGun:
+  uses: 2
+  source: "Content.Shared/Weapons/Ranged/Components/ActionGunComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+NanoChatCard:
+  uses: 2
+  source: "Content.Shared/DeltaV/NanoChat/NanoChatCardComponent.cs"
+  action: strip
+  to: "none"
+  fieldMap: {}
+  notes: "DeltaV NanoChat card state. Not in Wizden. Strip and log. 2 uses."
+
+MZPhysics:
+  uses: 2
+  source: "Content.Shared/_MultiZ/Core/Components/MZPhysicsComponent.cs"
+  action: needsNative
+  to: "none (MultiZ not in Wizden)"
+  fieldMap: {}
+  notes: "_MultiZ physics. Only port if MultiZ is ported. 2 uses."
+
+SoundOnTrigger:
+  uses: 2
+  source: "Content.Server/Explosion/Components/OnTrigger/SoundOnTriggerComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+BlockNetworkConfigurator:
+  uses: 2
+  source: "Content.Server/DeviceNetwork/Components/BlockNetworkConfiguratorComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+MailTeleporter:
+  uses: 2
+  source: "Content.Server/Mail/Components/MailTeleporterComponent.cs"
+  action: needsNative
+  to: "none (mail system)"
+  fieldMap: {}
+  notes: "Part of the Nyanotrasen mail system. 2 uses."
+
+Ears:
+  uses: 2
+  source: "Content.Shared/_Shitmed/Body/Organ/EarsComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+Udder:
+  uses: 2
+  source: "Content.Server/Animals/Components/UdderComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Flashable:
+  uses: 2
+  source: "Content.Shared/Flash/FlashableComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+ActivatableUIRequiresLock:
+  uses: 2
+  source: "Content.Shared/Lock/ActivatableUIRequiresLockComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Retractor:
+  uses: 2
+  source: "Content.Shared/_Shitmed/Surgery/Tools/RetractorComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+Tending:
+  uses: 2
+  source: "Content.Shared/_Shitmed/Surgery/Tools/TendingComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+BoneSetter:
+  uses: 2
+  source: "Content.Shared/_Shitmed/Surgery/Tools/BoneSetterComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+EarthDigging:
+  uses: 2
+  source: "Content.Shared/Nyanotrasen/Digging/EarthDiggingComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "Vendored-fork feature (Nyanotrasen). No Wizden class found by name. Decide strip vs port per use."
+
+WiredNetworkConnection:
+  uses: 2
+  source: "Content.Server/DeviceNetwork/Components/WiredNetworkComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+CritModifier:
+  uses: 2
+  source: "Content.Shared/Traits/Assorted/Components/CritModifierComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+ClimbDelayModifier:
+  uses: 2
+  source: "Content.Shared/Traits/Assorted/Components/ClimbDelayModifierComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+SlippableModifier:
+  uses: 2
+  source: "Content.Shared/Slippery/SlippableModifierComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Paint:
+  uses: 1
+  source: "Content.Shared/Paint/PaintComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+LanguageSpeaker:
+  uses: 1
+  source: "Content.Shared/Language/Components/LanguageSpeakerComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+UniversalLanguageSpeaker:
+  uses: 1
+  source: "Content.Shared/Language/Components/UniversalLanguageSpeakerComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+NoShoesSilentFootsteps:
+  uses: 1
+  source: "Content.Shared/DeltaV/StepTrigger/Component/NoShoesSilentFootstepsComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "Vendored-fork feature (DeltaV). No Wizden class found by name. Decide strip vs port per use."
+
+WeldingHealable:
+  uses: 1
+  source: "Content.Server/Silicon/WeldingHealable/WeldingHealableComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Oni:
+  uses: 1
+  source: "Content.Server/Nyanotrasen/Abilities/Oni/OniComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "Vendored-fork feature (Nyanotrasen). No Wizden class found by name. Decide strip vs port per use."
+
+StealthOnMove:
+  uses: 1
+  source: "Content.Shared/Stealth/Components/StealthOnMoveComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+ClothingRequiredStepTrigger:
+  uses: 1
+  source: "Content.Shared/StepTrigger/Components/ClothingRequiredStepTriggerComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+SuperMutantTransformation:
+  uses: 1
+  source: "Content.Server/SuperMutant/Components/SuperMutantTransformationComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+VisualPhys:
+  uses: 1
+  source: "Content.Client/Weapons/Ranged/Components/VisualPhysComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Stunbaton:
+  uses: 1
+  source: "Content.Shared/Stunnable/StunbatonComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Sanitized:
+  uses: 1
+  source: "Content.Shared/_Shitmed/Surgery/SanitizedComponent.cs"
+  action: needsNative
+  to: "none (Shitmed surgery/organ stack)"
+  fieldMap: {}
+  notes: "_Shitmed surgery/organ component. Wizden has no equivalent. Port the surgery feature natively or strip with log."
+
+GloveHeatResistance:
+  uses: 1
+  source: "Content.Server/Clothing/Components/GloveHeatResistanceComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+EggLayer:
+  uses: 1
+  source: "Content.Server/Animals/Components/EggLayerComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Clumsy:
+  uses: 1
+  source: "Content.Shared/Clumsy/ClumsyComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+CanWalk:
+  uses: 1
+  source: "Content.Shared/Movement/Components/CanWalkComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+PottedPlantHide:
+  uses: 1
+  source: "Content.Shared/Plants/PottedPlantHideComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+MachinePart:
+  uses: 1
+  source: "Content.Shared/Construction/Components/MachinePartComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Motorbike:
+  uses: 1
+  source: "Content.Shared/_Goobstation/Vehicles/MotorbikeComponent.cs"
+  action: strip
+  to: "none"
+  fieldMap: {}
+  notes: "Goobstation vehicle. Strip and log. 1 use."
+
+BonfireHeater:
+  uses: 1
+  source: "Content.Server/Temperature/Components/BonfireHeaterComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+PlantHolderVisuals:
+  uses: 1
+  source: "Content.Client/Botany/Components/PlantHolderVisualsComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Warper:
+  uses: 1
+  source: "Content.Server/Warps/WarperComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+DeviceCustomFrequency:
+  uses: 1
+  source: "Content.Shared/_Goobstation/DeviceNetwork/DeviceCustomFrequencyComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "Vendored-fork feature (_Goobstation). No Wizden class found by name. Decide strip vs port per use."
+
+StationRadioReceiver:
+  uses: 1
+  source: "Content.Shared/_Goobstation/StationRadio/Components/StationRadioReceiverComponent.cs"
+  action: strip
+  to: "none"
+  fieldMap: {}
+  notes: "Goobstation StationRadio receiver. Strip and log. 1 use."
+
+Singer:
+  uses: 1
+  source: "Content.Shared/Traits/Assorted/Components/SingerComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+SelfAware:
+  uses: 1
+  source: "Content.Shared/Traits/Assorted/Components/SelfAwareComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+Muted:
+  uses: 1
+  source: "Content.Shared/Speech/Muting/MutedComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "EE base component. No Wizden class found by name; map by role (see source) or strip."
+
+ScottishAccent:
+  uses: 1
+  source: "Content.Server/DeltaV/Speech/Components/ScottishAccentComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "Vendored-fork feature (DeltaV). No Wizden class found by name. Decide strip vs port per use."
+
+FrenchieAccent:
+  uses: 1
+  source: "Content.Server/DeltaV/Speech/Components/FrenchieAccentComponent.cs"
+  action: needsReview
+  to: "?"
+  fieldMap: {}
+  notes: "Vendored-fork feature (DeltaV). No Wizden class found by name. Decide strip vs port per use."
+

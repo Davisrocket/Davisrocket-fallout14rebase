@@ -1,0 +1,22 @@
+- type: entity
+  parent: BaseItem
+  id: MisfitsFoodBase
+  abstract: true
+  components:
+  - type: Temperature
+    heatCapacity: 15000 # #Cythisiax Fixed - Wizden sets mass (5) x specific heat (3000) on spawn
+  - type: FlavorProfile
+    flavors:
+    - food
+  - type: Edible
+  - type: Sprite
+  - type: StaticPrice
+    price: 0
+
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodSmallBase
+  abstract: true
+  components:
+  - type: Item
+    size: Tiny

@@ -1,0 +1,9 @@
+# #Cythisiax Edited - the orange Please Stand By card is the only lobby image (user call 2026-12-18)
+- type: lobbyBackground
+  id: MisfitsPSB
+  background: /Textures/_ft14/LobbyScreens/1920x1080PSB.jpg
+
+# - type: lobbyBackground
+#   id: MisfitsSolaceGrace
+#   background: /Textures/_ft14/LobbyScreens/1920x1080SolaceGrace.jpg
+#   artist: f14-lobbybackground-misfitssolacegrace-artist

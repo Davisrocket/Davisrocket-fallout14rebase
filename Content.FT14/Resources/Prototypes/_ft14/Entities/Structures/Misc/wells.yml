@@ -1,0 +1,112 @@
+- type: entity
+  id: N14WellBoarded
+  name: Boarded well
+  description: It's a well that's been boarded up. Maybe a crowbar will reveal it's secrets.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/well.rsi
+    noRot: true
+    netsync: false
+    state: well
+  - type: Transform
+    anchored: true
+    noRot: true
+  - type: Clickable
+  - type: Tag
+    tags:
+      - Structure
+  - type: InteractionOutline
+  - type: Physics
+    bodyType: Static
+    canCollide: true
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.60,-0.4,0.6,0.7"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - Impassable
+        - MidImpassable
+        - LowImpassable
+# N14:TODO Add a way to open this and turn it into a ladder to dungeons.
+
+- type: entity
+  parent: N14WellBoarded
+  id: N14WellWaterClean 
+  name: water well
+  description: A well. Hopefully it's got some water at the bottom. Let's hope it's clean.
+  suffix: Clean
+  components:
+  - type: Sprite
+    state: wellwheel
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.50,-0.6,0.7,0.55"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - Impassable
+        - MidImpassable
+        - LowImpassable
+  # #Cythisiax Edited - gives fake dirty water now (used to be clean water)
+  - type: Solution
+    id: well
+    solution:
+        reagents:
+        - ReagentId: MisfitsWaterDirtyPlacebo
+          Quantity: 500
+  - type: DrainableSolution
+    solution: well
+  - type: ReagentTank
+  # #Cythisiax Added - the water freezes while it snows so you can't draw any
+  - type: FreezesInSnow
+  - type: SolutionRegeneration
+    solution: well
+    generated:
+      reagents:
+      - ReagentId: MisfitsWaterDirtyPlacebo
+        Quantity: 1
+
+- type: entity
+  parent: N14WellWaterClean
+  id: N14WellWaterDirty
+  suffix: Dirty
+  components:
+  - type: Solution
+    id: well
+    solution:
+        reagents:
+        - ReagentId: WaterDirty
+          Quantity: 500
+  - type: SolutionRegeneration
+    solution: well
+    generated:
+      reagents:
+      - ReagentId: WaterDirty
+        Quantity: 1
+
+- type: entity
+  parent: N14WellWaterClean
+  id: N14WellWaterIrradiated # N14TODO: As above
+  suffix: Irradiated
+  components:
+  - type: Solution
+    id: well
+    solution:
+        reagents:
+        - ReagentId: WaterIrradiated
+          Quantity: 500
+  - type: SolutionRegeneration
+    solution: well
+    generated:
+      reagents:
+      - ReagentId: WaterIrradiated
+        Quantity: 1

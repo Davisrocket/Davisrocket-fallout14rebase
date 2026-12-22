@@ -1,0 +1,16 @@
+# #Cythisiax Added - fusion gauntlet as a Loadout pick (fork had it admin spawn only), power armor factions only
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: F14LoadoutFusionGauntlet
+  dummyEntity: MisfitsClothingHandsFusionGauntlet
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 12
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Enclave
+        - BrotherhoodOfSteel
+- type: f14LoadoutGear
+  id: F14LoadoutFusionGauntlet
+  items:
+    - MisfitsClothingHandsFusionGauntlet

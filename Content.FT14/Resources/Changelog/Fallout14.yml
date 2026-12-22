@@ -1,0 +1,10 @@
+Name: Fallout14
+AdminOnly: false
+Order: -1
+Entries:
+- author: Cythisiax
+  changes:
+  - message: Fallout14 Rebase on Wizden!
+    type: Add
+  id: 1
+  time: '2026-12-21T23:30:00.0000000+00:00'

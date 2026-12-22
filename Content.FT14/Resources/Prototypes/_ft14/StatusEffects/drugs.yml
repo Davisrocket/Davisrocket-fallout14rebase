@@ -1,0 +1,20 @@
+# #Cythisiax Added - fork drug status effects as Wizden status effect entities (StatusEffectNew).
+
+# Addiction (Content.Shared._ft14.Addictions). Withdrawal runs while the addiction lasts and no addictive
+# drug is metabolizing; rejuvenation cures it.
+- type: entity
+  parent: MobStatusEffectDebuff
+  id: StatusEffectAddicted
+  name: addiction
+  components:
+  - type: Addicted
+
+# #Cythisiax Added - Cateye night vision, bright pale green like the fork's (Wizden's StatusEffectNightVision is very faint)
+- type: entity
+  parent: MobStatusEffectBase
+  id: N14StatusEffectCateyeVision
+  name: Night Vision
+  components:
+  - type: NightVision
+    relayOverlay: true
+    lightingColor: "#98FB98AA"

@@ -1,0 +1,9 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Datasets/Names/borg.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# only used roundstart, names can be changed after
+- type: localizedDataset
+  id: names_borg
+  values:
+    prefix: f14-dataset-names-borg-
+    count: 37

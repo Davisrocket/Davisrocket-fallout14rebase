@@ -1,0 +1,80 @@
+# #Misfits Add - The Reformer: admin-only Enclave leadership role above Commander.
+
+- type: job
+  id: EnclaveReformer
+  # #Cythisiax Added - faction leader, needs a linked Discord
+  requiresDiscordLink: true
+  setPreference: true
+  hideWithoutJobWhitelist: true
+  jobWhitelistBypassesRoleTimers: true # bypass faction timelocks — admin-only
+  whitelisted: true # #Cythisiax Added - every Enclave job needs a whitelist, recruiting and roster promotions hand it out
+  weight: 130
+  displayWeight: 140 # keep the Reformer/General alone at the top of the Enclave rank stack # #Cythisiax Edited - above the scientists too
+  # #Misfits Removed - showBorder moved to Commander so the gap appears after Reformer/General instead of above it
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-enclave-reformer
+  description: job-description-enclave-reformer
+  playTimeTracker: EnclaveReformer
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # #Misfits Add - admin-only leadership timelock
+    department: Enclave
+    time: 40h
+  startingGear: EnclaveReformerGear # #Misfits Change - dedicated Reformer/General gear keeps Hellfire (Commander moved to APA MK II)
+  icon: "JobIconEnclaveReformer"
+  supervisors: job-supervisors-enclave-reformer
+  requireAdminNotify: true
+  hideIfPlaytimeRequirementsNotMet: false
+  alwaysUseSpawner: true
+  accessGroups:
+  - EnclaveCommand
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+      - Wastelander
+      # #Misfits Add - command voice: bigger chat text
+    - type: SpeechFontOverride
+      fontSizeBonus: 4
+    - type: ReplacementAccent
+      accent: n14Enclave
+    - type: FactionRoster   # #Cythisiax Added - replaces the Recruit verb: roster GUI to recruit, promote and demote Enclave personnel
+      roster: Enclave
+      action: ActionOpenFactionRosterEnclave
+    - type: PowerArmorProficiency
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinEnclaveGeneral}
+
+# #Misfits Change - Reformer/General keeps Hellfire Advanced PA (Hellfire is now Reformer/General-exclusive; Commander uses APA MK II).
+- type: startingGear
+  id: EnclaveReformerGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatEnclaveOfficer
+    back: N14ClothingBackpackMilitary
+    jumpsuit: N14ClothingUniformJumpsuitEnclave
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: N14ClothingOuterPowerArmorAdvanced2HellfireMisfit
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own and the old ones blocked that slot
+    # #Cythisiax Fixed - no starting gloves since the power armor puts on its own and the old ones blocked that slot
+    belt: ClothingBeltMilitary
+    ears: N14ClothingHeadsetEnclave
+    pocket1: EnclaveOfficerloadoutkits
+    pocket2: RadioHandheld
+    id: N14EnclaveOfficerPipboy
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+    - EnclaveMicroBombDetonator # #Cythisiax Added - the General gets the same bomb detonator the Commander spawns with
+
+- type: playTimeTracker
+  id: EnclaveReformer

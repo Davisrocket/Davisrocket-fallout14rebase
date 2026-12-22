@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_NF/Entities/Clothing/OuterClothing/coats_punk.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatJacketBiker
+  name: biker jacket
+  description: Made out of toughest synthleather for toughest badasses.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Coats/jacket_biker.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Coats/jacket_biker.rsi

@@ -1,0 +1,56 @@
+# #Misfits Add - Nightkin species: Super Mutants with Stealth Boy-induced blue-purple skin.
+# Same stats as SuperMutant. Uses its own job whitelist and shares the clothing template.
+
+- type: species
+  id: Nightkin
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - MisfitsSuperMutantEmotes
+  - MisfitsSuperMutantEmotes
+  - MisfitsSuperMutantEmotes
+  voices:
+  - MisfitsSuperMutantEmotes
+  name: species-name-nightkin
+  roundStart: true # #Misfits Change - needed so whitelisted players get it in the species dropdown
+  order: 4
+  whitelistRequired: true
+  restrictedCustomization: true
+  # allowedLoadoutCategories: # #Cythisiax Commented - no such SpeciesPrototype field in Wizden; loadout groups gate gear per species instead
+  # - Weapons
+  # - Bags
+  # - Backpacks
+  # - Duffel
+  # - Satchel
+  # - Items
+  # - Uniform
+  # - Outer
+  # - Hands
+  # - Shoes
+  # - Head
+  # - Mask
+  # - Accessories
+  allowedTraitCategories: # #Misfits Change: allow traits via same mechanism as loadouts
+  # - Uncategorized # #Cythisiax Commented - no such trait category in Wizden
+  - Auditory
+  - Mental
+  - Physical
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups (TraitsSpeech*)
+  - Visual
+  # - Language # #Cythisiax Commented - no such trait category in Wizden
+  - Pets
+  # #Misfits Fix - Nightkin need their own whitelist entry under FEV Mutants.
+  jobWhitelistUnlock: Nightkin
+  restrictedJobs:
+  - Nightkin
+  prototype: N14MobNightkinPlayer
+  dollPrototype: F14AppearanceNightkinFitted # #Cythisiax Edited - nubody appearance plus the mutant inventory and stretch maps, so the lobby doll wears gear like the mob
+  skinColoration: Hues
+  # Nightkin slate blue-purple (from prolonged Stealth Boy exposure in lore).
+  defaultSkinTone: "#4A5878"
+  # averageHeight: 220 # #Cythisiax Commented - no such SpeciesPrototype field in Wizden (no height sliders)
+  # averageWidth: 70 # #Cythisiax Commented - no such SpeciesPrototype field in Wizden (no height sliders)
+  maxAge: 300 # #Cythisiax Added - nightkin fell back to the default age cap, they get the same 300 as mutants
+  sexes:
+  - Male
+  - Female

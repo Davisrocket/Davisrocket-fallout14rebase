@@ -1,0 +1,256 @@
+﻿#  - Psychiatric / pain-management chemistry reactions
+
+# ============================================================================
+# PSYCHIATRIC / HALLUCINATION TREATMENT
+# ============================================================================
+
+- type: reaction
+  id: Clearhead
+  reactants:
+    Fixer:
+      amount: 2
+    Haloperidol:
+      amount: 1
+    Mentats:
+      amount: 1
+    Water:
+      amount: 1
+  products:
+    Clearhead: 5
+
+- type: reaction
+  id: Chlorpromazine
+  minTemp: 330
+  reactants:
+    Clearhead:
+      amount: 2
+    Haloperidol:
+      amount: 2
+    Pax:
+      amount: 1
+    Calmex:
+      amount: 1
+    Antiseptic:
+      amount: 1
+  products:
+    Chlorpromazine: 7
+
+- type: reaction
+  id: Lucidine
+  minTemp: 340
+  reactants:
+    Chlorpromazine:
+      amount: 2
+    Fixer:
+      amount: 2
+    Mentats:
+      amount: 2
+    Epoetine:
+      amount: 1
+  products:
+    Lucidine: 7
+
+- type: reaction
+  id: Psychocline
+  minTemp: 345
+  reactants:
+    Lucidine:
+      amount: 2
+    Calmex:
+      amount: 2
+    Antidote:
+      amount: 2
+    Epinephrine:
+      amount: 2
+    Pax:
+      amount: 1
+  products:
+    Psychocline: 9
+
+- type: reaction
+  id: Neurostatic
+  minTemp: 360
+  reactants:
+    Psychocline:
+      amount: 2
+    Promethine:
+      amount: 2
+    Phalanximine:
+      amount: 2
+    Epoetine:
+      amount: 2
+    Silicon:
+      amount: 1
+  products:
+    Neurostatic: 9
+
+# ============================================================================
+# PAIN MANAGEMENT
+# ============================================================================
+
+- type: reaction
+  id: Anodyne
+  reactants:
+    Willowbark:
+      amount: 2
+    Antiseptic:
+      amount: 1
+    Water:
+      amount: 1
+  products:
+    Anodyne: 4
+
+- type: reaction
+  id: Analgesine
+  minTemp: 325
+  reactants:
+    Anodyne:
+      amount: 2
+    Fixer:
+      amount: 1
+    Ethanol:
+      amount: 1
+  products:
+    Analgesine: 4
+
+- type: reaction
+  id: Nerveblock
+  minTemp: 340
+  reactants:
+    Analgesine:
+      amount: 2
+    Calmex:
+      amount: 1
+    Epoetine:
+      amount: 1
+    Antiseptic:
+      amount: 1
+  products:
+    Nerveblock: 5
+
+- type: reaction
+  id: Traumadol
+  reactants:
+    Analgesine:
+      amount: 2
+    Stimpak:
+      amount: 2
+    HealingPowder:
+      amount: 1
+    Antiseptic:
+      amount: 1
+  products:
+    Traumadol: 6
+
+- type: reaction
+  id: Anesthezine
+  minTemp: 345
+  reactants:
+    Nerveblock:
+      amount: 2
+    ChloralHydrate:
+      amount: 2
+    Ethanol:
+      amount: 1
+    Pax:
+      amount: 1
+  products:
+    Anesthezine: 6
+
+- type: reaction
+  id: Neuroblock
+  minTemp: 360
+  reactants:
+    Nerveblock:
+      amount: 2
+    Promethine:
+      amount: 1
+    Epoetine:
+      amount: 2
+    Phalanximine:
+      amount: 2
+  products:
+    Neuroblock: 7
+
+# ============================================================================
+# CROSS-SPECIALTY ENDGAME
+# ============================================================================
+
+- type: reaction
+  id: Neuroreguline
+  minTemp: 370
+  reactants:
+    Neurostatic:
+      amount: 2
+    Neuroblock:
+      amount: 2
+    Promethine:
+      amount: 2
+    Epoetine:
+      amount: 1
+    Phalanximine:
+      amount: 1
+  products:
+    Neuroreguline: 8
+
+# ============================================================================
+# CHEAP CLINICAL NARC PRECURSOR
+# ============================================================================
+
+- type: reaction
+  id: Vigilazine
+  reactants:
+    Ephedrine:
+      amount: 2
+    Water:
+      amount: 1
+    Fixer:
+      amount: 1
+  products:
+    Vigilazine: 4
+
+# ============================================================================
+# NARC ROUTINE MAINTENANCE
+# ============================================================================
+
+- type: reaction
+  id: Wakeguard
+  minTemp: 325
+  reactants:
+    Vigilazine:
+      amount: 2
+    Ephedrine:
+      amount: 1
+    Epoetine:
+      amount: 1
+    Mentats:
+      amount: 1
+    Antiseptic:
+      amount: 1
+  products:
+    Wakeguard: 6
+
+# ============================================================================
+# SPECIALIST LONG-DURATION NARC TREATMENT
+# ============================================================================
+
+- type: reaction
+  id: Somnoreguline
+  minTemp: 355
+  reactants:
+    Wakeguard:
+      amount: 2
+    Clearwake:
+      amount: 1
+    Ephedrine:
+      amount: 2
+    Epoetine:
+      amount: 2
+    Mentats:
+      amount: 1
+    Promethine:
+      amount: 1
+    Phalanximine:
+      amount: 1
+  products:
+    Somnoreguline: 10

@@ -1,0 +1,22 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Misc/mail_capsule.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: mail capsule box
+  parent: BoxCardboard
+  id: BoxMailCapsulePrimed
+  description: A box of primed mail capsules.
+  components:
+  - type: Storage
+    grid:
+    - 0,0,4,3
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MailCapsulePrimed
+          amount: 10
+  - type: Sprite
+    layers:
+    - state: box

@@ -1,0 +1,62 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/WhiteDream/Entities/Objects/Structures/Cult/pylon.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: CultPylon
+  parent: BaseStructure
+  name: pylon
+  description: A floating crystal that slowly heals those faithful to Nar'Sie.
+  components:
+  - type: Transform
+    noRot: true
+  - type: Fixtures
+    fixtures:
+      pylonFix:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.1,-0.3,0.1,0.3"
+        density: 190
+        mask:
+        - TabletopMachineMask
+        layer:
+        - TabletopMachineLayer
+  - type: Sprite
+    noRot: true
+    sprite: _ft14/WhiteDream/BloodCult/Entities/Structures/pylon_ee.rsi
+    layers:
+    - state: icon
+      map: [ "enum.PylonVisuals.Layer" ]
+  - type: InteractionOutline
+  - type: Damageable
+    damageModifierSet: Glass
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    f14Thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: GlassBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          ShardGlass:
+            min: 1
+            max: 2
+  - type: Appearance
+  - type: PointLight
+    color: "#FF0000"
+    radius: 2
+    energy: 2
+    enabled: true
+  - type: GenericVisualizer
+    visuals:
+      enum.PylonVisuals.Activated:
+        enum.PylonVisuals.Layer:
+          true: {state: "icon"}
+          false: {state: "icon_off"}
+  - type: Construction
+    graph: CultPylon
+    node: pylon

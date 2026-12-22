@@ -1,0 +1,73 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Misc/identification_cards.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: IDCardStandard
+  id: ClerkIDCard
+  name: clerk ID card
+  components:
+  - type: PresetIdCard
+    job: Clerk
+  - type: Sprite
+    layers:
+    - state: default
+    - state: department
+      color: "#878787"
+    - state: subdepartment
+      color: "#CB0000"
+    - state: lawyer
+
+    sprite: _ft14/Overlay/Objects/Misc/id_cards.rsi
+
+- type: entity
+  parent: IDCardStandard
+  id: ChiefJusticeIDCard
+  name: chief justice ID card
+  components:
+  - type: PresetIdCard
+    job: ChiefJustice
+  - type: Sprite
+    layers:
+    - state: default
+    - state: department
+      color: "#878787"
+    - state: subdepartment
+      color: "#CB0000"
+    - state: lawyer
+
+    sprite: _ft14/Overlay/Objects/Misc/id_cards.rsi
+
+- type: entity
+  parent: IDCardStandard
+  id: ProsecutorIDCard
+  name: presecutor ID card
+  components:
+  - type: PresetIdCard
+    job: Prosecutor
+  - type: Sprite
+    layers:
+    - state: default
+    - state: department
+      color: "#878787"
+    - state: subdepartment
+      color: "#CB0000"
+    - state: lawyer
+    sprite: _ft14/Overlay/Objects/Misc/id_cards.rsi
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: IDCardStandard
+  id: RoboticsIDCard
+  name: robotics ID card
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - state: department
+      color: "#C96DBF"
+    - state: subdepartment
+      color: "#952004"
+    - state: scientist
+    sprite: _ft14/Overlay/Objects/Misc/id_cards.rsi
+  - type: PresetIdCard
+    job: Roboticist

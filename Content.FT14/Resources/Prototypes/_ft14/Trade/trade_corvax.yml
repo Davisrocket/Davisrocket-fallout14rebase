@@ -1,0 +1,23 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: TrademachineCity
+  parent: Trademachine
+  name: Caravan Network Terminal
+  description: Trade terminal of the Caravan Network, their reach goes from the West Coast to the Midwest. Buy, sell, take contracts and grow your legend.
+  suffix: vendor, normal
+  components:
+  - type: NcStore
+    buyPresets:
+    - caravan_buy2
+    sellPresets:
+    - caravan_sell2
+    contractPresets:
+    - PresetBazar
+  # #Misfits Change — restored TownieShopkeeper access restriction (players must be shopkeeper to use terminal)
+  # #Misfits Add — track Hall of Fame roster for the tier contract system
+  - type: AccessReader
+    access:
+    - [ "TownieShopkeeper" ]
+  - type: NcContractRoster

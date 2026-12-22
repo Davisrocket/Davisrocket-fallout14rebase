@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Reactions/drinks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: reaction
+  id: IrishCarBomb
+  reactants:
+    Ale:
+      amount: 1
+    IrishCream:
+      amount: 1
+  products:
+    IrishCarBomb: 2
+
+- type: reaction
+  id: KiraSpecial
+  reactants:
+    JuiceLime:
+      amount: 1
+    JuiceOrange:
+      amount: 1
+    SodaWater:
+      amount: 1
+  products:
+    KiraSpecial: 3

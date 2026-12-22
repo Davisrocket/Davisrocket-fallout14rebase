@@ -1,0 +1,111 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Mobs/Player/ipc.yml
+# and Entities/Mobs/Player/silicon_base.yml (shared EE-layer folder) by Tools/f14port/extract.py.
+# #Cythisiax Edited - ported to nubody on the C-27 model: F14AppearanceIPC body on Wizden's BaseSpeciesMob (no blood,
+# breath or hunger). Dropped (no Wizden equivalent, EE silicon systems not ported): Silicon battery drain and
+# BatteryDrinker, PowerCellSlot battery, SiliconDownOnDead, SiliconEmitSoundOnDrained, DeadStartupButton,
+# EmitBuzzWhileDamaged, BatterySlotRequiresLock, EncryptionHolderRequiresLock, Lock, KillOnOverheat, PsionicInsulation,
+# OfferItem, Mood, LanguageKnowledge (RobotTalk), the ipc inventory template (the human one is used).
+
+- type: entity
+  id: MobIPC
+  parent: [F14AppearanceIPC, BaseSpeciesMob]
+  name: Urist McPositronic
+  description: A positronic brain in a metal body.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Icon
+    sprite: _ft14/Mobs/Species/IPC/parts.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: IPC
+  - type: Injurable
+    damageContainer: Silicon
+  - type: DamageVisuals # Silicon container supports Brute only; override the inherited Brute+Burn species visuals
+    thresholds: [ 10, 20, 30, 50, 70, 100 ]
+    targetLayers:
+    - "enum.HumanoidVisualLayers.Chest"
+    - "enum.HumanoidVisualLayers.Head"
+    - "enum.HumanoidVisualLayers.LArm"
+    - "enum.HumanoidVisualLayers.LLeg"
+    - "enum.HumanoidVisualLayers.RArm"
+    - "enum.HumanoidVisualLayers.RLeg"
+    damageOverlayGroups:
+      Brute:
+        sprite: Mobs/Effects/brute_damage.rsi
+        color: "#555555AA"
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      119.999: Critical # TO make it almost impossible
+      120: Dead
+    stateAlertDict:
+      Alive: BorgHealth
+      Critical: BorgCrit
+      Dead: BorgDead
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      60: 0.75
+      90: 0.5
+      120: 0.3
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 4
+    baseSprintSpeed: 3
+  - type: TypingIndicator
+    proto: robot
+  - type: Speech
+    speechVerb: Robotic
+    speechSounds: Pai
+  - type: Vocal
+    wilhelm: "/Audio/_ft14/Voice/IPC/wilhelm_ee.ogg"
+    emoteSounds: UnisexSilicon
+  - type: SiliconInternalRadio
+  - type: EncryptionKeyHolder
+    keySlots: 4
+    keysExtractionMethod: Cutting
+    keysUnlocked: false
+  - type: ActiveRadio
+  - type: IntrinsicRadioReceiver
+  - type: IntrinsicRadioTransmitter
+  - type: Repairable
+  - type: ZombieImmune
+  - type: ProtectedFromStepTriggers
+  - type: Deathgasp
+    prototype: SiliconDeathgasp
+  - type: RangedDamageSound
+    soundGroups:
+      Brute:
+        collection: MetalBulletImpact
+    soundTypes:
+      Heat:
+        collection: MetalLaserImpact
+  - type: MeleeWeapon
+    soundHit:
+      collection: Punch
+    damage:
+      types:
+        Blunt: 6 # It's tough.
+  - type: Fixtures
+    fixtures: # TODO: This needs a second fixture just for mob collisions.
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.35
+        density: 185
+        restitution: 0.0
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: Tag
+    tags:
+    - CanPilot
+    - FootstepSound
+    - DoorBumpOpener
+    - SiliconEmotes
+
+- type: damageModifierSet
+  id: IPC
+  coefficients:
+    Poison: 0
+    Cold: 0.2
+    Heat: 2
+    Shock: 2.5

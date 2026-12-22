@@ -1,0 +1,16 @@
+- type: gameMap
+  id: Wave1
+  mapName: 'Wave 1'
+  mapPath: /Maps/_ft14/wave1.yml
+  minPlayers: 0
+  stations:
+    Station:
+      stationProto: FalloutStation
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Super Duper Mart'
+# pending-ref:         - type: StationJobs
+# pending-ref:           overflowJobs:
+# pending-ref:             - Survivor
+# pending-ref:           availableJobs:
+# pending-ref:             Survivor: [ -1, -1 ]

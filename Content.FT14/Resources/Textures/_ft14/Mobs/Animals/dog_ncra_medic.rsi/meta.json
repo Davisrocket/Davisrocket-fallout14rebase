@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Kitbashed from sprites taken at https://github.com/cmss13-devs/cmss13. Sit and lay states edited from the standing sprite by Cythisiax.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "k9_medic",
+      "directions": 4
+    },
+    {
+      "name": "k9_medic_dead"
+    },
+    {
+      "name": "k9_medic_sit",
+      "directions": 4
+    },
+    {
+      "name": "k9_medic_lay",
+      "directions": 4
+    }
+  ]
+}

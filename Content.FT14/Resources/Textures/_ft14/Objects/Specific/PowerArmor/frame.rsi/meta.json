@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "license": "CC-BY-NC-SA-3.0",
+  "copyright": "Taken from mojave-sun-13 at https://github.com/Mojave-Sun/mojave-sun-13/blob/8fb5efc941504c6ad498acc48eccfc892398c287/mojave/icons/mob/large-worn-icons/32x48/armor.dmi (state frame); cropped to 32x32 (bottom aligned) and split into regions for the modular PA frame",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "frame",
+      "directions": 4
+    },
+    {
+      "name": "frame-torso",
+      "directions": 4
+    },
+    {
+      "name": "frame-arm-left",
+      "directions": 4
+    },
+    {
+      "name": "frame-arm-right",
+      "directions": 4
+    },
+    {
+      "name": "frame-leg-left",
+      "directions": 4
+    },
+    {
+      "name": "frame-leg-right",
+      "directions": 4
+    },
+    {
+      "name": "icon"
+    }
+  ]
+}

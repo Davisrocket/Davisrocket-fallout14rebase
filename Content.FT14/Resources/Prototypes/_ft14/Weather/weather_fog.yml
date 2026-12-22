@@ -1,0 +1,169 @@
+# #Cythisiax Added - fork PR #81 weather pack, converted from EE weather prototypes to Wizden weather status effect entities (same layout as ../weather.yml).
+# fog and haze weathers, all drawn with the fog shader and kept out of the random rotation for now
+
+- type: entity
+  parent: WeatherBase
+  id: FogBank
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: ashfall_light
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -9
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 285
+    visibilityClearRadius: 5
+    visibilityClearBuffer: 3
+    message: weather-fog-bank
+  - type: FogLook
+    density: 0.75
+    bankScale: 16
+    drift: 0.3
+    wind: 0.25
+    pulse: 0.15
+    glow: 0
+    dark: 0.1
+    fogColor: "#C9CDD0"
+    darkColor: "#8A9096"
+
+- type: entity
+  parent: WeatherBase
+  id: FogLight
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: ashfall_light
+    sound:
+      path: /Audio/Effects/Weather/wind_2_1.ogg
+      params:
+        loop: true
+        volume: -12
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 283
+    message: weather-fog-light
+  - type: FogLook
+    density: 0.3
+    bankScale: 20
+    drift: 0.2
+    wind: 0.15
+    pulse: 0.1
+    glow: 0
+    dark: 0
+    fogColor: "#DCE0E3"
+    darkColor: "#A8AEB3"
+
+- type: entity
+  parent: WeatherBase
+  id: RadFog
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: fallout
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 320
+    radioactive: true
+    visibilityClearRadius: 6
+    visibilityClearBuffer: 3
+    showMessage: true
+    sender: weather-announcement
+    message: weather-fog-rad
+  - type: FogLook
+    density: 0.65
+    bankScale: 13
+    drift: 0.25
+    wind: 0.2
+    pulse: 0.7
+    glow: 0.8
+    motes: 0.6
+    dark: 0.2
+    fogColor: "#8FB06A"
+    glowColor: "#B3FF4A"
+    darkColor: "#3E5A2A"
+
+- type: entity
+  parent: WeatherBase
+  id: WildfireSmoke
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: ashfall
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -8
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 325
+    visibilityClearRadius: 6
+    visibilityClearBuffer: 3
+    showMessage: true
+    sender: weather-announcement
+    message: weather-fog-smoke
+  - type: FogLook
+    density: 0.7
+    bankScale: 15
+    drift: 0.5
+    wind: 0.5
+    pulse: 0.3
+    glow: 0.55
+    embers: 0.45
+    dark: 0.75
+    fogColor: "#B5703A"
+    glowColor: "#FF8A2A"
+    darkColor: "#3B2616"
+
+- type: entity
+  parent: WeatherBase
+  id: TheCloud
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: ashfall_heavy
+    sound:
+      path: /Audio/Effects/Weather/snowstorm.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 305
+    visibilityClearRadius: 4
+    visibilityClearBuffer: 3
+    showMessage: true
+    sender: weather-announcement
+    message: weather-fog-cloud
+    # visual only, no damage on purpose
+  - type: FogLook
+    density: 0.92
+    bankScale: 11
+    drift: 0.22
+    wind: 0.18
+    pulse: 0.5
+    glow: 0.35
+    motes: 0.1
+    dark: 0.8
+    fogColor: "#9A1A1A"
+    glowColor: "#E03A2A"
+    darkColor: "#3A0707"

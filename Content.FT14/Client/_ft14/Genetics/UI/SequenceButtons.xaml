@@ -1,0 +1,9 @@
+<!--
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<ScrollContainer x:Class="Content.Client._ft14.Genetics.UI.SequenceButtons" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns="https://spacestation14.io"
+        SetHeight="160"
+        SetWidth="200">
+    <GridContainer Name="Buttons" Columns="2" VerticalExpand="True"/> <!-- Populated at runtime -->
+</ScrollContainer>

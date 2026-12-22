@@ -1,0 +1,19 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Species/felinid.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# pending-ref: - type: species
+# pending-ref:   id: Felinid
+# pending-ref:   name: species-name-felinid
+# pending-ref:   roundStart: false
+# pending-ref:   prototype: MobFelinid
+# pending-ref:   sprites: MobHumanSprites
+# pending-ref:   defaultSkinTone: "#c0967f"
+# pending-ref:   markingLimits: MobFelinidMarkingLimits
+# pending-ref:   dollPrototype: MobFelinidDummy
+# pending-ref:   skinColoration: HumanToned
+# pending-ref:   minHeight: 0.65
+# pending-ref:   defaultHeight: 0.8
+# pending-ref:   maxHeight: 1.1
+# pending-ref:   minWidth: 0.6
+# pending-ref:   defaultWidth: 0.8
+# pending-ref:   maxWidth: 1.15

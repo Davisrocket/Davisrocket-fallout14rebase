@@ -1,0 +1,81 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Roles/Jobs/Command/blueshield_officer.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: job
+  id: BlueshieldOfficer
+  name: f14-job-blueshieldofficer-name
+  description: "f14-job-blueshieldofficer-description"
+  playTimeTracker: JobBlueshieldOfficer
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: Command
+    time: 15h
+  - !type:DepartmentTimeRequirement
+    department: Medical
+    time: 15h
+  - !type:DepartmentTimeRequirement
+    department: Security
+    time: 15h
+  weight: 20
+  startingGear: BlueshieldOfficerGear
+  icon: "JobIconBlueshield"
+  requireAdminNotify: true
+  joinNotifyCrew: true
+  supervisors: job-supervisors-centcom
+  canBeAntag: false
+  access:
+  - Security
+  - Brig
+  - External
+  - Cryogenics
+  - Maintenance
+  - Engineering
+  - Medical
+  - Research
+  - Cargo
+  - Command
+  - CentralCommand
+  - BlueshieldOfficer
+  special:
+  - !type:AddImplantSpecial
+    implants: [MindShieldImplant]
+  - !type:AddComponentSpecial
+    components:
+    - type: CommandStaff
+    - type: CPRTraining
+  afterLoadoutSpecial:
+  - !type:ModifyEnvirosuitSpecial
+    charges: 8
+  - !type:ModifyEnvirohelmSpecial
+    powerCell: PowerCellHigh
+  setPreference: false
+
+- type: startingGear
+  id: BlueshieldOfficerGear
+  subGear:
+  - BlueshieldPlasmamanGear
+  equipment:
+    wallet: N14Wallet
+    back: ClothingBackpackBlueshield
+    jumpsuit: ClothingUniformJumpsuitBlueshieldOfficer
+    shoes: ClothingShoesBootsCombatFilled
+    eyes: ClothingEyesGlassesMedSec
+    ears: ClothingHeadsetCentCom
+    gloves: ClothingHandsGlovesCombat
+    id: BlueshieldPDA
+    pocket1: UniqueBlueshieldOfficerLockerTeleporter
+
+    #outerClothing: ClothingBlueshieldArmourVest
+    #ears: ClothingHeadsetAltCommand
+    #belt: ClothingBeltSecurityFilled
+    #pocket1: WeaponPistolMk58
+    #pocket2: DeathAcidifierImplanter
+
+- type: startingGear
+  id: BlueshieldPlasmamanGear
+  parent: BasePlasmamanGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: ClothingUniformEnvirosuitBlueshield
+    head: ClothingHeadEnvirohelmBlueshield
+    gloves: ClothingHandsGlovesEnviroglovesBlack

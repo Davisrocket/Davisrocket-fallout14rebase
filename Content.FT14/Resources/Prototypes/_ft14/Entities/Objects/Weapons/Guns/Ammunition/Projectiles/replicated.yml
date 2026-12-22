@@ -1,0 +1,14 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Objects/Weapons/Guns/Ammunition/Projectiles/replicated.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: BulletLightRifleReplicated
+  name: replicated bullet (.20 rifle)
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: Projectile
+      damage:
+        types:
+          Piercing: 5
+          Blunt: 7

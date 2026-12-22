@@ -1,0 +1,8 @@
+<DefaultWindow xmlns="https://spacestation14.io"
+               xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+               x:Class="Content.Client._ft14.DeviceNetwork.UI.DeviceCustomFrequencyWindow" Title="{Loc ui-device-custom-frequency-title}">
+    <BoxContainer Orientation="Vertical" SeparationOverride="4">
+        <BoxContainer Name="FrequencyContainer" Orientation="Horizontal"></BoxContainer>
+        <Button Name="SetFrequencyButton" Text="{Loc ui-device-custom-frequency-set}" />
+    </BoxContainer>
+</DefaultWindow>

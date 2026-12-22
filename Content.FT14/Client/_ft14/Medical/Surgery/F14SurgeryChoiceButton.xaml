@@ -1,0 +1,13 @@
+<!-- #Cythisiax Added - surgery window, reworked from the fork's Content.Client/_Shitmed/Medical/Surgery. AGPL-3.0, see Content.FT14/LICENSE-AGPLv3.txt. -->
+<Control
+    xmlns="https://spacestation14.io"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="Content.Client._ft14.Medical.Surgery.F14SurgeryChoiceButton">
+    <Button Name="Button" Access="Public" HorizontalExpand="True" StyleClasses="ButtonSquare">
+        <BoxContainer Orientation="Horizontal">
+            <TextureRect Name="Icon" Margin="1" />
+            <Control MinWidth="5" />
+            <RichTextLabel Name="NameLabel" VerticalAlignment="Center" />
+        </BoxContainer>
+    </Button>
+</Control>

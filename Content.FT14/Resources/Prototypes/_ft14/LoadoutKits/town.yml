@@ -1,0 +1,60 @@
+# #Cythisiax Added - Town loadout list, replaces the old Undecided Town Guard pocket kit. Guards and the
+# Marshal both got the same kit before, so both can pick any gun, helmet, coat and cloak it used to hand out.
+# The lawbringer machine gun set was already switched off in the old kit so it stays out here too.
+- type: loadoutKit
+  id: Town
+  jobTiers:
+    TownDeputy: 1
+    TownSheriff: 2
+    # #Cythisiax Added - town civilians, their picks are their own starting clothes and bags
+    WastelandBartender: 1
+    WastelandReporter: 1
+    Ambassador: 1
+    TownCourier: 1
+    TownDoctor: 1
+    TownMayor: 1
+    TownMechanic: 1
+    TownShopkeeper: 1
+    TownShopkeeperHelper: 1
+    Townsperson: 1
+    WastelandChaplain: 1
+    WastelandFarmer: 1
+  parent: Default # #Cythisiax Added - slots come from the Default kit
+  sections:
+  - name: Town Guard armory
+    jobs: [TownDeputy, TownSheriff] # #Cythisiax Added - civilians do not get the guard armory
+    entries:
+    - { id: N14WeaponSniper45-70BrushGun, slot: Primary, tier: 1 } # ceremonial kit
+    - { id: N14WeaponSMG9mmCanadian, slot: Primary, tier: 1 } # patrol kit
+    - { id: N14WeaponShotgunBlowback, slot: Primary, tier: 1 } # breacher kit
+    - { id: N14WeaponRifle762Fal, slot: Primary, tier: 1 } # riot kit
+    - { id: N14WeaponRevolver44Magnum, slot: Secondary, tier: 1 }
+    - { id: N14WeaponPistolWebley, slot: Secondary, tier: 1 }
+    - { id: N14WeaponRevolver45-70Hunter, slot: Secondary, tier: 1 }
+    - { id: N14ClothingHeadHatTownGuard, slot: Helmet, tier: 1 }
+    - { id: N14ClothingHeadTownGuardBrodie, slot: Helmet, tier: 1 }
+    - { id: N14ClothingHeadTownGuardBrodieCover, slot: Helmet, tier: 1 }
+    - { id: N14ClothingHeadTownGuardBrodieVisor, slot: Helmet, tier: 1 }
+    - { id: N14ClothingOuterTownGuardCoat, slot: Armor, tier: 1 }
+    - { id: N14ClothingOuterTownGuardLight, slot: Armor, tier: 1 }
+    - { id: N14ClothingOuterTownGuardRiot, slot: Armor, tier: 1 }
+    - { id: N14ClothingNeckTownGuardMantle, slot: Neck, tier: 1 }
+    - { id: N14ClothingNeckTownGuardCloak, slot: Neck, tier: 1 }
+  # #Cythisiax Added - own headset from each job's starting gear
+  - name: Town headset
+    entries:
+    - { id: MisfitsClothingHeadsetTown, slot: Radio, jobs: [WastelandBartender, WastelandReporter, Ambassador, TownDoctor, TownMayor, TownMechanic, TownShopkeeper, TownShopkeeperHelper, Townsperson, WastelandChaplain, WastelandFarmer] }
+    - { id: MisfitsClothingHeadsetWastelandScrap, slot: Radio, jobs: [TownCourier] }
+  # #Cythisiax Added - plain clothes other civilians start in, no armour on any of them
+  - name: Town civilian clothes
+    entries:
+    - { id: ClothingHeadHatTophat, slot: Helmet, jobs: [WastelandBartender, WastelandReporter, Ambassador, TownCourier, TownMechanic, TownShopkeeper, TownShopkeeperHelper, Townsperson, WastelandChaplain, WastelandFarmer] }
+    - { id: N14ClothingBootsLeather, slot: Boots, jobs: [WastelandBartender, WastelandReporter, TownCourier, TownMechanic, TownShopkeeper, TownShopkeeperHelper, Townsperson, WastelandChaplain, WastelandFarmer] }
+  # #Cythisiax Added - pieces that stay with the one job that starts in them
+  - name: Town job clothes
+    entries:
+    - { id: ClothingUniformJumpsuitLawyerBlack, slot: Uniform, jobs: [Ambassador] }
+    - { id: ClothingHandsGlovesColorBlack, slot: Gloves, jobs: [Ambassador] }
+    - { id: ClothingHandsGlovesColorYellow, slot: Gloves, jobs: [TownMechanic] }
+    - { id: N14ClothingOuterCoatLab, slot: Armor, jobs: [TownDoctor] }
+    - { id: ClothingOuterApronBotanist, slot: Armor, jobs: [WastelandFarmer] }

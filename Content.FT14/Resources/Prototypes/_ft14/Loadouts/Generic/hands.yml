@@ -1,0 +1,91 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHandsColorWhite
+  dummyEntity: ClothingHandsGlovesColorWhite
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - Plasmaman
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHandsColorWhite
+  items:
+    - ClothingHandsGlovesColorWhite
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHandsColorYellowBudget
+  dummyEntity: ClothingHandsGlovesColorYellowBudget
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Passenger
+- type: f14LoadoutGear
+  id: LoadoutHandsColorYellowBudget
+  items:
+    - ClothingHandsGlovesColorYellowBudget
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHandsGlovesLeather
+  dummyEntity: ClothingHandsGlovesLeather
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHandsGlovesLeather
+  items:
+    - ClothingHandsGlovesLeather
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHandsGlovesPowerglove
+  dummyEntity: ClothingHandsGlovesPowerglove
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHandsGlovesPowerglove
+  items:
+    - ClothingHandsGlovesPowerglove
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHandsGlovesRobohands
+  dummyEntity: ClothingHandsGlovesRobohands
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHandsGlovesRobohands
+  items:
+    - ClothingHandsGlovesRobohands
+  exclusive: true
+  customColorTint: true

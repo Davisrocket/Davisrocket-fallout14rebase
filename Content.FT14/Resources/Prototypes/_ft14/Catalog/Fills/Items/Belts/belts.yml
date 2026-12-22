@@ -1,0 +1,26 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Catalog/Fills/Items/Belts/belts.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: ClothingBeltKatanaSheathFilled
+  parent: ClothingBeltKatanaSheath
+  suffix: Filled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+# pending-ref:             - id: Wakizashi
+            - id: Katana
+
+- type: entity
+  id: ClothingBeltKatanaSheathFilledHoS
+  parent: ClothingBeltKatanaSheathFilled
+  suffix: Filled
+  name: antique katana sheaths
+  description: An ornate belt, wrapped in gold filigree, with a ribbon made from a stasis-field preserved swatch of linen. The history of this sheath has been lost to time.
+  components:
+    - type: StealTarget
+      stealGroup:
+        - HoSAntiqueWeapon

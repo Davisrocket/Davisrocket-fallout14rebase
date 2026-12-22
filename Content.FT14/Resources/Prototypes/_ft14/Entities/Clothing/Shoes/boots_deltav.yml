@@ -1,0 +1,26 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/Shoes/boots.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingShoesBaseButcherable
+  id: ClothingShoesBootsRyuzo
+  name: rugged fur boots
+  description: These would be perfect for chilly winter walks out in the forests - if they still existed, that is.
+  suffix: ADMIN ONLY, DO NOT MAP
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Shoes/Boots/ryuzoboots.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Shoes/Boots/ryuzoboots.rsi
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClothingShoesBaseButcherable
+  id: ClothingShoesBootsFishing
+  name: fishing boots
+  description: Smells fishy!
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Shoes/Boots/fishing_boots_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Shoes/Boots/fishing_boots_deltav.rsi

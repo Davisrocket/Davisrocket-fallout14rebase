@@ -1,0 +1,17 @@
+- type: entity
+  id: MisfitsActionSuicideVestDetonate
+  name: Detonate vest
+  description: Arms the vest you're wearing. Once the countdown starts there's no going back.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 0.5
+    itemIconStyle: BigAction
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Clothing/OuterClothing/suicide_vest.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:SuicideVestDetonateEvent
+  parent: BaseAction

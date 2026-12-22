@@ -1,0 +1,234 @@
+# #Cythisiax Added - Things on board the train people can use. Horn cord, schedule board, ticket machine, fare doors, conductor console and engine hatch.
+
+- type: entity
+  id: N14TrainHornCord
+  name: horn cord
+  description: Pull it and the whole wasteland hears the train coming.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wallmount
+  components:
+  - type: WallMount
+    arc: 360
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    canCollide: false
+  - type: Fixtures
+  - type: Sprite
+    drawdepth: SmallObjects
+    sprite: Structures/Wallmounts/switch.rsi
+    state: "on"
+  - type: Transform
+    anchored: true
+  - type: TrainHornCord
+
+- type: entity
+  id: N14TrainScheduleBoard
+  name: train schedule board
+  description: Chalked up times for the Wendover Rail. Look closer to see where the train is headed.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: WallMount
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/noticeboard.rsi
+    layers:
+    - state: noticeboard
+    - state: notice-3
+  - type: InteractionOutline
+  - type: Clickable
+  - type: Transform
+    anchored: true
+  - type: TrainScheduleBoard
+
+- type: entity
+  parent: BaseItem
+  id: N14TrainTicket
+  name: train ticket
+  description: A Wendover Rail ticket. Good for one leg of a trip, punched at the door.
+  components:
+  - type: Sprite
+    sprite: Objects/Misc/bureaucracy.rsi
+    state: paper_receipt_words
+  - type: Item
+    size: Tiny
+  - type: TrainTicket
+
+- type: entity
+  id: N14TrainTicketMachine
+  name: ticket machine
+  description: An old vending machine rigged to sell Wendover Rail tickets. Feed it caps.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Machines/VendingMachines/vendors.rsi
+    state: cigarette
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.25,-0.45,0.25,0.45"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: Transform
+    anchored: true
+    noRot: true
+  - type: TrainTicketMachine
+
+- type: entity
+  id: N14TrainConductorConsole
+  name: conductor console
+  description: Where the conductor tells the train where to go. Only works for the conductor.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Machines/Terminals/terminal.rsi
+    layers:
+    - state: computer
+    - state: screens
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.3,-0.3,0.3,0.3"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: Transform
+    anchored: true
+  - type: ActivatableUI
+    key: enum.TrainConsoleUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.TrainConsoleUiKey.Key:
+        type: TrainConsoleBoundUserInterface
+  - type: TrainConsole
+
+- type: entity
+  id: N14TrainEnginePanel
+  name: engine hatch
+  description: The hatch over the train's engine works. If the engine dies on the line, a wrench in here gets it going again.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Machines/ms13_modular.rsi
+    layers:
+    - state: box
+    - state: dials
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.35,-0.35,0.35,0.35"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: Transform
+    anchored: true
+  - type: TrainEnginePanel
+
+# #Cythisiax Added - the angled hull pieces that give each end of the train its pointed nose
+- type: entity
+  id: N14TrainNose
+  name: train nose
+  description: The angled steel nose of the train. Built to shove junk off the rails.
+  suffix: train, unbreakable
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wall
+  components:
+  - type: Transform
+    anchored: true
+  - type: Clickable
+  - type: Tag
+    tags:
+    - Wall
+  - type: Sprite
+    drawdepth: Walls
+    sprite: _ft14/Structures/train_nose.rsi
+    state: nose
+  - type: Icon
+    sprite: _ft14/Structures/train_nose.rsi
+    state: nose
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PolygonShape
+            vertices:
+            - "-0.5,-0.5"
+            - "0.5,0.5"
+            - "0.5,-0.5"
+        mask:
+        - FullTileMask
+        layer:
+        - WallLayer
+
+# #Cythisiax Added - the big engine in the engine room. Just for looks and the hum, it doesn't make power.
+- type: entity
+  id: N14TrainEngineBlock
+  name: train engine
+  description: A rusted old engine block, rattling and hot. It keeps the whole train moving.
+  categories: [ HideSpawnMenu ]
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Sprite
+    sprite: _ft14/Structures/Power/32x48_machines.rsi
+    drawdepth: Objects
+    offset: 0,0.25
+    state: generator_rust
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+            bounds: "-0.45,-0.45,0.45,0.45"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: AmbientSound
+    enabled: true
+    volume: -6
+    range: 6
+    sound:
+      path: /Audio/Ambience/Objects/engine_hum.ogg

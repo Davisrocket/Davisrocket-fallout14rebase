@@ -1,0 +1,614 @@
+# ============================================================================
+# MEDICINE / SURVIVAL
+# ============================================================================
+
+# Broad-spectrum medicine refined from Penicillin and Antiseptic.
+- type: reaction
+  id: ReactionAntibiotics
+  reactants:
+    Penicillin:
+      amount: 2
+    Antiseptic:
+      amount: 2
+    Water:
+      amount: 1
+  products:
+    Antibiotics: 5
+
+- type: reaction
+  id: ReactionRadShield
+  minTemp: 354
+  reactants:
+    Antiseptic:
+      amount: 3
+    Water:
+      amount: 1
+    ExtractFungusRad:
+      amount: 2
+    RadX:
+      amount: 3
+    Uranium:
+      amount: 1
+      catalyst: true
+  products:
+    RadShield: 9
+
+# Rare, high-tech emergency decontaminant.
+- type: reaction
+  id: ReactionX111Compound
+  minTemp: 434
+  reactants:
+    RadAway:
+      amount: 2
+    RadX:
+      amount: 1
+    Hyronalin:
+      amount: 1
+    Promethine:
+      amount: 1
+    Antidote:
+      amount: 1
+    Uranium:
+      amount: 1
+      catalyst: true
+  products:
+    X111Compound: 4
+
+# Fallout: New Vegas canon: Jet + Purified Water.
+- type: reaction
+  id: ReactionRushingWater
+  reactants:
+    Jet:
+      amount: 1
+    Water:
+      amount: 1
+    Fixer:
+      amount: 1
+  products:
+    RushingWater: 2
+
+- type: reaction
+  id: ReactionBloodShield
+  reactants:
+    ExtractCactusWater:
+      amount: 1
+    ExtractFungus:
+      amount: 1
+    ExtractBroc:
+      amount: 1
+  products:
+    BloodShield: 3
+
+- type: reaction
+  id: ReactionBarkskinPowder
+  reactants:
+    ExtractDatura:
+      amount: 2
+    ExtractStarlightBerries: #bro who changed the recipe of my OC chem do not steal, making it ask for fire ant nectar is just telling us to never make it.
+      amount: 2
+    ExtractFungus:
+      amount: 2
+  products:
+    BarkskinPowder: 4
+# Laboratory shortcut for the field-crafted tourniquet.
+# Field crafting below is closer to canon: buffalo gourd + binding material.
+- type: reaction
+  id: ReactionSnakebiteTourniquet
+  reactants:
+    ExtractBuffaloGourd:
+      amount: 1
+    Antiseptic:
+      amount: 1
+  products:
+    SnakebiteTourniquet: 2
+
+# Lonesome Road canon: vodka + jalapeno + white horsenettle.
+# Glowpepper is N14's wasteland hot-pepper substitute.
+# Ethanol since Vodka is a very limited resource.
+- type: reaction
+  id: ReactionFieryPurgative
+  minTemp: 354
+  reactants:
+    Ethanol:
+      amount: 1
+    ExtractGlowpepper:
+      amount: 1
+    ExtractWhiteHorsenettle:
+      amount: 1
+  products:
+    FieryPurgative: 3
+
+# Fallout 4 canon: 3 Antiseptic + 1 Blood Pack + 2 Purified Water +
+# 2 RadAway + 1 Stimpak. Blood and Stimpak represent those container items.
+- type: reaction
+  id: ReactionRefreshingBeverage
+  minTemp: 354
+  reactants:
+    Antiseptic:
+      amount: 3
+    Blood:
+      amount: 3
+    Water:
+      amount: 2
+    RadAway:
+      amount: 3
+    SuperStimpak:
+      amount: 2
+    Antidote:
+      amount: 1
+  products:
+    RefreshingBeverage: 9
+
+# Fallout 76-inspired irradiated blood-pack mixture.
+- type: reaction
+  id: ReactionGlowingBloodPack
+  reactants:
+    Blood:
+      amount: 3
+    Antiseptic:
+      amount: 2
+    RadX:
+      amount: 1
+    Uranium:
+      amount: 1
+      catalyst: true
+  products:
+    GlowingBloodPack: 4
+
+# Fallout 4 herbal anodyne adapted to available N14 flora.
+# Carrot, fungus, nettle and razorgrain stand in for carrot flower, glowing fungus,
+# thistle/melon blossom and wild razorgrain.
+- type: reaction
+  id: ReactionHerbalAnodyne
+  reactants:
+    ExtractCarrot:
+      amount: 2
+    ExtractFungusRad:
+      amount: 1
+    ExtractNettle:
+      amount: 2
+    ExtractRazorgrainFlour:
+      amount: 1
+    Water:
+      amount: 2
+  products:
+    HerbalAnodyne: 8
+
+# Fallout 4 herbal antimicrobial adapted to available N14 flora.
+- type: reaction
+  id: ReactionHerbalAntimicrobial
+  reactants:
+    ExtractCarrot:
+      amount: 1
+    ExtractFungusRad:
+      amount: 1
+    ExtractBuffaloGourd:
+      amount: 2
+    ExtractNettle:
+      amount: 1
+    Water:
+      amount: 2
+  products:
+    HerbalAntimicrobial: 7
+
+# Fallout 4 herbal stimulant adapted to available N14 flora.
+- type: reaction
+  id: ReactionHerbalStimulant
+  reactants:
+    ExtractFungusRad:
+      amount: 1
+    ExtractBuffaloGourd:
+      amount: 1
+    ExtractNettle:
+      amount: 1
+    ExtractRazorgrainFlour:
+      amount: 2
+    Water:
+      amount: 2
+  products:
+    HerbalStimulant: 7
+
+# Fallout 76 canon uses blood sac + bloodleaf + glass + steel.
+# Blood and Broc substitute for blood sac/bloodleaf while Silicon/Iron retain the
+# manufactured transfusion-pack feel.
+- type: reaction
+  id: ReactionSkeetoSpit
+  reactants:
+    Blood:
+      amount: 2
+    ExtractBroc:
+      amount: 2
+    Silicon:
+      amount: 1
+    Iron:
+      amount: 1
+    Epinephrine:
+      amount: 1
+  products:
+    SkeetoSpit: 5
+
+# Wasteland-grown Penicillin from fungal culture.
+- type: reaction
+  id: ReactionPenicillin
+  reactants:
+    ExtractFungus:
+      amount: 2
+    Sugar:
+      amount: 1
+    Water:
+      amount: 1
+  products:
+    Penicillin: 4
+
+# Prussian-blue inspired ferric pigment chemistry.
+- type: reaction
+  id: ReactionPrussianBlue
+  minTemp: 340
+  reactants:
+    Iron:
+      amount: 2
+    Carbon:
+      amount: 2
+    Nitrogen:
+      amount: 2
+    Hyronalin:
+      amount: 1
+  products:
+    PrussianBlue: 6
+
+# Original  wasteland remedy.
+- type: reaction
+  id: ReactionPilgrimsRemedy
+  reactants:
+    ExtractAgaveNectar:
+      amount: 1
+    ExtractBroc:
+      amount: 1
+    ExtractXander:
+      amount: 1
+    ExtractFungus:
+      amount: 1
+    Water:
+      amount: 1
+  products:
+    PilgrimsRemedy: 5
+
+# Fallout 76-inspired basic healing salve, translated to N14 medicinal flora.
+- type: reaction
+  id: ReactionHealingSalve
+  minTemp: 330
+  reactants:
+    ExtractBroc:
+      amount: 1
+    ExtractXander:
+      amount: 1
+    ExtractAgaveNectar:
+      amount: 1
+  products:
+    HealingSalve: 2
+
+# DAYTRIPPER
+# Cheap recreational psychoactive chem.
+- type: reaction
+  id: Daytripper
+  impact: Low
+  reactants:
+    Mentats:
+      amount: 1
+    NukaCola:
+      amount: 1
+    Ethanol:
+      amount: 1
+    Sugar:
+      amount: 1
+  products:
+    Daytripper: 4
+
+# ============================================================================
+# COMBAT / PERFORMANCE CHEMS
+# ============================================================================
+
+# Fury is canonically made with a Berserk syringe + Buffout in Fallout 4.
+#  already has Berserkermix, so use the real server precursor instead of
+# approximating it with Psycho. This also makes Fury meaningfully expensive.
+- type: reaction
+  id: ReactionFury
+  minTemp: 340
+  reactants:
+    Berserkermix:
+      amount: 3
+    Buffout:
+      amount: 2
+    MedX:
+      amount: 1
+  products:
+    Fury: 3
+
+# Calmex is rare/non-craftable in Fallout 4; this is a  chemistry route.
+- type: reaction
+  id: ReactionCalmex
+  minTemp: 354
+  reactants:
+    Mentats:
+      amount: 2
+    MedX:
+      amount: 2
+    Daytripper:
+      amount: 1
+    Ethanol:
+      amount: 1
+  products:
+    Calmex: 4
+
+# Fallout 4 canon: Acid x2 + Nuka-Cola x1 + Psycho x1.
+- type: reaction
+  id: ReactionOverdrive
+  minTemp: 340
+  reactants:
+    SulfuricAcid:
+      amount: 2
+    NukaCola:
+      amount: 2
+    MedX:
+      amount: 2
+    Epinephrine:
+      amount: 1
+  products:
+    Overdrive: 4
+
+# X-Cell was a pre-war prototype and is not normally craftable.
+# This route intentionally consumes two of ' own premium precursors:
+# Berserkermix supplies the extreme physical stimulant base while Promethine
+# supplies the advanced cellular stabilizer. A batch should hurt to lose.
+- type: reaction
+  id: ReactionXCell
+  minTemp: 374
+  reactants:
+    Buffout:
+      amount: 2
+    MentatsBerry:
+      amount: 2 # Prevents Bufftats reaction pre-empting X-Cell
+    Daytripper:
+      amount: 2
+    RadX:
+      amount: 2
+    Epinephrine:
+      amount: 2
+    MedX:
+      amount: 1
+    Jet:
+      amount: 1
+    Berserkermix:
+      amount: 2
+    Promethine:
+      amount: 1
+  products:
+    XCell: 5
+
+# Crank has no canonical Fallout crafting formula; server-original stimulant route.
+- type: reaction
+  id: ReactionCrank
+  minTemp: 354
+  reactants:
+    Epinephrine:
+      amount: 1
+    NukaColaQuantum:
+      amount: 1
+    Ethanol:
+      amount: 1
+  products:
+    Crank: 3
+
+# ============================================================================
+# CUSTOM POISONS / ANTIDOTES / EMERGENCY MEDICINE
+# ============================================================================
+
+- type: reaction
+  id: ReactionGhostcapExtract
+  reactants:
+    ExtractFungus:
+      amount: 2
+    ExtractDatura:
+      amount: 1
+  products:
+    GhostcapExtract: 3
+
+# Black Goo is used as the toxic carrier. Since blackgoo itself destroys valuable
+# healing medicine during synthesis, this makes Widows' Mercy costly even before
+# the creature venoms are added.
+- type: reaction
+  id: ReactionWidowsMercy
+  reactants:
+    blackgoo:
+      amount: 2
+    N14CazadorAcid:
+      amount: 2
+    NightstalkerBlood:
+      amount: 1
+    ExtractDatura:
+      amount: 2
+    ExtractWhiteHorsenettle:
+      amount: 2
+  products:
+    WidowsMercy: 2
+
+# Black Goo serves as the unstable medical-toxin base, then ireAntNectar and datura
+# turn it into a fast, aggressive poison.
+- type: reaction
+  id: ReactionRedBellPoison
+  reactants:
+    blackgoo:
+      amount: 1
+    N14FireAntNectar:
+      amount: 2
+    N14CazadorAcid:
+      amount: 1
+    ExtractDatura:
+      amount: 2
+    ExtractGlowpepper:
+      amount: 2
+  products:
+    RedBellPoison: 2
+
+# Concentrated hybrid venom. Kept simple so it can also plausibly be harvested/synthesized.
+- type: reaction
+  id: ReactionAshViperVenom
+  reactants:
+    NightstalkerBlood:
+      amount: 2
+    N14FireAntNectar:
+      amount: 2
+    N14CazadorAcid:
+      amount: 1
+  products:
+    AshViperVenom: 2
+
+# Experimental resuscitation cocktail.
+# This is intentionally one of the most expensive medicines in the tree.
+# Promethine stabilizes catastrophic cellular damage, Berserkermix forces the body
+# to keep moving, and a trace of Black Goo represents the dangerous incompatible-med
+# intermediate that makes Lazarus as hazardous as it is effective.
+- type: reaction
+  id: ReactionLazarusCompound
+  minTemp: 374
+  reactants:
+    Epinephrine:
+      amount: 3
+    Epoetine:
+      amount: 2
+    SuperStimpak:
+      amount: 2
+    Antidote:
+      amount: 2
+    Phalanximine:
+      amount: 1
+    Hyronalin:
+      amount: 1
+    Promethine:
+      amount: 2
+    Berserkermix:
+      amount: 1
+    blackgoo:
+      amount: 1
+  products:
+    LazarusCompound: 10
+
+# Emergency wakefulness stimulant.
+- type: reaction
+  id: ReactionClearwake
+  reactants:
+    Epinephrine:
+      amount: 2
+    NukaCola:
+      amount: 1
+    Jet:
+      amount: 1
+  products:
+    Clearwake: 4
+
+# Specific antidote. A trace of Widows' Mercy is a catalyst/sample and is not consumed.
+- type: reaction
+  id: ReactionWidowbane
+  reactants:
+    Antidote:
+      amount: 2
+    ExtractTarberries:
+      amount: 2
+    WidowsMercy:
+      amount: 1
+      catalyst: true
+  products:
+    Widowbane: 4
+
+# Specific antidote for Red Bell Poison; poison sample acts as a catalyst/reference.
+- type: reaction
+  id: ReactionCinderSerum
+  reactants:
+    Antidote:
+      amount: 2
+    ExtractCactusWater:
+      amount: 2
+    RedBellPoison:
+      amount: 1
+      catalyst: true
+  products:
+    CinderSerum: 4
+
+# Brutal broad toxin purge.
+- type: reaction
+  id: ReactionGravesalt
+  minTemp: 354
+  reactants:
+    Antidote:
+      amount: 2
+    TableSalt:
+      amount: 2
+    Ammonia:
+      amount: 1
+  products:
+    Gravesalt: 4
+
+#  botany: a costly Sedin-style recovery chemical.
+- type: reaction
+  id: SeedReclaimer
+  reactants:
+    EZNutrient:
+      amount: 2
+    LazarusCompound:
+      amount: 1
+    Dylovene:
+      amount: 1
+  products:
+    SeedReclaimer: 4
+
+# Helix-9: high-tech DNA repair compound, synthesized at elevated temperature.
+- type: reaction
+  id: ReactionHelix9
+  minTemp: 374
+  reactants:
+    Cryoxadone:
+      amount: 2
+    RadAway:
+      amount: 2
+    Phalanximine:
+      amount: 1
+    ExtractFungusRad:
+      amount: 1
+  products:
+    Helix9: 5
+
+- type: reaction
+  id: HydrationPoulticeReaction
+  quantized: true
+  minTemp: 330
+  reactants:
+    ExtractAgaveNectar:
+      amount: 5
+    ExtractBananaYucca:
+      amount: 5
+    Water:
+      amount: 10
+    Ash:
+      amount: 5
+  effects:
+  - !type:SpawnEntity
+    entity: MisfitsHydrationPoultice
+
+- type: reaction
+  id: NutrientPoulticeReaction
+  quantized: true
+  reactants:
+    ExtractAgaveNectar:
+      amount: 5
+    ExtractTato:
+      amount: 5
+    Nutriment:
+      amount: 5
+    Water:
+      amount: 5
+    Ash:
+      amount: 5
+  effects:
+  - !type:SpawnEntity
+    entity: MisfitsNutrientPoultice
+

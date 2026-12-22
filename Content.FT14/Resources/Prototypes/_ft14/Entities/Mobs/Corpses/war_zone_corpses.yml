@@ -1,0 +1,103 @@
+# #Cythisiax Added - Dead NCR troopers and dead legionaries for the War Zone battlefield.
+# The map generator drops the spawners. Each one makes a dead body in a stripped down uniform.
+# No radios, packs, kits or ID tags on them, just the clothes on their back,
+# so they look the part without handing out faction radios, faction IDs or loads of free gear.
+# #Cythisiax Changed - took the dog tags and legion medals off so nobody can loot a faction ID here.
+
+# ------------------------------------------------------------------ what they wear
+
+- type: startingGear
+  id: WarZoneDeadNCRTrooperGear
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    jumpsuit: N14ClothingUniformNCRDesert
+    outerClothing: N14ClothingOuterNCRVestDesert
+    shoes: N14ClothingBootsLeather
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneDeadNCRRecruitGear
+  equipment:
+    head: N14ClothingHeadHatNCRSidecap
+    jumpsuit: N14ClothingUniformNCRDesert
+    shoes: N14ClothingBootsLeather
+
+- type: startingGear
+  id: WarZoneDeadLegionRecruitGear
+  equipment:
+    head: N14ClothingHeadHatTribalOutcastHood
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    outerClothing: N14ClothingOuterLegionnaireRecruitArmor
+    mask: N14ClothingMaskBrownMask
+    gloves: N14ClothingHandsGlovesTribal
+    shoes: N14ClothingShoesKaligi
+
+- type: startingGear
+  id: WarZoneDeadLegionWarriorGear
+  equipment:
+    head: N14ClothingHeadHatLightBaseballHelmet
+    neck: ClothingNeckRedScarf
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    outerClothing: N14ClothingOuterLegionnaireRecruitArmor
+    gloves: N14ClothingHandsGlovesTribal
+    shoes: N14ClothingShoesKaligi
+
+# ------------------------------------------------------------------ the bodies
+
+- type: entity
+  parent: SalvageHumanCorpse
+  id: MobWarZoneDeadNCR
+  name: fallen NCR trooper
+  suffix: Dead, NCR, War Zone
+  components:
+  # #Cythisiax Edited - the stock corpse damage only adds up to 200 because radiation is not a damage type humans can take
+  # so they sat right on the dead line and healed back into crit. This much damage is far past it so they stay dead
+  - type: Damageable
+    damage:
+      types:
+        Blunt: 600
+  # #Cythisiax Edited - rot way later so a field of bodies does not spawn stink clouds and lag the map
+  - type: Perishable
+    rotAfter: 99999999
+  - type: Loadout
+    prototypes: [ WarZoneDeadNCRTrooperGear, WarZoneDeadNCRTrooperGear, WarZoneDeadNCRRecruitGear ]
+
+- type: entity
+  parent: SalvageHumanCorpse
+  id: MobWarZoneDeadLegion
+  name: fallen legionary
+  suffix: Dead, Legion, War Zone
+  components:
+  # #Cythisiax Edited - the stock corpse damage only adds up to 200 because radiation is not a damage type humans can take
+  # so they sat right on the dead line and healed back into crit. This much damage is far past it so they stay dead
+  - type: Damageable
+    damage:
+      types:
+        Blunt: 600
+  # #Cythisiax Edited - rot way later so a field of bodies does not spawn stink clouds and lag the map
+  - type: Perishable
+    rotAfter: 99999999
+  - type: Loadout
+    prototypes: [ WarZoneDeadLegionRecruitGear, WarZoneDeadLegionRecruitGear, WarZoneDeadLegionWarriorGear ]
+
+# ------------------------------------------------------------------ what the map holds
+
+- type: entity
+  parent: SalvageHumanCorpseSpawner
+  id: SpawnerWarZoneDeadNCR
+  name: fallen NCR trooper spawner
+  suffix: War Zone
+  components:
+  - type: ConditionalSpawner
+    prototypes:
+    - MobWarZoneDeadNCR
+
+- type: entity
+  parent: SalvageHumanCorpseSpawner
+  id: SpawnerWarZoneDeadLegion
+  name: fallen legionary spawner
+  suffix: War Zone
+  components:
+  - type: ConditionalSpawner
+    prototypes:
+    - MobWarZoneDeadLegion

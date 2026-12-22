@@ -1,0 +1,37 @@
+# #Cythisiax Edited - loadouts.py: EE characterItemGroup -> Wizden loadoutGroup
+- type: loadoutGroup
+  id: N14LoadoutMask
+  name: f14-loadout-group-N14LoadoutMask
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+    - ClothingMaskBat
+    - ClothingMaskBear
+    - ClothingMaskBee
+    - ClothingMaskJackal
+    - ClothingMaskRat
+    - ClothingMaskRaven
+    - LoadoutMaskNeckGaiterWhite
+    - LoadoutMaskBandSkull
+    - LoadoutMaskBandWhite
+    - LoadoutMaskGas
+    - LoadoutMaskMuzzle
+    - LoadoutMaskSterile
+    - ClothingMaskWhiteBalaclava
+    - ClothingMaskBreather
+    - ClothingMaskFox
+    - N14LoadoutUniversalMaskBlackBalaclava
+    - N14LoadoutUniversalMaskBlueMask
+    - N14LoadoutUniversalMaskBrownMask
+    - N14LoadoutUniversalMaskGreenMask
+    - N14LoadoutUniversalMaskOrangeMask
+    - N14LoadoutUniversalMaskPatriotMask
+    - N14LoadoutUniversalMaskRedMask
+    - ClothingMaskPlague
+    - N14LoadoutClothingMaskGasZealotGasMask
+    - LoadoutNCRMaskBalaclava
+    - MisfitsLoadoutMaskBrotherhoodHeadCover
+    - MisfitsLoadoutSuperMutantMask
+    - MisfitsLoadoutSuperMutantRangerGasmask
+    - MisfitsLoadoutSuperMutantRangerGasmaskAlt
+    - MisfitsLoadoutSuperMutantSterileMask

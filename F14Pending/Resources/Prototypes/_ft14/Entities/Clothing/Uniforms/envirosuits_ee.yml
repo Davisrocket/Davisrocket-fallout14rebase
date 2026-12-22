@@ -1,0 +1,470 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Uniforms/envirosuits.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingUniformEnvirosuitBase
+  id: ClothingUniformEnvirosuitRoboticist
+  name: roboticist envirosuit
+  description: A Plasmaman envirosuit designed for roboticists.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Envirosuits/roboticist_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Envirosuits/roboticist_ee.rsi
+
+- type: entity
+  parent: ClothingUniformEnvirosuitBase
+  id: ClothingUniformEnvirosuitScientist
+  name: science envirosuit
+  description: A Plasmaman envirosuit designed for scientists.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Envirosuits/scientist_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Envirosuits/scientist_ee.rsi
+
+- type: entity
+  parent: ClothingUniformEnvirosuitBase
+  id: ClothingUniformEnvirosuitBlueshield
+  name: blueshield's envirosuit
+  description: An envirosuit designed for Plasmamen employed as the Blueshield.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Envirosuits/blueshield_officer_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Envirosuits/blueshield_officer_ee.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.95
+        Heat: 0.95
+
+- type: entity
+  parent: ClothingUniformEnvirosuitCustomBase
+  id: ClothingUniformEnvirosuitGladiator
+  name: gladiator envirosuit
+  description: Made for bloodthirsty Plasmamen.
+  components:
+  - type: Sprite
+    layers:
+    - state: icon
+      color: "#dab13b"
+    - state: accent-icon
+      color: "#a349a4"
+    - state: corneraccent-icon
+      color: "#a349a4"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#dab13b"
+      - state: accent-inhand-left
+        color: "#a349a4"
+      - state: corneraccent-inhand-left
+        color: "#a349a4"
+      right:
+      - state: inhand-right
+        color: "#dab13b"
+      - state: accent-inhand-right
+        color: "#a349a4"
+      - state: corneraccent-inhand-right
+        color: "#a349a4"
+  - type: Clothing
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#dab13b"
+      - state: accent-equipped-INNERCLOTHING
+        color: "#a349a4"
+      - state: loweraccent2-equipped-INNERCLOTHING
+        color: "#a349a4"
+      - state: corneraccent-equipped-INNERCLOTHING
+        color: "#a349a4"
+      - state: soles-equipped-INNERCLOTHING
+        color: "#a349a4"
+
+- type: entity
+  parent: ClothingUniformEnvirosuitCustomBase
+  id: ClothingUniformEnvirosuitMantis
+  name: mantis' envirosuit
+  description: Hunting down psionics in the safety of this envirosuit.
+  components:
+  - type: Sprite
+    layers:
+    - state: icon
+      color: "#46566d"
+    - state: pants-icon
+      color: "#7d2322"
+    - state: belt-icon
+      color: "#51321a"
+    - state: beltbuckle-icon
+      color: "#dcbb60"
+    - state: accent-icon
+      color: "#d4af48"
+    - state: buttons-icon
+      color: "#997d30"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#46566d"
+      - state: pants-inhand-left
+        color: "#7d2322"
+      - state: belt-inhand-left
+        color: "#51321a"
+      - state: beltbuckle-inhand-left
+        color: "#dcbb60"
+      - state: accent-inhand-left
+        color: "#d4af48"
+      - state: buttons-inhand-left
+        color: "#997d30"
+      right:
+      - state: inhand-right
+        color: "#46566d"
+      - state: pants-inhand-right
+        color: "#7d2322"
+      - state: belt-inhand-right
+        color: "#51321a"
+      - state: beltbuckle-inhand-right
+        color: "#dcbb60"
+      - state: accent-inhand-right
+        color: "#d4af48"
+      - state: buttons-inhand-right
+        color: "#997d30"
+  - type: Clothing
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#46566d"
+      - state: pants-equipped-INNERCLOTHING
+        color: "#7d2322"
+      - state: belt-equipped-INNERCLOTHING
+        color: "#51321a"
+      - state: beltbuckle-equipped-INNERCLOTHING
+        color: "#dcbb60"
+      - state: accentalt-equipped-INNERCLOTHING
+        color: "#d4af48"
+      - state: loweraccent-equipped-INNERCLOTHING
+        color: "#d4af48"
+      - state: buttons-equipped-INNERCLOTHING
+        color: "#997d30"
+      - state: soles-equipped-INNERCLOTHING
+        color: "#d4af48"
+
+- type: entity
+  parent: ClothingUniformEnvirosuitCustomBase
+  id: ClothingUniformEnvirosuitSafari
+  name: safari envirosuit
+  description: Perfect for a jungle excursion.
+  components:
+  - type: Sprite
+    layers:
+    - state: icon
+      color: "#d3b986"
+    - state: accent-icon
+      color: "#a349a4"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#d3b986"
+      - state: accent-inhand-left
+        color: "#a349a4"
+      right:
+      - state: inhand-right
+        color: "#d3b986"
+      - state: accent-inhand-right
+        color: "#a349a4"
+  - type: Clothing
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#d3b986"
+      - state: accent-equipped-INNERCLOTHING
+        color: "#a349a4"
+      - state: loweraccent-equipped-INNERCLOTHING
+        color: "#a349a4"
+      - state: soles-equipped-INNERCLOTHING
+        color: "#bababa"
+
+- type: entity
+  parent: ClothingUniformEnvirosuitCustomBase
+  id: ClothingUniformEnvirosuitMartialGi
+  name: gi envirosuit
+  description: A flowy envirosuit tailor-made for martial arts that doesn't restrict your mobility.
+  components:
+  - type: Sprite
+    layers:
+    - state: icon
+      color: "#ffffff"
+    - state: accent-icon
+      color: "#3b3b3b"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#ffffff"
+      - state: accent-inhand-left
+        color: "#3b3b3b"
+      right:
+      - state: inhand-right
+        color: "#ffffff"
+      - state: accent-inhand-right
+        color: "#3b3b3b"
+  - type: Clothing
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#ffffff"
+      - state: accent-equipped-INNERCLOTHING
+        color: "#3b3b3b"
+      - state: loweraccent-equipped-INNERCLOTHING
+        color: "#3b3b3b"
+      - state: soles-equipped-INNERCLOTHING
+        color: "#bababa"
+
+- type: entity
+  parent: ClothingUniformEnvirosuitCustomBase
+  id: ClothingUniformEnvirosuitBoxing
+  name: boxing envirosuit
+  description: Used by Plasmamen boxers.
+  components:
+  - type: Sprite
+    layers:
+    - state: icon
+      color: "#eeeeee"
+    - state: accent3-icon
+      color: "#a81818"
+    - state: pants-icon
+      color: "#a81818"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#eeeeee"
+      - state: accent3-inhand-left
+        color: "#a81818"
+      - state: pants-inhand-left
+        color: "#a81818"
+      right:
+      - state: inhand-right
+        color: "#eeeeee"
+      - state: accent3-inhand-right
+        color: "#a81818"
+      - state: pants-inhand-right
+        color: "#a81818"
+  - type: Clothing
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#eeeeee"
+      - state: accent3-equipped-INNERCLOTHING
+        color: "#a81818"
+      - state: pants-equipped-INNERCLOTHING
+        color: "#a81818"
+      - state: loweraccent2-equipped-INNERCLOTHING
+        color: "#eeeeee"
+      - state: soles-equipped-INNERCLOTHING
+        color: "#eeeeee"
+
+- type: entity
+  parent: ClothingUniformEnvirosuitCustomBase
+  id: ClothingUniformEnvirosuitNanotrasenRepresentative
+  name: nanotrasen representative envirosuit
+  description: A black envirosuit worn by officials.
+  components:
+  - type: Sprite
+    layers:
+    - state: icon
+      color: "#292929"
+    - state: accent3_chestonly-icon
+      color: "#266199"
+    - state: accent2-icon
+      color: "#ffce5b"
+    - state: buttons-icon
+      color: "#f3f5f4"
+    - state: belt-icon
+      color: "#87511b"
+    - state: beltbuckle-icon
+      color: "#969696"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#292929"
+      - state: accent3_chestonly-inhand-left
+        color: "#266199"
+      - state: accent2-inhand-left
+        color: "#ffce5b"
+      - state: buttons-inhand-left
+        color: "#f3f5f4"
+      - state: belt-inhand-left
+        color: "#87511b"
+      - state: beltbuckle-inhand-left
+        color: "#969696"
+      right:
+      - state: inhand-right
+        color: "#292929"
+      - state: accent3_chestonly-inhand-right
+        color: "#266199"
+      - state: accent2-inhand-right
+        color: "#ffce5b"
+      - state: buttons-inhand-right
+        color: "#f3f5f4"
+      - state: belt-inhand-right
+        color: "#87511b"
+      - state: beltbuckle-inhand-right
+        color: "#969696"
+  - type: Clothing
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#292929"
+      - state: accent3_chestonly-equipped-INNERCLOTHING
+        color: "#266199"
+      - state: accent2-equipped-INNERCLOTHING
+        color: "#ffce5b"
+      - state: buttons-equipped-INNERCLOTHING
+        color: "#f3f5f4"
+      - state: cuffs-equipped-INNERCLOTHING
+        color: "#ffce5b"
+      - state: cuffs_upper-equipped-INNERCLOTHING
+        color: "#0057a8"
+      - state: belt-equipped-INNERCLOTHING
+        color: "#87511b"
+      - state: beltbuckle-equipped-INNERCLOTHING
+        color: "#969696"
+      - state: loweraccent-equipped-INNERCLOTHING
+        color: "#266199"
+      - state: soles-equipped-INNERCLOTHING
+        color: "#ffce5b"
+
+- type: entity
+  parent: ClothingUniformEnvirosuitCustomBase
+  id: ClothingUniformEnvirosuitMagistrate
+  name: magistrate envirosuit
+  description: The envirosuit that doles out justice.
+  components:
+  - type: Sprite
+    layers:
+    - state: icon
+      color: "#ebebeb"
+    - state: plaintop-icon
+      color: "#ebebeb"
+    - state: tie-icon
+      color: "#333333"
+    - state: tieclip-icon
+      color: "#e6b952"
+    - state: accent-icon
+      color: "#ffce5b"
+    - state: pants-icon
+      color: "#292929"
+    - state: belt-icon
+      color: "#634737"
+    - state: beltbuckle-icon
+      color: "#ffce5b"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#ebebeb"
+      - state: plaintop-inhand-left
+        color: "#ebebeb"
+      - state: tie-inhand-left
+        color: "#333333"
+      - state: tieclip-inhand-left
+        color: "#e6b952"
+      - state: accent-inhand-left
+        color: "#ffce5b"
+      - state: pants-inhand-left
+        color: "#292929"
+      - state: belt-inhand-left
+        color: "#634737"
+      - state: beltbuckle-inhand-left
+        color: "#ffce5b"
+      right:
+      - state: inhand-right
+        color: "#ebebeb"
+      - state: plaintop-inhand-right
+        color: "#ebebeb"
+      - state: tie-inhand-right
+        color: "#333333"
+      - state: tieclip-inhand-right
+        color: "#e6b952"
+      - state: accent-inhand-right
+        color: "#ffce5b"
+      - state: pants-inhand-right
+        color: "#292929"
+      - state: belt-inhand-right
+        color: "#634737"
+      - state: beltbuckle-inhand-right
+        color: "#ffce5b"
+  - type: Clothing
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#ebebeb"
+      - state: plaintop-equipped-INNERCLOTHING
+        color: "#ebebeb"
+      - state: tie-equipped-INNERCLOTHING
+        color: "#333333"
+      - state: tieclip-equipped-INNERCLOTHING
+        color: "#e6b952"
+      - state: accentalt-equipped-INNERCLOTHING
+        color: "#ffce5b"
+      - state: cuffs-equipped-INNERCLOTHING
+        color: "#634737"
+      - state: pants-equipped-INNERCLOTHING
+        color: "#292929"
+      - state: belt-equipped-INNERCLOTHING
+        color: "#634737"
+      - state: beltbuckle-equipped-INNERCLOTHING
+        color: "#ffce5b"
+      - state: loweraccent-equipped-INNERCLOTHING
+        color: "#ffce5b"
+      - state: soles-equipped-INNERCLOTHING
+        color: "#634737"
+
+- type: entity
+  parent: ClothingUniformEnvirosuitCustomBase
+  id: ClothingUniformEnvirosuitColorGrey
+  name: grey envirosuit
+  description: A tasteful grey envirosuit that reminds you of the good old days.
+  components:
+  - type: Sprite
+    layers:
+    - state: icon
+      color: "#b3b3b3"
+    - state: accent-icon
+      color: "#a349a4"
+    - state: corneraccent-icon
+      color: "#a349a4"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#b3b3b3"
+      - state: accent-inhand-left
+        color: "#a349a4"
+      - state: corneraccent-inhand-left
+        color: "#a349a4"
+      right:
+      - state: inhand-right
+        color: "#b3b3b3"
+      - state: accent-inhand-right
+        color: "#a349a4"
+      - state: corneraccent-inhand-right
+        color: "#a349a4"
+  - type: Clothing
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#b3b3b3"
+      - state: accent-equipped-INNERCLOTHING
+        color: "#a349a4"
+      - state: loweraccent-equipped-INNERCLOTHING
+        color: "#a349a4"
+      - state: corneraccent-equipped-INNERCLOTHING
+        color: "#a349a4"
+      - state: soles-equipped-INNERCLOTHING
+        color: "#bababa"

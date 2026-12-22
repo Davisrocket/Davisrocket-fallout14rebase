@@ -1,0 +1,13 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutBeltMedical
+  dummyEntity: N14ClothingBeltMedicalFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+- type: f14LoadoutGear
+  id: N14LoadoutBeltMedical
+  items:
+    - N14ClothingBeltMedicalFilled

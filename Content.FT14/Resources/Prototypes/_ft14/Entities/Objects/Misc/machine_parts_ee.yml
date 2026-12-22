@@ -1,0 +1,42 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Misc/machine_parts.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: CapacitorStockPart
+  name: capacitor
+  parent: N14BaseStockPart
+  description: A basic capacitor used in the construction of a variety of devices.
+  suffix: Rating 1
+  components:
+    - type: Sprite
+      state: capacitor
+      sprite: _ft14/Overlay/Objects/Misc/stock_parts.rsi
+    - type: Tag
+      tags:
+        # Misfits Change: Make N14 Capacitors compatible with the other capacitors and vice versa
+        - CapacitorStockPart
+        - N14Capacitor
+        - JunkItem
+        - Trash
+
+- type: entity
+  id: MatterBinStockPart
+  name: matter bin
+  parent: N14BaseStockPart
+  description: A basic matter bin used in the construction of a variety of devices.
+  suffix: Rating 1
+  components:
+    - type: Sprite
+      state: matter_bin
+      sprite: _ft14/Overlay/Objects/Misc/stock_parts.rsi
+
+- type: entity
+  id: AdvancedCapacitorStockPart
+  name: advanced capacitor
+  parent: CapacitorStockPart
+  description: An advanced capacitor used in the construction of a variety of devices.
+  suffix: Rating 2
+  components:
+    - type: Sprite
+      state: adv_capacitor
+      sprite: _ft14/Overlay/Objects/Misc/stock_parts.rsi

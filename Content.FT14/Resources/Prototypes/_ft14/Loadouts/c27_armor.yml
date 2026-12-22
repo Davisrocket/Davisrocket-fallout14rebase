@@ -1,0 +1,83 @@
+# #Cythisiax Added - C-27 chassis armour handed out through the lobby Loadout (the fork gave it as a kit box).
+# Light plating and helmet only, as the fork's kits did; Medium and Heavy stay behind the blueprint route.
+# Only the C-27 species can pick these (and they are the only outer clothing a C-27 can wear: inventory template c27).
+# minLimit 1 makes the first entry (Generic paint) the default, so a C-27 that never opens the tab still spawns armoured.
+- type: loadout
+  id: LoadoutC27ArmorLightGeneric
+  dummyEntity: ClothingC27ArmorLightGeneric
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species: [C27, C27Integrator, C27Assault, C27Recon, C27NCR, C27BoS]
+- type: f14LoadoutGear
+  id: LoadoutC27ArmorLightGeneric
+  items:
+    - ClothingC27ArmorLightGeneric
+- type: loadout
+  id: LoadoutC27ArmorLightNCR
+  dummyEntity: ClothingC27ArmorLightNCR
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species: [C27, C27Integrator, C27Assault, C27Recon, C27NCR, C27BoS]
+- type: f14LoadoutGear
+  id: LoadoutC27ArmorLightNCR
+  items:
+    - ClothingC27ArmorLightNCR
+- type: loadout
+  id: LoadoutC27ArmorLightBoS
+  dummyEntity: ClothingC27ArmorLightBoS
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species: [C27, C27Integrator, C27Assault, C27Recon, C27NCR, C27BoS]
+- type: f14LoadoutGear
+  id: LoadoutC27ArmorLightBoS
+  items:
+    - ClothingC27ArmorLightBoS
+- type: loadoutGroup
+  id: F14LoadoutC27Armor
+  name: f14-loadout-group-F14LoadoutC27Armor
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+    - LoadoutC27ArmorLightGeneric
+    - LoadoutC27ArmorLightNCR
+    - LoadoutC27ArmorLightBoS
+
+- type: loadout
+  id: LoadoutC27HelmetLightGeneric
+  dummyEntity: ClothingC27HelmetLightGeneric
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species: [C27, C27Integrator, C27Assault, C27Recon, C27NCR, C27BoS]
+- type: f14LoadoutGear
+  id: LoadoutC27HelmetLightGeneric
+  items:
+    - ClothingC27HelmetLightGeneric
+- type: loadout
+  id: LoadoutC27HelmetLightNCR
+  dummyEntity: ClothingC27HelmetLightNCR
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species: [C27, C27Integrator, C27Assault, C27Recon, C27NCR, C27BoS]
+- type: f14LoadoutGear
+  id: LoadoutC27HelmetLightNCR
+  items:
+    - ClothingC27HelmetLightNCR
+- type: loadout
+  id: LoadoutC27HelmetLightBoS
+  dummyEntity: ClothingC27HelmetLightBoS
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species: [C27, C27Integrator, C27Assault, C27Recon, C27NCR, C27BoS]
+- type: f14LoadoutGear
+  id: LoadoutC27HelmetLightBoS
+  items:
+    - ClothingC27HelmetLightBoS
+- type: loadoutGroup
+  id: F14LoadoutC27Helmet
+  name: f14-loadout-group-F14LoadoutC27Helmet
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+    - LoadoutC27HelmetLightGeneric
+    - LoadoutC27HelmetLightNCR
+    - LoadoutC27HelmetLightBoS

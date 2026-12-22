@@ -1,0 +1,40 @@
+# #Misfits Removed - Old N14ScopeToggleEvent-based action, replaced by RMC-style ToggleActionEvent system
+# - type: entity
+#   id: N14ActionToggleScope_OLD
+#   ...
+
+# N14 scope toggle action — activates directional scoping on the held item
+- type: entity
+  id: N14ActionToggleScope
+  name: Toggle Scope
+  description: Look through the scope to shift your view in the direction you're facing.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    checkCanInteract: true
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Devices/binoculars.rsi
+      state: binoculars_civ
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:ToggleActionEvent {}
+
+# N14 cycle zoom level action — cycles through available zoom levels on multi-zoom scopes
+  parent: BaseAction
+- type: entity
+  id: N14ActionCycleZoomLevel
+  name: Cycle Zoom
+  description: Cycle through available zoom levels on the scope.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    checkCanInteract: true
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Misc/crafting_junk.rsi
+      state: scope
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:ScopeCycleZoomLevelEvent {}
+  parent: BaseAction

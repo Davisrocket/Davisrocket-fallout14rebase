@@ -1,0 +1,94 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/hydro_tray.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: hydroponics tray
+  parent: [ hydroponicsSoil, SmallConstructibleMachine]
+  id: hydroponicsTray
+  description: An advanced farmplot allowing for rapid growth and selective breeding of crops. Just... keep the weeds in mind.
+  components:
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.1"
+        density: 190
+        hard: true
+        mask:
+        - MachineMask
+        layer:
+        - BulletImpassable
+  - type: Anchorable
+  - type: Pullable
+  - type: Sprite
+    layers:
+      - sprite: Structures/Hydroponics/containers.rsi
+        state: hydrotray3
+      - sprite: Structures/Hydroponics/overlays.rsi
+        state: lowhealth3
+        map: [ "health_alert" ]
+        visible: false
+      - sprite: Structures/Hydroponics/overlays.rsi
+        state: lowwater3
+        map: [ "water_alert" ]
+        visible: false
+      - sprite: Structures/Hydroponics/overlays.rsi
+        state: lownutri3
+        map: [ "nutri_alert" ]
+        visible: false
+      - sprite: Structures/Hydroponics/overlays.rsi
+        state: alert3
+        map: [ "undefined_alert" ]
+        visible: false
+      - sprite: Structures/Hydroponics/overlays.rsi
+        state: harvest3
+        map: [ "harvest_alert" ]
+        visible: false
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.PlantTrayVisuals.HealthLight:
+        health_alert:
+          true: {visible: true}
+          false: {visible: false}
+      enum.PlantTrayVisuals.WaterLight:
+        water_alert:
+          true: {visible: true}
+          false: {visible: false}
+      enum.PlantTrayVisuals.NutritionLight:
+        nutri_alert:
+          true: {visible: true}
+          false: {visible: false}
+      enum.PlantTrayVisuals.AlertLight:
+        undefined_alert:
+          true: {visible: true}
+          false: {visible: false}
+      enum.PlantTrayVisuals.HarvestLight:
+        harvest_alert:
+          true: {visible: true}
+          false: {visible: false}
+  - type: PlantTray
+    drawWarnings: true
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:ChangeConstructionNodeBehavior
+        node: machineFrame
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalGlassBreak
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Machine
+    board: HydroponicsTrayMachineCircuitboard
+  - type: WiresPanel
+  - type: AmbientSound
+    volume: -9
+    range: 5
+    sound:
+      path: /Audio/Ambience/Objects/flowing_water_open.ogg
+#  - type: GuideHelp
+#    guides:
+#    - Botany

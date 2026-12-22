@@ -1,0 +1,58 @@
+- type: job
+  id: TownSheriff # Renamed to "Marshal", don't touch the prototype ID
+  setPreference: true
+  jobWhitelistBypassesRoleTimers: true
+  weight: 80
+  showBorder: true
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-townsheriff
+  description: job-description-townsheriff
+  playTimeTracker: TownSheriff
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+    - GhoulGlowing
+  - !type:DepartmentTimeRequirement # #Misfits Tweak - re-enable timelock, 10h Townsfolk requirement
+    department: Townsfolk
+    time: 10h
+  startingGear: TownSheriffGear
+  icon: "JobIconTownSheriff" # Corvax-Change
+  supervisors: job-supervisors-townsfolk
+  access:
+  - TownieLaw
+  - TownieMechanic
+  - TownieDoctor
+  - WastelandReporter
+  - TownsPerson # Corvax-Change
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - Townsfolk
+  - !type:AddTraitSpecial # #Cythisiax Added - the Marshal gets Fan the Hammer for free to go with the cowboy look and the special revolver
+    traits: [N14FanTheHammer]
+
+- type: startingGear
+  id: TownSheriffGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: N14ClothingUniformJumpsuitTownGuardLight
+    ears: MisfitsClothingHeadsetTown
+    back: N14ClothingBackpackSatchelMilitary
+    shoes: N14ClothingBootsLeatherFilled
+    id: N14IDBadgeTownSheriff
+    belt: ClothingBeltRevolverWildWhisper
+    pocket1: TownGuardKits # #Cythisiax Changed - kept as the default for anyone who picks nothing, the loadout screen deletes it once they pick weapons
+    pocket2: Handcuffs
+  storage: # Forge-Change
+    back:
+    - N14BoxPlasticFilledWastelander
+    - N14Binoculars
+
+- type: playTimeTracker
+  id: TownSheriff

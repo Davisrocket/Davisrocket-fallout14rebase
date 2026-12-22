@@ -1,0 +1,130 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Lathes/robotics.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: BorgModuleService
+  result: N14BorgModuleService
+  category: Robotics
+  completetime: 3
+  materials:
+    Steel: 250
+    Glass: 250
+    Plastic: 250
+
+- type: latheRecipe
+  id: BorgModuleGardening
+  result: BorgModuleGardening
+  category: Robotics
+  completetime: 3
+  materials:
+    Steel: 250
+    Glass: 250
+    Plastic: 250
+
+- type: latheRecipe
+  id: BorgModuleHarvesting
+  result: BorgModuleHarvesting
+  category: Robotics
+  completetime: 3
+  materials:
+    Steel: 250
+    Glass: 250
+    Plastic: 250
+
+- type: latheRecipe
+  id: BorgModuleRadiationDetection
+  result: BorgModuleRadiationDetection
+  category: Robotics
+  completetime: 3
+  materials:
+    Steel: 250
+    Glass: 250
+    Plastic: 250
+
+- type: latheRecipe
+  id: BorgModuleRCD
+  result: BorgModuleRCD
+  category: Robotics
+  completetime: 3
+  materials:
+    Steel: 500
+    Glass: 500
+    Plastic: 250
+    Gold: 50
+
+- type: latheRecipe
+  id: BorgModuleConstruction
+  result: BorgModuleConstruction
+  category: Robotics
+  completetime: 3
+  materials:
+    Steel: 500
+    Glass: 500
+    Plastic: 250
+
+- type: latheRecipe
+  id: BorgModuleDiagnosis
+  result: N14BorgModuleDiagnosis
+  category: Robotics
+  completetime: 3
+  materials:
+    Steel: 250
+    Glass: 250
+    Plastic: 250
+
+- type: latheRecipe
+  id: BorgModuleTreatment
+  result: BorgModuleTreatment
+  category: Robotics
+  completetime: 3
+  materials:
+    Steel: 250
+    Glass: 250
+    Plastic: 250
+
+- type: latheRecipe
+  id: BorgModuleCleaning
+  result: N14BorgModuleCleaning
+  category: Robotics
+  completetime: 3
+  materials:
+    Steel: 250
+    Glass: 250
+    Plastic: 250
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: RightArmBorgMining
+# pending-ref:   result: RightArmBorgMining
+# pending-ref:   category: Robotics
+# pending-ref:   completetime: 2
+# pending-ref:   materials:
+# pending-ref:     Steel: 250
+# pending-ref:     Glass: 100
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: LeftLegBorgMining
+# pending-ref:   result: LeftLegBorgMining
+# pending-ref:   category: Robotics
+# pending-ref:   completetime: 2
+# pending-ref:   materials:
+# pending-ref:     Steel: 250
+# pending-ref:     Glass: 100
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: HeadBorgMining
+# pending-ref:   result: HeadBorgMining
+# pending-ref:   category: Robotics
+# pending-ref:   completetime: 2
+# pending-ref:   materials:
+# pending-ref:     Steel: 250
+# pending-ref:     Glass: 100
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: TorsoBorgMining
+# pending-ref:   result: TorsoBorgMining
+# pending-ref:   category: Robotics
+# pending-ref:   completetime: 2
+# pending-ref:   materials:
+# pending-ref:     Steel: 250
+# pending-ref:     Glass: 100

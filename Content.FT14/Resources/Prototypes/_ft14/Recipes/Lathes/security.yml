@@ -1,0 +1,98 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Recipes/Lathes/security.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: CartridgeSpecialRubber
+  result: CartridgeSpecialRubber
+  category: Ammo
+  completetime: 2
+  materials:
+    Plastic: 5
+    Steel: 5
+
+- type: latheRecipe
+  id: CartridgeSpecial
+  result: CartridgeSpecial
+  category: Ammo
+  completetime: 2
+  materials:
+    Steel: 20
+
+- type: latheRecipe
+  id: SpeedLoaderSpecial
+  result: SpeedLoaderSpecial
+  category: Ammo
+  completetime: 5
+  materials:
+    Steel: 200
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: WeaponEnergyGunPistol
+# pending-ref:   result: WeaponEnergyGunPistol
+# pending-ref:   category: Weapons
+# pending-ref:   completetime: 10
+# pending-ref:   materials:
+# pending-ref:     Steel: 1500
+# pending-ref:     Glass: 600
+# pending-ref:     Plastic: 400
+# pending-ref:     Gold: 150
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: WeaponGunLaserCarbineAutomatic
+# pending-ref:   result: WeaponGunLaserCarbineAutomatic
+# pending-ref:   category: Weapons
+# pending-ref:   completetime: 15
+# pending-ref:   materials:
+# pending-ref:     Steel: 2000
+# pending-ref:     Glass: 1000
+# pending-ref:     Plastic: 500
+# pending-ref:     Gold: 250
+# pending-ref:     Silver: 100
+# pending-ref:     Plasma: 500
+
+- type: latheRecipe
+  id: CartridgeSpecialHoly
+  result: CartridgeSpecialHoly
+  category: Ammo
+  completetime: 2
+  materials:
+    Steel: 15
+    Silver: 5
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: WeaponEnergyGunMini
+# pending-ref:   result: WeaponEnergyGunMini
+# pending-ref:   category: Weapons
+# pending-ref:   completetime: 4
+# pending-ref:   materials:   #Half of Energy Gun Recipe
+# pending-ref:     Steel: 1000
+# pending-ref:     Glass: 400
+# pending-ref:     Plastic: 250
+
+- type: latheRecipe
+  id: MagazinePistolSpecial
+  result: MagazinePistolSpecial
+  category: Ammo
+  completetime: 5
+  materials:
+    Steel: 100
+
+- type: latheRecipe
+  id: CartridgeSpecialMindbreaker
+  result: CartridgeSpecialMindbreaker
+  category: Ammo
+  completetime: 2
+  materials:
+    Plastic: 15
+    Steel: 5
+# pending-ref:     Bluespace: 5
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: WeaponEnergyGun
+# pending-ref:   result: WeaponEnergyGun
+# pending-ref:   category: Weapons
+# pending-ref:   completetime: 8
+# pending-ref:   materials:
+# pending-ref:     Steel: 2000
+# pending-ref:     Glass: 800
+# pending-ref:     Plastic: 500

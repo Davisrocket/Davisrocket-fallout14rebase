@@ -1,0 +1,10 @@
+# Misfits Add - Stub abstract parents for _RMC prototypes that reference
+# upstream parents not present in this fork.
+# #Cythisiax Removed - ClothingHeadEyeBaseFlippable, ClothingHeadEyeBaseFlipped, BaseDeployFoldable and Mannequin stubs: Wizden defines all four now
+
+# RMCBoxCardboard - cardboard box base for food/fun items
+# Referenced by: _RMC/Entities/Objects/Consumables/Food/donuts.yml, _RMC/Entities/Objects/Fun/crayons.yml
+- type: entity
+  abstract: true
+  parent: BoxBase
+  id: RMCBoxCardboard

@@ -1,0 +1,54 @@
+# Misfits Augments — Action Prototypes
+# Granted automatically by the SubdermalImplant system when each implant is injected.
+
+- type: entity
+  id: ActionToggleRetractableBlades
+  name: Deploy Blades
+  description: Extend or retract the concealed arm blades.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: Sprite
+    layers:
+    - sprite: Objects/Weapons/Melee/armblade.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:ToggleRetractableBladesEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionActivateReflexBooster
+  name: Activate Reflex Booster
+  description: Floods your nervous system with stimulants, temporarily boosting movement speed. You will crash afterwards.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 30
+  - type: Sprite
+    layers:
+    - sprite: Objects/Specific/Medical/implanter.rsi
+      state: implanter0
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:ActivateReflexBoosterEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionActivateCombatStim
+  name: Activate Combat Stim
+  description: Inject combat stimulants for temporary damage boost and resistance. You will suffer toxin damage when it wears off.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 60
+  - type: Sprite
+    layers:
+    - sprite: Objects/Specific/Medical/implanter.rsi
+      state: implanter0
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:ActivateCombatStimEvent
+  parent: BaseAction

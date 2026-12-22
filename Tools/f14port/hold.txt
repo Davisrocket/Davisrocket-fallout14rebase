@@ -1,0 +1,82 @@
+# Pending prototype files that ready.py must never promote, with the reason.
+# One path per line, relative to F14Pending/Resources/Prototypes. '#' starts a comment.
+
+# Wizden now has its own Mannequin entity/graph/recipe; reconcile by hand.
+_ft14/Entities/Structures/mannequin.yml
+_ft14/Recipes/Construction/Graphs/mannequin.yml
+_ft14/Recipes/Construction/mannequin.yml
+
+# Auto-held: live files whose references the linter rejects at startup (Tools/f14port loop)
+_ft14/Recipes/Construction/bunker_furniture.yml  # startup error: missing F14BunkerWallLight, F14WeaponPlaque
+_ft14/Recipes/Construction/Graphs/bunker_furniture.yml  # startup error: missing F14BunkerWallLight, F14WeaponPlaque
+_ft14/Genetics/Mutations/olfaction.yml  # ScentTracker: EE scent forensics, Wizden has none (batch 2)
+
+# Batch 7: ready.py passes these, the linter rejects them (it cannot see the reference).
+_ft14/Loot/Misfits_Loot/WeaponLoot/Tier4Weapon/Tier4WeaponTables/Tier4WeaponMelee/Tier4WeaponMeleeOneHand.yml  # table entries name quarantined melee weapons
+_ft14/Loot/Misfits_Loot/WeaponLoot/Tier5Weapon/Tier5WeaponTables/Tier5WeaponMelee/Tier5WeaponMeleeOneHand.yml  # table entries name quarantined melee weapons
+_ft14/Loot/Misfits_Loot/WeaponLoot/TierNWeaponRef/TierNWeaponTables/TierNWeaponMelee/TierNWeaponMeleeOneHand.yml  # table entries name quarantined melee weapons
+
+# Batch 8: ready.py passes these, the linter rejects them.
+
+# Batch 9: ready.py passes these, the linter rejects them.
+_ft14/Entities/Objects/Weapons/Guns/Ammunition/Battery/Flame/Flamerfuel.yml  # fires BulletFlame, BulletIncinerator (not ported)
+
+# #Cythisiax Added - its UI key (WastelandMapUiKey) is C# still pending in F14Pending/Server/_ft14/Overwatch.
+_ft14/Actions/wasteland_map.yml
+
+# #Cythisiax Added - species whose mob and doll are still pending (MobIPC, MobOni, MobPlasmaman); promote with them.
+_ft14/Species/ipc.yml
+_ft14/Species/Oni.yml
+_ft14/Species/plasmaman.yml
+# #Cythisiax Added - the plasmaman mob/dummy go with the species (EE fields, no plasmaman inventory template yet).
+_ft14/Entities/Mobs/Player/plasmaman.yml
+_ft14/Entities/Mobs/Species/plasmaman.yml
+
+# #Cythisiax Added - EE blood cult (WhiteDream): cult visual enums and systems are not ported; no Fallout use.
+_ft14/WhiteDream/Entities/Clothing/Cult/armor.yml
+_ft14/WhiteDream/Entities/Objects/Cult/constructs.yml
+_ft14/WhiteDream/Entities/Objects/Cult/souls_shards.yml
+_ft14/WhiteDream/Entities/Objects/Items/cult.yml
+_ft14/WhiteDream/Entities/Objects/Materials/cult.yml
+_ft14/WhiteDream/Entities/Objects/Structures/Cult/airlock.yml
+_ft14/WhiteDream/Entities/Objects/Structures/Cult/factories.yml
+_ft14/WhiteDream/Entities/Objects/Structures/Cult/pylon.yml
+_ft14/WhiteDream/Entities/Objects/Structures/Cult/walls.yml
+_ft14/WhiteDream/Entities/Objects/Weapons/Melee/cult.yml
+_ft14/WhiteDream/Reagents/Materials/cult.yml
+_ft14/WhiteDream/Recipes/Construction/cult.yml
+_ft14/WhiteDream/Recipes/Construction/cult_graphs.yml
+_ft14/WhiteDream/Stacks/Materials/cult.yml
+
+# #Cythisiax Added - 2026-12-14 promotion batch: these failed the YAML linter (Wizden id clashes, missing tags/
+# damage types/reagents, gameMaps whose map files are still pending). Fix each, then drop it from this list.
+_ft14/Datasets/Names/N14shopkeep_cat_ee.yml
+_ft14/Datasets/Names/borg_ee.yml
+_ft14/Datasets/Names/military_ee.yml
+_ft14/Entities/Mobs/Player/silicon_ee.yml
+_ft14/Entities/Objects/Devices/Circuitboards/Machine/production.yml
+_ft14/Entities/Objects/Devices/pda_ee.yml
+_ft14/Entities/Objects/Specific/Fishing/loot_tables.yml
+_ft14/Entities/Objects/Specific/Robotics/borg_parts.yml
+_ft14/Entities/Objects/Weapons/Guns/Ammunition/Projectiles/fire.yml
+_ft14/Entities/Objects/Weapons/Guns/Ammunition/Projectiles/hitscan.yml
+_ft14/Entities/Objects/Weapons/Melee/sword.yml
+_ft14/Entities/Structures/Piping/Atmospherics/binary.yml
+_ft14/Entities/Structures/Piping/Atmospherics/pipes_ee.yml
+_ft14/Entities/Structures/Piping/Atmospherics/trinary.yml
+_ft14/Entities/Structures/Piping/Atmospherics/unary.yml
+_ft14/GameRules/unknown_shuttles.yml
+_ft14/Maps/sunnyvale.yml
+_ft14/Maps/waves.yml
+_ft14/Recipes/Construction/Graphs/utilities/atmos_binary.yml
+_ft14/Recipes/Construction/Graphs/utilities/atmos_pipes.yml
+_ft14/Recipes/Construction/Graphs/utilities/atmos_trinary.yml
+_ft14/Recipes/Construction/Graphs/utilities/atmos_unary.yml
+_ft14/Recipes/Construction/utilities_ee.yml
+_ft14/Recipes/Reactions/drinks_ee.yml
+_ft14/Roles/Jobs/departments_ee.yml
+_ft14/Tiles/plating.yml
+
+# #Cythisiax Added - the fork's accent item group: a trait group, kept in _ft14/Traits/item_groups.yml instead.
+# (The loadout item groups became Wizden loadoutGroups via Tools/f14port/loadouts.py.)
+_ft14/CharacterItemGroups/speech.yml

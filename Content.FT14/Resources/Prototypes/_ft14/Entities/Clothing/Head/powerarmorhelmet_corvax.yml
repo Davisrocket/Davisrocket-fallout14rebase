@@ -1,0 +1,53 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/Head/powerarmorhelmet.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14ClothingHeadHelmetPowerArmorT51
+  id: N14ClothingHeadHelmetPowerArmorT51China
+  name: Chinese power armor helmet
+  description: A T-51 model power armor helmet, painted in the colors of the Communist Party.
+  components:
+  - type: Sprite
+    netsync: false
+    sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51china.rsi
+
+- type: entity
+  parent: N14ClothingHeadHelmetPowerArmorT51
+  id: N14ClothingHeadHelmetPowerArmorT51NCR
+  name: t-51 NCR power armor helmet
+  description: A rugged helmet used by the NCR with their modified T-51 power armor. Designed for durability and reliability in the field.
+  components:
+  - type: Sprite
+    netsync: false
+    sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51NCR_corvax.rsi
+
+- type: entity
+  parent: N14ClothingHeadHelmetPowerArmorX01
+  id: N14ClothingHeadHelmetPowerArmorX01NCR
+  name: X-01 NCR power armor helmet
+  description: A high-tech helmet used by the NCR with their advanced X-01 power armor. Offers superior protection and advanced features for elite troops.
+  components:
+  - type: Sprite
+    netsync: false
+    sprite: _ft14/Clothing/Head/PowerArmorHelmets/x01NCR_corvax.rsi
+
+- type: entity
+  parent: N14ClothingHeadHelmetPowerArmorX02
+  id: N14ClothingHeadHelmetPowerArmorX02Tesla
+  # #Misfits Change - Renamed X-02 -> APA MK II
+  name: APA MK II tesla power armor helmet
+  description: The Enclave Mark II Powered Combat Armor helmet.
+  components:
+  - type: Sprite
+    netsync: false
+    sprite: _ft14/Clothing/Head/PowerArmorHelmets/x02Tesla_corvax.rsi
+
+- type: entity
+  parent: N14ClothingHeadHelmetPowerArmorT45
+  id: N14ClothingHeadHelmetPowerArmorT45Sierra
+  name: T45 Sierra power armor helmet
+  description: The legendary T-45 Sierra power armor helmet. A symbol of the pre-war era, this rare piece combines classic protection with upgraded electronics for frontline combat superiority.
+  components:
+  - type: Sprite
+    netsync: false
+    sprite: _ft14/Clothing/Head/PowerArmorHelmets/T45Siera_corvax.rsi

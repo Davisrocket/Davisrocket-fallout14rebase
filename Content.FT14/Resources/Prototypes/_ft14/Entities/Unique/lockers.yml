@@ -1,0 +1,29 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Unique/lockers.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: UniqueLockerBlueshieldOfficerFilled
+  suffix: MAP THIS, Unique, Filled
+  parent: LockerBlueshieldOfficerFilled
+  components:
+  - type: ConditionalSpawner
+    prototypes:
+    - UniqueMarkerBlueshieldLocker
+
+- type: entity
+  id: UniqueLockerNanorepFilled
+  suffix: MAP THIS, Unique, Filled
+  parent: LockerNanorepFilled
+  components:
+  - type: ConditionalSpawner
+    prototypes:
+    - UniqueMarkerNanorepLocker
+
+- type: entity
+  id: UniqueLockerMagistrateFilled
+  suffix: MAP THIS, Unique, Filled
+  parent: LockerMagistrateFilled
+  components:
+  - type: ConditionalSpawner
+    prototypes:
+    - UniqueMarkerMagistrateLocker

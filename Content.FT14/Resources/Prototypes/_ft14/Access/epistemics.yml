@@ -1,0 +1,6 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Access/epistemics.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: accessLevel
+  id: Mantis
+  name: id-card-access-level-mantis # Custom access level for the Mantis so they can have their own locker and maybe doors

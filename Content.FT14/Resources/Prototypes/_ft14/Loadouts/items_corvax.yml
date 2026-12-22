@@ -1,0 +1,22 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Loadouts/items.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: GeigerCounter
+  dummyEntity: GeigerCounter
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:OverallPlaytimeRequirement
+        time: 3600
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - CaesarLegion
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: GeigerCounter
+  items:
+    - GeigerCounter

@@ -1,0 +1,56 @@
+# #Cythisiax Edited - fork mailDeliveryPool flattened to one Wizden entityTable.
+# Wasteland mail pool
+- type: entityTable
+  id: WastelandMailDeliveryTable
+  table: !type:GroupSelector
+    children:
+    - id: MailWastelandMedicalAid
+      weight: 0.75
+    - id: MailWastelandHygieneKit
+      weight: 0.6
+    - id: MailWastelandAidBulletin
+      weight: 0.5
+    - id: MailWastelandAidOutreach
+      weight: 0.5
+    - id: MailWastelandChems
+      weight: 0.5
+    - id: MailWastelandCigars
+      weight: 0.5
+    - id: MailWastelandFortuneCookies
+      weight: 0.5
+    - id: MailWastelandHealthyFood
+      weight: 0.5
+    - id: MailWastelandHeritage
+      weight: 0.5
+    - id: MailWastelandPills
+      weight: 0.5
+    - id: MailWastelandPlushie
+      weight: 0.5
+    - id: MailWastelandRadTreatment
+      weight: 0.5
+    - id: MailWastelandScarf
+      weight: 0.5
+    - id: MailWastelandSeedAid
+      weight: 0.5
+    - id: MailWastelandSupplyBox
+      weight: 0.5
+    - id: MailWastelandToolKit
+      weight: 0.5
+    - id: MailWastelandBirthdayCake
+      weight: 0.4
+    - id: MailWastelandCorrespondent
+      weight: 0.4
+    - id: MailWastelandTrickGrenades
+      weight: 0.4
+    - id: MailWastelandVodka
+      weight: 0.4
+    - id: MailWastelandWine
+      weight: 0.4
+    - id: MailWastelandPreWarMoney
+      weight: 0.3
+    - id: MailWastelandDogTreat
+      weight: 0.2
+    - id: MailWastelandInvoice
+      weight: 0.2
+    - id: MailWastelandSaltAid
+      weight: 0.1

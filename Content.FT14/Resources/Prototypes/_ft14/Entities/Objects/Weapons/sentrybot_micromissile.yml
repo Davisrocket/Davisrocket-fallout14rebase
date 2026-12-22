@@ -1,0 +1,14 @@
+# #Cythisiax Added - the Sentry Bot's own micro missile. Same rocket as the launcher ammo but a tiny one tile pop,
+# so rocket launchers keep their big blast and the bot gets a weak secondary weapon
+- type: entity
+  parent: N14ProjectileMissile
+  id: MisfitsProjectileSentryMicroMissile
+  name: micro missile
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Explosive
+    explosionType: MisfitsMissile
+    maxIntensity: 8
+    intensitySlope: 8
+    totalIntensity: 8
+    maxTileBreak: 0

@@ -1,0 +1,75 @@
+- type: entity
+  parent: [ExtinguisherCabinet, BaseItemCabinet]
+  id: N14FireExtinguisherCabinet
+  name: extinguisher cabinet
+  description: A small wall mounted cabinet designed to hold a fire extinguisher.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/fireextinguisher.rsi
+    layers:
+    - state: frame
+    - state: extinguisher
+      map: ["enum.ItemCabinetVisuals.Layer"]
+      visible: true
+    - state: closed
+      map: ["enum.OpenableVisuals.Layer"]
+    drawdepth: Overdoors
+  - type: Openable
+    sound:
+      path: /Audio/Machines/machine_switch.ogg
+    closeSound:
+      path: /Audio/Machines/machine_switch.ogg
+  - type: ItemCabinet
+  - type: ItemSlots
+    slots:
+      ItemCabinet:
+        ejectOnInteract: true
+        whitelist:
+          components:
+          - SpraySafety # #Cythisiax Fixed - Wizden has no FireExtinguisher component; its cabinets whitelist SpraySafety
+
+- type: entity
+  id: N14FireExtinguisherCabinetOpen
+  parent: N14FireExtinguisherCabinet
+  suffix: Open
+  components:
+  - type: Openable
+    sound:
+      path: /Audio/Machines/machine_switch.ogg
+    closeSound:
+      path: /Audio/Machines/machine_switch.ogg
+    opened: true
+  - type: ItemCabinet
+
+- type: entity
+  id: N14FireExtinguisherCabinetFilled
+  parent: [N14FireExtinguisherCabinet, BaseItemCabinet]
+  suffix: Filled
+  components:
+  - type: Openable
+    sound:
+      path: /Audio/Machines/machine_switch.ogg
+    closeSound:
+      path: /Audio/Machines/machine_switch.ogg
+  - type: ItemCabinet
+  - type: ItemSlots
+    slots:
+      ItemCabinet:
+        ejectOnInteract: true
+        startingItem: FireExtinguisher
+        whitelist:
+          components:
+          - SpraySafety # #Cythisiax Fixed - Wizden has no FireExtinguisher component; its cabinets whitelist SpraySafety
+
+- type: entity
+  id: N14FireExtinguisherCabinetFilledOpen
+  parent: N14FireExtinguisherCabinetFilled
+  suffix: Filled, Open
+  components:
+  - type: Openable
+    sound:
+      path: /Audio/Machines/machine_switch.ogg
+    closeSound:
+      path: /Audio/Machines/machine_switch.ogg
+    opened: true
+  - type: ItemCabinet

@@ -1,0 +1,41 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/OuterClothing/misc.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatLettermanBlue
+  name: blue letterman jacket
+  description: It's a blue highschool jacket with a big '14' stitched onto the back.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Misc/letterman_jacket_blue_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Misc/letterman_jacket_blue_nyano.rsi
+  - type: TemperatureProtection
+    coefficient: 0.4
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatMNKBlackTopCoat
+  name: MNK black top coat
+  description: A sturdy MNK black top coat.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Misc/black_top_coat_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Misc/black_top_coat_nyano.rsi
+  - type: TemperatureProtection
+    coefficient: 0.4
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatMNKBlackJacket
+  name: MNK black jacket
+  description: A light MNK black jacket.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Misc/black_jacket_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Misc/black_jacket_nyano.rsi
+  - type: TemperatureProtection
+    coefficient: 0.2

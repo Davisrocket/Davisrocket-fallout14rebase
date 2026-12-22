@@ -1,0 +1,36 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Weapons/Melee/armblade.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: arm blade
+  parent: BaseItem
+  id: ArmBlade
+  description: A grotesque blade made out of bone and flesh that cleaves through people as a hot knife through butter.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Scalpel: 0.3
+      BoneSaw: 0.75
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+  - type: Execution
+    doAfterDuration: 4.0
+  - type: Sprite
+    sprite: Objects/Weapons/Melee/armblade.rsi
+    state: icon
+  - type: MeleeWeapon
+    wideAnimationRotation: 90
+    attackRate: 0.75 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.3333 seconds per attack
+    damage:
+      types:
+        Slash: 25
+        Piercing: 15
+  - type: Item
+    size: Normal
+    sprite: Objects/Weapons/Melee/armblade.rsi
+  - type: Tool
+    qualities:
+    - Prying
+  # Shitmed Change
+    - Slicing
+  - type: Prying

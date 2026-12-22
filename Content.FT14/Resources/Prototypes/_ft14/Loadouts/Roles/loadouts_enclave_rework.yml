@@ -1,0 +1,69 @@
+# #Cythisiax Edited - removed the Generic* loadout groups from the roles (fork did not offer them)
+# #Cythisiax Added - lobby Loadout sheets for the Enclave rework roles (R&D Doctor, R&D Engineer, ISO). Same groups as the
+# existing Enclave scientist and officer sheets. Gear goes through the Loadout system, no kit boxes.
+- type: roleLoadout
+  id: JobEnclaveDoctor
+  groups:
+    - N14LoadoutUniform
+    - N14LoadoutOuter
+    - N14LoadoutHead
+    - N14LoadoutMask
+    - N14LoadoutHands
+    - N14LoadoutShoes
+    - N14LoadoutEyes
+    - N14LoadoutNeck
+    - F14LoadoutItems
+    - N14LoadoutLighters
+    - N14LoadoutSmokeables
+    - N14LoadoutAmmo
+    - N14LoadoutAmmoBig
+    - N14LoadoutAmmoBox
+    - N14LoadoutGuns
+    - N14LoadoutGunsBig
+    - N14LoadoutMelee
+    - F14LoadoutBackpacks
+  points: 14
+- type: roleLoadout
+  id: JobEnclaveEngineer
+  groups:
+    - N14LoadoutUniform
+    - N14LoadoutOuter
+    - N14LoadoutHead
+    - N14LoadoutMask
+    - N14LoadoutHands
+    - N14LoadoutShoes
+    - N14LoadoutEyes
+    - N14LoadoutNeck
+    - F14LoadoutItems
+    - N14LoadoutLighters
+    - N14LoadoutSmokeables
+    - N14LoadoutAmmo
+    - N14LoadoutAmmoBig
+    - N14LoadoutAmmoBox
+    - N14LoadoutGuns
+    - N14LoadoutGunsBig
+    - N14LoadoutMelee
+    - F14LoadoutBackpacks
+  points: 14
+- type: roleLoadout
+  id: JobEnclaveISO
+  groups:
+    - N14LoadoutUniform
+    - N14LoadoutOuter
+    - N14LoadoutHead
+    - N14LoadoutMask
+    - N14LoadoutHands
+    - N14LoadoutShoes
+    - N14LoadoutEyes
+    - N14LoadoutNeck
+    - F14LoadoutItems
+    - N14LoadoutLighters
+    - N14LoadoutSmokeables
+    - N14LoadoutAmmo
+    - N14LoadoutAmmoBig
+    - N14LoadoutAmmoBox
+    - N14LoadoutGuns
+    - N14LoadoutGunsBig
+    - N14LoadoutMelee
+    - F14LoadoutBackpacks
+  points: 14

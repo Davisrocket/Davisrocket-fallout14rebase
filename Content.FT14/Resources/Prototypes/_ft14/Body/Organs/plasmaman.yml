@@ -1,0 +1,55 @@
+# #Cythisiax Added - nubody port of the fork plasmaman organs (EE Body/Organs/plasmaman.yml). Wizden's human organs
+# with the fork's Plasmaman metabolizer type, so the plasma and oxygen conditions in Reagents/gases.yml apply to them.
+# The plasmaman organ sprites were not carried over, so the human organ sprites stand in.
+- type: entity
+  id: F14OrganPlasmamanMetabolizer
+  abstract: true
+  components:
+  - type: Metabolizer
+    metabolizerTypes: [ Plasmaman ]
+
+- type: entity
+  parent: OrganHumanBrain
+  id: F14OrganPlasmamanBrain
+  suffix: plasmaman
+
+- type: entity
+  parent: OrganHumanEyes
+  id: F14OrganPlasmamanEyes
+  suffix: plasmaman
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Plasmaman
+
+- type: entity
+  parent: OrganHumanTongue
+  id: F14OrganPlasmamanTongue
+  suffix: plasmaman
+
+- type: entity
+  parent: [ OrganHumanLungs, F14OrganPlasmamanMetabolizer ]
+  id: F14OrganPlasmamanLungs
+  name: plasmaman lungs
+  description: The lungs yearn for the plasma. Only plasma gas can satiate these lungs, and oxygen is lethally toxic.
+  suffix: plasmaman
+
+- type: entity
+  parent: [ OrganHumanHeart, F14OrganPlasmamanMetabolizer ]
+  id: F14OrganPlasmamanHeart
+  suffix: plasmaman
+
+- type: entity
+  parent: [ OrganHumanStomach, F14OrganPlasmamanMetabolizer ]
+  id: F14OrganPlasmamanStomach
+  suffix: plasmaman
+
+- type: entity
+  parent: [ OrganHumanLiver, F14OrganPlasmamanMetabolizer ]
+  id: F14OrganPlasmamanLiver
+  suffix: plasmaman
+
+- type: entity
+  parent: [ OrganHumanKidneys, F14OrganPlasmamanMetabolizer ]
+  id: F14OrganPlasmamanKidneys
+  suffix: plasmaman

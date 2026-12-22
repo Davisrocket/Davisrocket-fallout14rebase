@@ -1,0 +1,76 @@
+- type: job
+  id: NCRPlatoonLeader
+  tier: NCRANCO # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideWithoutJobWhitelist: false
+  hideIfPlaytimeRequirementsNotMet: false
+  jobWhitelistBypassesRoleTimers: true
+  overrideConsoleVisibility: false
+  canBeAntag: true
+  name: job-name-ncr-platoon-leader
+  overwatchCategory: OverwatchNcrNcos # #Cythisiax Edited - Platoon Sergeant is an NCO now
+  description: job-description-ncr-platoon-leader
+  playTimeTracker: NCRPlatoonLeader
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # T6 faction timelock (20h NCR)
+    department: NCR
+    time: 20h
+  - !type:RoleTimeRequirement
+    role: NCRSquadLeader
+    time: 8h
+  weight: 103 # #Misfits Tweak - platoon leader starts below aviation
+  showBorder: true # #Misfits Tweak - starts the platoon/NCO tier
+  startingGear: NCRPlatoonLeaderGear
+  icon: "JobIconNcrSerg" # #Cythisiax Edited - Platoon Sergeant is an NCO now
+  supervisors: job-supervisors-ncr-commander
+  requireAdminNotify: true
+  alwaysUseSpawner: true
+  access:
+  - NCR
+  - NCRSGT
+  - NCRMedic
+  # #Cythisiax Removed - NCRLT access, Platoon Sergeant is an NCO now
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - NCR
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins: # #Cythisiax Edited - now Platoon Sergeant, senior NCO ranks instead of lieutenant
+    - {pin: ClothingNeckPinNCRStaffSergeant}
+    - {pin: ClothingNeckPinNCRSergeant1st, hours: 20}
+    - {pin: ClothingNeckPinNCRMasterSergeant, hours: 40}
+    - {pin: ClothingNeckPinNCR1stSergeant, hours: 60}
+
+- type: startingGear
+  id: NCRPlatoonLeaderGear
+  equipment:
+    wallet: N14Wallet
+    # #Cythisiax Removed - officer beret, Platoon Sergeant is an NCO now
+    ears: MisfitsClothingHeadsetNCRCommand
+    back: N14ClothingBackpackNCR
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    hands: N14ClothingHandsGlovesCombat # #Cythisiax Added - NCO kit
+    outerClothing: MisfitsNCRHeavyCombatArmor # #Cythisiax Edited - NCO armor instead of the officer dress jacket
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    pocket1: NCRSGTloadoutkits # #Cythisiax Fixed - sergeant kit, Platoon Sergeant is an NCO now
+    pocket2: RadioHandheld
+    id: N14IDNCRDogtagNCO # #Cythisiax Edited - NCO dogtag
+  innerClothingSkirt: N14ClothingOfficerUniformNCRDesert
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryNCR
+    - SyndicateWhistle # #Cythisiax Added - NCO whistle
+
+- type: playTimeTracker
+  id: NCRPlatoonLeader

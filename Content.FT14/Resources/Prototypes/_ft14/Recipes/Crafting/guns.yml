@@ -1,0 +1,47 @@
+- type: construction
+  id: N14WeaponSMG12mmPipeEmpty
+  graph: N14WeaponSMG12mmPipeEmpty
+  startNode: start
+  targetNode: Weapon12mmpipe
+  category: construction-category-weapons
+  objectType: Item
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Weapons/Guns/SMGs/12mmPIPE.rsi
+    state: icon
+
+- type: construction
+  id: N14WeaponRevolver10mmEmpty
+  graph: N14WeaponRevolver10mmEmpty
+  startNode: start
+  targetNode: WeaponRevolver10mm
+  category: construction-category-weapons
+  objectType: Item
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Weapons/Guns/Revolvers/10mmrevolver.rsi
+    state: icon
+
+- type: construction
+  id: N14WeaponPistol10mmPipeEmpty
+  graph: N14WeaponPistol10mmPipeEmpty
+  startNode: start
+  targetNode: WeaponPipe10mm
+  category: construction-category-weapons
+  objectType: Item
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Weapons/Guns/Pistols/10mmPIPEpistol.rsi
+    state: icon
+
+- type: construction
+  id: N14WeaponSMG10mmPipeEmpty
+  graph: N14WeaponSMG10mmPipeEmpty
+  startNode: start
+  targetNode: Weapon10mmPipe
+  category: construction-category-weapons
+  objectType: Item
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Weapons/Guns/SMGs/10mmPIPE.rsi
+    state: icon

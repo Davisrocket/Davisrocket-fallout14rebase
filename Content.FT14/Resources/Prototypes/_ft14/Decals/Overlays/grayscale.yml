@@ -1,0 +1,12 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Decals/Overlays/grayscale.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# Brick
+- type: decal
+  id: Brick
+  parent: Overlays
+  abstract: true
+
+- type: decal
+  id: Overlays
+  abstract: true

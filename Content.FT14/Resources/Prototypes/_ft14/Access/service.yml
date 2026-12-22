@@ -1,0 +1,30 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Access/service.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: accessLevel
+  id: Library
+  name: id-card-access-level-library
+
+- type: accessLevel
+  id: Reporter
+  name: id-card-access-level-reporter
+
+- type: accessLevel
+  id: Musician
+  name: id-card-access-level-musician
+
+- type: accessLevel
+  id: Boxer
+  name: id-card-access-level-boxer
+
+- type: accessLevel
+  id: Zookeeper
+  name: id-card-access-level-zookeeper
+
+- type: accessLevel
+  id: Mime
+  name: id-card-access-level-mime
+
+- type: accessLevel
+  id: Clown
+  name: id-card-access-level-clown

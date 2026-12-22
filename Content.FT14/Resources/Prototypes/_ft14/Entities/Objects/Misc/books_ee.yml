@@ -1,0 +1,22 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Misc/books.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: BookPsionicsGuidebook
+  parent: BaseItem
+  name: psionics guidebook
+  description: A guidebook about Psionics written by Gunther P. Gunderaan.
+  components:
+  - type: Sprite
+    sprite: Objects/Misc/books.rsi
+    layers:
+    - state: paper
+    - state: cover_base
+      color: "#542485"
+    - state: decor_wingette_circle
+      color: "#be69f0"
+    - state: icon_dna
+  - type: Tag
+    tags:
+    - Book
+  # #Misfits Removed - GuideHelp: guide entries not present in Nuclear-14 (Psionics)

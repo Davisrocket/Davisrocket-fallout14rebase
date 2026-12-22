@@ -1,0 +1,57 @@
+<!-- #Cythisiax Added - The ATM screen. A metal casing with a green screen, side buttons and a keypad. -->
+<DefaultWindow xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Content.Client._ft14.FactionTerminal.AtmWindow" xmlns="https://spacestation14.io"
+               xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+               Title="{Loc 'atm-window-title'}"
+               MinSize="560 640"
+               SetSize="560 640">
+    <PanelContainer VerticalExpand="True" HorizontalExpand="True">
+        <PanelContainer.PanelOverride>
+            <gfx:StyleBoxFlat BackgroundColor="#3a3d40"
+                              BorderColor="#1b1c1e"
+                              BorderThickness="3"
+                              ContentMarginLeftOverride="12"
+                              ContentMarginRightOverride="12"
+                              ContentMarginTopOverride="10"
+                              ContentMarginBottomOverride="10" />
+        </PanelContainer.PanelOverride>
+        <BoxContainer Orientation="Vertical" VerticalExpand="True" HorizontalExpand="True" SeparationOverride="10">
+            <!-- The dark frame around the screen -->
+            <PanelContainer HorizontalExpand="True">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0b0c0d"
+                                      BorderColor="#232527"
+                                      BorderThickness="4"
+                                      ContentMarginLeftOverride="6"
+                                      ContentMarginRightOverride="6"
+                                      ContentMarginTopOverride="6"
+                                      ContentMarginBottomOverride="6" />
+                </PanelContainer.PanelOverride>
+                <!-- Filled in by the code behind, side buttons and screen rows -->
+                <GridContainer Name="ScreenGrid" Columns="3" HSeparationOverride="0" VSeparationOverride="0" HorizontalExpand="True" />
+            </PanelContainer>
+
+            <!-- Keypad on the left, slots on the right -->
+            <BoxContainer Orientation="Horizontal" HorizontalExpand="True" SeparationOverride="14">
+                <GridContainer Name="KeypadGrid" Columns="4" HSeparationOverride="4" VSeparationOverride="4" />
+                <!-- #Cythisiax Changed - one Bottlecap Dispensary instead of the card and cash slots, caps come out of here -->
+                <PanelContainer HorizontalExpand="True" VerticalExpand="True">
+                    <PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#26282a" BorderColor="#111213" BorderThickness="2"
+                                          ContentMarginLeftOverride="10" ContentMarginRightOverride="10"
+                                          ContentMarginTopOverride="8" ContentMarginBottomOverride="8" />
+                    </PanelContainer.PanelOverride>
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True" SeparationOverride="8">
+                        <Label Name="DispenserLabel" HorizontalAlignment="Center" FontColorOverride="#d9b44a" />
+                        <!-- the dispensing mouth -->
+                        <PanelContainer HorizontalExpand="True" MinHeight="34">
+                            <PanelContainer.PanelOverride>
+                                <gfx:StyleBoxFlat BackgroundColor="#000000" BorderColor="#8a6d2a" BorderThickness="3" />
+                            </PanelContainer.PanelOverride>
+                        </PanelContainer>
+                        <Label Name="DispenserStatus" HorizontalAlignment="Center" FontColorOverride="#a8aaad" ClipText="True" />
+                    </BoxContainer>
+                </PanelContainer>
+            </BoxContainer>
+        </BoxContainer>
+    </PanelContainer>
+</DefaultWindow>

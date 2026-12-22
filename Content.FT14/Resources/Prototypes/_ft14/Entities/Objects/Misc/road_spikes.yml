@@ -1,0 +1,63 @@
+- type: entity
+  parent: BaseItem
+  id: MisfitsRoadSpikes
+  name: road spikes
+  description: A strip of sharpened metal spikes made to punish careless feet and motorcycle tires.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/road_spikes.rsi
+    state: road_spikes
+  - type: Item
+    sprite: _ft14/Objects/Misc/road_spikes.rsi
+    size: Small
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsRoadSpikesConstruction
+    node: roadSpikes
+  - type: Tool
+    qualities:
+    - Slicing
+  - type: MeleeWeapon
+    attackRate: 1
+    damage:
+      types:
+        Piercing: 4
+  - type: CollisionWake
+    enabled: false
+  - type: Fixtures
+    fixtures:
+      spikes:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.45,-0.18,0.45,0.18"
+        hard: false
+        layer:
+        - LowImpassable
+      item:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.45,-0.18,0.45,0.18"
+        density: 30
+        mask:
+        - ItemMask
+  - type: StepTrigger
+    triggerGroups:
+      types:
+      - Shard
+    intersectRatio: 0.2
+  - type: PreventableStepTrigger
+  - type: Slippery
+    slipSound:
+      path: /Audio/Effects/glass_step.ogg
+    slipData:
+      launchForwardsMultiplier: 0
+  - type: TriggerOnStepTrigger
+  - type: DamageOnTrigger
+    targetUser: true
+    damage:
+      types:
+        Piercing: 4.5
+  - type: RoadSpikes
+    riderKnockdownTime: 3
+    bikeDamage:
+      types:
+        Piercing: 60
+  - type: StaticPrice
+    price: 5

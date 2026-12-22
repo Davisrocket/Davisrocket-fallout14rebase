@@ -1,0 +1,13 @@
+# Misfits Add: Make binoculars available from the hand-crafting (G) menu.
+- type: construction
+  id: MisfitsBinoculars
+  description: construction-recipe-ft14-misfitsbinoculars-desc # #Cythisiax Added - the menu text the fork shows
+  graph: MisfitsBinocularsGraph
+  startNode: start
+  targetNode: binoculars
+  category: construction-category-tools
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Devices/binoculars.rsi
+    state: binoculars_civ
+  objectType: Item

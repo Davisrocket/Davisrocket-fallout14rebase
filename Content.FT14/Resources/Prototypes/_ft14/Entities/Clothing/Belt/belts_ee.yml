@@ -1,0 +1,48 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Belt/belts.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingBeltStorageBase
+  id: ClothingBeltAssault
+  name: assault belt
+  description: A tactical assault belt.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Belt/assault.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Belt/assault.rsi
+  - type: Storage
+    whitelist:
+      tags:
+        - CigPack
+        - Taser
+        - Stunbaton # #Cythisiax Fixed - was a component whitelist entry; Wizden's Stunbaton is a tag
+        - N14PoliceBaton # #Cythisiax Added - the filled military belt carries a police baton
+        # #Cythisiax Added - assault belt fits energy cells
+        - N14AmmoCell
+        # #Cythisiax Added - belt can store the Wendover map (Document)
+        - Document
+      components:
+        # - Stunbaton # #Cythisiax Fixed - Stunbaton is a Wizden tag now (added to the tags above)
+        - FlashOnTrigger
+        - SmokeOnTrigger
+        - Flash
+        - Handcuff
+        - BallisticAmmoProvider
+        - Ammo
+  - type: ItemMapper
+    mapLayers:
+      flashbang:
+        whitelist:
+          components:
+          - FlashOnTrigger
+      stunbaton:
+        whitelist:
+          tags: # #Cythisiax Fixed - Wizden's Stunbaton is a tag
+          - Stunbaton
+      tear_gas_grenade:
+        whitelist:
+          components:
+          - SmokeOnTrigger
+    sprite: Clothing/Belt/belt_overlay.rsi
+  - type: Appearance

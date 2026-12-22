@@ -1,0 +1,205 @@
+# #Cythisiax Commented - whole file: old PA suit retired for the PA frame (user, 2026-12-21). Old ids migrate to frames in Resources/migration.yml.
+# # #Misfits Add - dedicated NCR Heavy Trooper armor variants.
+# # The regular Heavy Trooper uses salvaged T-45 mechanics; the lead's T-51 is
+# # an enhanced version.
+# # Both lack a proper fusion core.
+#
+# - type: entity
+#   parent: N14ClothingOuterPowerArmorT45NCRSalvaged
+#   id: MisfitsNCRHeavyTrooperSalvagedPowerArmorT45
+#   name: NCR Heavy Trooper T-45 Salvaged Power Armor
+#   description: A salvaged T-45 power armor suit issued to NCR heavy troopers.
+#   components:
+#   - type: Sprite
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t45.rsi
+#   - type: Clothing
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t45.rsi
+#   - type: ToggleableClothing
+#     clothingPrototypes:
+#       head: MisfitsNCRHeavyTrooperT45Helmet
+#       gloves: N14ClothingPAGauntlets
+#       shoes: N14ClothingPABoots
+#
+# - type: entity
+#   parent: N14ClothingOuterPowerArmorT45NCRSalvaged
+#   id: MisfitsNCRHeavyTrooperLeadPowerArmorT51
+#   name: NCR Heavy Trooper Lead T-51 Salvaged Power Armor
+#   description: A T-51 power armor suit refitted for NCR heavy trooper leadership. The original fusion core and servo drives have been stripped and removed, making you have to rely on your. Reserved for veteran heavy trooper leads who can tolerate the sheer weight of the heavy plating.
+#   components:
+#   - type: Sprite
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_lead_t51.rsi
+#   - type: Clothing
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_lead_t51.rsi
+#   - type: ToggleableClothing
+#     clothingPrototypes: # # Fallout14 Tweak - Made into normal SPA rather than Gas powered PA.
+#       head: MisfitsNCRHeavyTrooperLeadT51Helmet
+#       gloves: N14ClothingPAGauntlets
+#       shoes: N14ClothingPABoots
+#   - type: PowerArmorIntegrity
+#     maxIntegrity: 520
+#     brokenBleedthroughRatio: 1.0
+#     disableServosLock: true
+#   - type: ClothingSpeedModifier # #Fallout14 Tweak - standalone 25% slowdown, no fusion core required
+#     walkModifier: 0.75
+#     sprintModifier: 0.75
+#   - type: Armor # #Fallout14 Add - matches regular T-45 resistances. Has better integrity but worse movespeed.
+#     modifiers:
+#       coefficients:
+#         Blunt: 0.60
+#         Slash: 0.60
+#         Piercing: 0.60
+#         Heat: 0.60
+#         Caustic: 0.60
+#         Radiation: 0.60
+#
+# - type: entity
+#   parent: N14ClothingHeadHelmetPowerArmorT45NCR
+#   id: MisfitsNCRHeavyTrooperT45Helmet
+#   name: NCR Heavy Trooper T-45 Power Armor Helmet
+#   components:
+#   - type: Sprite
+#     netsync: false
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t45_helmet.rsi
+#     layers:
+#     - state: icon
+#   - type: Clothing
+#     clothingVisuals:
+#       head:
+#       - state: equipped-HELMET
+#   # The supplied NCR helmet RSI has no light-overlay/on-equipped-HELMET states.
+#   # Keep its functional PointLight, but do not request missing visual states.
+#   - type: ToggleableVisuals
+#     spriteLayer:
+#     inhandVisuals: {}
+#     clothingVisuals: {}
+#
+# - type: entity
+#   parent: N14ClothingHeadHelmetPowerArmorT45NCR
+#   id: MisfitsNCRHeavyTrooperLeadT51Helmet
+#   name: NCR Heavy Trooper Lead T-51 Salvaged Power Armor Helmet
+#   description: A T-51 helmet refitted for the salvaged lead suit. The original recon optics have been removed to simplify maintenance; the interior is lined with heat-resistant padding to cope with the engine's exhaust bleed.
+#   components:
+#   - type: Sprite
+#     netsync: false
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_lead_t51_helmet.rsi
+#     layers:
+#     - state: icon
+#   - type: Clothing
+#     clothingVisuals:
+#       head:
+#       - state: equipped-HELMET
+#   # The supplied NCR helmet RSI has no light-overlay/on-equipped-HELMET states.
+#   # Keep its functional PointLight, but do not request missing visual states.
+#   - type: ToggleableVisuals
+#     spriteLayer:
+#     inhandVisuals: {}
+#     clothingVisuals: {}
+#   - type: SwitchableNightVision
+#     isEquipment: true
+#
+# # X-01 is intentionally not referenced by a job or loadout. It is spawn-menu only.
+# - type: entity
+#   parent: N14ClothingOuterPowerArmorAdvanced1
+#   id: MisfitsNCRX01PowerArmor
+#   categories: [] # Spawn-menu entity only; not assigned to a job or loadout.
+#   name: NCR X-01 Power Armor
+#   description: An NCR-marked X-01 power armor suit.
+#   components:
+#   - type: Sprite
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_x01.rsi
+#   - type: Clothing
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_x01.rsi
+#   - type: ToggleableClothing
+#     clothingPrototypes:
+#       head: MisfitsNCRX01Helmet
+#       gloves: N14ClothingPAGauntletsDark
+#       shoes: N14ClothingPABootsDark
+#       powersystems: N14ClothingPowerSystemsBack # #Cythisiax Edited - power systems ride in their own hidden slot
+#
+# - type: entity
+#   parent: N14ClothingHeadHelmetPowerArmorX01
+#   id: MisfitsNCRX01Helmet
+#   name: NCR X-01 Power Armor Helmet
+#   components:
+#   - type: Sprite
+#     netsync: false
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_x01_helmet.rsi
+#     layers:
+#     - state: icon
+#   - type: Clothing
+#     clothingVisuals:
+#       head:
+#       - state: equipped-HELMET
+#
+# # #Cythisiax Added - cosmetic T-60 reskins for the heavy troopers, same stats as the suits they replace
+# - type: entity
+#   parent: MisfitsNCRHeavyTrooperSalvagedPowerArmorT45
+#   id: MisfitsNCRHeavyTrooperT60PowerArmor
+#   name: NCR Heavy Trooper T-60 Power Armor
+#   description: A cosmetic T-60 refit of the heavy trooper suit. It gives the same protection as the T-45 salvaged suit it replaces.
+#   components:
+#   - type: Sprite
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t60.rsi
+#   - type: Clothing
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t60.rsi
+#   - type: ToggleableClothing
+#     clothingPrototypes:
+#       head: MisfitsNCRHeavyTrooperT60Helmet
+#       gloves: N14ClothingPAGauntlets
+#       shoes: N14ClothingPABoots
+#
+# - type: entity
+#   parent: MisfitsNCRHeavyTrooperLeadPowerArmorT51
+#   id: MisfitsNCRHeavyTrooperLeadT60PowerArmor
+#   name: NCR Heavy Trooper Lead T-60 Power Armor
+#   description: A cosmetic T-60 refit of the heavy trooper lead suit. It gives the same protection as the T-51 salvaged suit it replaces.
+#   components:
+#   - type: Sprite
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_lead_t60.rsi
+#   - type: Clothing
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_lead_t60.rsi
+#   - type: ToggleableClothing
+#     clothingPrototypes:
+#       head: MisfitsNCRHeavyTrooperLeadT60Helmet
+#       gloves: N14ClothingPAGauntlets
+#       shoes: N14ClothingPABoots
+#
+# - type: entity
+#   parent: MisfitsNCRHeavyTrooperT45Helmet
+#   id: MisfitsNCRHeavyTrooperT60Helmet
+#   name: NCR Heavy Trooper T-60 Power Armor Helmet
+#   description: A cosmetic T-60 refit of the heavy trooper helmet. It gives the same protection as the T-45 helmet it replaces.
+#   components:
+#   - type: Sprite
+#     netsync: false
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t60_helmet.rsi
+#     layers:
+#     - state: icon
+#   - type: Clothing
+#     clothingVisuals:
+#       head:
+#       - state: equipped-HELMET
+#   - type: ToggleableVisuals
+#     spriteLayer:
+#     inhandVisuals: {}
+#     clothingVisuals: {}
+#
+# - type: entity
+#   parent: MisfitsNCRHeavyTrooperLeadT51Helmet
+#   id: MisfitsNCRHeavyTrooperLeadT60Helmet
+#   name: NCR Heavy Trooper Lead T-60 Power Armor Helmet
+#   description: A cosmetic T-60 refit of the heavy trooper lead helmet. It gives the same protection as the T-51 helmet it replaces.
+#   components:
+#   - type: Sprite
+#     netsync: false
+#     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t60_helmet.rsi
+#     layers:
+#     - state: icon
+#   - type: Clothing
+#     clothingVisuals:
+#       head:
+#       - state: equipped-HELMET
+#   - type: ToggleableVisuals
+#     spriteLayer:
+#     inhandVisuals: {}
+#     clothingVisuals: {}

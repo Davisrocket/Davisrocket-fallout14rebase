@@ -1,0 +1,14 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Objects/Vehicles/keys.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseItem
+  id: BaseKey
+  abstract: true
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Item
+    size: Tiny
+  - type: Tag
+    tags:
+    - VehicleKey

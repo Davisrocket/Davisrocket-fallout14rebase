@@ -1,0 +1,49 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Windows/clockwork.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: WindowClockworkDirectional
+  parent: WindowDirectional
+  name: directional clockwork window
+  description: Don't smudge up the brass down there.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Window
+  components:
+  - type: Sprite
+    sprite: Structures/Windows/directional.rsi
+    state: clock_window
+  - type: Icon
+    sprite: Structures/Windows/directional.rsi
+    state: clock_window
+  # #Cythisiax Added - the fork's node on Wizden's WindowDirectional graph (added there, annotated)
+  - type: Construction
+    graph: WindowDirectional
+    node: windowClockworkDirectional
+  - type: Appearance
+  - type: DamageVisuals
+    thresholds: [5, 10, 20] # #Cythisiax Fixed - Wizden cracks_directional.rsi states are DamageOverlay_5/10/20
+    damageDivisor: 10
+    trackAllDamage: true
+    damageOverlay:
+      sprite: Structures/Windows/cracks_directional.rsi
+  - type: Damageable
+    damageModifierSet: RGlass
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WindowShatter
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          ShardGlassClockwork:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: StaticPrice
+    price: 22

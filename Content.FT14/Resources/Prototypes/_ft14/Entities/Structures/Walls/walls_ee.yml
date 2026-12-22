@@ -1,0 +1,134 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Walls/walls.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseWall
+  id: WallClock
+  name: clock wall
+  components:
+  - type: StaticPrice # #Cythisiax Fixed - its girder (110) plus the brass and rods: destroying it no longer gains value
+    price: 160
+  - type: Tag
+    tags:
+    - Wall
+  - type: Sprite
+    sprite: _ft14/Structures/Walls/clock_ee.rsi
+  - type: Icon
+    sprite: _ft14/Structures/Walls/clock_ee.rsi
+  - type: Construction
+    graph: ClockworkGirder
+    node: clockworkWall
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          ClockworkGirder:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [walls]
+      base: clock
+
+- type: entity
+  parent: BaseWall
+  id: WallCult
+  name: cult wall
+  description: Keeps the cult in and the crew out.
+  components:
+  - type: Tag
+    tags:
+    - Wall
+  - type: Sprite
+    sprite: _ft14/Structures/Walls/cult_ee.rsi
+  - type: Icon
+    sprite: _ft14/Structures/Walls/cult_ee.rsi
+  - type: Destructible
+    f14Thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Girder:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [walls]
+      base: cult
+# pending-ref:   - type: Construction
+# pending-ref:     graph: CultGirder
+# pending-ref:     node: wall
+
+- type: entity
+  parent: BaseWall
+  id: WallDiamond
+  name: diamond wall
+  components:
+  - type: Tag
+    tags:
+    - Wall
+  - type: Sprite
+    sprite: _ft14/Structures/Walls/diamond_ee.rsi
+  - type: Icon
+    sprite: _ft14/Structures/Walls/diamond_ee.rsi
+  - type: RCDDeconstructable
+    cost: 6
+    delay: 8
+    fx: EffectRCDDeconstruct8
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Girder:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [walls]
+      base: diamond
+
+- type: entity
+  parent: BaseWall
+  id: WallNecropolis
+  name: stone wall
+  components:
+  - type: Tag
+    tags:
+    - Wall
+  - type: Sprite
+    sprite: _ft14/Structures/Walls/necropolis_ee.rsi
+  - type: Icon
+    sprite: _ft14/Structures/Walls/necropolis_ee.rsi
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 1000
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [walls]
+      base: necropolis

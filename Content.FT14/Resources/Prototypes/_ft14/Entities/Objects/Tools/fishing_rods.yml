@@ -1,0 +1,49 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Objects/Tools/fishing_rods.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# SPDX-FileCopyrightText: 2025 Aidenkrz <aiden@djkraz.com>
+# SPDX-FileCopyrightText: 2025 GoobBot <uristmchands@proton.me>
+# SPDX-FileCopyrightText: 2025 Roudenn <romabond091@gmail.com>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Basic rod
+- type: entity
+  id: FishingRod
+  parent: BaseItem
+  name: fishing rod
+  description: It's time to go fishing!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Fishing/fishing_rod_goob.rsi
+    state: icon
+  - type: Item
+    sprite: _ft14/Objects/Specific/Fishing/fishing_rod_goob.rsi
+    size: Normal
+  - type: UseDelay # Just for visuals and to prevent autoclickers
+    delay: 0.08 # 12,5 CPS at max
+  - type: MeleeWeapon
+    wideAnimationRotation: 45
+    attackRate: 1.0
+    damage:
+      types:
+        Piercing: 4
+  - type: FishingRod
+
+# #Cythisiax Added - from fallout14 Resources/Prototypes/_Goobstation/Entities/Objects/Tools/fishing_rods.yml
+# Normal fishing lure (FishingRodComponent.FloatPrototype default). Sprite uses the port's
+# _ft14 fishing_lure_goob.rsi; the fork's _Goobstation lure sprite is not ported.
+- type: entity
+  id: FishingLure
+  parent: BaseItem
+  name: fishing lure
+  description: fish come here
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: _ft14/Objects/Specific/Fishing/fishing_lure_goob.rsi
+    state: icon
+  - type: Item
+    sprite: _ft14/Objects/Specific/Fishing/fishing_lure_goob.rsi
+    size: Normal
+  - type: FishingLure

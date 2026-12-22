@@ -1,0 +1,84 @@
+- type: entity
+  id: N14BuffoutCanisterFilled
+  suffix: Filled
+  parent: N14BuffoutCanister
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14BuffoutPill
+          amount: 6
+- type: entity
+  id: N14BuffjetCanisterFilled
+  suffix: Filled
+  parent: N14BuffoutCanister
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14BuffjetPill
+          amount: 6
+- type: entity
+  id: N14BufftatsCanisterFilled
+  suffix: Filled
+  parent: N14BuffoutCanister
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14BufftatsPill
+          amount: 6
+- type: entity
+  id: N14FixerCanisterFilled
+  suffix: Filled
+  parent: N14FixerCanister
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14FixerPill
+          amount: 6
+- type: entity
+  id: N14CateyeCanisterFilled
+  suffix: Filled
+  parent: N14CateyeCanister
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14CateyePill
+          amount: 6
+- type: entity
+  id: N14RadXCanisterFilled
+  suffix: Filled
+  parent: N14RadXCanister
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14RadXPill
+          amount: 6
+- type: entity
+  id: N14MentatsCanisterFilled
+  suffix: Filled
+  parent: N14MentatsCanister
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14MentatsPill
+          amount: 6

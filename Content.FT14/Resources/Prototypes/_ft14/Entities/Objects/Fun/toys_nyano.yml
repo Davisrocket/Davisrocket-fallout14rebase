@@ -1,0 +1,22 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Fun/toys.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: PlushieMoth
+  id: PlushieMothMusician
+  name: moth musician plushie
+  description: A plushie depicting an adorable mothperson with a tiny synthesizer and tiny glasses.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/Toys/moff_nyano.rsi
+    state: moffmusician
+
+- type: entity
+  parent: PlushieMoth
+  id: PlushieMothBartender
+  name: moth bartender plushie
+  description: A plushie depicting an adorable mothperson with a tiny tophat and tiny kevlar vest. It smells like cigarettes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/Toys/moff_nyano.rsi
+    state: moffbartender

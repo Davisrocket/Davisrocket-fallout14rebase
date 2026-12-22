@@ -1,0 +1,16 @@
+- type: entity
+  id: OperatingTable
+  parent: Bed
+  name: operating table
+  description: Special medical table for surgery. This one just seems to be a useless prop, though.
+  components:
+  # #Cythisiax Added - surgery: whoever is strapped to the table is put under anesthesia
+  - type: F14AnesthesiaOnBuckle
+  - type: Sprite
+    sprite: Structures/Furniture/Tables/optable.rsi
+    state: operating_table
+    noRot: true
+  - type: Icon
+    sprite: Structures/Furniture/Tables/optable.rsi
+    state: operating_table
+  - type: AmbientMusicMarkerMedical

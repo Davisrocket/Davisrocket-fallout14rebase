@@ -1,0 +1,57 @@
+<DefaultWindow x:Class="Content.Client._ft14.Mortar.MortarWindow"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns="https://spacestation14.io"
+    xmlns:controls="clr-namespace:Content.Client._ft14.Mortar"
+    xmlns:graphics="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+    Title="{Loc 'rmc-mortar-interface'}"
+    MinSize="380 300">
+    <!-- #Cythisiax Changed - the aiming map sits to the left of the old controls -->
+    <BoxContainer Orientation="Horizontal" Margin="4" SeparationOverride="8">
+    <BoxContainer Name="MapPanel" Access="Public" Orientation="Vertical" Visible="False"
+                  HorizontalExpand="True" VerticalExpand="True">
+        <PanelContainer Name="MapContainer" Access="Public" StyleClasses="ThemeRaised" MinSize="460 460"
+                        HorizontalExpand="True" VerticalExpand="True" />
+        <Label Text="{Loc 'rmc-mortar-map-hint'}" StyleClasses="LabelSubText" HorizontalAlignment="Center" Margin="0 4 0 0" />
+    </BoxContainer>
+    <BoxContainer Orientation="Vertical" MinWidth="372" VerticalAlignment="Top">
+        <!-- #Cythisiax Changed - moved to the shared theme colours -->
+        <PanelContainer StyleClasses="ThemeRaised" HorizontalExpand="True" Margin="0 0 0 8">
+            <BoxContainer Orientation="Vertical" Margin="4">
+                <RichTextLabel Text="{Loc 'rmc-mortar-target-title'}" HorizontalAlignment="Center" />
+                <RichTextLabel Name="MortarPositionLabel" Access="Public" HorizontalAlignment="Center" />
+                <BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="4 8">
+                    <BoxContainer Name="TargetXContainer" Access="Public" Orientation="Horizontal" Margin="0 0 0 4">
+                        <Label Text="{Loc 'rmc-mortar-target-x'}" Margin="0 0 5 0" />
+                    </BoxContainer>
+                    <BoxContainer Name="TargetYContainer" Access="Public" Orientation="Horizontal" Margin="0 0 0 8">
+                        <Label Text="{Loc 'rmc-mortar-target-y'}" Margin="0 0 5 0" />
+                    </BoxContainer>
+                </BoxContainer>
+            </BoxContainer>
+        </PanelContainer>
+        <PanelContainer StyleClasses="ThemeRaised" HorizontalExpand="True">
+            <BoxContainer Orientation="Vertical" Margin="4">
+                <RichTextLabel Text="{Loc 'rmc-mortar-offset-title'}" HorizontalAlignment="Center" />
+                <BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="4 8">
+                    <BoxContainer Name="DialXContainer" Access="Public" Orientation="Horizontal" Margin="0 0 0 4">
+                        <Label Text="{Loc 'rmc-mortar-offset-x'}" Margin="0 0 5 0" />
+                    </BoxContainer>
+                    <BoxContainer Name="DialYContainer" Access="Public" Orientation="Horizontal" Margin="0 0 0 8">
+                        <Label Text="{Loc 'rmc-mortar-offset-y'}" Margin="0 0 5 0" />
+                    </BoxContainer>
+                </BoxContainer>
+                <RichTextLabel Name="MaxDialLabel" Access="Public" HorizontalAlignment="Center" />
+            </BoxContainer>
+        </PanelContainer>
+        <Button Name="SetButton" Access="Public"
+                Text="{Loc 'rmc-mortar-aim-set'}" HorizontalExpand="True" Margin="0 8 0 0" />
+        <PanelContainer StyleClasses="ThemeRaised" HorizontalExpand="True" Margin="0 8 0 0">
+            <BoxContainer Orientation="Vertical" Margin="4">
+                <RichTextLabel Text="{Loc 'rmc-mortar-camera-title'}" HorizontalAlignment="Center" />
+                <Button Name="CameraButton" Access="Public"
+                        Text="{Loc 'rmc-mortar-camera-view'}" HorizontalExpand="True" Margin="4" />
+            </BoxContainer>
+        </PanelContainer>
+    </BoxContainer>
+    </BoxContainer>
+</DefaultWindow>

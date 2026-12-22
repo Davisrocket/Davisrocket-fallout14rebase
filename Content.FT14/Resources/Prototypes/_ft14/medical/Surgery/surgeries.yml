@@ -1,0 +1,46 @@
+# #Cythisiax Added - surgeries, stage 1: incision, ribcage and wound tending.
+
+- type: f14Surgery
+  id: F14SurgeryOpenIncision
+  name: f14-surgery-open-incision
+  steps:
+  - F14SurgeryStepOpenIncisionScalpel
+  - F14SurgeryStepRetractSkin
+  - F14SurgeryStepClampBleeders
+
+- type: f14Surgery
+  id: F14SurgeryCloseIncision
+  name: f14-surgery-close-incision
+  priority: 1
+  steps:
+  - F14SurgeryStepCloseBones
+  - F14SurgeryStepMendRibcage
+  - F14SurgeryStepCloseIncision
+
+- type: f14Surgery
+  id: F14SurgeryOpenRibcage
+  name: f14-surgery-open-ribcage
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Torso
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepPriseOpenBones
+
+- type: f14Surgery
+  id: F14SurgeryTendWoundsBrute
+  name: f14-surgery-tend-wounds-brute
+  needsWounds: true
+  steps:
+  - F14SurgeryStepCarefulIncisionScalpel
+  - F14SurgeryStepRepairBruteTissue
+  - F14SurgeryStepSealTendWound
+
+- type: f14Surgery
+  id: F14SurgeryTendWoundsBurn
+  name: f14-surgery-tend-wounds-burn
+  needsWounds: true
+  steps:
+  - F14SurgeryStepCarefulIncisionScalpel
+  - F14SurgeryStepRepairBurnTissue
+  - F14SurgeryStepSealTendWound

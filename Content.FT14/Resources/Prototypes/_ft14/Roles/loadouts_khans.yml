@@ -1,0 +1,340 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadKhanHelmet
+    dummyEntity: MisfitsClothingHeadKhanHelmet
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadKhanHelmet
+    items:
+      - MisfitsClothingHeadKhanHelmet
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadKhanFurHelmet
+    dummyEntity: MisfitsClothingHeadKhanFurHelmet
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadKhanFurHelmet
+    items:
+      - MisfitsClothingHeadKhanFurHelmet
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadKhanFullHelmet
+    dummyEntity: MisfitsClothingHeadKhanFullHelmet
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadKhanFullHelmet
+    items:
+      - MisfitsClothingHeadKhanFullHelmet
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterKhansJacket
+    dummyEntity: MisfitsClothingOuterKhansJacket
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterKhansJacket
+    items:
+      - MisfitsClothingOuterKhansJacket
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterKhansVest
+    dummyEntity: MisfitsClothingOuterKhansVest
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterKhansVest
+    items:
+      - MisfitsClothingOuterKhansVest
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterKhansBattlecoatBlack
+    dummyEntity: MisfitsClothingOuterKhansBattlecoatBlack
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterKhansBattlecoatBlack
+    items:
+      - MisfitsClothingOuterKhansBattlecoatBlack
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterKhansArmoredJacket
+    dummyEntity: MisfitsClothingOuterKhansArmoredJacket
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterKhansArmoredJacket
+    items:
+      - MisfitsClothingOuterKhansArmoredJacket
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterKhansArmoredVest
+    dummyEntity: MisfitsClothingOuterKhansArmoredVest
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterKhansArmoredVest
+    items:
+      - MisfitsClothingOuterKhansArmoredVest
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterKhansBattlecoatRed
+    dummyEntity: MisfitsClothingOuterKhansBattlecoatRed
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterKhansBattlecoatRed
+    items:
+      - MisfitsClothingOuterKhansBattlecoatRed
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterKhanbatCombatArmor
+    dummyEntity: N14ClothingOuterKhanbatCombatArmor
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterKhanbatCombatArmor
+    items:
+      - N14ClothingOuterKhanbatCombatArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformKhansUniform
+    dummyEntity: M14ClothingUniformKhansUniform
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformKhansUniform
+    items:
+      - M14ClothingUniformKhansUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformKhansUniformShorts
+    dummyEntity: M14ClothingUniformKhansUniformShorts
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformKhansUniformShorts
+    items:
+      - M14ClothingUniformKhansUniformShorts
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutShoesPeltBoots
+    dummyEntity: MisfitsMilitaryPeltBoots
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutShoesPeltBoots
+    items:
+      - MisfitsMilitaryPeltBoots
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterKhanTribalCombatArmor
+    dummyEntity: N14ClothingOuterCombatTribal
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterKhanTribalCombatArmor
+    items:
+      - N14ClothingOuterCombatTribal
+    exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterKhanTribalPoncho
+    dummyEntity: N14ClothingOuterponcho
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterKhanTribalPoncho
+    items:
+      - N14ClothingOuterponcho
+    exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHandsKhanTribalGloves
+    dummyEntity: N14ClothingHandsGlovesTribal
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHandsKhanTribalGloves
+    items:
+      - N14ClothingHandsGlovesTribal
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutKhanTribalKnife
+    dummyEntity: N14TribalKnife
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutKhanTribalKnife
+    items:
+      - N14TribalKnife
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutKhanTribalSpear
+    dummyEntity: N14WastelandTribalSpear
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutKhanTribalSpear
+    items:
+      - N14WastelandTribalSpear
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutKhanTribalMachete
+    dummyEntity: N14TribalMachete
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutKhanTribalMachete
+    items:
+      - N14TribalMachete
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutKhanTribalClub
+    dummyEntity: N14TribalClub
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutKhanTribalClub
+    items:
+      - N14TribalClub
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutKhanTribalRifle
+    dummyEntity: N14WeaponSniper556Tribal
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutKhanTribalRifle
+    items:
+      - N14WeaponSniper556Tribal
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutKhanTribalAssaultRifle
+    dummyEntity: N14WeaponSniper556TribalUpgraded
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 8
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutKhanTribalAssaultRifle
+    items:
+      - N14WeaponSniper556TribalUpgraded
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutKhanTribalHuntstick
+    dummyEntity: N14WeaponSniper308Tribal
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - GreatKhans
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutKhanTribalHuntstick
+    items:
+      - N14WeaponSniper308Tribal

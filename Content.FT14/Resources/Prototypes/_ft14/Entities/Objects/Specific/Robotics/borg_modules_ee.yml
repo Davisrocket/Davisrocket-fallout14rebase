@@ -1,0 +1,157 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Specific/Robotics/borg_modules.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: BorgModuleGardening
+  parent: [ BaseBorgModuleService, BaseProviderBorgModule ]
+  name: gardening cyborg module
+  components:
+  - type: Sprite
+    layers:
+    - state: service
+    - state: icon-gardening
+    sprite: _ft14/Overlay/Objects/Specific/Robotics/borgmodule.rsi
+  - type: ItemBorgModule
+    hands:
+    - item: HydroponicsToolMiniHoe
+    - item: HydroponicsToolSpade
+    - item: HydroponicsToolClippers
+    - item: Bucket
+
+- type: entity
+  id: BorgModuleHarvesting
+  parent: [ BaseBorgModuleService, BaseProviderBorgModule ]
+  name: harvesting cyborg module
+  components:
+  - type: Sprite
+    layers:
+    - state: service
+    - state: icon-harvesting
+    sprite: _ft14/Overlay/Objects/Specific/Robotics/borgmodule.rsi
+  - type: ItemBorgModule
+    hands:
+    - item: HydroponicsToolScythe
+    - item: HydroponicsToolHatchet
+    - item: PlantBag
+
+- type: entity
+  id: BorgModuleRadiationDetection
+  parent: [ BaseBorgModule, BaseProviderBorgModule ]
+  name: radiation detection cyborg module
+  components:
+  - type: Sprite
+    layers:
+    - state: generic
+    - state: icon-radiation
+  - type: ItemBorgModule
+    hands:
+    - item: GeigerCounter
+
+- type: entity
+  id: BorgModuleTreatment
+  parent: [ BaseBorgModuleMedical, BaseProviderBorgModule ]
+  name: treatment cyborg module
+  components:
+  - type: Sprite
+    layers:
+    - state: medical
+    - state: icon-treatment
+  - type: ItemBorgModule
+    hands:
+    - item: Brutepack10Lingering
+    - item: Ointment10Lingering
+    - item: Gauze10Lingering
+    - item: Bloodpack10Lingering
+    - item: Syringe
+    - item: Dropper
+
+# #Cythisiax Added - Wizden turned its extinguisher module into a "thruster" (maneuvering jet, GPS, map, mass scanner), this is the fork's plain one
+- type: entity
+  id: N14BorgModuleFireExtinguisher
+  parent: [ BaseBorgModule, BaseProviderBorgModule ]
+  name: fire extinguisher cyborg module
+  components:
+  - type: Sprite
+    layers:
+    - state: generic
+    - state: icon-fire-extinguisher
+  - type: ItemBorgModule
+    hands:
+    - item: FireExtinguisher
+  - type: BorgModuleIcon
+    icon: { sprite: Interface/Actions/actions_borg.rsi, state: extinguisher-module }
+
+# Wizden reuses these module ids with different tools, so the robots carry their own copies with the fork tools
+
+- type: entity
+  id: N14BorgModuleService
+  parent: [ BaseBorgModuleService, BaseProviderBorgModule ]
+  name: service cyborg module
+  components:
+  - type: Sprite
+    layers:
+    - state: service
+    - state: icon-pen
+  - type: ItemBorgModule
+    hands:
+    - item: Pen
+    - item: BooksBag
+    - item: HandLabeler
+    - item: Lighter
+    - item: DrinkShaker
+    - item: BorgDropper
+  - type: BorgModuleIcon
+    icon: { sprite: Interface/Actions/actions_borg.rsi, state: service-module }
+
+- type: entity
+  id: N14BorgModuleDiagnosis
+  parent: [ BaseBorgModuleMedical, BaseProviderBorgModule ]
+  name: diagnosis cyborg module
+  components:
+  - type: Sprite
+    layers:
+    - state: medical
+    - state: icon-diagnosis
+  - type: ItemBorgModule
+    hands:
+    - item: HandheldHealthAnalyzerUnpowered
+    - item: ClothingNeckStethoscope
+  - type: BorgModuleIcon
+    icon: { sprite: Interface/Actions/actions_borg.rsi, state: diagnosis-module }
+
+- type: entity
+  id: N14BorgModuleCleaning
+  parent: [ BaseBorgModuleJanitor, BaseProviderBorgModule ]
+  name: cleaning cyborg module
+  components:
+  - type: Sprite
+    layers:
+    - state: janitor
+    - state: icon-mop
+  - type: ItemBorgModule
+    hands:
+    - item: MopItem
+    - item: Bucket
+    - item: TrashBag
+  - type: BorgModuleIcon
+    icon: { sprite: Interface/Actions/actions_borg.rsi, state: cleaning-module }
+
+- type: entity
+  id: N14BorgModuleAdvancedTool
+  parent: [ BaseBorgModuleEngineering, BaseProviderBorgModule ]
+  name: advanced tool cyborg module
+  components:
+  - type: Sprite
+    layers:
+    - state: engineering
+    - state: icon-tools-adv
+  - type: ItemBorgModule
+    hands:
+    - item: Omnitool
+    - item: WelderExperimental
+    - item: NetworkConfigurator
+    - item: RemoteSignaller
+    - item: GasAnalyzer
+    - item: GeigerCounter
+  - type: BorgModuleIcon
+    icon: { sprite: Interface/Actions/actions_borg.rsi, state: adv-tools-module }

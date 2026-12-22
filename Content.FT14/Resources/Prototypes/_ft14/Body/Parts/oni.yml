@@ -1,0 +1,150 @@
+# #Cythisiax Added - nubody port of the fork Oni (EE used the human body with Oni marking points). The outer parts and
+# eyes are Wizden's human ones with their own Oni markings group, so Human-whitelisted markings stay off Oni and
+# Oni markings stay off humans. Oni is not playable (roundStart: false), so no Oni-only markings were ported.
+- type: markingsGroup
+  id: Oni
+  limits: # the fork's MobOniMarkingLimits
+    enum.HumanoidVisualLayers.Hair:
+      limit: 1
+      required: false
+    enum.HumanoidVisualLayers.FacialHair:
+      limit: 1
+      required: false
+    enum.HumanoidVisualLayers.HeadTop:
+      limit: 1
+      required: false
+    enum.HumanoidVisualLayers.HeadSide:
+      limit: 3
+      required: false
+    enum.HumanoidVisualLayers.Snout:
+      limit: 2
+      required: false
+    enum.HumanoidVisualLayers.Chest:
+      limit: 1
+      required: false
+    enum.HumanoidVisualLayers.LArm:
+      limit: 2
+      required: false
+    enum.HumanoidVisualLayers.RArm:
+      limit: 2
+      required: false
+    enum.HumanoidVisualLayers.LHand:
+      limit: 3
+      required: false
+    enum.HumanoidVisualLayers.RHand:
+      limit: 3
+      required: false
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 2
+      required: false
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 2
+      required: false
+    enum.HumanoidVisualLayers.LFoot:
+      limit: 2
+      required: false
+    enum.HumanoidVisualLayers.RFoot:
+      limit: 2
+      required: false
+    enum.HumanoidVisualLayers.Tail:
+      limit: 0
+      required: false
+
+- type: entity
+  parent: OrganHumanTorso
+  id: F14OrganOniTorso
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanHead
+  id: F14OrganOniHead
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanArmLeft
+  id: F14OrganOniArmLeft
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanArmRight
+  id: F14OrganOniArmRight
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanHandLeft
+  id: F14OrganOniHandLeft
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanHandRight
+  id: F14OrganOniHandRight
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanLegLeft
+  id: F14OrganOniLegLeft
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanLegRight
+  id: F14OrganOniLegRight
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanFootLeft
+  id: F14OrganOniFootLeft
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanFootRight
+  id: F14OrganOniFootRight
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni
+
+- type: entity
+  parent: OrganHumanEyes
+  id: F14OrganOniEyes
+  suffix: oni
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: Oni

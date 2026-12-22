@@ -1,0 +1,98 @@
+# #Cythisiax Added - Enclave Robotics jobs. Three playable Enclave robots in their own lobby slider.
+# Any character can take these, the body comes from jobEntity. Each one gets a random callsign on spawn
+# and the enlisted Enclave door access on the robot itself.
+
+# #Cythisiax Edited - the Mr Gutsy and Eyebot are one picker job now, like every other faction robot.
+# The player spawns as the Mr Gutsy through jobEntity, then can pick the Eyebot from the popup.
+# Each body gets its own call sign format from its choice on the robot slot below.
+- type: job
+  id: EnclaveRobot
+  name: job-name-enclave-robot
+  description: job-description-enclave-robot
+  playTimeTracker: EnclaveRobot
+  icon: JobIconBorg
+  supervisors: job-supervisors-enclave
+  canBeAntag: false
+  setPreference: true
+  overrideConsoleVisibility: true
+  whitelisted: true
+  jobWhitelistBypassesRoleTimers: true
+  alwaysUseSpawner: true
+  jobEntity: MisfitsPlayerEnclaveMrGutsy # the starting body, it has to match the first choice on the robot slot
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+      - PlayerRobot
+    - type: Access # same doors as the Enclave enlisted, set as tags since groups only apply on spawn
+      tags:
+      - Enclave
+      - EnclaveRoleAll
+
+- type: playTimeTracker
+  id: EnclaveRobot
+
+# #Cythisiax Added - the Enclave robot picker. The Sentry Bot is left off on purpose, it only comes from a built flatpack.
+- type: robotSlot
+  id: EnclaveRobot
+  job: EnclaveRobot
+  choices:
+  - entity: MisfitsPlayerEnclaveMrGutsy
+    components:
+    - type: RobotCallsign
+      format: "##-@-#" # like 52-BRAVO-3
+  - entity: MisfitsPlayerEnclaveEyebot
+    components:
+    - type: RobotCallsign
+      format: "#-@-#" # like 4-ECHO-7
+  # #Cythisiax Added - Enclave C-27s, the job has no gear of its own so each brings its chassis and Enclave radio
+  - species: C27
+    startingGear: EnclaveRobotC27Gear
+  - species: C27Integrator
+    startingGear: EnclaveRobotC27Gear
+  - species: C27Assault
+    startingGear: EnclaveRobotC27Gear
+  - species: C27Recon
+    startingGear: EnclaveRobotC27Gear
+
+# #Cythisiax Added - what an Enclave C-27 spawns wearing
+- type: startingGear
+  id: EnclaveRobotC27Gear
+  equipment:
+    jumpsuit: ClothingC27Chassis
+    ears: N14ClothingHeadsetEnclave
+    pocket1: N14Welder
+
+- type: job
+  id: EnclaveRoboticsSentryBot
+  name: job-name-enclave-robotics-sentrybot
+  description: job-description-enclave-robotics-sentrybot
+  playTimeTracker: EnclaveRoboticsSentryBot
+  icon: JobIconBorg
+  supervisors: job-supervisors-enclave
+  canBeAntag: false
+  setPreference: true
+  overrideConsoleVisibility: true
+  # #Cythisiax Edited - Enclave rework, the Sentry Bot sits behind its own whitelist again. Flatpacks still open extra slots
+  whitelisted: true
+  alwaysUseSpawner: true
+  jobEntity: MisfitsPlayerEnclaveSentryBot # only used if no built robot is waiting
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+      - PlayerRobot
+      - PlayerSentryBot
+    - type: Access # same doors as the Enclave enlisted, set as tags since groups only apply on spawn
+      tags:
+      - Enclave
+      - EnclaveRoleAll
+    - type: RobotCallsign
+      format: "###-@-##" # like 129-TANGO-01
+
+- type: playTimeTracker
+  id: EnclaveRoboticsSentryBot

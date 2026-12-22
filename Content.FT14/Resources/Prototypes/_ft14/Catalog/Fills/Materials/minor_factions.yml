@@ -1,0 +1,128 @@
+# medical
+
+- type: entity
+  id: MisfitsShelfWoodMedicalTribe
+  suffix: Filled, Medical, Tribe
+  parent: N14ShelfWood1
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14MedkitFilled
+        - id: N14AloeSalve
+          amount: 3
+        - id: N14CleanGauze10
+          amount: 3
+        - id: Bloodpack
+          amount: 3
+        - id: N14HandheldHealthAnalyzer
+        - id: N14Bitterdrink
+          amount: 2
+        - id: N14DirtyGauze10
+          amount: 3
+        - id: N14SmellingSalts
+          amount: 2
+        - id: N14JunkAbraxoCleaner
+- type: entity
+  id: MisfitsShelfWoodMedicalTribeAlt
+  suffix: Filled, Medical, Tribe, Alt, No Analyzer
+  parent: N14ShelfWood1
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14MedkitFilled
+        - id: N14AloeSalve
+          amount: 3
+        - id: N14CleanGauze10
+          amount: 3
+        - id: N14DirtyGauze10
+          amount: 3
+        - id: N14Bitterdrink
+          amount: 2
+        - id: N14SmellingSalts
+          amount: 2
+        - id: MisfitsHealingSalve10
+        - id: MisfitsHerbalAnodyne10
+        - id: MisfitsHerbalAntimicrobial10
+        - id: MisfitsDaturaHide10
+        - id: MisfitsSnakebiteTourniquet10
+- type: entity
+  id: MisfitsShelfWoodMedicalTribeChems
+  suffix: Filled, Medical, Tribe, Chems
+  parent: N14ShelfWood1
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14HealingPowder
+          amount: 4
+        - id: N14HealingPoultice
+          amount: 4
+        - id: N14MourningPoultice
+          amount: 2
+        - id: N14RadAwayBloodbag
+          amount: 2
+        - id: N14Bitterdrink
+          amount: 2
+        - id: N14DirtyGauze10
+          amount: 3
+        - id: N14SmellingSalts
+          amount: 2
+        - id: N14JunkAbraxoCleaner
+- type: entity
+  id: MisfitsShelfWoodMedicalTribeChemsAlt
+  suffix: Filled, Medical, Tribe, Chems, Alt
+  parent: N14ShelfWood1
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14HealingPowder
+          amount: 4
+        - id: N14HealingPoultice
+          amount: 4
+        - id: N14MourningPoultice
+          amount: 2
+        - id: N14Bitterdrink
+          amount: 2
+        - id: MisfitsHerbalStimulant
+          amount: 2
+        - id: N14DirtyGauze10
+          amount: 3
+        - id: N14SmellingSalts
+          amount: 2
+        - id: MisfitsHerbalAnodyne5
+- type: entity
+  id: MisfitsShelfWoodMedicalTribeTopicals
+  suffix: Filled, Medical, Tribe, Topicals
+  parent: N14ShelfWood1
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MisfitsHealingSalve5
+          amount: 3
+        - id: MisfitsHerbalAnodyne5
+          amount: 3
+        - id: MisfitsHerbalAntimicrobial5
+          amount: 3
+        - id: MisfitsDaturaHide5
+          amount: 3
+        - id: MisfitsSnakebiteTourniquet5
+          amount: 3
+        - id: N14AloeSalve
+          amount: 2
+        - id: N14DirtyGauze10
+          amount: 2
+        - id: N14SmellingSalts

@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Recipes/Crafting/improvised.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: construction
+  id: tinfoilhat
+  graph: TinfoilHat
+  startNode: start
+  targetNode: tinfoilhat
+  category: construction-category-misc
+  icon:
+    sprite: _ft14/Clothing/Head/Hats/tinfoil_nyano.rsi
+    state: icon
+  objectType: Item

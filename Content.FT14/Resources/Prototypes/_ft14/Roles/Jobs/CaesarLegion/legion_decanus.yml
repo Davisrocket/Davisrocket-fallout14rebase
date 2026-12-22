@@ -1,0 +1,96 @@
+- type: job
+  id: CaesarLegionDean
+  tier: LegionDecani # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  weight: 130
+  name: job-name-caesar-legion-dean
+  description: job-description-caesar-legion-dean
+  playTimeTracker: CaesarLegionDean
+  requirements:
+  - !type:DepartmentTimeRequirement # Legion total timelock
+    department: CaesarLegion
+    time: 20h
+  - !type:RoleTimeRequirement
+    role: CaesarLegionLegionnaireVeteran
+    time: 4h
+  - !type:SpeciesRequirement
+    species:
+    - Human
+  - !type:CharacterSexRequirement
+    sex: Male
+  - !type:CharacterGenderRequirement
+    gender: Male
+  startingGear: CaesarLegionDeanGear
+  alwaysUseSpawner: true
+  icon: "JobIconlegionerDean"
+  supervisors: job-name-caesar-legion-supervisors
+  canBeAntag: false
+  accessGroups:
+  - CaesarLegionDean
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - CaesarLegion
+    - type: ReplacementAccent
+      accent: latin
+    - type: Warcry
+      action: ActionLegionWarcry
+      targetDepartment: CaesarLegion
+      range: 6
+      speedBonus: 0.30   # #Misfits Tweak - reduced from 0.50, was too strong
+      duration: 10
+      overlayColor: "#D64545"
+      speechVerb: MisfitsLegionWarcry
+      warcryMessage: warcry-message-legion
+      warcryMessageCount: 6
+      buffPopup: warcry-popup-buffed-legion
+      excludedJobs:
+      - SuperMutantGladiator
+      cautionPopup: true
+      activatorJobs:
+      - CaesarLegionVexillarius
+      - CaesarLegionSpeculatore
+      - CaesarLegionDean
+      - CaesarLegionPrimeDecanus
+      - CaesarLegionVeteranDecanus
+      - CaesarLegionCenturion
+      - CaesarLegionLegate
+      - CaesarLegionOptio
+      - CaesarLegionPriestessOfMars
+      - CaesarLegionAcolyteOfMars
+  - !type:AddTraitSpecial
+    traits: [LanguageLatin, N14RidingPerk]   # #Cythisiax Changed - Decanus and up know how to ride a brahmin, like Rangers do
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Decanus
+    prefix: Dec.
+    color: "#8b0000"
+
+- type: startingGear
+  id: CaesarLegionDeanGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    ears: N14ClothingHeadsetLegion
+    neck: ClothingNeckRedScarf
+    eyes: N14ClothingEyesGlassesWelding
+    back: N14ClothingBackpackMilitary
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanRecruitHelmet
+    outerClothing: N14ClothingOuterDeanLegionnairePrimeArmor
+    gloves: N14ClothingHandsGlovesTribal
+    belt: N14Gladius
+    pocket1: LegionRecruitDecanusloadoutkits
+    id: N14IDLegionaryMedalSilver3
+  innerClothingSkirt: N14ClothingUniformJumpsuitLegionnaireOther
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryLegion #Misfits Change /Tweak/: Legion uses tribal medicine, not stimpaks
+    - N14HealingPowder
+
+- type: playTimeTracker
+  id: CaesarLegionDean

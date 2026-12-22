@@ -1,0 +1,7 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeviceLinking/sink_ports.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: sinkPort
+  id: MaterialSiloUtilizer
+  name: signal-port-name-material-silo-utilizer
+  description: signal-port-description-material-silo-utilizer

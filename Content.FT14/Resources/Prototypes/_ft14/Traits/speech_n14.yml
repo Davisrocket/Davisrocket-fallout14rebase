@@ -1,0 +1,237 @@
+- type: trait
+  id: LanguageChinese  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-LanguageChinese
+  description: trait-description-LanguageChinese
+  cost: -3
+
+  category: Speech
+  specials:
+  - !type:TraitModifyLanguages
+    languagesSpoken:
+    - Chinese
+    languagesUnderstood:
+    - Chinese
+
+- type: trait
+  id: LanguageSpanish  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-LanguageSpanish
+  description: trait-description-LanguageSpanish
+  cost: -3
+
+  category: Speech
+  specials:
+  - !type:TraitModifyLanguages
+    languagesSpoken:
+    - Spanish
+    languagesUnderstood:
+    - Spanish
+
+- type: trait
+  id: LanguageTribal  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-LanguageTribal
+  description: trait-description-LanguageTribal
+  cost: -2
+
+  category: Speech
+  requirements:
+  - !type:CharacterDepartmentRequirement
+    inverted: true
+    departments:
+    - Tribe
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - LanguageTribalGeneral
+  - !type:CharacterDepartmentRequirement
+    departments:
+    - Rangers
+    - FollowersOfTheApocalypse
+  specials:
+  - !type:TraitModifyLanguages
+    languagesSpoken:
+    - Tribal
+    languagesUnderstood:
+    - Tribal
+
+- type: trait
+  id: N14SignLanguage  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14SignLanguage
+  description: trait-description-N14SignLanguage
+  cost: -2
+
+  category: Speech
+  specials:
+  - !type:TraitModifyLanguages
+    languagesSpoken:
+    - Sign
+    languagesUnderstood:
+    - Sign
+
+- type: trait
+  id: N14BrotherBeep  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14BrotherBeep
+  description: trait-description-N14BrotherBeep
+  cost: -2
+
+  category: Speech
+  requirements:
+  - !type:CharacterDepartmentRequirement
+    departments:
+    - BrotherhoodOfSteel
+    - BrotherhoodOfSteelLancers
+  - !type:CharacterJobRequirement
+    inverted: true
+    jobs:
+    - BoSScribe
+    - BoSMidScribe
+    - BoSWestScribe
+    - BoSArchivist
+  specials:
+  - !type:TraitModifyLanguages
+    languagesUnderstood:
+    - N14BrotherBeep
+
+- type: trait
+  id: N14Muted  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Muted
+  description: trait-description-N14Muted
+  # #Cythisiax Edited - 16a: the conversion wrote six identical copies of one special. Wizden's own Muted trait applies
+  # TraitStatusEffectMuted (a trait status effect that survives re-spawns and is changeling safe), so this does the same.
+  specials:
+  - !type:ApplyStatusEffectSpecial
+    statusEffects:
+    - TraitStatusEffectMuted
+  cost: 6
+
+  category: Speech
+  requirements:
+  - !type:CharacterDepartmentRequirement
+    inverted: true
+    departments:
+    - BrotherhoodOfSteel
+    - BrotherhoodOfSteelLancers
+  - !type:CharacterJobRequirement
+    inverted: true
+    jobs:
+    - WastelandReporter
+    - TribalElder
+    - TownMayor
+    - TownSheriff
+    - NCRCommander
+    - NCRExecutiveOfficer
+    - NCRPlatoonLeader
+    - NCRVertibirdPilot
+    - NCRVeteranRanger
+    - NCRFieldRanger
+    - NCRPatrolRanger
+    - NCRRangerRecruit
+    - NCRDoctor
+    - NCRFirstSergeant
+    - NCRStaffSergeant
+    - NCRNCO
+    - NCRRO
+    - BoSMidPaladinCommander
+    - BoSMidPaladin
+    - NCRWS
+    - NCRHeavyTrooper
+    - NCREngineer
+    - NCRMedic
+    - NCRPrivateFirstClass
+    - NCRSoldier
+    - NCRCadet
+    - BoSMidScribe
+    - BoSMidKnight
+    - BoSLancerKnight
+    - BoSMidSquire
+    - CaesarLegionCenturion
+    - CaesarLegionLegate
+    - CaesarLegionSpeculatore
+    - CaesarLegionVeteranDecanus
+    - CaesarLegionFrumentarii
+    - CaesarLegionPrimeDecanus
+    - CaesarLegionVexillarius
+    - CaesarLegionExplorer
+    - CaesarLegionOptio
+    - CaesarLegionDean
+    - CaesarLegionForgemaster
+    - CaesarLegionLegionnaireVeteran
+    - CaesarLegionLegionnaireWarrior
+    - CaesarLegionLegionnaireRecruit
+# pending-ref:     - CaesarLegionHoundmaster
+    - CaesarLegionAuxilia
+    - Overseer
+    - VaultSecurity
+  - !type:CharacterItemGroupRequirement # not together with an accent, stutter, lisp or liar
+    group: N14SpeechAccents
+  # #Cythisiax Removed - review 16: "not N14Singer" requirement; N14Singer stays in F14Pending (singer.yml), the id does not exist
+
+- type: trait
+  id: N14Stutter  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Stutter
+  description: trait-description-N14Stutter
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: StutteringAccent
+      matchRandomProb: 0.1
+      fourRandomProb: 0
+      threeRandomProb: 0
+      cutRandomProb: 0
+
+    removeExisting: false
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14FrontalLisp  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14FrontalLisp
+  description: trait-description-N14FrontalLisp
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: FrontalLisp
+
+    removeExisting: false
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14ScottishAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14ScottishAccent
+  description: trait-description-N14ScottishAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    # #Cythisiax Edited - 16a: Wizden has no ScottishAccent component, its Scottish trait is a word replacement accent
+    - type: ReplacementAccent
+      accent: scottish
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14FrenchieAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14FrenchieAccent
+  description: trait-description-N14FrenchieAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    # #Cythisiax Edited - 16a: Wizden's own FrenchAccent replaces the fork's FrenchieAccent (no random ", oui" endings)
+    - type: FrenchAccent
+    removeExisting: false
+  cost: 1
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents

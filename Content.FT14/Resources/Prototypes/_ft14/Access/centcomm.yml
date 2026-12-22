@@ -1,0 +1,14 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Access/centcomm.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: accessLevel
+  id: BlueshieldOfficer
+  name: id-card-access-level-bso
+
+- type: accessLevel
+  id: NanotrasenRepresentative
+  name: id-card-access-level-ntr
+
+- type: accessLevel
+  id: Magistrate
+  name: id-card-access-level-mag

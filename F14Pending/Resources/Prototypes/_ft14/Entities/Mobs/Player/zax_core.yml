@@ -1,0 +1,46 @@
+# #Cythisiax Added - ported from fork Resources/Prototypes/Entities/Mobs/Player/silicon.yml (PlayerZaxAiEmpty / PlayerZaxAi)
+# [Changed by MisfitsCrew/Operator] Keep the Z.A.X. core variant separate from the shared Station AI
+# prototypes so maps using PlayerStationAi retain the original core object.
+# The Z.A.X mainframe art (_ft14/Mobs/Silicon/zax_core.rsi) is not wired in: Wizden's core icon is driven by the held AI's
+# StationAiCustomization (the occupied icon is a layer-data override from a customization prototype), so swapping the
+# Sprite here would draw a 32x32 Wizden icon over the 96x64 mainframe. See done-16b.md.
+- type: entity
+  id: PlayerZaxAiEmpty
+  name: Z.A.X. Core
+  description: A pre-war Z.A.X. mainframe adapted as a central command core.
+  parent: PlayerStationAiEmpty
+  suffix: Empty
+  components:
+  - type: ZaxCore
+  - type: EncryptionKeyHolder
+    keySlots: 4
+  - type: ContainerContainer # the parent list plus key_slots, which EncryptionKeyHolder would add on spawn
+    containers:
+      board: !type:Container
+      station_ai_brain_slot: !type:Container
+      station_ai_mind_slot: !type:ContainerSlot
+      key_slots: !type:Container
+  - type: IntrinsicRadioReceiver
+  - type: IntrinsicRadioTransmitter
+    channels:
+    - WastelandGlobal
+    - ZAXBinary
+  - type: ActiveRadio
+    channels:
+    - WastelandGlobal
+    - ZAXBinary
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyWastelandGlobal
+      - EncryptionKeyZAX
+
+- type: entity
+  id: PlayerZaxAi
+  # [Changed by MisfitsCrew/Operator] Provide a job-ready Z.A.X variant without mutating the shared Station AI spawn.
+  parent: PlayerZaxAiEmpty
+  suffix: Job spawn
+  components:
+  - type: ContainerSpawnPoint
+    containerId: station_ai_mind_slot
+    job: StationAi

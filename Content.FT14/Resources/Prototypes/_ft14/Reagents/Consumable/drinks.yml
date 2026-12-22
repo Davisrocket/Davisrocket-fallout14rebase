@@ -1,0 +1,84 @@
+- type: reagent
+  id: MisfitsMilkZoy
+  parent: MilkOat
+  name: reagent-name-milk-zoy
+  desc: reagent-desc-milk-zoy
+  physicalDesc: reagent-physical-desc-tangy
+  flavor: zoy
+  color: "#cfc88e"
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 5 # slightly more thirst-quenching than soy milk
+
+- type: reagent
+  id: MisfitsZoyPilk
+  parent: Pilk
+  name: reagent-name-zilk
+  desc: reagent-desc-zilk
+  physicalDesc: reagent-physical-desc-clumpy
+  color: "#9e785b"
+  flavor: zilk
+
+# #Cythisiax Added - Fake dirty water. Looks just like dirty water but only tastes bad.
+# Wells and sinks give this. Real clean water comes from powered treatment machines.
+- type: reagent
+  id: MisfitsWaterDirtyPlacebo
+  parent: Water
+  name: reagent-name-water-dirty
+  desc: reagent-desc-water-dirty
+  physicalDesc: reagent-physical-desc-translucent
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:PopupMessage
+        type: Local
+        visualType: Small
+        messages: ["misfits-water-dirty-placebo-taste"]
+        probability: 0.05
+
+
+- type: reagent
+  id: MisfitsClamato
+  name: reagent-name-misfits-clamato
+  parent: BaseJuice
+  desc: reagent-desc-misfits-clamato
+  physicalDesc: reagent-physical-desc-salty
+  flavor: clamato
+  color: "#b8372a"
+  recognizable: true
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+
+- type: reagent
+  id: MisfitsCaesar
+  name: reagent-name-misfits-caesar
+  parent: BaseAlcohol
+  desc: reagent-desc-misfits-caesar
+  physicalDesc: reagent-physical-desc-strong-smelling
+  flavor: caesar
+  color: "#c4412c"
+  metamorphicSprite:
+    sprite: _ft14/Objects/Consumable/Drinks/caesar.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:AdjustReagent
+        reagent: Ethanol
+        amount: 0.13

@@ -1,0 +1,45 @@
+# Misfits Augments — Vault-Tec Cybernetic Implants
+# Admin-spawn only. No lathe recipes or vendor listings.
+
+- type: entity
+  id: MisfitsRetractableBladesImplant
+  name: Vault-Tec Retractable Blades Implant
+  description: A Vault-Tec cybernetic implant that conceals retractable blades beneath the forearm skin. Toggle to deploy or retract.
+  parent: BaseSubdermalImplant
+  components:
+  - type: SubdermalImplant
+    implantAction: ActionToggleRetractableBlades
+    permanent: false
+  - type: AugmentRetractableBlades
+
+- type: entity
+  id: MisfitsReflexBoosterImplant
+  name: Vault-Tec Reflex Booster Implant
+  description: A Vault-Tec neuro-stimulator implant that temporarily enhances reflexes and movement speed. Causes brief disorientation on expiry.
+  parent: BaseSubdermalImplant
+  components:
+  - type: SubdermalImplant
+    implantAction: ActionActivateReflexBooster
+    permanent: false
+  - type: AugmentReflexBooster
+
+- type: entity
+  id: MisfitsTargetingHudImplant
+  name: Vault-Tec Targeting HUD Implant
+  description: A Vault-Tec optical cybernetic that overlays targeting data on your vision, reducing weapon spread. Passive — always active while installed.
+  parent: BaseSubdermalImplant
+  components:
+  - type: SubdermalImplant
+    permanent: false
+  - type: AugmentTargetingHud
+
+- type: entity
+  id: MisfitsCombatStimImplant
+  name: Vault-Tec Combat Stim Injector Implant
+  description: A Vault-Tec subdermal auto-injector that floods your body with combat stimulants. Boosts melee damage and damage resistance, but poisons you when it wears off.
+  parent: BaseSubdermalImplant
+  components:
+  - type: SubdermalImplant
+    implantAction: ActionActivateCombatStim
+    permanent: false
+  - type: AugmentCombatStim

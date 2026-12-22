@@ -1,0 +1,409 @@
+#mark Tribe
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingHeadHatTribalPowerhelm
+  dummyEntity: N14ClothingHeadHatTribalPowerhelm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - SuperElder
+        - TribalElder
+- type: f14LoadoutGear
+  id: N14ClothingHeadHatTribalPowerhelm
+  items:
+    - N14ClothingHeadHatTribalPowerhelm
+  exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MeleeHandsSpikedBrassKnuckleSpecial
+  dummyEntity: N14MeleeHandsSpikedBrassKnuckleSpecial
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - SuperElder
+        - TribalElder
+- type: f14LoadoutGear
+  id: N14MeleeHandsSpikedBrassKnuckleSpecial
+  items:
+    - N14MeleeHandsSpikedBrassKnuckleSpecial
+  exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14GoliathFistLeaderChief
+  dummyEntity: N14ClothingHandsPowerFistGoliath
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - TribalElder
+- type: f14LoadoutGear
+  id: N14GoliathFistLeaderChief
+  items:
+    - N14ClothingHandsPowerFistGoliath
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingOuterElderwintercoat
+  dummyEntity: N14ClothingOuterElderwintercoat
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - TribalElder
+        - SuperElder
+- type: f14LoadoutGear
+  id: N14ClothingOuterElderwintercoat
+  items:
+    - N14ClothingOuterElderwintercoat
+  exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingOuterTribalCoat
+  dummyEntity: N14ClothingOuterTribalCoat
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - TribalElder
+        - SuperElder
+- type: f14LoadoutGear
+  id: N14ClothingOuterTribalCoat
+  items:
+    - N14ClothingOuterTribalCoat
+  exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingOuterdrylandelder
+  dummyEntity: N14ClothingOuterdrylandelder
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - TribalElder
+        - SuperElder
+- type: f14LoadoutGear
+  id: N14ClothingOuterdrylandelder
+  items:
+    - N14ClothingOuterdrylandelder
+  exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingOutershaman
+  dummyEntity: N14ClothingOutershaman
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - TribalShaman
+        - TribalGreatShaman
+- type: f14LoadoutGear
+  id: N14ClothingOutershaman
+  items:
+    - N14ClothingOutershaman
+  exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingDrylanderGoggles
+  dummyEntity: N14ClothingDrylanderGoggles
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14ClothingDrylanderGoggles
+  items:
+    - N14ClothingDrylanderGoggles
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingHeadTakerwraps
+  dummyEntity: N14ClothingHeadTakerwraps
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14ClothingHeadTakerwraps
+  items:
+    - N14ClothingHeadTakerwraps
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingTribalHeadWraps
+  dummyEntity: N14ClothingTribalHeadWraps
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14ClothingTribalHeadWraps
+  items:
+    - N14ClothingTribalHeadWraps
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingTribalHood
+  dummyEntity: N14ClothingTribalHood
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14ClothingTribalHood
+  items:
+    - N14ClothingTribalHood
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingTribalShamanHat
+  dummyEntity: N14ClothingTribalShamanHat
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14ClothingTribalShamanHat
+  items:
+    - N14ClothingTribalShamanHat
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingTribalShemagh
+  dummyEntity: N14ClothingTribalShemagh
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14ClothingTribalShemagh
+  items:
+    - N14ClothingTribalShemagh
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingTribalHunterHood
+  dummyEntity: N14ClothingTribalHunterHood
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14ClothingTribalHunterHood
+  items:
+    - N14ClothingTribalHunterHood
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingHeadHatEdlerSkullhelm
+  dummyEntity: N14ClothingHeadHatEdlerSkullhelm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - TribalElder
+        - SuperElder
+- type: f14LoadoutGear
+  id: N14ClothingHeadHatEdlerSkullhelm
+  items:
+    - N14ClothingHeadHatEdlerSkullhelm
+  exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingHeadHatEldersDamagedSkullHelm
+  dummyEntity: N14ClothingHeadHatEldersDamagedSkullHelm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - TribalElder
+        - SuperElder
+- type: f14LoadoutGear
+  id: N14ClothingHeadHatEldersDamagedSkullHelm
+  items:
+    - N14ClothingHeadHatEldersDamagedSkullHelm
+  exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14TribalHatchet
+  dummyEntity: N14TribalHatchet
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14TribalHatchet
+  items:
+    - N14TribalHatchet
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14TribalMachete
+  dummyEntity: N14TribalMachete
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14TribalMachete
+  items:
+    - N14TribalMachete
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14TribalClub
+  dummyEntity: N14TribalClub
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14TribalClub
+  items:
+    - N14TribalClub
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingTribalShamanHeadband
+  dummyEntity: N14ClothingTribalShamanHeadband
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14ClothingTribalShamanHeadband
+  items:
+    - N14ClothingTribalShamanHeadband
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutTribeOutcastHood
+  dummyEntity: N14ClothingHeadHatTribalOutcastHood
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14LoadoutTribeOutcastHood
+  items:
+    - N14ClothingHeadHatTribalOutcastHood
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutTribeMuffaloSkull
+  dummyEntity: N14ClothingTribalMuffaloskull
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14LoadoutTribeMuffaloSkull
+  items:
+    - N14ClothingTribalMuffaloskull
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutTribeRadstagSkull
+  dummyEntity: N14ClothingTribalRadstagSkull
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+- type: f14LoadoutGear
+  id: N14LoadoutTribeRadstagSkull
+  items:
+    - N14ClothingTribalRadstagSkull
+  exclusive: true
+  customColorTint: true

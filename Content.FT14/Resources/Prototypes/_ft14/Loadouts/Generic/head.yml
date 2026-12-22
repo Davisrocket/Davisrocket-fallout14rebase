@@ -1,0 +1,309 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadBeaverHat
+  dummyEntity: ClothingHeadHatBeaverHat
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadBeaverHat
+  items:
+    - ClothingHeadHatBeaverHat
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadFedoraWhite
+  dummyEntity: ClothingHeadHatFedoraWhite
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadFedoraWhite
+  items:
+    - ClothingHeadHatFedoraWhite
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadHatCowboyWhite
+  dummyEntity: ClothingHeadHatCowboyWhite
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadHatCowboyWhite
+  items:
+    - ClothingHeadHatCowboyWhite
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadHatCowboyBountyHunter
+  dummyEntity: ClothingHeadHatCowboyBountyHunter
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadHatCowboyBountyHunter
+  items:
+    - ClothingHeadHatCowboyBountyHunter
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadPoppy
+  dummyEntity: FoodPoppy
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadPoppy
+  items:
+    - FoodPoppy
+  exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadPoppyWhite
+  dummyEntity: FoodPoppyWhite
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadPoppyWhite
+  items:
+    - FoodPoppyWhite
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadHatCorpsoft
+  dummyEntity: ClothingHeadHatCorpsoft
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadHatCorpsoft
+  items:
+    - ClothingHeadHatCorpsoft
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadHatCorpsoftFlipped
+  dummyEntity: ClothingHeadHatCorpsoftFlipped
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadHatCorpsoftFlipped
+  items:
+    - ClothingHeadHatCorpsoftFlipped
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadHatMimesoft
+  dummyEntity: ClothingHeadHatMimesoft
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadHatMimesoft
+  items:
+    - ClothingHeadHatMimesoft
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadHatMimesoftFlipped
+  dummyEntity: ClothingHeadHatMimesoftFlipped
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadHatMimesoftFlipped
+  items:
+    - ClothingHeadHatMimesoftFlipped
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadBandSkull
+  dummyEntity: ClothingHeadBandSkull
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadBandSkull
+  items:
+    - ClothingHeadBandSkull
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadFishCap
+  dummyEntity: ClothingHeadFishCap
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadFishCap
+  items:
+    - ClothingHeadFishCap
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadRastaHat
+  dummyEntity: ClothingHeadRastaHat
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadRastaHat
+  items:
+    - ClothingHeadRastaHat
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadFez
+  dummyEntity: ClothingHeadHatFez
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadFez
+  items:
+    - ClothingHeadHatFez
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadGreyFlatcap
+  dummyEntity: ClothingHeadHatGreyFlatcap
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadGreyFlatcap
+  items:
+    - ClothingHeadHatGreyFlatcap
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadBrownFlatcap
+  dummyEntity: ClothingHeadHatBrownFlatcap
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadBrownFlatcap
+  items:
+    - ClothingHeadHatBrownFlatcap
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHeadHeadBandBasic
+  dummyEntity: ClothingHeadHatHeadBandBasic
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutHeadHeadBandBasic
+  items:
+    - ClothingHeadHatHeadBandBasic
+  exclusive: true
+  customColorTint: true

@@ -1,0 +1,163 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Consumable/Food/Baked/pizza.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: corncob crust pizza
+  parent: [FoodPizzaBase, BaseSlicingRefinableFood]
+  id: FoodPizzaCorncob
+  description: Cobbled together as a sick joke. Best served with liquid butter.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - corncob
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Baked/pizza_nyano.rsi
+    state: corncob
+  - type: ToolRefinable
+    refineResult:
+    - id: FoodPizzaCorncobSlice
+      amount: 5
+  - type: Solution
+    solution:
+        maxVol: 100
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 36
+        - ReagentId: Nausium
+          Quantity: 33
+  - type: Tag
+    tags:
+    - Pizza
+
+- type: entity
+  name: slice of corncob crust pizza
+  parent: FoodPizzaSliceBase
+  id: FoodPizzaCorncobSlice
+  description: Cobbled together as a sick joke. Best served with liquid butter.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - corncob
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Baked/pizza_nyano.rsi
+    state: corncob-slice
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 6
+        - ReagentId: Nausium
+          Quantity: 5.5
+  - type: Tag
+    tags:
+    - Pizza
+
+- type: entity
+  name: quattro formaggi pizza
+  parent: [FoodPizzaBase, BaseSlicingRefinableFood]
+  id: FoodMothPizzaFiveCheese
+  description: For centuries, scholars have asked; how much cheese is too much cheese?
+  components:
+  - type: FlavorProfile
+    flavors:
+      - bread
+      - oily
+      - cheesy
+  - type: ToolRefinable
+    refineResult:
+    - id: FoodMothPizzaFiveCheeseSlice
+      amount: 5
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Baked/pizza_nyano.rsi
+    state: fivecheese
+  - type: Tag
+    tags:
+    - Pizza
+    - ClothMade # Mothic Food
+
+- type: entity
+  name: slice of quattro formaggi pizza
+  parent: FoodPizzaSliceBase
+  id: FoodMothPizzaFiveCheeseSlice
+  description: It's the cheesiest slice in the galaxy!
+  components:
+  - type: FlavorProfile
+    flavors:
+      - bread
+      - oily
+      - cheesy
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Baked/pizza_nyano.rsi
+    state: fivecheese-slice
+  - type: Tag
+    tags:
+    - Pizza
+    - ClothMade # Mothic Food
+# Tastes like crust, cheese, more cheese, excessive amount of cheese
+
+- type: entity
+  name: pesto pizza
+  parent: [FoodPizzaBase, BaseSlicingRefinableFood]
+  id: FoodMothPizzaPesto
+  description: Pesto is a popular pizza topping for moths, quite possibly because it exemplifies their favourite flavours; cheese, herbs, and veggies.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - bread
+      - garlic
+      - nutty
+      - cheesy
+  - type: ToolRefinable
+    refineResult:
+    - id: FoodMothPizzaPestoSlice
+      amount: 5
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Baked/pizza_nyano.rsi
+    state: pesto
+  - type: Solution
+    solution:
+        maxVol: 40
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 30
+        - ReagentId: Vitamin
+          Quantity: 5
+        - ReagentId: Allicin
+          Quantity: 2
+  - type: Tag
+    tags:
+    - Pizza
+    - Fruit
+
+- type: entity
+  name: slice of pesto pizza
+  parent: FoodPizzaSliceBase
+  id: FoodMothPizzaPestoSlice
+  description: Green as the grass in the garden.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - bread
+      - garlic
+      - nutty
+      - cheesy
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Baked/pizza_nyano.rsi
+    state: pesto-slice
+  - type: Solution
+    solution:
+        maxVol: 6
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 5
+        - ReagentId: Vitamin
+          Quantity: 0.8
+        - ReagentId: Allicin
+          Quantity: 0.25
+  - type: Tag
+    tags:
+    - Pizza
+    - Fruit
+    - Slice
+# Tastes like crust, pesto, cheese

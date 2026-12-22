@@ -1,0 +1,23 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/OuterClothing/armor.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+#Alternate / slim basic armor vest replacement
+- type: entity
+  parent: [ClothingOuterBaseMedium, AllowSuitStorageClothing]
+  id: ClothingOuterArmorDuraVest
+  name: durathread vest
+  description: A tight-fitting and sturdy armor vest, reinforced with durathread weave to protect against sharp objects and blunt force trauma.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/duravest_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/duravest_deltav.rsi
+  - type: Armor # Good against stabs and knocks, offers minimal protection from gunshots and lasfire.
+    modifiers:
+      coefficients:
+        Blunt: 0.60
+        Slash: 0.60
+        Piercing: 0.90
+        Heat: 0.90
+  - type: ExplosionResistance # Better than nothing against a blast or shockwave.
+    damageCoefficient: 0.90

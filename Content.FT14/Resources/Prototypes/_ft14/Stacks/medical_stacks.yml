@@ -1,0 +1,41 @@
+# #Cythisiax Removed - stack N14Traumapack: nothing used it and its entity (a food item) has no Stack
+
+- type: stack
+  id: N14AloeSalve
+  name: f14-stack-n14aloesalve-name
+  icon: { sprite: "_ft14/Objects/Specific/Medical/ms13_medical_new.rsi", state: aloe1 }
+  spawn: N14AloeSalve1
+  maxCount: 10 # Forge-Change
+  itemSize: 1
+
+- type: stack
+  id: N14DirtyGauze10
+  name: f14-stack-n14dirtygauze10-name
+  icon: { sprite: "_ft14/Objects/Specific/Medical/ms13_medical.rsi", state: gauze_diy1 }
+  spawn: N14DirtyGauze1
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: N14CleanGauze10
+  name: f14-stack-n14cleangauze10-name
+  icon: { sprite: "_ft14/Objects/Specific/Medical/ms13_medical.rsi", state: gauze }
+  spawn: N14CleanGauze1
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: N14Ointment10
+  name: f14-stack-n14ointment10-name
+  icon: { sprite: "_ft14/Objects/Specific/Medical/ms13_medical.rsi", state: tube1 }
+  spawn: N14Ointment1
+  maxCount: 10
+  itemSize: 1
+# misfit add:
+- type: stack
+  id: N14OintmentAdv10
+  name: regenerative-mesh
+  icon: {sprite: "/Textures/Objects/Specific/Medical/medical.rsi", state: regenerative-mesh}
+  spawn: N14OintmentAdv1
+  maxCount: 10
+  itemSize: 1

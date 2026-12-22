@@ -1,0 +1,195 @@
+# Metal
+
+- type: stack
+  id: FloorTileMetalBlue
+  name: f14-stack-floortilemetalblue-name
+  spawn: FloorTileItemMetalBlue
+  maxCount: 30
+  itemSize: 5
+  
+
+- type: stack
+  id: FloorTileMetalBlueSolid
+  name: f14-stack-floortilemetalbluesolid-name
+  spawn: FloorTileItemMetalBlueSolid
+  
+
+- type: stack
+  id: FloorTileMetalGreen
+  name: f14-stack-floortilemetalgreen-name
+  spawn: FloorTileItemMetalGreen
+  
+
+- type: stack
+  id: FloorTileMetalGreenSolid
+  name: f14-stack-floortilemetalgreensolid-name
+  spawn: FloorTileItemMetalGreenSolid
+  
+
+- type: stack
+  id: FloorTileMetalGrey
+  name: f14-stack-floortilemetalgrey-name
+  spawn: FloorTileItemMetalGrey
+  
+
+- type: stack
+  id: FloorTileMetalGreySolid
+  name: f14-stack-floortilemetalgreysolid-name
+  spawn: FloorTileItemMetalGreySolid
+  
+
+- type: stack
+  id: FloorTileMetalGreyDark
+  name: f14-stack-floortilemetalgreydark-name
+  spawn: FloorTileItemMetalGreyDark
+  
+
+- type: stack
+  id: FloorTileMetalGreyDarkSolid
+  name: f14-stack-floortilemetalgreydarksolid-name
+  spawn: FloorTileItemMetalGreyDarkSolid
+  
+
+- type: stack
+  id: FloorTileMetalPurple
+  name: f14-stack-floortilemetalpurple-name
+  spawn: FloorTileItemMetalPurple
+  
+
+- type: stack
+  id: FloorTileMetalPurpleSolid
+  name: f14-stack-floortilemetalpurplesolid-name
+  spawn: FloorTileItemMetalPurpleSolid
+  
+
+- type: stack
+  id: FloorTileMetalRed
+  name: f14-stack-floortilemetalred-name
+  spawn: FloorTileItemMetalRed
+  
+
+- type: stack
+  id: FloorTileMetalRedSolid
+  name: f14-stack-floortilemetalredsolid-name
+  spawn: FloorTileItemMetalRedSolid
+  
+
+- type: stack
+  id: FloorTileMetalTeal
+  name: f14-stack-floortilemetalteal-name
+  spawn: FloorTileItemMetalTeal
+  
+
+- type: stack
+  id: FloorTileMetalTealSolid
+  name: f14-stack-floortilemetaltealsolid-name
+  spawn: FloorTileItemMetalTealSolid
+  
+
+- type: stack
+  id: FloorTileMetalWhite
+  name: f14-stack-floortilemetalwhite-name
+  spawn: FloorTileItemMetalWhite
+  
+
+- type: stack
+  id: FloorTileMetalWhiteSolid
+  name: f14-stack-floortilemetalwhitesolid-name
+  spawn: FloorTileItemMetalWhiteSolid
+  
+
+- type: stack
+  id: FloorTileMetalYellow
+  name: f14-stack-floortilemetalyellow-name
+  spawn: FloorTileItemMetalYellow
+  
+
+- type: stack
+  id: FloorTileMetalYellowSolid
+  name: f14-stack-floortilemetalyellowsolid-name
+  spawn: FloorTileItemMetalYellowSolid
+  
+
+- type: stack
+  id: FloorTileMetalFreezer
+  name: f14-stack-floortilemetalfreezer-name
+  spawn: FloorTileItemMetalFreezer
+  
+# Other
+
+- type: stack
+  id: FloorTileWoodOak
+  name: f14-stack-floortilewoodoak-name
+  spawn: FloorTileItemWoodOak
+  maxCount: 30
+  itemSize: 5
+
+# #Misfits Add: Plating-compatible stack for base SS14 areas
+- type: stack
+  id: FloorTileWoodOakCompat
+  name: f14-stack-floortilewoodoakcompat-name
+  spawn: FloorTileItemWoodOakCompat
+  maxCount: 30
+  itemSize: 5
+  
+
+- type: stack
+  id: FloorTileWoodHouse
+  name: f14-stack-floortilewoodhouse-name
+  spawn: FloorTileItemWoodHouse
+  maxCount: 30
+  itemSize: 5
+
+# #Misfits Add: Plating-compatible stack for base SS14 areas
+- type: stack
+  id: FloorTileWoodHouseCompat
+  name: f14-stack-floortilewoodhousecompat-name
+  spawn: FloorTileItemWoodHouseCompat
+  maxCount: 30
+  itemSize: 5
+
+- type: stack
+  id: FloorTileWoodMaple
+  name: f14-stack-floortilewoodmaple-name
+  spawn: FloorTileItemWoodMaple
+  maxCount: 30
+  itemSize: 5
+
+# #Misfits Add: Plating-compatible stack for base SS14 areas
+- type: stack
+  id: FloorTileWoodMapleCompat
+  name: f14-stack-floortilewoodmaplecompat-name
+  spawn: FloorTileItemWoodMapleCompat
+  maxCount: 30
+  itemSize: 5
+  
+
+- type: stack
+  id: FloorTileCarpetRed
+  name: f14-stack-floortilecarpetred-name
+  spawn: FloorTileItemCarpetRed
+  
+  
+# MS13
+- type: stack
+  id: FloorTileMetalIndustrial
+  name: f14-stack-floortilemetalindustrial-name
+  spawn: FloorTileItemMetalIndustrial
+  
+
+- type: stack
+  id: FloorTileMetalMS13
+  name: f14-stack-floortilemetalms13-name
+  spawn: FloorTileItemMetalMS13
+  
+
+- type: stack
+  id: FloorTileMetalGrate
+  name: f14-stack-floortilemetalgrate-name
+  spawn: FloorTileItemMetalGrate
+  
+
+- type: stack
+  id: FloorTileMetalSolid
+  name: f14-stack-floortilemetalsolid-name
+  spawn: FloorTileItemMetalSolid

@@ -1,0 +1,161 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitDetectiveAltVault
+  dummyEntity: N14ClothingUniformJumpsuitDetectiveAlt
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: VaultSecurity
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultSecurity
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitDetectiveAltVault
+  items:
+    - N14ClothingUniformJumpsuitDetectiveAlt
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitCheckeredVault
+  dummyEntity: N14ClothingUniformJumpsuitCheckered
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Vault
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitCheckeredVault
+  items:
+    - N14ClothingUniformJumpsuitCheckered
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitPreWarRelaxedVault
+  dummyEntity: N14ClothingUniformJumpsuitPreWarRelaxed
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: VaultDweller
+        time: 1500
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitPreWarRelaxedVault
+  items:
+    - N14ClothingUniformJumpsuitPreWarRelaxed
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitPreWarCasualVault
+  dummyEntity: N14ClothingUniformJumpsuitPreWarCasual
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: VaultDweller
+        time: 1500
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitPreWarCasualVault
+  items:
+    - N14ClothingUniformJumpsuitPreWarCasual
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitPreWarManagerVault
+  dummyEntity: N14ClothingUniformJumpsuitPreWarManager
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Vault
+        time: 1800
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+        - Overseer
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitPreWarManagerVault
+  items:
+    - N14ClothingUniformJumpsuitPreWarManager
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitBlueSuitVault
+  dummyEntity: N14ClothingUniformJumpsuitBlueSuit
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: Overseer
+        time: 3000
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Overseer
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitBlueSuitVault
+  items:
+    - N14ClothingUniformJumpsuitBlueSuit
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitPreWarLumberjackVault
+  dummyEntity: N14ClothingUniformJumpsuitPreWarLumberjack
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Vault
+        time: 1500
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitPreWarLumberjackVault
+  items:
+    - N14ClothingUniformJumpsuitPreWarLumberjack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingUniformJumpsuitOliveSweaterVault
+  dummyEntity: ClothingUniformJumpsuitOliveSweater
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Vault
+        time: 1500
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: ClothingUniformJumpsuitOliveSweaterVault
+  items:
+    - ClothingUniformJumpsuitOliveSweater
+  exclusive: true
+  customColorTint: true

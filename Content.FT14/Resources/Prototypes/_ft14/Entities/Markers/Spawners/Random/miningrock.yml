@@ -1,0 +1,43 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Markers/Spawners/Random/miningrock.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: Basalt Rock Spawner
+  id: RandomBasaltRockSpawner
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: red
+      - sprite: _ft14/Structures/Walls/rock.rsi
+        state: rock_wall
+  - type: RandomSpawner
+    prototypes:
+      - WallRockBasaltGold
+      - WallRockBasaltPlasma
+      - WallRockBasaltQuartz
+      - WallRockBasaltSilver
+      - WallRockBasaltTin
+      - WallRockBasaltUranium
+      - WallRockBasaltArtifactFragment
+
+# #Cythisiax Added - Wendover and Mohave Valley cave spawners list this; WallRockBananium dropped (no Wizden id)
+- type: entity
+  name: Wall Rock Spawner
+  id: RandomWallRockSpawner
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: red
+      - sprite: _ft14/Structures/Walls/rock.rsi
+        state: rock
+  - type: RandomSpawner
+    prototypes:
+      - WallRockGold
+      - WallRockPlasma
+      - WallRockQuartz
+      - WallRockSilver
+      - WallRockTin
+      - WallRockUranium
+      - WallRockArtifactFragment

@@ -1,0 +1,28 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Species/plasmaman.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+# #Cythisiax Edited - ported to nubody: the mob and lobby doll wear F14AppearancePlasmaman (plasmaman parts in their own
+# Plasmaman markings group and Plasmaman metabolizer organs, see Body/Parts/plasmaman.yml and Body/Organs/plasmaman.yml).
+
+- type: species
+  id: Plasmaman
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - Skeleton
+  - Skeleton
+  - Skeleton
+  voices:
+  - Skeleton
+  name: species-name-plasmaman
+  roundStart: false # #Cythisiax Edited - not a Fallout species; ported to nubody but not playable
+  prototype: MobPlasmaman
+  defaultSkinTone: "#a349a4"
+  dollPrototype: F14AppearancePlasmaman # #Cythisiax Edited - nubody appearance as the lobby doll, like the other F14 species
+  skinColoration: Hues
+  youngAge: 60
+  oldAge: 120
+  maxAge: 180
+  maleFirstNames: names_plasmaman
+  femaleFirstNames: names_plasmaman
+  naming: First
+  sexes:
+  - Unsexed

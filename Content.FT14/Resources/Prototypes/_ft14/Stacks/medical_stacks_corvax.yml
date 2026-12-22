@@ -1,0 +1,10 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Stacks/medical_stacks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: stack
+  id: N14Bandage
+  name: f14-stack-n14bandage-name
+  icon: { sprite: "_ft14/Objects/Specific/Medical/drugs.rsi", state: bandage }
+  spawn: N14Bandage
+  maxCount: 15 #Changed to 15 due to shitmed changes
+  itemSize: 1

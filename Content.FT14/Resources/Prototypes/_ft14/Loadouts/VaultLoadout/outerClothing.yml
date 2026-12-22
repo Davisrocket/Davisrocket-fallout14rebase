@@ -1,0 +1,172 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutOuterCoatLeatherJacketVault
+  dummyEntity: N14ClothingOuterCoatLeatherJacket
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Vault
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: N14LoadoutOuterCoatLeatherJacketVault
+  items:
+    - N14ClothingOuterCoatLeatherJacket
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingOuterJacketBomberVault
+  dummyEntity: N14ClothingOuterJacketBomber
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Vault
+        time: 900
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: N14ClothingOuterJacketBomberVault
+  items:
+    - N14ClothingOuterJacketBomber
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingOuterCoatInspector
+  dummyEntity: ClothingOuterCoatInspector
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: VaultSecurity
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultSecurity
+- type: f14LoadoutGear
+  id: ClothingOuterCoatInspector
+  items:
+    - ClothingOuterCoatInspector
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingOuterCoatGentleVault
+  dummyEntity: ClothingOuterCoatGentle
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: Overseer
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Overseer
+- type: f14LoadoutGear
+  id: ClothingOuterCoatGentleVault
+  items:
+    - ClothingOuterCoatGentle
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingOuterDenimJacketVault
+  dummyEntity: ClothingOuterDenimJacket
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: VaultDweller
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: ClothingOuterDenimJacketVault
+  items:
+    - ClothingOuterDenimJacket
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingOuterCoatTrenchVault
+  dummyEntity: ClothingOuterCoatTrench
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Vault
+        time: 900
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+        - Overseer
+- type: f14LoadoutGear
+  id: ClothingOuterCoatTrenchVault
+  items:
+    - ClothingOuterCoatTrench
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingOuterCoatJensenVault
+  dummyEntity: ClothingOuterCoatJensen
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: VaultDweller
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: ClothingOuterCoatJensenVault
+  items:
+    - ClothingOuterCoatJensen
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingOuterBosScribeVault
+  dummyEntity: N14ClothingOuterBosScribe
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: VaultEngineer
+        time: 900
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultEngineer
+- type: f14LoadoutGear
+  id: N14ClothingOuterBosScribeVault
+  items:
+    - N14ClothingOuterBosScribe
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingOuterPoliceVestVault
+  dummyEntity: N14ClothingOuterPoliceVest
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: VaultSecurity
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultSecurity
+- type: f14LoadoutGear
+  id: N14ClothingOuterPoliceVestVault
+  items:
+    - N14ClothingOuterPoliceVest
+  customColorTint: true

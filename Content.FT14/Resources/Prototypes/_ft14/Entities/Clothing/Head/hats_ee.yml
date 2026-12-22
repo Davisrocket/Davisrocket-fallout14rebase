@@ -1,0 +1,22 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Head/hats.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFlatcapBartenderIdris
+  name: bartender's idris incorporated flatcap
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/flatcap_idris_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/flatcap_idris_ee.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFlatcapBartenderOrion
+  name: bartender's orion express flatcap
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/flatcap_orion_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/flatcap_orion_ee.rsi

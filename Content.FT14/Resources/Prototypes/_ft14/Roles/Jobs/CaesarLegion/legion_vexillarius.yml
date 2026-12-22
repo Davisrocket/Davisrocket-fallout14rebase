@@ -1,0 +1,99 @@
+- type: job
+  id: CaesarLegionVexillarius
+  tier: LegionImmunes # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  weight: 100
+  showBorder: true
+  name: job-name-caesar-legion-vexillarius
+  description: job-description-caesar-legion-vexillarius
+  playTimeTracker: CaesarLegionVexillarius
+  requirements:
+  - !type:DepartmentTimeRequirement # Legion total timelock
+    department: CaesarLegion
+    time: 16h
+  - !type:RoleTimeRequirement
+    role: CaesarLegionLegionnaireVeteran
+    time: 4h
+  - !type:SpeciesRequirement
+    species:
+    - Human
+  - !type:CharacterSexRequirement
+    sex: Male
+  - !type:CharacterGenderRequirement
+    gender: Male
+  startingGear: CaesarLegionVexillariusGear
+  alwaysUseSpawner: true
+  icon: "JobIconlegionerVenator"
+  supervisors: job-name-caesar-legion-other
+  canBeAntag: false
+  accessGroups:
+  - CaesarLegionVexillarius
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - CaesarLegion
+    - type: ReplacementAccent
+      accent: latin
+    - type: Warcry
+      action: ActionLegionWarcry
+      targetDepartment: CaesarLegion
+      range: 6
+      speedBonus: 0.30   # #Misfits Tweak - reduced from 0.50, was too strong
+      duration: 10
+      overlayColor: "#D64545"
+      speechVerb: MisfitsLegionWarcry
+      warcryMessage: warcry-message-legion
+      warcryMessageCount: 6
+      buffPopup: warcry-popup-buffed-legion
+      excludedJobs:
+      - SuperMutantGladiator
+      cautionPopup: true
+      activatorJobs:
+      - CaesarLegionVexillarius
+      - CaesarLegionDean
+      - CaesarLegionPrimeDecanus
+      - CaesarLegionVeteranDecanus
+      - CaesarLegionCenturion
+      - CaesarLegionLegate
+      - CaesarLegionSpeculatore
+      - CaesarLegionOptio
+      - CaesarLegionPriestessOfMars
+      - CaesarLegionAcolyteOfMars
+  - !type:AddTraitSpecial
+    traits: [LanguageLatin]
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Vexillarius
+    prefix: Vex.
+    color: "#8b0000"
+
+- type: startingGear
+  id: CaesarLegionVexillariusGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    ears: N14ClothingHeadsetLegion
+    neck: N14ClothingNeckCloakLegionWhite
+    mask: N14ClothingMaskBrownMask
+    back: N14ClothingBackpackMilitary
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLegionHood #Misfits Change /Tweak/: Uses the renamed vexillarius helmet (LegionHood ID)
+    outerClothing: N14ClothingOuterLegionnaireVexillariusArmor
+    gloves: N14ClothingHandsGlovesTribal
+    belt: N14Gladius
+    suitstorage: N14PilumSpear
+    pocket1: LegionVexillariusloadoutkits
+    id: N14IDLegionaryMedalVexillarius
+  innerClothingSkirt: N14ClothingUniformJumpsuitLegionnaireOther
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryLegion #Misfits Change /Tweak/: Legion uses tribal medicine, not stimpaks
+    - N14HealingPowder
+    - WarhornCornus
+
+- type: playTimeTracker
+  id: CaesarLegionVexillarius

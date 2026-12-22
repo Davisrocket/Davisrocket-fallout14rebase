@@ -1,0 +1,8 @@
+# #Cythisiax Added - hidden marker that says a role has its own loadout set on that character, gives nothing
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsRoleLoadoutMarker
+- type: f14LoadoutGear
+  id: MisfitsRoleLoadoutMarker
+  items: []

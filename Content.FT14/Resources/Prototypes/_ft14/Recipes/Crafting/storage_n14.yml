@@ -1,0 +1,50 @@
+  #Sacks
+- type: construction
+  id: N14Sack
+  graph: N14Sack
+  startNode: start
+  targetNode: sack
+  category: construction-category-storage
+  hide: true
+  icon:
+    sprite: _ft14/Objects/Misc/Sacks/daesack.rsi
+    state: icon
+  objectType: Item
+
+- type: construction
+  id: N14SackCompost
+  graph: N14SackCompost
+  startNode: start
+  targetNode: sack
+  category: construction-category-storage
+  hide: true # hidden till fixed (Forge-Change)
+  icon:
+    sprite: _ft14/Objects/Misc/Sacks/daesack3.rsi
+    state: icon
+  objectType: Item
+
+- type: construction
+  id: N14SackFertilizer
+  graph: N14SackFertilizer
+  startNode: start
+  targetNode: sack
+  category: construction-category-storage
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Misc/Sacks/daesack2.rsi
+    state: icon
+  objectType: Item
+
+# Wallet
+- type: construction
+  id: N14Wallet
+  graph: N14Wallet
+  startNode: start
+  targetNode: wallet
+  category: construction-category-storage
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: wallet
+  objectType: Item
+

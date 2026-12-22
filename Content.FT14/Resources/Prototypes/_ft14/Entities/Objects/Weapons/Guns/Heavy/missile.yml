@@ -1,0 +1,54 @@
+- type: entity
+  name: missile launcher
+  parent: BaseWeaponLauncher
+  id: N14WeaponLauncherMissile
+  description: "An advanced pre-war shoulder-mounted missile launcher, it's kinda obvious what kind of ammo it uses."
+  components:
+    - type: Tag # #Cythisiax Added - fork: Gun tag so ItemPickupBlocker can see it
+      tags:
+      - Gun
+    - type: Sprite
+      sprite: _ft14/Objects/Weapons/Guns/Heavy/missilelauncher.rsi
+      layers:
+        - state: base
+          map: ["enum.GunVisualLayers.Base"]
+        - state: mag-0
+          map: ["enum.GunVisualLayers.Mag"]
+    - type: Clothing
+      sprite: _ft14/Objects/Weapons/Guns/Heavy/missilelauncher.rsi
+    - type: Wieldable
+    - type: SpeedModifiedOnWield
+      walkModifier: 0.7
+      sprintModifier: 0.7
+    - type: GunWieldBonus
+      minAngle: -23
+      maxAngle: -104
+    - type: Item
+      size: Ginormous
+      shape: # #Cythisiax Fixed - a Wizden parent now sets a shape; the fork's Ginormous default
+        - 0,0,5,5
+    - type: Gun
+      fireRate: 0.5
+      minAngle: 24
+      maxAngle: 105
+      angleIncrease: 4
+      angleDecay: 16
+      soundGunshot:
+        collection: N14LauncherMissileGunshot
+    - type: BallisticAmmoProvider
+      whitelist:
+        tags:
+          - N14Missile
+      proto: CartridgeMissile
+      capacity: 1
+      soundInsert:
+        path: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+    - type: MagazineVisuals
+      magState: mag
+      steps: 2
+      zeroVisible: false
+    - type: Appearance
+    - type: FollowDistance
+      backStrength: 6
+    - type: StaticPrice
+      price: 500

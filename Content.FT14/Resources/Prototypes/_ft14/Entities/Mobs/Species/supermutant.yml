@@ -1,0 +1,195 @@
+# Super Mutant base mob entity.
+# Full humanoid species with hands, inventory, and clothing support.
+# Doubled health thresholds (200 crit / 400 dead), 50% damage reduction,
+# immune to radiation and stamina damage. Uses supermutant inventory template
+# restricting body-worn slots to SuperMutantWearable-tagged clothing only.
+# #Cythisiax Edited - Wizden nubody: the body comes from the F14AppearanceSuperMutant appearance (InitialBody organs,
+# VisualBody layers from BaseSpeciesLayers); the EE Body/HumanoidProfile/sprite layer list is gone.
+
+# #Cythisiax Added - the mutant inventory and stretch maps, shared by the mob and the lobby doll of both mutant species
+- type: entity
+  id: F14SuperMutantInventory
+  abstract: true
+  components:
+  - type: Inventory
+    templateId: supermutant
+    speciesId: supermutant
+    # #Cythisiax Added - stretch maps so normal human clothing fits the mutant body without custom sprites
+    displacementSkipTag: SuperMutantFitted # #Cythisiax Added - gear already drawn for mutants is left alone
+    # #Cythisiax Edited - Wizden DisplacementData: EE `layer` + copyToShaderParameters become a 32px size map
+    displacements:
+      back2:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: back
+      bandage:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: jumpsuit
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: jumpsuit
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: outerClothing
+      belt:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: belt
+      neck:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: neck
+      back:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: back
+      suitstorage:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: suitstorage
+      id:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: id
+      head:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: head
+      mask:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: mask
+      eyes:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: eyes
+      ears:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: ears
+      gloves:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: gloves
+      shoes:
+        sizeMaps:
+          32:
+            sprite: _ft14/Mobs/Species/SuperMutant/displacement.rsi
+            state: shoes
+
+# #Cythisiax Added - lobby doll and mob body: the generated nubody appearance plus the mutant inventory
+- type: entity
+  parent: [F14AppearanceSuperMutant, F14SuperMutantInventory]
+  id: F14AppearanceSuperMutantFitted
+  categories: [ HideSpawnMenu ]
+  name: super mutant appearance
+
+- type: entity
+  save: false
+  name: super mutant
+  id: N14BaseMobSuperMutant
+  parent: [F14AppearanceSuperMutantFitted, BaseSpeciesMobOrganic]
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Icon
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: full
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    netsync: false
+    noRot: true
+    drawdepth: Mobs
+  - type: Perishable
+    rotAfter: 3600
+  - type: Satiation
+    satiations:
+      Hunger:
+        prototype: F14N14BaseMobSuperMutantHunger
+      Thirst:
+        prototype: F14BaseMobHumanThirst # fork human thirst rate
+  - type: Damageable
+    damageModifierSet: SuperMutant
+  - type: Injurable
+    damageContainer: Biological
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.7 # #Cythisiax Changed - 90 percent of human speed (3.0 walk, 5.0 sprint), was 2.0 and 3.5
+    baseSprintSpeed: 4.5
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      300: Critical # #Cythisiax Changed - mutant rebalance, was 200 crit and 400 dead
+      600: Dead
+  # #Cythisiax Added - big bodies take 50 percent longer to get back up, human is 2.5 seconds
+  - type: Crawler
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      90: 0.75
+      120: 0.55
+  # #Cythisiax Added - mutant body rules for melee, throwing, chems, power armour and gun spread, see MutantPhysiologyComponent
+  - type: MutantPhysiology
+  # #Cythisiax Added - WAARGH, 'EADBUTT and GET 'ARD buttons
+  - type: MutantAbilities
+  - type: Stamina
+    baseCritThreshold: 1000 # 10x human # #Cythisiax Edited - Wizden field name
+    decay: 30   # 10x recovery
+  # #Misfits Add - innate fireman carry. A mutant hauls a body one-handed; carrying or
+  # dragging someone costs them no speed. Only the two player mobs inherit from here
+  # (player supermutant and nightkin) - hostile NPCs sit on the N14MobBaseHostile chain.
+  # The FiremanCarry trait is hidden from these species so the -2 points aren't wasted.
+  - type: CanFiremanCarry
+  # Misfits Change - radiation is absorbed as healing fuel rather than damage.
+  # healFactor 0.1 (default) ≈ 2× super stimpack rate in a moderate rad zone (~50 rads/sec).
+  # healCap scaled to SM health: 360 = 90% of 400 dead threshold (vs 90 = 90% of 100 crit for humans).
+  - type: RadiationReceiver
+  - type: RadiationHealing
+    healCap: 540 # #Cythisiax Changed - 90 percent of the new 600 death mark, was 360
+  # // #Cythisiax Fixed - base fist damage 15 becomes 18 with the 1.2x melee multiplier.
+  - type: MeleeWeapon
+    soundHit:
+      collection: Punch
+    angle: 30
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 15
+  - type: Vocal
+    emoteSounds: MisfitsSuperMutantEmotes
+  # #Cythisiax Removed - EE Oni melee multiplier (fork had already emptied it, issue 104); the strength mutation is the only boost
+  - type: MeleeThrowOnHit
+    speed: 15
+    distance: 0.375 # #Cythisiax Edited - Wizden throws by distance; EE speed 15 x lifetime 0.025 s (Wizden's default is 20 tiles)
+  # Misfits Change - stuns the grabbed target for 1 second on successful carry.
+  - type: GrabStun
+    stunTime: 1
+  - type: Tag # #Misfits Add - Super Mutants cannot ride mounts (too heavy)
+    tags:
+    - CannotRide
+    - CanPilot
+    - FootstepSound
+    - DoorBumpOpener
+  # #Misfits Add - Super Mutants are big stompy bois. Loud footsteps.
+  - type: FootstepVolumeModifier
+    sprintVolumeModifier: 15
+    walkVolumeModifier: 15
+  - type: Butcherable  # kitchen spike (EE butcheringType: Spike)
+    spawned:
+    - id: N14FoodMeatSupermutant
+      amount: 5

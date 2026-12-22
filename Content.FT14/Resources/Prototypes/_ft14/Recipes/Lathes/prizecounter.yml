@@ -1,0 +1,114 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Lathes/prizecounter.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: CrayonBox
+  result: CrayonBox
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 20
+
+- type: latheRecipe
+  id: WeaponWaterPistol
+  result: WeaponWaterPistol
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 100
+
+- type: latheRecipe
+  id: WeaponWaterBlaster
+  result: WeaponWaterBlaster
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 100
+
+- type: latheRecipe
+  id: PlushieBee
+  result: PlushieBee
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50
+
+- type: latheRecipe
+  id: PlushieCorgi
+  result: PlushieCorgi
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50
+
+- type: latheRecipe
+  id: PlushieVulp
+  result: PlushieVulp
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50
+
+- type: latheRecipe
+  id: PlushieLizard
+  result: PlushieLizard
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50
+
+- type: latheRecipe
+  id: PlushieHampter
+  result: PlushieHampter
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50
+
+- type: latheRecipe
+  id: PlushieGhost
+  result: PlushieGhost
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 100
+
+- type: latheRecipe
+  id: PlushieCatOrange
+  result: PlushieCatOrange
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50
+
+- type: latheRecipe
+  id: PlushieCatTabby
+  result: PlushieCatTabby
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50
+
+- type: latheRecipe
+  id: PlushieCatTuxedo
+  result: PlushieCatTuxedo
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50
+
+- type: latheRecipe
+  id: PlushieCatBlack
+  result: PlushieCatBlack
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50
+
+- type: latheRecipe
+  id: PlushieSharkBlue
+  result: PlushieSharkBlue
+  applyMaterialDiscount: false
+  completetime: 1
+  materials:
+    PrizeTicket: 50

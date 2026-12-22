@@ -1,0 +1,13 @@
+# #Cythisiax Added - Vesssper, a tough one off dog built off the Legion mongrel, same dogwolf sprite and poses
+- type: entity
+  parent: N14MobPetDogLegion
+  id: MisfitsMobDogVesssper
+  name: Vesssper
+  description: A strong and hardy dog. Something is off about it.
+  components:
+  - type: RandomMetadataExcluded # keeps the name Vesssper instead of a random dog name
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      900: Critical
+      1000: Dead

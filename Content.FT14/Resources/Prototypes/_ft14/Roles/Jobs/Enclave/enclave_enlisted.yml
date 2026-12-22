@@ -1,0 +1,70 @@
+# #Misfits Add - Enclave Enlisted role (Private through Specialist).
+
+- type: job
+  id: EnclaveEnlisted
+  tier: EnclaveEnlisted # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  # #Cythisiax Added - the only way into the Enclave is a whitelist application, in-round recruiting is off
+  whitelisted: true
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  # #Cythisiax Fixed - duplicate whitelisted key from the back-port removed, the one above already sets it
+  weight: 100
+  displayWeight: 122
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-enclave-enlisted
+  description: job-description-enclave-enlisted
+  playTimeTracker: EnclaveEnlisted
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # #Misfits Tweak - T2 faction timelock (2h Enclave)
+    department: Enclave
+    time: 2h
+  startingGear: EnclaveEnlistedGear
+  icon: "JobIconEnclaveEnlisted"
+  supervisors: job-supervisors-enclave
+  alwaysUseSpawner: true
+  accessGroups:
+  - EnclaveEnlisted
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+      - Wastelander
+    - type: ReplacementAccent
+      accent: n14Enclave
+    - type: PowerArmorProficiency
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinEnclavePrivate}
+    - {pin: ClothingNeckPinEnclavePFC, hours: 20}
+    - {pin: ClothingNeckPinEnclaveSpecialist, hours: 40}
+
+- type: startingGear
+  id: EnclaveEnlistedGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatEnclavePeacekeeperCap
+    back: N14ClothingBackpackMilitary
+    jumpsuit: N14ClothingUniformJumpsuitEnclave
+    outerClothing: N14ClothingOuterEnclaveCombatArmor # #Cythisiax Edited - enlisted wear combat armor, power armor starts at NCO
+    shoes: N14ClothingBootsCombatFilled
+    gloves: N14ClothingHandsGlovesCombat
+    belt: ClothingBeltMilitary
+    ears: N14ClothingHeadsetEnclave
+    pocket1: EnclaveSoldierloadoutkits
+    id: N14EnclaveTrooperPipboy
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: EnclaveEnlisted

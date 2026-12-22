@@ -1,0 +1,30 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Consumable/Smokeables/Cigarettes/cigarette.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: CigaretteIpecac
+  parent: SoakedCigarette
+  name: Grandma's Christmas Fruitcake
+  components:
+  - type: Solution
+    solution:
+        maxVol: 40
+        reagents:
+          - ReagentId: Nicotine
+            Quantity: 10
+          - ReagentId: Ipecac
+            Quantity: 2
+
+- type: entity
+  id: CigarettePax
+  parent: SoakedCigarette
+  name: Switzerland Express
+  components:
+  - type: Solution
+    solution:
+        maxVol: 40
+        reagents:
+          - ReagentId: Nicotine
+            Quantity: 10
+          - ReagentId: Pax
+            Quantity: 2

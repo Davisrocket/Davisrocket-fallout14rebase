@@ -1,0 +1,53 @@
+# #Cythisiax Added - Vault loadout list, picked on the lobby Loadout sheet. Vault jobs never had a pocket
+# kit, so this only holds pieces that Vault jobs already spawn in. Vault suits, the coloured Vault packs and
+# the job clothing extras are already on the same sheet through the normal loadouts, so they are not repeated.
+# No weapons: every armed Vault job already spawns with what it carries.
+- type: loadoutKit
+  id: VaultDwellers
+  jobTiers:
+    Overseer: 1
+    VaultManagement: 1
+    VaultSecurity: 1
+    VaultDoctor: 1
+    VaultResearcher: 1
+    VaultEngineer: 1
+    VaultSalvageSpecialist: 1
+    VaultCargoSpecialist: 1
+    VaultCourier: 1
+    VaultDweller: 1
+  parent: Default
+  sections:
+  # everyday clothes from the Cargo, Courier and Salvage starting gear, none of it is armour
+  - name: Vault work clothes
+    jobs: [VaultDweller, VaultCargoSpecialist, VaultCourier, VaultEngineer, VaultSalvageSpecialist]
+    entries:
+    - { id: ClothingUniformJumpsuitQMTurtleneck, slot: Uniform, tier: 1 }
+    - { id: ClothingUniformJumpskirtQMTurtleneck, slot: Uniform, tier: 1 }
+    - { id: ClothingUniformMailCarrier, slot: Uniform, tier: 1 }
+    - { id: ClothingUniformMNKBlackOveralls, slot: Uniform, tier: 1 }
+    - { id: ClothingHeadHatBeretLogi, slot: Helmet, tier: 1 }
+    - { id: ClothingHeadMailCarrier, slot: Helmet, tier: 1 }
+  # hard hat from the Engineer and Salvage starting gear, it has a lamp so it stays with those two
+  - name: Vault hard hat
+    jobs: [VaultEngineer, VaultSalvageSpecialist]
+    entries:
+    - { id: ClothingHeadHatHardhatYellow, slot: Helmet, tier: 1 }
+  # the plain blue Vault pack most Vault jobs start with
+  - name: Vault pack
+    entries:
+    - { id: N14ClothingBackpackVaultBlue, slot: Backpack, tier: 1 }
+  # the satchel the Doctor and Researcher start with
+  - name: Leather satchel
+    jobs: [Overseer, VaultManagement, VaultDoctor, VaultResearcher, VaultEngineer, VaultSalvageSpecialist, VaultCargoSpecialist, VaultCourier, VaultDweller]
+    entries:
+    - { id: ClothingBackpackSatchelLeather, slot: Backpack, tier: 1 }
+  # the satchel Salvage starts with
+  - name: Salvage satchel
+    jobs: [VaultDweller, VaultCargoSpecialist, VaultCourier, VaultEngineer, VaultSalvageSpecialist]
+    entries:
+    - { id: ClothingBackpackSatchelSalvage, slot: Backpack, tier: 1 }
+  # the satchel Security and Management start with
+  - name: Security satchel
+    jobs: [VaultSecurity, VaultManagement]
+    entries:
+    - { id: M14VaultSecuritySatchel, slot: Backpack, tier: 1 }

@@ -1,0 +1,61 @@
+- type: job
+  id: NCRCadet
+  tier: NCRAEnlisted # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  showBorder: true # #Misfits Add - show border for NCR Recruit to make it visually distinct in the job selection screen
+  weight: 10
+  overrideConsoleVisibility: true
+  canBeAntag: false
+  name: job-name-ncr-recruit
+  overwatchCategory: OverwatchNcrEnlisted
+  description: job-description-ncr-recruit
+  playTimeTracker: NCRTrooper
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  startingGear: NCRCadetGear
+  icon: "JobIconNcrCadet" # Corvax-Change
+  supervisors: job-supervisors-ncr
+  alwaysUseSpawner: true
+  access:
+  - NCR
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - NCR
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    department: NCR
+    pins:
+    - {pin: ClothingNeckPinNCRRecruit}
+    - {pin: ClothingNeckPinNCRPrivate, hours: 20}
+    - {pin: ClothingNeckPinNCRPrivate1st, hours: 40}
+    - {pin: ClothingNeckPinNCRSpecialist, hours: 60}
+
+- type: startingGear
+  id: NCRCadetGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatNCRSidecap
+    ears: N14ClothingHeadsetNCR # #Misfits Add - NCR radio earpiece
+    back: N14ClothingBackpackNCR # Corvax-Change
+    jumpsuit: N14ClothingUniformNCRDesert # Corvax-Change
+    shoes: N14ClothingBootsLeatherFilled
+    #belt: ClothingBeltNCR #Misfits Change - Belts spawn in loadouts now, so Recruit doesn't get one in their starting gear to avoid inventory clutter for new players.
+    pocket1: NCRtrooperloadoutkits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away
+    id: N14IDNCRDogtag
+  innerClothingSkirt: N14ClothingUniformNCRDesert # Corvax-Change
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage: # Corvax-Change
+    back:
+    - N14BoxPlasticFilledMilitaryNCR
+
+- type: playTimeTracker
+  id: NCRTrooper

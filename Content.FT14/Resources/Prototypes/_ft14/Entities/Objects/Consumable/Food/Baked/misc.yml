@@ -1,0 +1,356 @@
+# fixing and migrating chocolate recipes from _Nuclear14
+
+- type: entity
+  name: special brownies
+  parent: [N14CookedFoodBakedBase, BaseSlicingRefinableFood]
+  id: N14CookedFoodBakedCannabisBrownieBatch # tmp, changing ID means replacing prototype in all map files!
+  description: A pan of special brownies that let you get cozily high. Hard to eat just one...
+  components:
+  - type: FlavorProfile
+    flavors:
+    - sweet
+    - magical
+    - chocolate
+  - type: Sprite
+    sprite: Objects/Consumable/Food/Baked/brownie.rsi
+    state: brownie-batch
+  - type: Solution
+    solution:
+        maxVol: 228
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 30
+        - ReagentId: Theobromine
+          Quantity: 18
+        - ReagentId: THC
+          Quantity: 150
+  - type: ToolRefinable
+    refineResult:
+    - id: N14CookedFoodBakedCannabisBrownie
+      amount: 6
+
+- type: entity
+  name: brownies
+  parent: [N14CookedFoodBakedBase, BaseSlicingRefinableFood]
+  id: N14CookedFoodBakedBrownieBatch # tmp, changing ID means replacing prototype in all map files!
+  description: A pan of brownies.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - sweet
+    - chocolate
+  - type: Sprite
+    sprite: Objects/Consumable/Food/Baked/brownie.rsi
+    state: brownie-batch
+  - type: Solution
+    solution:
+        maxVol: 78
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 30
+        - ReagentId: Theobromine
+          Quantity: 18
+  - type: ToolRefinable
+    refineResult:
+    - id: FoodBakedBrownie
+      amount: 6
+
+- type: entity
+  name: cookie
+  parent: N14CookedFoodBakedBase
+  id: N14CookedFoodBakedCookie # tmp, changing ID means replacing prototype in all map files!
+  description: COOKIE!!!
+  components:
+  - type: Sprite
+    state: COOKIE!!!
+
+- type: entity
+  name: chocolate chip pancake
+  parent: N14CookedFoodBakedBase
+  id: N14CookedFoodBakedPancakeCc # tmp, changing ID means replacing prototype in all map files!
+  description: A fluffy and delicious chocolate chip pancake.
+  components:
+  - type: Stack
+    stackType: Pancake
+    count: 1
+    composite: true
+    layerStates:
+    - pancakescc1
+    - pancakescc2
+    - pancakescc3
+  - type: Sprite
+    state: pancakescc1
+    layers:
+    - state: pancakescc1
+      map: ["pancakescc1"]
+      visible: false
+    - state: pancakescc2
+      map: ["pancakescc2"]
+      visible: false
+    - state: pancakescc3
+      map: ["pancakescc3"]
+      visible: false
+  - type: Appearance
+  - type: Solution
+    solution:
+        maxVol: 6
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 5
+        - ReagentId: Theobromine
+          Quantity: 1
+  - type: Tag
+    tags:
+    - Pancake
+
+
+#Shortcake Cookie: 1 butter slice, 5u ExtractRazorgrainFlour, 5u milk -> 5 sec
+- type: entity
+  parent: MisfitsFoodBase
+
+  id: MisfitsFoodShortcakeCookie
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: shortCake
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 10
+
+#- Thick Pancake: 10u flour, 5u milk, 5u egg, 5u Raiser -> 5 sec
+- type: entity
+  parent: MisfitsFoodBase
+
+  id: MisfitsFoodThickPancake
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: thickPancake
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 15
+
+#- Meat Dumpling: 1 dough slice, 5u ground animal protein -> 5 sec
+- type: entity
+  parent: MisfitsFoodSmallBase
+  id: MisfitsFoodMeatDumpling
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: meatDumpling
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 15
+        - ReagentId: Protein
+          Quantity: 5
+
+#Mug cake: 1 Mug, 1 dough slice, 5u sugar ??
+- type: entity
+  parent: N14CookedFoodBowlBase
+  id: MisfitsFoodMugCake
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: mugCake
+  - type: Edible
+    trash:
+    - DrinkMug
+  - type: Solution
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 15
+        - ReagentId: Sugar
+          Quantity: 5
+
+#- Khan Meat Dumpling: 1 dumpling, 5u jet, 1 leather, 1 wood -> 5 sec
+- type: entity
+  parent: MisfitsFoodSmallBase
+  id: MisfitsFoodMeatDumpling_Jet
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: khanMeatDumpling
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Jet
+          Quantity: 5
+        - ReagentId: Protein
+          Quantity: 5
+        - ReagentId: Fiber
+          Quantity: 10
+        - ReagentId: Cellulose
+          Quantity: 10
+
+- type: entity
+  parent: N14CookedFoodBakedBase
+  id: MisfitsFoodBeaverTail
+  name: beaver tail
+  description: Whoever made this forgot the spikes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: beavertail
+  - type: Item
+    size: Small
+  - type: Solution
+    solution:
+        maxVol: 14
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 8
+        - ReagentId: Sugar
+          Quantity: 4
+  - type: FlavorProfile
+    flavors:
+    - beavertail
+    - sweet
+
+- type: entity
+  parent: [N14CookedFoodBakedBase, BaseSlicingRefinableFood]
+  id: MisfitsFoodNanaimoBarTray
+  name: tray of Nanaimo bars
+  description: A tray of creamy looking three-layer bars. You werent supposed to bake these.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: nanaimo-tray
+  - type: Item
+    size: Normal
+  - type: ToolRefinable
+    refineResult:
+    - id: MisfitsFoodNanaimoBar
+      amount: 4
+  - type: Solution
+    solution:
+        maxVol: 32
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 20
+        - ReagentId: Sugar
+          Quantity: 8
+        - ReagentId: Theobromine
+          Quantity: 4
+  - type: FlavorProfile
+    flavors:
+    - nanaimobar
+    - chocolate
+
+- type: entity
+  parent: N14CookedFoodBakedBase
+  id: MisfitsFoodNanaimoBar
+  name: Nanaimo bar
+  description: A slab of chocolate, custard and coconut. Nobody remembers what the hell Nanaimo was, but these are pretty good.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: nanaimo-bar
+  - type: Solution
+    solution:
+        maxVol: 8
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 5
+        - ReagentId: Sugar
+          Quantity: 2
+        - ReagentId: Theobromine
+          Quantity: 1
+  - type: FlavorProfile
+    flavors:
+    - nanaimobar
+    - chocolate
+
+- type: entity
+  parent: N14CookedFoodBakedBase
+  id: MisfitsFoodCinnamonBun
+  name: cinnamon bun
+  description: Swirled, sticky and drowning in icing. You gonna eat that?
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: cinnamonbun
+  - type: Item
+    size: Small
+  - type: Solution
+    solution:
+        maxVol: 16
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 9
+        - ReagentId: Sugar
+          Quantity: 5
+  - type: FlavorProfile
+    flavors:
+    - cinnamonbun
+    - sweet
+
+- type: entity
+  parent: [N14CookedFoodPizzaBase, BaseSlicingRefinableFood]
+  id: MisfitsFoodPizzaWindsor
+  name: Windsor pizza
+  description: Damn that looks nice, wait...is that a cornmeal crust?
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    layers:
+    - state: windsor
+  - type: ToolRefinable
+    refineResult:
+    - id: MisfitsFoodPizzaWindsorSlice
+      amount: 8
+  - type: Solution
+    solution:
+        maxVol: 45
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 30
+        - ReagentId: Protein
+          Quantity: 8
+        - ReagentId: Vitamin
+          Quantity: 5
+  - type: FlavorProfile
+    flavors:
+    - windsorpizza
+    - cheesy
+    - bread
+
+- type: entity
+  parent: N14CookedFoodPizzaSliceBase
+  id: MisfitsFoodPizzaWindsorSlice
+  name: slice of Windsor pizza
+  description: A slice of something worth fighting over.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    layers:
+    - state: windsor-slice
+  - type: Solution
+    solution:
+        maxVol: 8
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 3.75
+        - ReagentId: Protein
+          Quantity: 1
+        - ReagentId: Vitamin
+          Quantity: 0.625
+  - type: FlavorProfile
+    flavors:
+    - windsorpizza
+    - cheesy
+    - bread

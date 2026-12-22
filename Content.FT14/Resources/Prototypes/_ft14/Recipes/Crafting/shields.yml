@@ -1,0 +1,37 @@
+- type: construction
+  id: N14ShieldMetalLight # Forge-Change
+  name: construction-recipe-ft14-n14shieldmetallight # #Cythisiax Added - the menu text the fork shows
+  graph: N14LightShield
+  startNode: start
+  targetNode: lightshield
+  category: construction-category-weapons
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Weapons/Melee/shield_light.rsi
+    state: icon
+  objectType: Item
+
+- type: construction
+  id: N14LegionnaireBuckler #Misfits Change /Add/
+  graph: N14LegionnaireBuckler
+  startNode: start
+  targetNode: legionnairebuckler
+  category: construction-category-weapons
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Weapons/Melee/romanbuckler.rsi
+    state: icon
+  objectType: Item
+
+- type: construction
+  id: N14ShieldMetalHeavy # Forge-Change
+  name: construction-recipe-ft14-n14shieldmetalheavy # #Cythisiax Added - the menu text the fork shows
+  graph: N14HeavyShield
+  startNode: start
+  targetNode: heavyshield
+  category: construction-category-weapons
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Weapons/Melee/shield_heavy.rsi
+    state: icon
+  objectType: Item

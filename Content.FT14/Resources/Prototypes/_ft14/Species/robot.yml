@@ -1,0 +1,495 @@
+# Robot species definitions for player-controlled synthetic robots. #Misfits Change
+# Four variants: Mr. Handy, Protectron, Mr. Gutsy, Assaultron.
+# roundStart: true so whitelisted players see them in the character editor species dropdown
+# and via the Robot Type variant picker panel.
+# #Cythisiax Edited - base Mr. Handy and Protectron profiles follow their open non-faction jobs, and the Protectron Police,
+# Builder and Firefighter chassis are open with them; other robot species keep their own whitelist.
+
+- type: species
+  id: RobotMrHandy
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-mr-handy
+  roundStart: true
+  order: 10 # #Misfits Change: robots last
+  whitelistRequired: false # #Cythisiax Edited - allow profiles for the open non-faction Mr. Handy role.
+  restrictedCustomization: true # #Misfits Change
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so Mister Handy Etiquette is visible/selectable
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticMrHandy # #Misfits Change
+  restrictedJobs: # #Misfits Change
+  - SyntheticMrHandy
+  - FollowerMrHandy
+  prototype: N14PlayerSyntheticMrHandy
+  dollPrototype: N14PlayerSyntheticMrHandy
+  skinColoration: Hues
+  maleFirstNames: RobotMrHandyFirst # #Misfits Change
+  femaleFirstNames: RobotMrHandyFirst # #Misfits Change
+  naming: First # #Misfits Change
+
+- type: species
+  id: RobotProtectron
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-protectron
+  roundStart: true
+  order: 11 # #Misfits Change: robots last
+  whitelistRequired: false # #Cythisiax Edited - allow profiles for the open non-faction Protectron role.
+  restrictedCustomization: true # #Misfits Change
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticProtectron # #Misfits Change
+  restrictedJobs: # #Misfits Change
+  - SyntheticProtectron
+  prototype: N14PlayerSyntheticProtectron
+  dollPrototype: N14PlayerSyntheticProtectron
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst # #Misfits Change
+  femaleFirstNames: RobotProtectronFirst # #Misfits Change
+  naming: First # #Misfits Change
+
+- type: species
+  id: RobotProtectronPolice
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-protectron-police
+  roundStart: true
+  order: 14 # #Misfits Add: hidden from main selector, used by Robot Model picker
+  whitelistRequired: false # #Cythisiax Fixed - Police chassis follows the open Protectron job, no whitelist needed
+  restrictedCustomization: true # #Misfits Add
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticProtectron # #Misfits Add
+  restrictedJobs: # #Misfits Add
+  - SyntheticProtectron
+  prototype: N14PlayerSyntheticProtectronPolice
+  dollPrototype: N14PlayerSyntheticProtectronPolice
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst # #Misfits Add
+  femaleFirstNames: RobotProtectronFirst # #Misfits Add
+  naming: First # #Misfits Add
+
+- type: species
+  id: RobotProtectronBuilder
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-protectron-builder
+  roundStart: true
+  order: 15 # #Misfits Add: hidden from main selector, used by Robot Model picker
+  whitelistRequired: false # #Cythisiax Fixed - Builder (Constructron) chassis follows the open Protectron job, no whitelist needed
+  restrictedCustomization: true # #Misfits Add
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticProtectron # #Misfits Add - the existing Protectron job whitelist is the Constructron whitelist
+  restrictedJobs: # #Misfits Add
+  - SyntheticProtectron # #Cythisiax Note - keep in sync with the species list on the SyntheticProtectron job
+  prototype: N14PlayerSyntheticProtectronBuilder
+  dollPrototype: N14PlayerSyntheticProtectronBuilder
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst # #Misfits Add
+  femaleFirstNames: RobotProtectronFirst # #Misfits Add
+  naming: First # #Misfits Add
+
+- type: species
+  id: RobotProtectronFire
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-protectron-fire
+  roundStart: true
+  order: 16 # #Misfits Add: hidden from main selector, used by Robot Model picker
+  whitelistRequired: false # #Cythisiax Fixed - Firefighter chassis follows the open Protectron job, no whitelist needed
+  restrictedCustomization: true # #Misfits Add
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticProtectron # #Misfits Add
+  restrictedJobs: # #Misfits Add
+  - SyntheticProtectron
+  prototype: N14PlayerSyntheticProtectronFire
+  dollPrototype: N14PlayerSyntheticProtectronFire
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst # #Misfits Add
+  femaleFirstNames: RobotProtectronFirst # #Misfits Add
+  naming: First # #Misfits Add
+
+- type: species
+  id: RobotProtectronTribal
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-protectron-tribal
+  roundStart: false # #Cythisiax Edited - faction robots lose their personal look, this body is only picked inside the Willowers robot slot now
+  order: 21 # hidden from main selector, used by Robot Model picker
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticProtectronTribal
+  restrictedJobs:
+  - SyntheticProtectronTribal
+  prototype: N14PlayerSyntheticProtectronTribal
+  dollPrototype: N14PlayerSyntheticProtectronTribal
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst  # TODO tribal robot names?
+  femaleFirstNames: RobotProtectronFirst
+  naming: First
+
+- type: species
+  id: RobotSecuritron
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-securitron-gray
+  roundStart: true
+  order: 22
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticSecuritron # #Cythisiax Changed - Securitron has its own whitelist now, not riding on Protectron
+  restrictedJobs:
+  - SyntheticSecuritron # #Cythisiax Changed - its own job now
+  prototype: N14PlayerSyntheticSecuritronGray
+  dollPrototype: N14PlayerSyntheticSecuritronGray
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst
+  femaleFirstNames: RobotProtectronFirst
+  naming: First
+
+- type: species
+  id: RobotSecuritronBlue
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-securitron-blue
+  roundStart: true
+  order: 23
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticSecuritron # #Cythisiax Changed - Securitron has its own whitelist now, not riding on Protectron
+  restrictedJobs:
+  - SyntheticSecuritron # #Cythisiax Changed - its own job now
+  prototype: N14PlayerSyntheticSecuritronBlue
+  dollPrototype: N14PlayerSyntheticSecuritronBlue
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst
+  femaleFirstNames: RobotProtectronFirst
+  naming: First
+
+- type: species
+  id: RobotSecuritronBrown
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-securitron-brown
+  roundStart: true
+  order: 24
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticSecuritron # #Cythisiax Changed - Securitron has its own whitelist now, not riding on Protectron
+  restrictedJobs:
+  - SyntheticSecuritron # #Cythisiax Changed - its own job now
+  prototype: N14PlayerSyntheticSecuritronBrown
+  dollPrototype: N14PlayerSyntheticSecuritronBrown
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst
+  femaleFirstNames: RobotProtectronFirst
+  naming: First
+
+- type: species
+  id: RobotSecuritronRed
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-securitron-red
+  roundStart: true
+  order: 25
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticSecuritron # #Cythisiax Changed - Securitron has its own whitelist now, not riding on Protectron
+  restrictedJobs:
+  - SyntheticSecuritron # #Cythisiax Changed - its own job now
+  prototype: N14PlayerSyntheticSecuritronRed
+  dollPrototype: N14PlayerSyntheticSecuritronRed
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst
+  femaleFirstNames: RobotProtectronFirst
+  naming: First
+
+- type: species
+  id: RobotSecuritronYellow
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-securitron-yellow
+  roundStart: true
+  order: 26
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticSecuritron # #Cythisiax Changed - Securitron has its own whitelist now, not riding on Protectron
+  restrictedJobs:
+  - SyntheticSecuritron # #Cythisiax Changed - its own job now
+  prototype: N14PlayerSyntheticSecuritronYellow
+  dollPrototype: N14PlayerSyntheticSecuritronYellow
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst
+  femaleFirstNames: RobotProtectronFirst
+  naming: First
+
+- type: species
+  id: RobotMrGutsy
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-mr-gutsy
+  roundStart: true
+  order: 12 # #Misfits Change: robots last
+  whitelistRequired: true # #Misfits Change
+  restrictedCustomization: true # #Misfits Change
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticMrGutsy # #Misfits Change
+  restrictedJobs: # #Misfits Change
+  - SyntheticMrGutsy
+  prototype: N14PlayerSyntheticMrGutsy
+  dollPrototype: N14PlayerSyntheticMrGutsy
+  skinColoration: Hues
+  maleFirstNames: RobotMrGutsyFirst # #Misfits Change
+  femaleFirstNames: RobotMrGutsyFirst # #Misfits Change
+  naming: First # #Misfits Change
+
+- type: species
+  id: RobotAssaultron
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-assaultron
+  roundStart: true
+  order: 13 # #Misfits Change: robots last
+  whitelistRequired: true # #Misfits Change
+  restrictedCustomization: true # #Misfits Change
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticAssaultron # #Misfits Change
+  restrictedJobs: # #Misfits Change
+  - SyntheticAssaultron
+  prototype: N14PlayerSyntheticAssaultron
+  dollPrototype: N14PlayerSyntheticAssaultron
+  skinColoration: Hues
+  maleFirstNames: RobotAssaultronFirst # #Misfits Change
+  femaleFirstNames: RobotAssaultronFirst # #Misfits Change
+  naming: First # #Misfits Change
+
+- type: species
+  id: RobotAssaultronTesla
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-assaultron-tesla
+  roundStart: true
+  order: 14 # #Misfits Add: hidden variant, used by Robot Model picker
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticAssaultron # shares the same job as base Assaultron
+  restrictedJobs:
+  - SyntheticAssaultron
+  prototype: N14PlayerSyntheticAssaultronTesla
+  dollPrototype: N14PlayerSyntheticAssaultronTesla
+  skinColoration: Hues
+  maleFirstNames: RobotAssaultronFirst
+  femaleFirstNames: RobotAssaultronFirst
+  naming: First
+
+- type: species
+  id: RobotSentryBot
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-sentrybot
+  roundStart: true
+  order: 17 # #Misfits Add: sentry bot species
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticSentryBot
+  restrictedJobs:
+  - SyntheticSentryBot
+  prototype: N14PlayerSyntheticSentryBotMinigun
+  dollPrototype: N14PlayerSyntheticSentryBotMinigun
+  skinColoration: Hues
+  maleFirstNames: RobotSentryBotFirst
+  femaleFirstNames: RobotSentryBotFirst
+  naming: First
+  # #Cythisiax Edited - sentry bots are 1.5x scale now (was 2.0), set by the Sprite scale on the entity.
+  # Wizden species have no min/max height or width fields, so the fork's 1.5 height/width values have no home here.
+- type: species
+  id: RobotSentryBotLaser
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-sentrybot-laser
+  roundStart: true
+  order: 18 # #Misfits Add: hidden variant, used by model picker
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticSentryBot
+  restrictedJobs:
+  - SyntheticSentryBot
+  prototype: N14PlayerSyntheticSentryBotLaser
+  dollPrototype: N14PlayerSyntheticSentryBotLaser
+  skinColoration: Hues
+  maleFirstNames: RobotSentryBotFirst
+  femaleFirstNames: RobotSentryBotFirst
+  naming: First
+- type: species
+  id: RobotRobobrain
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-robobrain
+  roundStart: true
+  order: 19 # #Misfits Add: robobrain species
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticRobobrain
+  restrictedJobs:
+  - SyntheticRobobrain
+  prototype: N14PlayerSyntheticRobobrain
+  dollPrototype: N14PlayerSyntheticRobobrain
+  skinColoration: Hues
+  maleFirstNames: RobotRobobrainFirst
+  femaleFirstNames: RobotRobobrainFirst
+  naming: First
+
+- type: species
+  id: RobotRobobrainLaser
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-robot-robobrain-laser
+  roundStart: true
+  order: 20 # #Misfits Add: hidden variant, used by model picker
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: SyntheticRobobrain
+  restrictedJobs:
+  - SyntheticRobobrain
+  prototype: N14PlayerSyntheticRobobrainLaser
+  dollPrototype: N14PlayerSyntheticRobobrainLaser
+  skinColoration: Hues
+  maleFirstNames: RobotRobobrainFirst
+  femaleFirstNames: RobotRobobrainFirst
+  naming: First
+
+# Shared marking limits — robots have no body markings but need a valid points block.

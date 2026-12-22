@@ -1,0 +1,19 @@
+- type: cargoProduct
+  id: UniformCrate
+  icon:
+    sprite: _ft14/Clothing/Head/FalloutHats/caravancompanyuniformhat.rsi
+    state: icon
+  product: N14CrateRedFilledBluelineUniforms
+  cost: 165 # #Cythisiax Edited - was 150; Wizden material/item prices sell the contents for 165
+  category: Misc
+  group: market
+
+- type: cargoProduct # Corvax-Add-Start
+  id: FuelTankCrate
+  icon:
+    sprite: _ft14/Objects/Misc/handyfuel.rsi
+    state: fuel
+  product: N14CrateBreakPlainFilledFuelTank
+  cost: 200
+  category: Misc
+  group: market # Corvax-Add-End

@@ -1,0 +1,40 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Voice/speech_emotes.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: emote
+  id: Boop
+  name: chat-emote-name-boop
+  category: Vocal
+  whitelist:
+    tags:
+    - SiliconEmotes
+    - HarpyEmotes
+  chatMessages: [ boops ]
+  chatTriggers:
+    - boops
+
+- type: emote
+  id: SiliconDeathgasp
+  name: chat-emote-name-deathgasp
+  icon: Interface/Emotes/deathgasp.png
+  whitelist:
+    tags:
+    - SiliconEmotes
+  chatMessages: ["chat-emote-msg-deathgasp-silicon"]
+  chatTriggers:
+  - sdeathgasp
+
+- type: emote
+  id: Mars
+  name: chat-emote-name-mars
+  category: Vocal
+  whitelist:
+    tags:
+    - ShadowkinEmotes
+    - HarpyEmotes
+  blacklist:
+    components:
+    - BorgChassis
+  chatMessages: [ mars ]
+  chatTriggers:
+    - mars

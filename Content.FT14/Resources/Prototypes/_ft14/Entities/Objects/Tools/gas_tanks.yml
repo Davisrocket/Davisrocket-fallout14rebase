@@ -1,0 +1,26 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Tools/gas_tanks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: DoubleEmergencyOxygenTank
+  id: DoubleEmergencyPlasmaTank
+  name: plasma internals tank
+  description: A tank of plasma designed to be internals for Plasmamen.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Tanks/plasmaman.rsi
+    layers: # #Cythisiax Fixed - Wizden tanks gained pressure-integrity layers this RSI lacks; take them from Wizden's double tank
+    - state: icon
+    - state: integrity-unshaded-0
+      sprite: Objects/Tanks/emergency_double.rsi
+      map: [ "enum.MaxPressureVisualLayers.BaseUnshaded" ]
+      shader: unshaded
+      visible: false
+    - state: mask
+      sprite: Objects/Tanks/emergency_double.rsi
+      map: [ "enum.MaxPressureVisualLayers.Base" ]
+      visible: false
+  - type: Item
+    sprite: _ft14/Objects/Tanks/plasmaman.rsi
+  - type: Clothing
+    sprite: _ft14/Objects/Tanks/plasmaman.rsi

@@ -1,0 +1,31 @@
+- type: entity
+  save: false
+  name: RatFolk
+  id: N14BaseMobRatFolk
+  parent: [F14AppearanceRatFolk, BaseSpeciesMobOrganic]
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Icon
+    sprite: _ft14/Mobs/Species/Ratfolk/parts.rsi
+    state: full
+  - type: Speech
+    speechSounds: Squeak
+    speechVerb: SmallMob
+    allowedEmotes: ['Squeak']
+  - type: Vocal
+    emoteSounds: Mouse
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Ratfolk/parts.rsi
+    netsync: false
+    noRot: true
+    drawdepth: Mobs
+  - type: Damageable
+    damageModifierSet: GhoulGlowing
+  - type: Injurable
+    damageContainer: Biological
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      200: Dead
+

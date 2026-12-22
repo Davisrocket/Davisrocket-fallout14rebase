@@ -1,0 +1,113 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Loadouts/Generic/mask.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMaskSterile
+  dummyEntity: ClothingMaskSterile
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutMaskSterile
+  items:
+    - ClothingMaskSterile
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMaskMuzzle
+  dummyEntity: ClothingMaskMuzzle
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutMaskMuzzle
+  items:
+    - ClothingMaskMuzzle
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMaskGas
+  dummyEntity: ClothingMaskGas
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutMaskGas
+  items:
+    - ClothingMaskGas
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMaskBandWhite
+  dummyEntity: ClothingMaskBandWhite
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutMaskBandWhite
+  items:
+    - ClothingMaskBandWhite
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMaskBandSkull
+  dummyEntity: ClothingMaskBandSkull
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutMaskBandSkull
+  items:
+    - ClothingMaskBandSkull
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMaskNeckGaiterWhite
+  dummyEntity: ClothingMaskNeckGaiterWhite
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutMaskNeckGaiterWhite
+  items:
+    - ClothingMaskNeckGaiterWhite
+  exclusive: true
+  customColorTint: true

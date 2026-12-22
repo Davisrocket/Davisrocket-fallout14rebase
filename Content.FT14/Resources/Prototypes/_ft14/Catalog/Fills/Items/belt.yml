@@ -1,0 +1,117 @@
+- type: entity
+  id: N14ClothingBeltUtilityFilled
+  parent: ClothingBeltUtility
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14Crowbar
+        - id: N14Wrench
+        - id: N14Screwdriver
+        - id: N14Wirecutter
+        - id: N14Welder
+        - id: N14Multitool
+- type: entity
+  id: N14ClothingBeltCleanerFilled
+  parent: ClothingBeltJanitor
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: Soap
+        - id: SprayBottleSpaceCleaner
+        - id: FlashlightLantern
+- type: entity
+  id: N14ClothingBeltMedicalFilled
+  parent: ClothingBeltMedical
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14CleanGauze10
+          amount: 2
+        - id: N14Ointment10
+        - id: N14Stimpak
+        - id: N14ChemicalSyringeAntidote
+        - id: N14RadAwayBloodbag
+        - id: Bloodpack
+- type: entity
+  id: N14ClothingBeltPlantFilled
+  parent: ClothingBeltPlant
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: HydroponicsToolMiniHoe
+        - id: HydroponicsToolSpade
+        - id: RobustHarvestChemistryBottle
+- type: entity
+  id: N14WalletLottaCash
+  parent: N14Wallet
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14CurrencyPrewarMoney100
+- type: entity
+  id: N14WalletCash
+  parent: N14Wallet
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14CurrencyPrewarMoney50
+- type: entity
+  id: N14ClothingBeltPoliceFilled
+  parent: ClothingBeltSecurity
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14PoliceBaton
+        - id: Handcuffs
+        - id: Handcuffs
+- type: entity
+  id: N14ClothingBeltMilitaryFilled
+  parent: ClothingBeltAssault
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14PoliceBaton
+        - id: GrenadeFlashBang
+- type: entity
+  id: N14ClothingBeltWebbingFilled
+  parent: ClothingBeltSecurityWebbing
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: GrenadeFlashBang

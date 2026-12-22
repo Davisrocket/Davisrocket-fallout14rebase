@@ -1,0 +1,60 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Markers/Spawners/Random/miningrock.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: Mining Rock Spawner
+  id: RandomRockSpawner
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: red
+      - sprite: _ft14/Structures/Walls/asteroid_rock_deltav.rsi
+        state: full
+  - type: RandomSpawner
+    prototypes:
+      - N14WallRockBasalt
+      - N14WallRockSlanted
+      - N14WallRockSandMining
+      - N14WallRockMining
+      - N14WallRockBasaltMining
+    chance: 0.99
+    rarePrototypes:
+      - Barricade
+      - RandomWoodenStructure
+      - RandomWoodenSupport
+      - RandomStalagmiteOrCrystal
+      - RandomWoodenStructure
+      - RandomBrownStalagmite
+      - N14RockGreySalt
+      - N14WastelandFloraWildCaveFungus
+      - N14SpawnMobGiantAnt
+      - N14SpawnMobGiantFireAnt
+      - N14SpawnMobRadroach
+      - N14SpawnMobPigrat
+      - N14SpawnMobFeralGhoulRotter
+      - N14SpawnMobFeralGhoul
+      - N14SpawnMobFeralGhoulReaver
+      - FloraRockSolid01
+      - FloraRockSolid02
+      - FloraRockSolid03
+      - N14SpawnMobCazador
+      - N14SpawnMobBloatfly
+      - N14BarricadeWoodTall
+    rareChance: 0.05
+
+- type: entity
+  id: RandomWoodenStructure
+  name: wooden wall or support spawner
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: red
+      - sprite: Objects/Decoration/mines.rsi
+        state: support_wall_broken
+  - type: RandomSpawner
+    prototypes:
+      - RandomWoodenWall
+      - RandomWoodenSupport
+    chance: 1

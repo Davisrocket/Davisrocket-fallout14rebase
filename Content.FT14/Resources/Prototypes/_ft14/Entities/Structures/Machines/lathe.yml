@@ -1,0 +1,51 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Shitmed/Entities/Structures/Machines/lathe.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseLathe
+  id: MedicalBiofabricator
+  name: medical biofabricator
+  description: Produces organs and other organic matter that can be surgically grafted onto patients with biomass.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Machines/limbgrower_shitmed.rsi
+    snapCardinals: true
+    layers:
+    - state: limbgrower_idleoff
+      map: ["enum.LatheVisualLayers.IsRunning"]
+#    - state: limbgrower_idleoff
+#      shader: unshaded
+#      map: ["enum.PowerDeviceVisualLayers.Powered"]
+#    - state: inserting
+#      map: ["enum.MaterialStorageVisualLayers.Inserting"]
+#    - state: panel
+#      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+# pending-ref:   - type: Machine
+# pending-ref:     board: MedicalBiofabMachineBoard
+  - type: MaterialStorage
+    whitelist:
+      tags:
+      - Sheet
+      - RawMaterial
+  - type: Lathe
+    idleState: limbgrower_idleoff
+    runningState: limbgrower_idleon
+  - type: LatheStaticRecipes # #Cythisiax Fixed - Wizden lathes ignore staticRecipes, so the recipe list lives here
+    recipes:
+    - SynthLiver
+    - SynthHeart
+    - SynthLungs
+    - SynthEyes
+# pending-ref:     - SynthLeftLeg
+# pending-ref:     - SynthRightLeg
+# pending-ref:     - SynthLeftFoot
+# pending-ref:     - SynthRightFoot
+# pending-ref:     - SynthLeftArm
+# pending-ref:     - SynthRightArm
+# pending-ref:     - SynthLeftHand
+# pending-ref:     - SynthRightHand
+  - type: EmagLatheRecipes
+# pending-ref:     emagStaticRecipes:
+    emagStaticPacks: [] # #Cythisiax Fixed - Wizden field is emagStaticPacks (emagStaticRecipes does not exist)
+# pending-ref:     - PizzaLeftArm
+# pending-ref:     - PizzaRightArm

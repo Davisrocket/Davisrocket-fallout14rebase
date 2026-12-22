@@ -1,0 +1,41 @@
+- type: construction
+  id: N14BaseballNade
+  description: construction-recipe-ft14-n14baseballnade-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14BaseballNade
+  startNode: start
+  targetNode: baseballnade
+  category: construction-category-weapons # #Cythisiax Edited - no explosives tab in this menu yet
+  objectType: Item
+  icon:
+    sprite: _ft14/Objects/Weapons/Grenades/Baseballnade.rsi
+    state: icon
+  hide: false
+
+- type: construction
+  id: N14NukaNade
+  name: construction-recipe-ft14-n14nukanade # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14nukanade-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14NukaNade
+  startNode: start
+  targetNode: NukaNade
+  category: construction-category-weapons # #Cythisiax Edited - no explosives tab in this menu yet
+  objectType: Item
+  icon:
+    sprite: _ft14/Objects/Weapons/Grenades/NukaNade.rsi
+    state: icon
+  hide: false
+
+- type: construction
+  id: N14TinNade
+  name: construction-recipe-ft14-n14tinnade # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14tinnade-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14TinNade
+  startNode: start
+  targetNode: TinNade
+  category: construction-category-weapons # #Cythisiax Edited - no explosives tab in this menu yet
+  objectType: Item
+  icon:
+    sprite: _ft14/Objects/Weapons/Grenades/TincanNade.rsi
+    state: icon
+  hide: false
+

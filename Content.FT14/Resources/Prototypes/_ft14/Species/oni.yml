@@ -1,0 +1,18 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Species/Oni.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+# #Cythisiax Edited - ported to nubody: the mob and lobby doll wear F14AppearanceOni (human organs with Oni outer parts
+# in their own Oni markings group, see Body/Parts/oni.yml).
+
+- type: species
+  id: Oni
+  name: species-name-oni
+  roundStart: false # #Cythisiax Edited - not a Fallout species; ported to nubody but not playable
+  prototype: MobOni
+  dollPrototype: F14AppearanceOni # #Cythisiax Edited - nubody appearance as the lobby doll, like the other F14 species
+  defaultSkinTone: "#ab5150"
+  skinColoration: Hues
+  maleFirstNames: names_oni_male
+  femaleFirstNames: names_oni_female
+  maleLastNames: names_oni_location
+  femaleLastNames: names_oni_location
+  naming: First

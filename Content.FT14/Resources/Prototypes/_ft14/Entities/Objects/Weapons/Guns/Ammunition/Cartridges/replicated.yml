@@ -1,0 +1,10 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Objects/Weapons/Guns/Ammunition/Cartridges/replicated.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: CartridgeLightRifleReplicated
+  name: replicated cartridge (.30 rifle)
+  parent: BaseCartridgeLightRifle
+  components:
+    - type: CartridgeAmmo
+      proto: BulletLightRifleReplicated

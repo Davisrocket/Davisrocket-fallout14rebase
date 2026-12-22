@@ -1,0 +1,67 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Fun/toys.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: PlushieVulp
+  id: PlushieCorgi
+  name: corgi plushie
+  description: The ian plushie edition!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/corgiplushie.rsi
+    state: corgi
+
+- type: entity
+  parent: BasePlushieCat
+  id: PlushieCatOrange
+  name: orange cat plushie
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/catplushie.rsi
+    state: orange
+
+- type: entity
+  parent: BasePlushie
+  id: BasePlushieCat
+  description: A stuffed toy that resembles a cute kitty!
+  abstract: true
+  components:
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/_ft14/Voice/Felinid/cat_meow1.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/_ft14/Voice/Felinid/cat_meow1.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/_ft14/Voice/Felinid/cat_meow1.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/_ft14/Voice/Felinid/cat_meow1.ogg
+
+- type: entity
+  parent: BasePlushieCat
+  id: PlushieCatTabby
+  name: tabby cat plushie
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/catplushie.rsi
+    state: tabby
+
+- type: entity
+  parent: BasePlushieCat
+  id: PlushieCatTuxedo
+  name: tuxedo cat plushie
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/catplushie.rsi
+    state: tuxedo
+
+- type: entity
+  parent: BasePlushieCat
+  id: PlushieCatBlack
+  name: black cat plushie
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/catplushie.rsi
+    state: black

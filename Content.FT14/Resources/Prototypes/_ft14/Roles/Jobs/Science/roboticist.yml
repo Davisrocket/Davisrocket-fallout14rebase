@@ -1,0 +1,45 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Roles/Jobs/Science/roboticist.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: job
+  id: Roboticist
+  name: job-name-roboticist
+  description: job-description-roboticist
+  playTimeTracker: JobRoboticist
+# pending-ref:   requirements:
+  requirements: [] # pending-ref-new
+# pending-ref:   - !type:DepartmentTimeRequirement
+# pending-ref:     department: Epistemics
+# pending-ref:     time: 4h
+  startingGear: RoboticistGear
+  icon: "JobIconRoboticist"
+  supervisors: job-supervisors-rd
+  access:
+  - Research
+  - Maintenance
+  setPreference: false
+
+- type: startingGear
+  id: RoboticistGear
+  subGear:
+  - RoboticistPlasmamanGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: ClothingUniformJumpsuitRoboticist
+    back: ClothingBackpackRoboticsFilled
+    shoes: ClothingShoesColorBlack
+    outerClothing: ClothingOuterCoatRobo
+# pending-ref:     id: RoboticsPDA
+    ears: ClothingHeadsetRobotics
+  innerClothingSkirt: ClothingUniformJumpskirtRoboticist
+  satchel: ClothingBackpackSatchelRoboticsFilled
+  duffelbag: ClothingBackpackDuffelRoboticsFilled
+
+- type: startingGear
+  id: RoboticistPlasmamanGear
+  parent: BasePlasmamanGear
+  equipment:
+    wallet: N14Wallet
+# pending-ref:     jumpsuit: ClothingUniformEnvirosuitRoboticist
+    head: ClothingHeadEnvirohelmRoboticist
+    gloves: ClothingHandsGlovesEnviroglovesRoboticist

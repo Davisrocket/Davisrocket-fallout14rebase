@@ -1,0 +1,30 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Consumable/Food/salad.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+#Salads
+- type: entity
+  name: caprese salad
+  parent: FoodBakingBase
+  id: FoodMothCapreseSalad
+  description: A very tasty yet simple to prepare salad.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - cheesy
+      - tomato
+      - leafy
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/salad_nyano.rsi
+    state: capresesalad
+  - type: Solution
+    solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 7
+        - ReagentId: Protein
+          Quantity: 3
+  - type: Tag
+    tags:
+    - Fruit
+#Tastes like mozzarella, tomato and balsamic

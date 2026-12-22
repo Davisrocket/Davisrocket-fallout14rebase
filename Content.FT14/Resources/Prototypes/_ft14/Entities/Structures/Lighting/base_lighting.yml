@@ -1,0 +1,128 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Structures/Lighting/base_lighting.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: PoweredlightExterior
+  id: PoweredLightBlueInterior
+  suffix: Blue Exterior, Delta V
+  description: "A light fixture. Draws power and produces light when equipped with a light tube."
+  components:
+  - type: PoweredLight
+    hasLampOnSpawn: BlueLightTube
+    damage:
+      types:
+        Heat: 0.2
+
+- type: entity
+  parent: SmallLight
+  id: AlwaysPoweredSmallLightMaintenance
+  suffix: Always Powered, Maintenance
+  description: "A light fixture. Draws power and produces light when equipped with a light tube."
+  components:
+  - type: PointLight
+    radius: 1.5
+    energy: 0.7
+    softness: 1.1
+    color: "#FFD1A3"
+
+#Colored lights
+
+- type: entity
+  id: PoweredLightColoredRed
+  description: "A light fixture. Draws power and produces light when equipped with a light tube."
+  suffix: Soft Red #Delta V - Changed to differentiate from upstream lights.
+  parent: Poweredlight
+  components:
+  - type: PoweredLight
+    hasLampOnSpawn: ColoredLightTubeRed
+    damage:
+      types:
+        Heat: 0.2
+
+- type: entity
+  id: AlwaysPoweredLightColoredRed
+  description: "A light fixture. Draws power and produces light when equipped with a light tube."
+  suffix: Always Powered, Red
+  parent: AlwaysPoweredWallLight
+  components:
+  - type: PointLight
+    radius: 10
+    energy: 0.9
+    softness: 0.5
+    color: "#FF6666"
+
+- type: entity
+  id: PoweredLightColoredFrostyBlue
+  description: "A light fixture. Draws power and produces light when equipped with a light tube."
+  suffix: Frosty
+  parent: Poweredlight
+  components:
+  - type: PoweredLight
+    hasLampOnSpawn: ColoredLightTubeFrostyBlue
+    damage:
+      types:
+        Heat: 0.2
+
+- type: entity
+  id: PoweredLightColoredBlack
+  description: "A light fixture. Draws power and produces light when equipped with a light tube."
+  suffix: Black
+  parent: Poweredlight
+  components:
+  - type: PoweredLight
+    hasLampOnSpawn: ColoredLightTubeBlackLight
+    damage:
+      types:
+        Heat: 0.2
+
+- type: entity
+  id: AlwaysPoweredLightColoredBlack
+  description: "A light fixture. Draws power and produces light when equipped with a light tube."
+  suffix: Always Powered, Black
+  parent: AlwaysPoweredWallLight
+  components:
+  - type: PointLight
+    radius: 10
+    energy: 1.1
+    softness: 1
+    color: "#5D0CED"
+
+- type: entity
+  id: AlwaysPoweredLightPostSmallRed
+  name: post light
+  description: "A light fixture. Draws power and produces light when equipped with a light tube."
+  suffix: Always Powered, Red
+  parent: LightPostSmall
+  components:
+  - type: Sprite
+    state: base
+  - type: PointLight
+    radius: 10
+    energy: 0.9
+    softness: 1
+    offset: "0, -0.5"
+    color: "#FF6666"
+
+- type: entity
+  parent: PoweredSmallLight
+  id: PoweredSmallLightMaintenanceRed
+  suffix: Maintenance, Red
+  description: "A light fixture. Draws power and produces light when equipped with a light bulb."
+  components:
+  - type: PoweredLight
+    hasLampOnSpawn: LightBulbMaintenanceRed
+    damage:
+      types:
+        Heat: 0.2
+
+- type: entity
+  parent: SmallLight
+  id: AlwaysPoweredSmallLightMaintenanceRed
+  suffix: Always Powered, Maintenance, Red
+  description: "A light fixture. Draws power and produces light when equipped with a light tube."
+  components:
+  - type: PointLight
+    radius: 1.5
+    energy: 1.1
+    softness: 1.1
+    color: "#FF6666"

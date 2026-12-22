@@ -1,0 +1,1955 @@
+# Pistols
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponPistol22lr
+  dummyEntity: N14WeaponPistol22lr
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponPistol22lr
+  items:
+    - N14WeaponPistol22lr
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRevolver9mm
+  dummyEntity: N14WeaponRevolver9mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRevolver9mm
+  items:
+    - N14WeaponRevolver9mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponPistol10mmPipe
+  dummyEntity: N14WeaponPistol10mmPipe
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponPistol10mmPipe
+  items:
+    - N14WeaponPistol10mmPipe
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponPistol9mm
+  dummyEntity: N14WeaponPistol9mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponPistol9mm
+  items:
+    - N14WeaponPistol9mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponPistol45Colt
+  dummyEntity: N14WeaponPistol45Colt
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponPistol45Colt
+  items:
+    - N14WeaponPistol45Colt
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponPistol10mm
+  dummyEntity: N14WeaponPistol10mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponPistol10mm
+  items:
+    - N14WeaponPistol10mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponPistol12mm
+  dummyEntity: N14WeaponPistol12mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponPistol12mm
+  items:
+    - N14WeaponPistol12mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponPistol9mmChinese
+  dummyEntity: N14WeaponPistol9mmChinese
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14TraitLoadoutEffect
+      traits:
+        - LanguageChinese
+        - LanguageNerd
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponPistol9mmChinese
+  items:
+    - N14WeaponPistol9mmChinese
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponPistolWebley
+  dummyEntity: N14WeaponPistolWebley
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponPistolWebley
+  items:
+    - N14WeaponPistolWebley
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRevolver44Magnum
+  dummyEntity: N14WeaponRevolver44Magnum
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:OverallPlaytimeRequirement
+        time: 6800
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRevolver44Magnum
+  items:
+    - N14WeaponRevolver44Magnum
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponShotgunDoubleBarrel
+  dummyEntity: N14WeaponShotgunDoubleBarrel
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponShotgunDoubleBarrel
+  items:
+    - N14WeaponShotgunDoubleBarrel
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponShotgunCaravan
+  dummyEntity: N14WeaponShotgunCaravan
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponShotgunCaravan
+  items:
+    - N14WeaponShotgunCaravan
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponShotgunLever
+  dummyEntity: N14WeaponShotgunLever
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponShotgunLever
+  items:
+    - N14WeaponShotgunLever
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponShotgun
+  dummyEntity: N14WeaponShotgun
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 7
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponShotgun
+  items:
+    - N14WeaponShotgun
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponShotgunRiot
+  dummyEntity: N14WeaponShotgunRiot
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 15
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponShotgunRiot
+  items:
+    - N14WeaponShotgunRiot
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponShotgunAuto
+  dummyEntity: N14WeaponShotgunAuto
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 12 # #Cythisiax Edited - was 15, over the 14 point budget; 12 leaves room for a spare magazine
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - NCR
+        - CaesarLegion
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponShotgunAuto
+  items:
+    - N14WeaponShotgunAuto
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponShotgunBlowback
+  dummyEntity: N14WeaponShotgunBlowback
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 18
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - CaesarLegion
+        - NCR
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponShotgunBlowback
+  items:
+    - N14WeaponShotgunBlowback
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponShotgunChinese
+  dummyEntity: N14WeaponShotgunChinese
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 19
+    - !type:F14TraitLoadoutEffect
+      traits:
+        - LanguageChinese
+        - LanguageNerd
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponShotgunChinese
+  items:
+    - N14WeaponShotgunChinese
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponShotgunCanadian
+  dummyEntity: N14WeaponShotgunCanadian
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 18
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponShotgunCanadian
+  items:
+    - N14WeaponShotgunCanadian
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSMG9mm
+  dummyEntity: N14WeaponSMG9mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 7
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSMG9mm
+  items:
+    - N14WeaponSMG9mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSMG9mmCanadian
+  dummyEntity: N14WeaponSMG9mmCanadian
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 9
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSMG9mmCanadian
+  items:
+    - N14WeaponSMG9mmCanadian
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSMG10mm
+  dummyEntity: N14WeaponSMG10mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 9
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSMG10mm
+  items:
+    - N14WeaponSMG10mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSMG10mmSuppressed
+  dummyEntity: N14WeaponSMG10mmSuppressed
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 10
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSMG10mmSuppressed
+  items:
+    - N14WeaponSMG10mmSuppressed
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSMG10mmChinese
+  dummyEntity: N14WeaponSMG10mmChinese
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 9
+    - !type:F14TraitLoadoutEffect
+      traits:
+        - LanguageChinese
+        - LanguageNerd
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSMG10mmChinese
+  items:
+    - N14WeaponSMG10mmChinese
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSMG45
+  dummyEntity: N14WeaponSMG45
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 12
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSMG45
+  items:
+    - N14WeaponSMG45
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSMG12mm
+  dummyEntity: N14WeaponSMG12mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 12
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSMG12mm
+  items:
+    - N14WeaponSMG12mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle556R91
+  dummyEntity: N14WeaponRifle556R91
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 14
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle556R91
+  items:
+    - N14WeaponRifle556R91
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle556Service
+  dummyEntity: N14WeaponRifle556Service
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 9
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle556Service
+  items:
+    - N14WeaponRifle556Service
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle556CarbineOld
+  dummyEntity: N14WeaponRifle556CarbineOld
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 9
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle556CarbineOld
+  items:
+    - N14WeaponRifle556CarbineOld
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle762M14
+  dummyEntity: N14WeaponRifle762M14
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 11
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle762M14
+  items:
+    - N14WeaponRifle762M14
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle762SKS
+  dummyEntity: N14WeaponRifle762SKS
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 10
+    - !type:F14TraitLoadoutEffect
+      traits:
+        - LanguageChinese
+        - LanguageNerd
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle762SKS
+  items:
+    - N14WeaponRifle762SKS
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle762Fal
+  dummyEntity: N14WeaponRifle762Fal
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 15
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle762Fal
+  items:
+    - N14WeaponRifle762Fal
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle762Canadian
+  dummyEntity: N14WeaponRifle762Canadian
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 18
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle762Canadian
+  items:
+    - N14WeaponRifle762Canadian
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle762Chinese
+  dummyEntity: N14WeaponRifle762Chinese
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 16
+    - !type:F14TraitLoadoutEffect
+      traits:
+        - LanguageChinese
+        - LanguageNerd
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle762Chinese
+  items:
+    - N14WeaponRifle762Chinese
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle762Marksman
+  dummyEntity: N14WeaponRifle762Marksman
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 18
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle762Marksman
+  items:
+    - N14WeaponRifle762Marksman
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle556Carbine
+  dummyEntity: N14WeaponRifle556Carbine
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 16
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle556Carbine
+  items:
+    - N14WeaponRifle556Carbine
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle556EM2
+  dummyEntity: N14WeaponRifle556EM2
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 12
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle556EM2
+  items:
+    - N14WeaponRifle556EM2
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSniper556VarmintRifle
+  dummyEntity: N14WeaponSniper556VarmintRifle
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSniper556VarmintRifle
+  items:
+    - N14WeaponSniper556VarmintRifle
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSniperHunting
+  dummyEntity: N14WeaponSniperHunting
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSniperHunting
+  items:
+    - N14WeaponSniperHunting
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSniper44LeverCarbine
+  dummyEntity: N14WeaponSniper44LeverCarbine
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 9
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSniper44LeverCarbine
+  items:
+    - N14WeaponSniper44LeverCarbine
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle308Battle
+  dummyEntity: N14WeaponRifle308Battle
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 10
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle308Battle
+  items:
+    - N14WeaponRifle308Battle
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponRifle556Pipe
+  dummyEntity: N14WeaponRifle556Pipe
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponRifle556Pipe
+  items:
+    - N14WeaponRifle556Pipe
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSMG10mmPipe
+  dummyEntity: N14WeaponSMG10mmPipe
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSMG10mmPipe
+  items:
+    - N14WeaponSMG10mmPipe
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponSMG12mmPipe
+  dummyEntity: N14WeaponSMG12mmPipe
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponSMG12mmPipe
+  items:
+    - N14WeaponSMG12mmPipe
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponLaserPistol
+  dummyEntity: N14WeaponLaserPistol
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponLaserPistol
+  items:
+    - N14WeaponLaserPistol
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponLaserRevolver
+  dummyEntity: N14WeaponLaserRevolver
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponLaserRevolver
+  items:
+    - N14WeaponLaserRevolver
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WeaponLaserRifleMakeshift
+  dummyEntity: N14WeaponLaserRifleMakeshift
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+        - NCR
+        - CaesarLegion
+        - Rangers
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14WeaponLaserRifleMakeshift
+  items:
+    - N14WeaponLaserRifleMakeshift
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14SpeedLoader9
+  dummyEntity: SpeedLoader9
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14SpeedLoader9
+  items:
+    - SpeedLoader9
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14SpeedLoader44
+  dummyEntity: SpeedLoader44
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14SpeedLoader44
+  items:
+    - SpeedLoader44
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazinePistol9mm
+  dummyEntity: N14MagazinePistol9mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazinePistol9mm
+  items:
+    - N14MagazinePistol9mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazinePistol22lr
+  dummyEntity: N14MagazinePistol22lr
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazinePistol22lr
+  items:
+    - N14MagazinePistol22lr
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazinePistol10mm
+  dummyEntity: N14MagazinePistol10mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazinePistol10mm
+  items:
+    - N14MagazinePistol10mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazinePistol45
+  dummyEntity: N14MagazinePistol45
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazinePistol45
+  items:
+    - N14MagazinePistol45
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazinePistol12mm
+  dummyEntity: N14MagazinePistol12mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazinePistol12mm
+  items:
+    - N14MagazinePistol12mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14PowerCellSmall
+  dummyEntity: N14PowerCellSmall
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14PowerCellSmall
+  items:
+    - N14PowerCellSmall
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazineShotgun12
+  dummyEntity: N14MagazineShotgun12
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazineShotgun12
+  items:
+    - N14MagazineShotgun12
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazineShotgun20
+  dummyEntity: N14MagazineShotgun20
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazineShotgun20
+  items:
+    - N14MagazineShotgun20
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazineSMG9mm
+  dummyEntity: N14MagazineSMG9mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazineSMG9mm
+  items:
+    - N14MagazineSMG9mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazineSMG10mm
+  dummyEntity: N14MagazineSMG10mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazineSMG10mm
+  items:
+    - N14MagazineSMG10mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14MagazineSMG12mm
+  dummyEntity: N14MagazineSMG12mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14MagazineSMG12mm
+  items:
+    - N14MagazineSMG12mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: Magazine45SubMachineGun
+  dummyEntity: Magazine45SubMachineGun
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: Magazine45SubMachineGun
+  items:
+    - Magazine45SubMachineGun
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: Magazine762AmmoShort
+  dummyEntity: Magazine762AmmoShort
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: Magazine762AmmoShort
+  items:
+    - Magazine762AmmoShort
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: Magazine762Rifle
+  dummyEntity: Magazine762Rifle
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: Magazine762Rifle
+  items:
+    - Magazine762Rifle
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: Magazine556Rifle
+  dummyEntity: Magazine556Rifle
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: Magazine556Rifle
+  items:
+    - Magazine556Rifle
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LongMagazine556Rifle
+  dummyEntity: LongMagazine556Rifle
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: LongMagazine556Rifle
+  items:
+    - LongMagazine556Rifle
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClipMagazine308Rifle
+  dummyEntity: ClipMagazine308Rifle
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: ClipMagazine308Rifle
+  items:
+    - ClipMagazine308Rifle
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox12gauge
+  dummyEntity: MagazineBox12gauge
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox12gauge
+  items:
+    - MagazineBox12gauge
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox20gauge
+  dummyEntity: MagazineBox20gauge
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox20gauge
+  items:
+    - MagazineBox20gauge
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox9mm
+  dummyEntity: MagazineBox9mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox9mm
+  items:
+    - MagazineBox9mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox10mm
+  dummyEntity: MagazineBox10mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox10mm
+  items:
+    - MagazineBox10mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox22
+  dummyEntity: MagazineBox22
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox22
+  items:
+    - MagazineBox22
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox45
+  dummyEntity: MagazineBox45
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox45
+  items:
+    - MagazineBox45
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox556
+  dummyEntity: MagazineBox556
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox556
+  items:
+    - MagazineBox556
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox12
+  dummyEntity: MagazineBox12
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox12
+  items:
+    - MagazineBox12
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox44
+  dummyEntity: MagazineBox44
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox44
+  items:
+    - MagazineBox44
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox762
+  dummyEntity: MagazineBox762
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox762
+  items:
+    - MagazineBox762
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MagazineBox308
+  dummyEntity: MagazineBox308
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: MagazineBox308
+  items:
+    - MagazineBox308
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14KitchenKnife
+  dummyEntity: N14KitchenKnife
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14KitchenKnife
+  items:
+    - N14KitchenKnife
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14BrassKnife
+  dummyEntity: N14BrassKnife
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14BrassKnife
+  items:
+    - N14BrassKnife
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14WastelandTribalSpear
+  dummyEntity: N14WastelandTribalSpear
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Tribe
+- type: f14LoadoutGear
+  id: N14WastelandTribalSpear
+  items:
+    - N14WastelandTribalSpear
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14Hatchet
+  dummyEntity: N14Hatchet
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+- type: f14LoadoutGear
+  id: N14Hatchet
+  items:
+    - N14Hatchet
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14PoliceBaton
+  dummyEntity: N14PoliceBaton
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+- type: f14LoadoutGear
+  id: N14PoliceBaton
+  items:
+    - N14PoliceBaton
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14TrenchClub
+  dummyEntity: N14TrenchClub
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+- type: f14LoadoutGear
+  id: N14TrenchClub
+  items:
+    - N14TrenchClub
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14Machete
+  dummyEntity: N14Machete
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: N14Machete
+  items:
+    - N14Machete
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14TribalSword
+  dummyEntity: N14TribalSword
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Tribe
+- type: f14LoadoutGear
+  id: N14TribalSword
+  items:
+    - N14TribalSword
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14GladiusLegion
+  dummyEntity: N14Gladius
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - CaesarLegion
+- type: f14LoadoutGear
+  id: N14GladiusLegion
+  items:
+    - N14Gladius
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: M14Gorehew
+  dummyEntity: M14Gorehew
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Eighties
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Eighties
+        time: 36000
+- type: f14LoadoutGear
+  id: M14Gorehew
+  items:
+    - M14Gorehew
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LongSword
+  dummyEntity: N14LongSword
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+- type: f14LoadoutGear
+  id: N14LongSword
+  items:
+    - N14LongSword
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14Gladius
+  dummyEntity: N14Gladius
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - CaesarLegion
+      inverted: true
+- type: f14LoadoutGear
+  id: N14Gladius
+  items:
+    - N14Gladius
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ChineseSword
+  dummyEntity: N14ChineseSword
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14TraitLoadoutEffect
+      traits:
+        - LanguageChinese
+        - LanguageNerd
+- type: f14LoadoutGear
+  id: N14ChineseSword
+  items:
+    - N14ChineseSword
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14CeremonialSwordCent
+  dummyEntity: N14CeremonialSword
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionCenturion
+- type: f14LoadoutGear
+  id: N14CeremonialSwordCent
+  items:
+    - N14CeremonialSword
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: F14Cane # #Cythisiax Edited - Wizden has a loadout Cane
+  dummyEntity: Cane
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: F14Cane
+  items:
+    - Cane
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: CaneBlade
+  dummyEntity: CaneBlade
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: CaneBlade
+  items:
+    - CaneBlade
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ThrowingKnife
+  dummyEntity: ThrowingKnife
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: ThrowingKnife
+  items:
+    - ThrowingKnife
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ThrowingKnivesKit
+  dummyEntity: ThrowingKnivesKit
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+- type: f14LoadoutGear
+  id: ThrowingKnivesKit
+  items:
+    - ThrowingKnivesKit
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ThrowingBrick
+  dummyEntity: ThrowingBrick
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+- type: f14LoadoutGear
+  id: ThrowingBrick
+  items:
+    - ThrowingBrick

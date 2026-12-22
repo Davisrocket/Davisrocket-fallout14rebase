@@ -1,0 +1,275 @@
+# #Cythisiax Added - organ removal and transplant surgeries, stage 2.
+
+- type: f14Surgery
+  id: F14SurgeryRemoveHeart
+  name: f14-surgery-remove-heart
+  requirement: F14SurgeryOpenRibcage
+  parts:
+  - Torso
+  organ: Heart
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepClampOrganBleeders
+  - F14SurgeryStepRemoveHeart
+
+- type: f14Surgery
+  id: F14SurgeryInsertHeart
+  name: f14-surgery-insert-heart
+  requirement: F14SurgeryOpenRibcage
+  parts:
+  - Torso
+  organ: Heart
+  organMissing: true
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepInsertHeart
+  - F14SurgeryStepSealOrganWound
+
+- type: f14Surgery
+  id: F14SurgeryRemoveLungs
+  name: f14-surgery-remove-lungs
+  requirement: F14SurgeryOpenRibcage
+  parts:
+  - Torso
+  organ: Lungs
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepClampOrganBleeders
+  - F14SurgeryStepRemoveLungs
+
+- type: f14Surgery
+  id: F14SurgeryInsertLungs
+  name: f14-surgery-insert-lungs
+  requirement: F14SurgeryOpenRibcage
+  parts:
+  - Torso
+  organ: Lungs
+  organMissing: true
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepInsertLungs
+  - F14SurgeryStepSealOrganWound
+
+- type: f14Surgery
+  id: F14SurgeryRemoveLiver
+  name: f14-surgery-remove-liver
+  requirement: F14SurgeryOpenRibcage
+  parts:
+  - Torso
+  organ: Liver
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepClampOrganBleeders
+  - F14SurgeryStepRemoveLiver
+
+- type: f14Surgery
+  id: F14SurgeryInsertLiver
+  name: f14-surgery-insert-liver
+  requirement: F14SurgeryOpenRibcage
+  parts:
+  - Torso
+  organ: Liver
+  organMissing: true
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepInsertLiver
+  - F14SurgeryStepSealOrganWound
+
+- type: f14Surgery
+  id: F14SurgeryRemoveStomach
+  name: f14-surgery-remove-stomach
+  requirement: F14SurgeryOpenRibcage
+  parts:
+  - Torso
+  organ: Stomach
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepClampOrganBleeders
+  - F14SurgeryStepRemoveStomach
+
+- type: f14Surgery
+  id: F14SurgeryInsertStomach
+  name: f14-surgery-insert-stomach
+  requirement: F14SurgeryOpenRibcage
+  parts:
+  - Torso
+  organ: Stomach
+  organMissing: true
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepInsertStomach
+  - F14SurgeryStepSealOrganWound
+
+- type: f14Surgery
+  id: F14SurgeryRemoveEyes
+  name: f14-surgery-remove-eyes
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Head
+  organ: Eyes
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepClampOrganBleeders
+  - F14SurgeryStepRemoveEyes
+
+- type: f14Surgery
+  id: F14SurgeryInsertEyes
+  name: f14-surgery-insert-eyes
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Head
+  organ: Eyes
+  organMissing: true
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepInsertEyes
+  - F14SurgeryStepSealOrganWound
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepClampOrganBleeders
+  name: f14-surgery-step-clamp-organ-bleeders
+  popup: f14-surgery-step-clamp-organ-bleeders-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Hemostat
+  duration: 2
+  add: InternalBleedersClamped
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRemoveHeart
+  name: f14-surgery-step-remove-heart
+  popup: f14-surgery-step-remove-heart-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Tweezers
+  duration: 8
+  action: RemoveOrgan
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertHeart
+  name: f14-surgery-step-insert-heart
+  popup: f14-surgery-step-insert-heart-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Organ
+  duration: 6
+  action: InsertOrgan
+  freshOrganResetsRot: true
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRemoveLungs
+  name: f14-surgery-step-remove-lungs
+  popup: f14-surgery-step-remove-lungs-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Tweezers
+  duration: 8
+  action: RemoveOrgan
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertLungs
+  name: f14-surgery-step-insert-lungs
+  popup: f14-surgery-step-insert-lungs-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Organ
+  duration: 6
+  action: InsertOrgan
+  freshOrganHeals:
+  - Asphyxiation
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRemoveLiver
+  name: f14-surgery-step-remove-liver
+  popup: f14-surgery-step-remove-liver-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Tweezers
+  duration: 8
+  action: RemoveOrgan
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertLiver
+  name: f14-surgery-step-insert-liver
+  popup: f14-surgery-step-insert-liver-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Organ
+  duration: 6
+  action: InsertOrgan
+  freshOrganHeals:
+  - Poison
+  - Radiation
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRemoveStomach
+  name: f14-surgery-step-remove-stomach
+  popup: f14-surgery-step-remove-stomach-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Tweezers
+  duration: 8
+  action: RemoveOrgan
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertStomach
+  name: f14-surgery-step-insert-stomach
+  popup: f14-surgery-step-insert-stomach-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Organ
+  duration: 6
+  action: InsertOrgan
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRemoveEyes
+  name: f14-surgery-step-remove-eyes
+  popup: f14-surgery-step-remove-eyes-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Tweezers
+  duration: 8
+  action: RemoveOrgan
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertEyes
+  name: f14-surgery-step-insert-eyes
+  popup: f14-surgery-step-insert-eyes-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Organ
+  duration: 6
+  action: InsertOrgan
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepSealOrganWound
+  name: f14-surgery-step-seal-organ-wound
+  popup: f14-surgery-step-seal-organ-wound-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/cautery.rsi
+    state: cautery
+  tool: Cautery
+  duration: 2
+  action: SealOrgan
+  scream: true

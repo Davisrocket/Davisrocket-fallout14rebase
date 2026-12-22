@@ -1,0 +1,44 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Roles/Jobs/Justice/clerk.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: job
+  id: Clerk
+  name: job-name-clerk
+  description: job-description-clerk
+  playTimeTracker: JobClerk
+  antagAdvantage: 2
+  setPreference: false
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: Security
+    time: 10h
+  - !type:RoleTimeRequirement
+    role: JobLawyer
+    time: 10h
+  - !type:RoleTimeRequirement
+    role: JobProsecutor
+    time: 10h
+  startingGear: ClerkGear
+  icon: "JobIconClerk"
+  requireAdminNotify: true
+  supervisors: job-supervisors-cj
+  canBeAntag: false
+  access:
+  - Justice
+  - Security
+  - Maintenance
+
+- type: startingGear
+  id: ClerkGear
+  subGear:
+  - PassengerPlasmamanGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: ClothingUniformJumpsuitClerk
+    back: ClothingBackpackFilled
+    shoes: ClothingShoesBootsLaceup
+    id: ClerkPDA
+    ears: ClothingHeadsetJustice
+  innerClothingSkirt: ClothingUniformJumpskirtClerk
+  satchel: ClothingBackpackSatchelFilled
+  duffelbag: ClothingBackpackDuffelFilled

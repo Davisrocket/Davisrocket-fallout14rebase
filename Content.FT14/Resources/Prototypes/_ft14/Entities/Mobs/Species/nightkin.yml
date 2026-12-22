@@ -1,0 +1,62 @@
+# #Misfits Add - Nightkin base mob entity.
+# Inherits all stats/body/inventory from N14BaseMobSuperMutant.
+# Overrides species to Nightkin and icon to use nightkin full sprite.
+# #Cythisiax Edited - Wizden nubody: the Nightkin organs come from F14AppearanceNightkin (generated); the mob lists
+# them in full so it never depends on how the two parents' organ maps merge.
+
+# #Cythisiax Added - lobby doll: the generated nubody appearance plus the mutant inventory and stretch maps
+- type: entity
+  parent: [F14AppearanceNightkin, F14SuperMutantInventory]
+  id: F14AppearanceNightkinFitted
+  categories: [ HideSpawnMenu ]
+  name: nightkin appearance
+
+- type: entity
+  save: false
+  name: nightkin
+  id: N14BaseMobNightkin
+  parent: N14BaseMobSuperMutant
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: HumanoidProfile
+    species: Nightkin
+  - type: InitialBody # #Cythisiax Added - same organ set as F14AppearanceNightkin
+    organs:
+      Head: MisfitsHeadSuperMutant
+      Brain: MisfitsOrganSuperMutantBrain
+      Eyes: MisfitsOrganSuperMutantEyes
+      Torso: MisfitsTorsoSuperMutant
+      Heart: MisfitsOrganNightkinHeart
+      Lungs: MisfitsOrganSuperMutantLungs
+      Stomach: MisfitsOrganNightkinStomach
+      Liver: MisfitsOrganSuperMutantLiver
+      Kidneys: MisfitsOrganSuperMutantKidneys
+      ArmRight: MisfitsRightArmSuperMutant
+      ArmLeft: MisfitsLeftArmSuperMutant
+      HandRight: MisfitsRightHandSuperMutant
+      HandLeft: MisfitsLeftHandSuperMutant
+      LegRight: MisfitsRightLegSuperMutant
+      LegLeft: MisfitsLeftLegSuperMutant
+      FootRight: MisfitsRightFootSuperMutant
+      FootLeft: MisfitsLeftFootSuperMutant
+  - type: Icon
+    sprite: _ft14/Mobs/Species/Nightkin/parts.rsi
+    state: full
+  # #Cythisiax Fixed - fork fix "nightkin keep human speed" (MisfitsLeftLegNightkin MovementBodyPart legs). Wizden nubody has no movement
+  # body parts, so the same 3 and 5 as human lives on the mob itself, the mutant base is 2.7 and 4.5.
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 5
+  # #Misfits Tweak - Nightkin are tougher than standard supermutants (200 crit / 400 dead).
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      375: Critical # #Cythisiax Changed - nightkin sit 25 percent above the new mutant marks, was 250 and 400
+      750: Dead
+  # Scale healCap to 90% of dead threshold (360 = 90% of 400).
+  - type: RadiationHealing
+    healCap: 675 # #Cythisiax Changed - 90 percent of the new 750 death mark, was 360
+  # #Cythisiax Added - nightkin keep their own sharper gun handling so they skip the mutant spread changes
+  - type: MutantPhysiology
+    baseSpreadMultiplier: 1
+    spreadGrowthMultiplier: 1

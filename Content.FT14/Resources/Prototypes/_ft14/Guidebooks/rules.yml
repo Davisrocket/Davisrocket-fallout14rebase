@@ -1,0 +1,7 @@
+#Misfits Change — Moved from Corvax/Guidebooks/rules.yml
+# Visible in guidebook as "Server Rules" and used by the join popup (CVar server.rules_file)
+- type: guideEntry
+  id: N14Ruleset
+  name: guide-entry-rules
+  text: "/ServerInfo/_ft14/ServerRules/DefaultRuleset.xml"
+  priority: -5

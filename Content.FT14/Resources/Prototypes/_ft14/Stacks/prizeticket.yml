@@ -1,0 +1,10 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Stacks/prizeticket.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: stack
+  id: PrizeTicket
+  name: f14-stack-prizeticket-name
+  icon: { sprite: _ft14/Objects/Fun/prizeticket.rsi, state: ticket }
+  spawn: PrizeTicket1
+  maxCount: 100
+  itemSize: 1

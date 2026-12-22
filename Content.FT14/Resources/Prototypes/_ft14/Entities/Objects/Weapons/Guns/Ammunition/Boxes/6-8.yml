@@ -1,0 +1,40 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Objects/Weapons/Guns/Ammunition/Boxes/6-8.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseMagazineBox68Rifle
+  id: MagazineBox68
+  name: ammunition box (6.8mm)
+  components:
+  - type: BallisticAmmoProvider
+    proto: N14Cartridge68Rifle
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+
+- type: entity
+  abstract: true
+  parent: BaseItem
+  id: BaseMagazineBox68Rifle
+  components:
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    whitelist:
+      tags:
+        - N14Cartridge68Rifle
+    proto: N14Cartridge68ircle
+    capacity: 75
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Ammunition/Boxes/6-8box.rsi
+    netsync: false
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: false
+  - type: Appearance

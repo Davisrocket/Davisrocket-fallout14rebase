@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/Neck/medals.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckMedalBase
+  id: ClothingNeckBlackStar
+  name: black star medal
+  description: Given to crewmates that make the greatest of sacrifices in the performance of their duties.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Medals/blackstar_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Medals/blackstar_deltav.rsi

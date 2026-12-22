@@ -1,0 +1,19 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutHandsGlovesDriver
+  dummyEntity: N14ClothingHandsGlovesDriver
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Vault
+        time: 1500
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+- type: f14LoadoutGear
+  id: N14LoadoutHandsGlovesDriver
+  items:
+    - N14ClothingHandsGlovesDriver
+  customColorTint: true

@@ -1,0 +1,5 @@
+- type: localizedDataset
+  id: N14BrahminSays
+  values:
+    prefix: advertisement-brahmin-
+    count: 6

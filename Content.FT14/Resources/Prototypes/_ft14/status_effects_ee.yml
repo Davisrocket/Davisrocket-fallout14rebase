@@ -1,0 +1,52 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/status_effects.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: statusEffect
+  id: Muted
+  alert: Muted
+
+- type: statusEffect
+  id: SeeingRainbows
+
+- type: statusEffect
+  id: Drowsiness #blurs your vision and makes you randomly fall asleep
+
+- type: statusEffect
+  id: KnockedDown
+  alert: Stun
+
+- type: statusEffect
+  id: HealingPowderHaze
+  alwaysAllowed: true # #Cythisiax Added - Wizden species_base.yml has no allow-list entry for it
+
+- type: statusEffect
+  id: SlurredSpeech
+
+- type: statusEffect
+  id: MedXProtection
+  alwaysAllowed: true
+
+- type: statusEffect
+  id: RatvarianLanguage #Praise him
+
+- type: statusEffect
+  id: RadiationProtection
+
+- type: statusEffect
+  id: Flashed
+
+- type: statusEffect
+  id: ForcedSleep #I.e., they will not wake on damage or similar
+
+- type: statusEffect
+  id: TemporaryBlindness
+
+- type: statusEffect
+  id: StaminaModifier
+
+- type: statusEffect
+  id: HydraTint
+  alwaysAllowed: true # #Cythisiax Added - same
+
+- type: statusEffect
+  id: PressureImmunity

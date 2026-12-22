@@ -1,0 +1,28 @@
+- type: entity
+  parent: N14Machete
+  id: LegionSpecSculptor
+  name: Sculptor
+  description: A powerful weapon only to be used to punish lawbreakers who were ordered to meet a untimely death, never to be taken out of castrum or used on anyone else.
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/sculptor.rsi
+    quickEquip: false
+    slots:
+    - suitStorage
+    - back
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/sculptor.rsi
+    state: icon
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 25
+  - type: MeleeWeapon
+    attackRate: 1.4286 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 0.7 seconds per attack
+    damage:
+      types:
+        Slash: 175
+    soundHit:
+        path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/sculptor.rsi

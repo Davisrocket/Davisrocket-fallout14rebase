@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Lathes/sheet.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: BluespaceCrystal
+# pending-ref:   icon:
+# pending-ref:     sprite: _ft14/Overlay/Objects/Materials/materials.rsi
+# pending-ref:     state: bluespace
+# pending-ref:   result: MaterialBluespace1
+# pending-ref:   applyMaterialDiscount: false
+# pending-ref:   completetime: 4
+# pending-ref:   materials:
+# pending-ref:     RawBluespace: 100

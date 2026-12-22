@@ -1,0 +1,42 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Recipes/Lathes/clothing.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: ClothingUniformJumpsuitMantis
+  icon:
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/mantis_uniform_nyano.rsi
+    state: icon
+  result: ClothingUniformJumpsuitMantis
+  completetime: 4
+  materials:
+    Cloth: 300
+
+- type: latheRecipe
+  id: ClothingUniformSkirtMantis
+  icon:
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/mantis_jumpskirt_nyano.rsi
+    state: icon
+  result: ClothingUniformSkirtMantis
+  completetime: 4
+  materials:
+    Cloth: 300
+
+- type: latheRecipe
+  id: ClothingUniformCourier
+  icon:
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/mailman_nyano.rsi
+    state: icon
+  result: ClothingUniformCourier
+  completetime: 4
+  materials:
+    Cloth: 300
+
+- type: latheRecipe
+  id: ClothingUniformSkirtCourier
+  icon:
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/mailman_nyano.rsi
+    state: icon
+  result: ClothingUniformSkirtCourier
+  completetime: 4
+  materials:
+    Cloth: 300

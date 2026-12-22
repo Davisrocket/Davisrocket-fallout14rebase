@@ -1,0 +1,57 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Neck/religious.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckCrucifixColor
+  name: crucifix
+  description: A small cross on a piece of string. Commonly associated with the Christian faith, it is a main symbol of this religion.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Crucifixes/color_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Crucifixes/color_ee.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckCrucifixColorSaintPeter
+  name: Saint Peter crucifix
+  description: A small cross on a piece of string. Being inverted and thus upside down marks it as the cross of Saint Peter.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Crucifixes/color-inverted_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Crucifixes/color-inverted_ee.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckCrucifixGold
+  name: gold crucifix
+  description: A small, gold cross on a piece of string. Commonly associated with the Christian faith, it is a main symbol of this religion.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Crucifixes/gold_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Crucifixes/gold_ee.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckCrucifixSilver
+  name: silver crucifix
+  description: A small, silver cross on a piece of string. Commonly associated with the Christian faith, it is a main symbol of this religion.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Crucifixes/silver_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Crucifixes/silver_ee.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckScapular
+  name: scapular
+  description: As Christian garment that serves to remind the wearer of their commitment to live a Christian life.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/scapular_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/scapular_ee.rsi

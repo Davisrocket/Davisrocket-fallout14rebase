@@ -1,0 +1,91 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Fun/puppet.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: PetRockCarrier
+  parent: HappyHonk
+  name: pet rock carrier
+  description: Your new and only best friend home!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Storage/Happyhonk/rock_carrier_ee.rsi
+    state: box
+  - type: Item
+    sprite: _ft14/Objects/Storage/Happyhonk/rock_carrier_ee.rsi
+    heldPrefix: box
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: PetRock
+            weight: 0.8
+          - id: PetRockFred
+            weight: 0.1
+          - id: PetRockRoxie
+            weight: 0.1
+
+- type: entity
+  parent: [BaseItem, MrChips]
+  id: BasePetRock
+  name: pet rock
+  description: Your new and only best friend!
+  abstract: true
+  components:
+  - type: DamageOnLand
+    damage:
+      types:
+        Blunt: 1
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Blunt: 1
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 10
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          path: /Audio/Effects/break_stone.ogg
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Ash:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+
+- type: entity
+  parent: BasePetRock
+  id: PetRock
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/petrock_ee.rsi
+    layers:
+    - state: rock
+
+- type: entity
+  parent: BasePetRock
+  id: PetRockFred
+  name: fred
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/petrock_ee.rsi
+    layers:
+    - state: fred
+
+- type: entity
+  parent: BasePetRock
+  id: PetRockRoxie
+  name: roxie
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/petrock_ee.rsi
+    layers:
+    - state: roxie

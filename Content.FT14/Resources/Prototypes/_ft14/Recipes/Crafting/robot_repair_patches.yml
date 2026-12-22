@@ -1,0 +1,125 @@
+- type: construction
+  id: MisfitsMakeshiftRepairPatch
+  graph: MisfitsMakeshiftRepairPatch
+  startNode: start
+  targetNode: makeshiftrepairpatch
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Misc/materials.rsi
+    state: militaryfiber
+  objectType: Item
+
+- type: construction
+  id: MisfitsReinforcedPlatingPatch
+  graph: MisfitsReinforcedPlatingPatch
+  startNode: start
+  targetNode: reinforcedplatingpatch
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Misc/crafting_junk.rsi
+    state: alloys
+  objectType: Item
+
+- type: construction
+  id: MisfitsInsulationPatch
+  graph: MisfitsInsulationPatch
+  startNode: start
+  targetNode: insulationpatch
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Misc/materials.rsi
+    state: rubber
+  objectType: Item
+
+- type: construction
+  id: MisfitsAdvancedRepairPatch
+  graph: MisfitsAdvancedRepairPatch
+  startNode: start
+  targetNode: advancedrepairpatch
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Misc/crafting_junk.rsi
+    state: board_3
+  objectType: Item
+
+- type: constructionGraph
+  id: MisfitsMakeshiftRepairPatch
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: makeshiftrepairpatch
+      completed:
+      - !type:SetStackCount
+        amount: 2
+      steps:
+      - material: Steel
+      - material: Cable
+      - material: Cloth
+        doAfter: 3
+  - node: makeshiftrepairpatch
+    entity: MisfitsMakeshiftRepairPatch
+
+- type: constructionGraph
+  id: MisfitsReinforcedPlatingPatch
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: reinforcedplatingpatch
+      completed:
+      - !type:SetStackCount
+        amount: 2
+      steps:
+      - material: Steel
+        amount: 2
+      - material: Plastic
+      - material: Cable
+        doAfter: 5
+  - node: reinforcedplatingpatch
+    entity: MisfitsReinforcedPlatingPatch
+
+- type: constructionGraph
+  id: MisfitsInsulationPatch
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: insulationpatch
+      completed:
+      - !type:SetStackCount
+        amount: 2
+      steps:
+      - material: Plastic
+      - material: Cable
+        amount: 2
+      - material: Cloth
+        doAfter: 4
+  - node: insulationpatch
+    entity: MisfitsInsulationPatch
+
+- type: constructionGraph
+  id: MisfitsAdvancedRepairPatch
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: advancedrepairpatch
+      completed:
+      - !type:SetStackCount
+        amount: 2
+      steps:
+      - material: Steel
+        amount: 2
+      - material: Plastic
+        amount: 2
+      - material: Circuitry
+      - material: Cable
+        amount: 3
+        doAfter: 7
+  - node: advancedrepairpatch
+    entity: MisfitsAdvancedRepairPatch

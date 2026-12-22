@@ -1,0 +1,54 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/EstacaoPirata/SoundCollections/cards.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: soundCollection
+  id: cardShove
+  files:
+  - /Audio/_ft14/Effects/Cards/cardShove1.ogg
+  - /Audio/_ft14/Effects/Cards/cardShove2.ogg
+  - /Audio/_ft14/Effects/Cards/cardShove3.ogg
+  - /Audio/_ft14/Effects/Cards/cardShove4.ogg
+
+# #Cythisiax Added - card sound collections used by CardStack/CardDeck defaults (ported from fork SoundCollections/cards.yml)
+- type: soundCollection
+  id: cardFan
+  files:
+  - /Audio/_ft14/Effects/Cards/cardFan1.ogg
+  - /Audio/_ft14/Effects/Cards/cardFan2.ogg
+
+- type: soundCollection
+  id: cardOpenPackage
+  files:
+  - /Audio/_ft14/Effects/Cards/cardOpenPackage1.ogg
+  - /Audio/_ft14/Effects/Cards/cardOpenPackage2.ogg
+
+- type: soundCollection
+  id: cardPlace
+  files:
+  - /Audio/_ft14/Effects/Cards/cardPlace1.ogg
+  - /Audio/_ft14/Effects/Cards/cardPlace2.ogg
+  - /Audio/_ft14/Effects/Cards/cardPlace3.ogg
+  - /Audio/_ft14/Effects/Cards/cardPlace4.ogg
+
+- type: soundCollection
+  id: cardShuffle
+  files:
+  - /Audio/_ft14/Effects/Cards/cardShuffle.ogg
+
+- type: soundCollection
+  id: cardSlide
+  files:
+  - /Audio/_ft14/Effects/Cards/cardSlide1.ogg
+  - /Audio/_ft14/Effects/Cards/cardSlide2.ogg
+  - /Audio/_ft14/Effects/Cards/cardSlide3.ogg
+  - /Audio/_ft14/Effects/Cards/cardSlide4.ogg
+  - /Audio/_ft14/Effects/Cards/cardSlide5.ogg
+  - /Audio/_ft14/Effects/Cards/cardSlide6.ogg
+  - /Audio/_ft14/Effects/Cards/cardSlide7.ogg
+  - /Audio/_ft14/Effects/Cards/cardSlide8.ogg
+
+- type: soundCollection
+  id: cardTakeOutPackage
+  files:
+  - /Audio/_ft14/Effects/Cards/cardTakeOutPackage1.ogg
+  - /Audio/_ft14/Effects/Cards/cardTakeOutPackage2.ogg

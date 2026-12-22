@@ -1,0 +1,139 @@
+# #Cythisiax Edited - promoted from F14Pending. UIFragment/Cartridge are the Wizden cartridge components; PipBoyHubCartridge is server-side (Content.Server._ft14.PipBoy).
+# #Misfits Add - PipBoy Hub cartridge prototypes (split into Contacts, Groups, Directory, Settings).
+# The old monolithic PipBoyHubCartridge is commented out below.
+# Each program shares PipBoyHubCartridgeComponent on the server and PipBoyHubUiState for state,
+# but has its own focused UI fragment on the client.
+
+# ── Old monolithic cartridge (kept for reference, no longer preinstalled) ──
+# - type: entity
+#   parent: BaseItem
+#   id: PipBoyHubCartridge
+#   name: pipboy hub cartridge
+#   description: A PipBoy networking cartridge. Contacts, group chat, directory, and security.
+#   components:
+#   - type: Sprite
+#     sprite: _ft14/Objects/Devices/cartridge.rsi
+#     state: cart-chat
+#   - type: Icon
+#     sprite: _ft14/Objects/Devices/cartridge.rsi
+#     state: cart-chat
+#   - type: UIFragment
+#     ui: !type:PipBoyHubUi
+#   - type: Cartridge
+#     programName: pipboy-hub-program-name
+#     icon:
+#       sprite: _ft14/Objects/Misc/pipboy.rsi
+#       state: pda
+#   - type: PipBoyHubCartridge
+
+# ── Contacts: contact management, SOS beacon, quick messaging, notes ──
+- type: entity
+  parent: BasePDACartridge # #Cythisiax Edited - was BaseItem, Wizden cartridges share this base
+  id: PipBoyContactsCartridge
+  name: Pip-Boy contacts cartridge
+  description: Manage Pip-Boy contacts, send messages, and broadcast SOS beacons.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: Icon
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: UIFragment
+    ui: !type:PipBoyContactsUi
+  - type: Cartridge
+    programName: pipboy-contacts-program-name
+    icon:
+      sprite: _ft14/Objects/Misc/pipboy.rsi
+      state: pda
+  - type: PipBoyHubCartridge
+
+# ── Groups: group chat, waypoints, encryption, map tracking ──
+- type: entity
+  parent: BasePDACartridge # #Cythisiax Edited - was BaseItem, Wizden cartridges share this base
+  id: PipBoyGroupsCartridge
+  name: Pip-Boy groups cartridge
+  description: Create or join group channels for coordinated communication and map tracking.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: Icon
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: UIFragment
+    ui: !type:PipBoyGroupsUi
+  - type: Cartridge
+    programName: pipboy-groups-program-name
+    icon:
+      sprite: _ft14/Objects/Misc/pipboy.rsi
+      state: pda
+  - type: PipBoyHubCartridge
+
+# ── Directory: network-wide PipBoy listing, dead drops ──
+- type: entity
+  parent: BasePDACartridge # #Cythisiax Edited - was BaseItem, Wizden cartridges share this base
+  id: PipBoyDirectoryCartridge
+  name: Pip-Boy directory cartridge
+  description: Browse all visible Pip-Boys on the network and manage dead drops.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: Icon
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: UIFragment
+    ui: !type:PipBoyDirectoryUi
+  - type: Cartridge
+    programName: pipboy-directory-program-name
+    icon:
+      sprite: _ft14/Objects/Misc/pipboy.rsi
+      state: pda
+  - type: PipBoyHubCartridge
+
+# ── Settings: visibility, status, password lock ──
+- type: entity
+  parent: BasePDACartridge # #Cythisiax Edited - was BaseItem, Wizden cartridges share this base
+  id: PipBoySettingsCartridge
+  name: Pip-Boy settings cartridge
+  description: Configure Pip-Boy visibility, presence status, and password lock.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: Icon
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: UIFragment
+    ui: !type:PipBoySettingsUi
+  - type: Cartridge
+    programName: pipboy-settings-program-name
+    icon:
+      sprite: _ft14/Objects/Misc/pipboy.rsi
+      state: pda
+  - type: PipBoyHubCartridge
+
+# ── Radio: opens the jukebox player when selected ──
+- type: entity
+  parent: BasePDACartridge # #Cythisiax Edited - was BaseItem, Wizden cartridges share this base
+  id: PipBoyRadioCartridge
+  name: Pip-Boy radio cartridge
+  description: A Pip-Boy music program. Select it to open the radio player.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: Icon
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: Cartridge
+    programName: pipboy-radio-program-name
+    icon:
+      sprite: _ft14/Objects/Misc/pipboy.rsi
+      state: pda
+  - type: Jukebox
+  - type: UserInterface
+    interfaces:
+      enum.JukeboxUiKey.Key:
+        type: JukeboxBoundUserInterface

@@ -1,0 +1,11 @@
+# #Cythisiax Added - wallet slot icon, from the fallout14 fork (Frontier's dedicated wallet slot); the Default
+# icon is reused for every HUD theme so each theme resolves it
+- files: ["wallet.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Frontier Station 14, via the Fallout14 fork"
+  source: "https://github.com/new-frontiers-14/frontier-station-14"
+# #Cythisiax Added - bandage slot icon, from the fallout14 fork (Corvax bandage slot)
+- files: ["bandage.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Corvax (space-syndicate/space-station-14), via the Fallout14 fork"
+  source: "https://github.com/space-syndicate/space-station-14"

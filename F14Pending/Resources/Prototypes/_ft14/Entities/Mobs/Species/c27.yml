@@ -1,0 +1,95 @@
+- type: entity
+  save: true
+  name: c-27 humanoid robot (z.a.x)
+  id: N14MobC27ZAX
+  parent: [F14AppearanceC27ZAX, N14BaseMobC27, BaseSpeciesMobOrganic]
+  description: A C-27 humanoid robot rebuilt as a Z.A.X-linked rapid-response chassis.
+  components:
+  - type: ZaxLinkedUnit
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyWastelandGlobal
+      - EncryptionKeyZAX
+  - type: LanguageKnowledge
+    speaks:
+    - English
+    - N14Robot
+    - N14BrotherBeep
+    - Latin
+    - Chinese
+    - Tribal
+    - Sign
+    understands:
+    - English
+    - N14Robot
+    - N14BrotherBeep
+    - Latin
+    - Chinese
+    - Tribal
+    - Sign
+  - type: Damageable
+    damageModifierSet: MisfitsC27ZAXSilicon
+  - type: Injurable
+    damageContainer: MisfitsC27ZAXNoExternalRepair
+  - type: DamageVisuals # Container supports Brute only; BaseSpeciesMobOrganic would re-add Burn
+    thresholds: [ 10, 20, 30, 50, 70, 100 ]
+    targetLayers:
+    - "enum.HumanoidVisualLayers.Chest"
+    - "enum.HumanoidVisualLayers.Head"
+    - "enum.HumanoidVisualLayers.LArm"
+    - "enum.HumanoidVisualLayers.LLeg"
+    - "enum.HumanoidVisualLayers.RArm"
+    - "enum.HumanoidVisualLayers.RLeg"
+    damageOverlayGroups:
+      Brute:
+        sprite: Mobs/Effects/brute_damage.rsi
+        color: "#555555AA"
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      175: Critical
+      350: Dead
+    allowRevives: true
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 5.0
+    baseSprintSpeed: 5.0
+  - type: MisfitsC27
+    # ZAX-derived C-27s use a 75-damage full-pulse ceiling; weaker EMPs scale below it.
+    maxEmpShockDamage: 75
+    siliconRepairDelayMultiplier: 2
+  - type: ActionGrant
+    actions:
+    - ActionZaxC27RepairMode
+  - type: ZaxC27RepairMode
+    normalRepair:
+      # #Cythisiax Edited - EE `groups: Brute: -1` split evenly over the Brute types, as Wizden's group constructor
+      types:
+        Blunt: -0.33
+        Slash: -0.33
+        Piercing: -0.33
+        Heat: -1
+        Caustic: -1
+        Shock: -1
+    activeRepair:
+      # #Cythisiax Edited - EE `groups: Brute: -6` split evenly over the Brute types, as Wizden's group constructor
+      types:
+        Blunt: -2.0
+        Slash: -2.0
+        Piercing: -2.0
+        Heat: -6
+        Caustic: -6
+        Shock: -6
+  - type: PassiveDamage
+    allowedStates:
+    - Alive
+    - Critical
+    damage:
+      # #Cythisiax Edited - EE `groups: Brute: -1` split evenly over the Brute types, as Wizden's group constructor
+      types:
+        Blunt: -0.33
+        Slash: -0.33
+        Piercing: -0.33
+        Heat: -1
+        Caustic: -1
+        Shock: -1

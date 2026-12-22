@@ -1,0 +1,58 @@
+# #Cythisiax Added - Vault rep proposal. Research used to be lumped in with the doctors, so people took
+# Doctor to do science and the Vault ended up with nobody healing. This splits research into its own job
+
+- type: job
+  id: VaultResearcher
+  weight: 65
+  hideWithoutJobWhitelist: false
+  hideIfPlaytimeRequirementsNotMet: false
+  jobWhitelistBypassesRoleTimers: true
+  name: job-name-vault-researcher
+  description: job-description-vault-researcher
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+  setPreference: true
+  overrideConsoleVisibility: true
+  canBeAntag: false
+  playTimeTracker: VaultResearcher
+  startingGear: VaultResearcherGear
+  alwaysUseSpawner: true
+  icon: "JobIconVaultMedic"
+  supervisors: job-supervisors-vault
+  access:
+  - VaultDweller
+  - VaultResearch
+  - VaultMedical # #Cythisiax Added - researchers need the medbay too, per the Vault rep
+  - VaultChemistry
+  - VaultDatabaseWrite # researchers keep the research records
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NpcFactionMember
+        factions:
+          - Wastelander
+          - Vault
+
+- type: startingGear
+  id: VaultResearcherGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: N14ClothingUniformJumpsuitVault14
+    back: ClothingBackpackSatchelLeather
+    shoes: N14ClothingBootsBlack
+    outerClothing: N14ClothingOuterCoatLab
+    id: N14VaultDoctorPDA # #Cythisiax Changed - medical Pip-Boy so researchers can scan people
+    ears: N14ClothingHeadsetVaultDwellerMedical # #Cythisiax Changed - medical and science radio
+    gloves: ClothingHandsGlovesNitrile
+  innerClothingSkirt: N14ClothingUniformJumpsuitVault14
+  storage:
+    back:
+    - N14Bandage
+    - N14CurrencyPrewarMoney100
+    - N14CurrencyPrewarMoney100
+    - VaultGuidePaper
+
+- type: playTimeTracker
+  id: VaultResearcher

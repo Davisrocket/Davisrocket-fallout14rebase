@@ -1,0 +1,34 @@
+- type: construction
+  id: N14LightSmallEmpty # Forge-Change
+  graph: N14Lightbulb
+  startNode: start
+  targetNode: bulbLight
+  category: construction-category-utilities
+  icon: { sprite: _ft14/Structures/Wallmounts/lightbulbcaged.rsi, state: base }
+  objectType: Structure
+  placementMode: SnapgridCenter
+  hide: false
+
+- type: construction
+  id: N14TorchWall # Forge-Change
+  graph: WallTorch
+  startNode: start
+  targetNode: WallTorch
+  category: construction-category-utilities
+  icon: { sprite: _ft14/Structures/Decoration/torches.rsi, state: wall_torch_unlit }
+  objectType: Structure
+  placementMode: SnapgridCenter
+  hide: false
+  
+
+- type: construction
+  id: N14Bonfire
+  graph: N14Bonfire
+  startNode: start
+  targetNode: bonfire
+  category: construction-category-utilities
+  icon: { sprite: Structures/Decoration/bonfire.rsi, state: bonfire }
+  objectType: Structure
+  placementMode: SnapgridCenter
+  hide: false
+  canBuildInImpassable: false

@@ -1,0 +1,218 @@
+# #Cythisiax Added - Vault cryo pod chemicals. Flavour keys lost the chem- prefix, the text never had it so live showed raw keys.
+- type: reagent
+  id: Cryonex
+  name: reagent-name-cryonex
+  group: Medicine
+  desc: reagent-desc-cryonex
+  physicalDesc: reagent-physical-desc-viscous
+  flavor: bitter
+  color: "#7a5fd6"
+
+- type: reagent
+  id: Cryzine
+  name: reagent-name-cryzine
+  group: Medicine
+  desc: reagent-desc-cryzine
+  physicalDesc: reagent-physical-desc-cold
+  flavor: medicine
+  color: "#4fd3e8"
+  worksOnTheDead: true
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.15
+      effects:
+      - !type:AmbientDrugFlavorText #  seven ambient roleplay messages
+        cooldownId: CryzineAmbient
+        cooldown: 55
+        messageKeys:
+        - cryzine-1
+        - cryzine-2
+        - cryzine-3
+        - cryzine-4
+        - cryzine-5
+        - cryzine-6
+        - cryzine-7
+      - !type:TemperatureScaledHealthChange
+        warmPoint: 310
+        coldPoint: 100
+        maxMultiplier: 3
+        damage:
+          types:
+            Blunt: -3.33
+            Slash: -3.33
+            Piercing: -3.33
+            Heat: -2.5
+            Shock: -2.5
+            Cold: -2.5
+            Caustic: -2.5
+
+- type: reagent
+  id: Traumazine
+  name: reagent-name-traumazine
+  group: Medicine
+  desc: reagent-desc-traumazine
+  physicalDesc: reagent-physical-desc-thick
+  flavor: medicine
+  color: "#e0405a"
+  worksOnTheDead: true
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.15
+      effects:
+      - !type:AmbientDrugFlavorText #  seven ambient roleplay messages
+        cooldownId: TraumazineAmbient
+        cooldown: 55
+        messageKeys:
+        - traumazine-1
+        - traumazine-2
+        - traumazine-3
+        - traumazine-4
+        - traumazine-5
+        - traumazine-6
+        - traumazine-7
+      - !type:TemperatureScaledHealthChange
+        warmPoint: 310
+        coldPoint: 120
+        maxMultiplier: 3
+        damage:
+          types:
+            Blunt: -6.67
+            Slash: -6.67
+            Piercing: -6.67
+            Heat: -5.0
+            Shock: -5.0
+            Cold: -5.0
+            Caustic: -5.0
+
+- type: reagent
+  id: Toxazine
+  name: reagent-name-toxazine
+  group: Medicine
+  desc: reagent-desc-toxazine
+  physicalDesc: reagent-physical-desc-acrid
+  flavor: medicine
+  color: "#4de07a"
+  worksOnTheDead: true
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.15
+      effects:
+      - !type:AmbientDrugFlavorText #  seven ambient roleplay messages
+        cooldownId: ToxazineAmbient
+        cooldown: 55
+        messageKeys:
+        - toxazine-1
+        - toxazine-2
+        - toxazine-3
+        - toxazine-4
+        - toxazine-5
+        - toxazine-6
+        - toxazine-7
+      - !type:TemperatureScaledHealthChange
+        warmPoint: 310
+        coldPoint: 120
+        maxMultiplier: 3
+        damage:
+          types:
+            Poison: -10.0
+            Radiation: -10.0
+            Cellular: -20.0
+
+- type: reagent
+  id: Somaline
+  name: reagent-name-somaline
+  group: Medicine
+  desc: reagent-desc-somaline
+  physicalDesc: reagent-physical-desc-fizzy
+  flavor: medicine
+  color: "#c86fe0"
+  worksOnTheDead: true
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.15
+      effects:
+      - !type:AmbientDrugFlavorText #  seven ambient roleplay messages
+        cooldownId: SomalineAmbient
+        cooldown: 55
+        messageKeys:
+        - somaline-1
+        - somaline-2
+        - somaline-3
+        - somaline-4
+        - somaline-5
+        - somaline-6
+        - somaline-7
+      - !type:TemperatureScaledHealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 2
+        warmPoint: 310
+        coldPoint: 120
+        maxMultiplier: 3
+        damage:
+          types:
+            Cellular: -10.0
+      - !type:RegenerateOrgan
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 0.1
+        probability: 0.09
+        category: Head
+      - !type:RegenerateOrgan
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 0.1
+        probability: 0.09
+        category: ArmRight
+      - !type:RegenerateOrgan
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 0.1
+        probability: 0.09
+        category: ArmLeft
+      - !type:RegenerateOrgan
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 0.1
+        probability: 0.09
+        category: LegRight
+      - !type:RegenerateOrgan
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 0.1
+        probability: 0.09
+        category: LegLeft
+      - !type:RegenerateOrgan
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 0.1
+        probability: 0.09
+        category: HandRight
+      - !type:RegenerateOrgan
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 0.1
+        probability: 0.09
+        category: HandLeft
+      - !type:RegenerateOrgan
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 0.1
+        probability: 0.09
+        category: FootRight
+      - !type:RegenerateOrgan
+        conditions:
+        - !type:ReagentCondition
+          reagent: Somaline
+          min: 0.1
+        probability: 0.09
+        category: FootLeft

@@ -1,0 +1,41 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Objects/Weapons/Melee/cane.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: CaneSheathFilledNanotrasen
+  parent: CaneSheath
+  suffix: Filled, Nanotrasen
+  components:
+  - type: ContainerFill
+    containers:
+      item:
+      - CaneBladeNanotrasen
+
+- type: entity
+  name: cane blade
+  suffix: Nanotrasen
+  parent: BaseItem
+  id: CaneBladeNanotrasen
+  description: A sharp blade with a cane shaped hilt, an old corporate logo is engraved on the blade.
+  components:
+  - type: Tool
+    qualities:
+    - Slicing
+  - type: Sprite
+    sprite: Objects/Weapons/Melee/cane_blade.rsi
+    state: icon
+  - type: MeleeWeapon
+    wideAnimationRotation: 65
+    attackRate: 0.8 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.25 seconds per attack
+    damage:
+      types:
+        Slash: 10
+    soundHit:
+        path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    size: Normal
+    sprite: Objects/Weapons/Melee/cane_blade.rsi
+  - type: Tag
+    tags:
+      - CaneBlade
+  - type: DisarmMalus

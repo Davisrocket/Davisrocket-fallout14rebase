@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_NF/Entities/Clothing/Neck/misc.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckCrucifix
+  name: crucifix
+  description: Damn, it feels good to be so pious.
+  components:
+  - type: Item
+    size: Small
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/crucifix_nf.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/crucifix_nf.rsi
+  - type: ReactionMixer # I'm assuming that this is used to make holy water
+    mixMessage: "bible-mixing-success"
+    reactionTypes:
+    - Holy
+  - type: Tag

@@ -1,0 +1,5 @@
+# fog and haze shader used by ground fog, mist, radiation fog, wildfire smoke and the red cloud
+- type: shader
+  id: Fog
+  kind: source
+  path: "/Textures/_ft14/Shaders/fog.swsl"

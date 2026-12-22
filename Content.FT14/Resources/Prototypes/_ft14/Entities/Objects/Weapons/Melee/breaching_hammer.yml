@@ -1,0 +1,56 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Weapons/Melee/breaching_hammer.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: breaching hammer
+  parent: BaseItem
+  id: SecBreachingHammer
+  description: A large, heavy hammer with a long handle, used for breaking stones or other heavy material such as the skulls of violent criminals, also perfect for forcing your way trough airlocks.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/breaching_hammer_nyano.rsi
+    state: icon
+  - type: Item
+    size: Huge
+  - type: MeleeWeapon
+    attackRate: 0.75 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.3333 seconds per attack
+    range: 1.70
+    damage:
+      types:
+        Blunt: 10
+        Piercing: 3
+        Structural: 10
+    soundHit:
+      path: /Audio/_ft14/Weapons/club_nyano.ogg
+    bluntStaminaDamageFactor: 1.50 # 15 stamina damage
+#  - type: MeleeStaminaCost
+#    swing: 10
+#    wieldCoefficient: 0.5 #if wielded you will only consume 5
+  - type: DamageOtherOnHit
+    staminaCost: 12
+    damage:
+      types:
+        Blunt: 10
+        Piercing: 3
+        Structural: 10
+  - type: Wieldable
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Blunt: 5
+        Piercing: 2
+        Structural: 25
+  - type: Tool
+    qualities:
+      - Prying
+    speedModifier: 0.8
+  - type: Prying
+    pryPowered: !type:Bool true
+    force: !type:Bool true
+    useSound: /Audio/Items/jaws_pry.ogg
+  - type: ToolForcePowered
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/breaching_hammer_nyano.rsi
+    quickEquip: false
+    slots:
+    - back

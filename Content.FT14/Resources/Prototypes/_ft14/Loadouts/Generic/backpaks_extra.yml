@@ -1,0 +1,56 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutLegionBackpackCapeRed
+  dummyEntity: M14LegionBackpackCapeRed
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - CaesarLegion
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionLegate
+        - CaesarLegionCenturion
+        - CaesarLegionOptio
+        - CaesarLegionVeteranDecanus
+        - CaesarLegionPrimeDecanus
+        - CaesarLegionVexillarius
+        - CaesarLegionSpeculatore
+- type: f14LoadoutGear
+  id: MisfitsLoadoutLegionBackpackCapeRed
+  items:
+    - M14LegionBackpackCapeRed
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutLegionBackpackCapeBlack
+  dummyEntity: M14LegionBackpackCapeBlack
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - CaesarLegion
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionLegate
+        - CaesarLegionCenturion
+        - CaesarLegionOptio
+        - CaesarLegionVeteranDecanus
+        - CaesarLegionPrimeDecanus
+        - CaesarLegionVexillarius
+        - CaesarLegionSpeculatore
+- type: f14LoadoutGear
+  id: MisfitsLoadoutLegionBackpackCapeBlack
+  items:
+    - M14LegionBackpackCapeBlack
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}

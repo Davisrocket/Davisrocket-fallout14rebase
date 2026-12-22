@@ -1,0 +1,18 @@
+# #Cythisiax Added - the button the Fan the Hammer trait gives you
+- type: entity
+  id: ActionFanTheHammer
+  name: Fan the Hammer
+  description: Slap the hammer as fast as you can. Your revolver fires twice as fast for 4 seconds, but the shots go all over the place.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    raiseOnUser: true
+    useDelay: 30
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Weapons/Guns/Revolvers/small_revolver.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:FanTheHammerActionEvent
+  parent: BaseAction

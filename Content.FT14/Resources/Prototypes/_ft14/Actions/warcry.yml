@@ -1,0 +1,138 @@
+- type: entity
+  id: ActionLegionWarcry
+  name: Legion Warcry
+  description: Let out a commanding warcry that quickens nearby Legion allies.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 45
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/warcry.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:PerformWarcryActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionTribalWarcry
+  name: Tribal Warcry
+  description: Let out a feral warcry that quickens nearby tribal allies.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 45
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/warcry.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:PerformWarcryActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionMarsWarcry
+  name: Invocation of Mars
+  description: Invoke the god of war to quicken nearby Legion allies.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 45
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/warcry.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:PerformWarcryActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionBrotherhoodWarcry
+  name: Brotherhood Warcry
+  description: Let out an inspirational cry for your brothers.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 45
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/warcry.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:PerformWarcryActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionBwonsamdiDreadRoar
+  name: Dread Roar
+  description: Unleash a grave-shaking roar that briefly stuns nearby living souls.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 55
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/warcry.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:DreadRoarActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionBwonsamdiSoulCompass
+  name: Soul Compass
+  description: Open a map of every critical and dead player soul on the wasteland.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/warcry.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:OpenUiActionEvent
+      key: enum.WastelandMapUiKey.Key
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionBwonsamdiRitualClaim
+  name: Ritual Claim
+  description: Bury a corpse and ferry its soul beyond the veil. This rite grants no reward.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/warcry.png
+      map: [enum.ActionVisuals.Icon]
+  - type: EntityTargetAction
+    event: !type:BwonsamdiRitualClaimActionEvent
+  - type: TargetAction
+    range: 2
+    checkCanAccess: false
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionBwonsamdiMercy
+  name: Mercy of the Loa
+  description: Ask a dead player's soul to return, then fully restore their existing body if they consent.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/warcry.png
+      map: [enum.ActionVisuals.Icon]
+  - type: EntityTargetAction
+    event: !type:BwonsamdiMercyActionEvent
+  - type: TargetAction
+    range: 2
+    checkCanAccess: false
+  parent: BaseAction

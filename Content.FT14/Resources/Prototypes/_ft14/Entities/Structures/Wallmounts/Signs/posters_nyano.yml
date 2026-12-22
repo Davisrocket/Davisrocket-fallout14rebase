@@ -1,0 +1,92 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Structures/Wallmounts/Signs/posters.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: PosterBase
+  id: PosterContrabandAyaya
+  name: "Ayaya Concert Ad"
+  description: "An advertisement for a music concert by local band, Ayaya. Perhaps the bombs dropping before they could perform was a mercy on this area, if the graffiti on its surface is any indication."
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/misc_nyano.rsi
+    state: poster_ayaya
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitDontPanic
+  name: "Don't Panic"
+  description: "A government notice to not panic, it seems they tried to strike an informal, jovial tone while also attempting to ease worries from food riots and worker strikes. It is perhaps the most tone deaf thing you've ever seen from the Old World."
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/Vordenburg_nyano.rsi
+    state: poster_dontpanic
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitBotanyFood
+  name: "Fruit Basket Art"
+  description: "A poster of a beautiful painting of fruit, even a printed copy of this art brightens up the room nicely."
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/Huvy_nyano.rsi
+    state: BotanyFood
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitMoreBread
+  name: "More Bread!"
+  description: "A pre-war government poster encouraging the public to remain calm, as there is plenty of bread available in the food banks. These posters did not manage to keep the peace for long at all."
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/Huvy_nyano.rsi
+    state: MoreBread
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitMedicate
+  name: "Medicate, Chems Ad"
+  description: "Want to impress your friends? Pop a mentat! Just not strong enough to make the team? Nothing buffout can't fix! Feeling down in the dumps? Psycho will get you on your feet! Everything can be fixed with chems!"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/Velcroboy_nyano.rsi
+    state: poster_medicate
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitCornzza
+  name: "Corncob Crust Ad"
+  description: "NEW Cornzza! Corn pizza, with a corncob crust that'll make you say 'why does this exist?' You can barely comprehend the pre-war level of gluttony."
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/rosysyntax_nyano.rsi
+    state: poster_corncobpizza
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitSafetyMothPoisoning
+  name: Bunker Bug - Poisoning
+  description: Four States Commonwealth safety-mascot Bunker Bug™ tells the viewer to be careful of food poisoning, and to always prepare something for digestive trouble, unexpected radiation or toxins.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/safetymoth_nyano.rsi
+    state: safetymoth_1
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitSafetyMothFires
+  name: Bunker Bug - Fires
+  description: Four States Commonwealth safety-mascot Bunker Bug™ promotes safe handling of flammable materials and to keep firefighting equipment within hand reach.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/safetymoth_nyano.rsi
+    state: safetymoth_4
+
+- type: entity
+  parent: PosterBase
+  id: PosterLegitSafetyMothPills
+  name: Bunker Bug - Pill Bottles
+  description: Four States Commonwealth safety-mascot Bunker Bug™ informs the viewer that leaving pills unsupervised on tables could lead to unforeseen consequences. "Hungry critters love to eat everything! Keep your pills safe in crates and pill bottles!"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Posters/safetymoth_nyano.rsi
+    state: safetymoth_9

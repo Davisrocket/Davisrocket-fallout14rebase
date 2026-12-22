@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Neck/ties.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckTieBowTie
+  name: bow tie
+  description: A bow tie. Snazzy!
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Ties/bowtie_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Ties/bowtie_ee.rsi

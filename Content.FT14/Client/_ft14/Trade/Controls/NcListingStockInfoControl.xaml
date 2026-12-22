@@ -1,0 +1,24 @@
+<BoxContainer x:Class="Content.Client._ft14.Trade.Controls.NcListingStockInfoControl" xmlns="https://spacestation14.io"
+              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+              Orientation="Vertical"
+              SeparationOverride="0"
+              HorizontalExpand="True"
+              Margin="0">
+
+    <!-- #Cythisiax Changed - moved to the shared theme colours -->
+    <Label Name="NoStockLabel"
+           Visible="False"
+           HorizontalAlignment="Center"
+           Margin="0 8 0 0" StyleClasses="ThemeText"/>
+
+    <Label Name="RemainingLabel"
+           Visible="False"
+           HorizontalAlignment="Center"
+           Margin="0 2 0 0" StyleClasses="ThemeText"/>
+
+    <Label Name="OwnedLabel"
+           Visible="False"
+           HorizontalAlignment="Center"
+           Margin="0 2 0 0" StyleClasses="ThemeText"/>
+
+</BoxContainer>

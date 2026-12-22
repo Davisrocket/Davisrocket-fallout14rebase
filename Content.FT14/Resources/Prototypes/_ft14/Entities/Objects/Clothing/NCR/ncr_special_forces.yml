@@ -1,0 +1,131 @@
+# #Cythisiax Added - NCR special forces combat armor set, suggestion 86
+
+# #Cythisiax Changed - every enlisted could grab this and it beat the tier 2 and 3 armor, so it's now the same as the other tier 1 combat armor
+- type: entity
+  parent: N14ClothingOuterCombatArmorMK2
+  id: MisfitsClothingOuterNCRSpecialForcesArmor
+  name: NCR special forces combat armor
+  description: Combat armor issued to NCR special forces teams, with a reinforced chest plate and tan trim.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/NCR/ncr_special_forces_armor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/NCR/ncr_special_forces_armor.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.75
+        Slash: 0.75
+        Piercing: 0.70
+        Heat: 0.70
+    priceMultiplier: 0.6
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+# Officer cut with a skirt for the XO and CO
+- type: entity
+  parent: MisfitsClothingOuterNCRSpecialForcesArmor
+  id: MisfitsClothingOuterNCRSpecialForcesArmorSkirt
+  name: NCR special forces officer combat armor
+  description: The officer cut of the NCR special forces combat armor with a skirt, worn by the XO and CO, with heavier plating.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/NCR/ncr_special_forces_armor_skirt.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/NCR/ncr_special_forces_armor_skirt.rsi
+  # #Cythisiax Changed - XO and CO only, so it keeps the old stronger numbers, about the same as the command armor
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.65
+        Piercing: 0.55
+        Heat: 0.55
+    priceMultiplier: 0.6
+  - type: ExplosionResistance
+    damageCoefficient: 0.75
+
+# Plain combat helmet Mk2 stats
+- type: entity
+  parent: N14ClothingHeadHatCombatHelmetMK2
+  id: MisfitsClothingHeadHelmetNCRSpecialForces
+  name: NCR special forces combat helmet
+  description: A tough combat helmet worn by NCR special forces operators.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/NCR/ncr_special_forces_helmet.rsi
+  # #Cythisiax Fixed - closed helmets and hoods hide hair, the HidesHair tag alone does nothing here (issue 159)
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+  - type: Tag # #Cythisiax Fixed - closed helmet covers hair again, the other two tags are kept from the base hat
+    tags:
+    - HidesHair
+    - ClothMade
+    - WhitelistChameleon
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/NCR/ncr_special_forces_helmet.rsi
+
+# Same helmet with a welding visor so it also guards the eyes from flashes
+- type: entity
+  parent: MisfitsClothingHeadHelmetNCRSpecialForces
+  id: MisfitsClothingHeadHelmetNCRSpecialForcesVisor
+  name: NCR special forces visor helmet
+  description: An NCR special forces combat helmet fitted with a welding visor to shield the eyes from bright flashes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/NCR/ncr_special_forces_helmet_visor.rsi
+  - type: Tag # #Cythisiax Fixed - closed helmet covers hair again, the other two tags are kept from the base hat
+    tags:
+    - HidesHair
+    - ClothMade
+    - WhitelistChameleon
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/NCR/ncr_special_forces_helmet_visor.rsi
+  - type: FlashImmunity
+  - type: EyeProtection
+
+- type: entity
+  parent: N14ClothingMaskDesertMask
+  id: MisfitsClothingMaskNCRSpecialForces
+  name: NCR special forces face mask
+  description: A cloth face mask that keeps the dust and sand out, worn by NCR special forces.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Mask/NCR/ncr_special_forces_mask.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Mask/NCR/ncr_special_forces_mask.rsi
+
+- type: entity
+  parent: N14ClothingHandsGlovesNCR
+  id: MisfitsClothingHandsGlovesNCRSpecialForces
+  name: NCR special forces combat gloves
+  description: Padded combat gloves issued to NCR special forces operators.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Hands/NCR/ncr_special_forces_gloves.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Hands/NCR/ncr_special_forces_gloves.rsi
+
+# Non filled combat boots so they spawn without a knife inside
+- type: entity
+  parent: N14ClothingBootsCombat
+  id: MisfitsClothingShoesBootsNCRSpecialForces
+  name: NCR special forces combat boots
+  description: Sturdy combat boots made for long patrols deep in the wasteland.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Shoes/NCR/ncr_special_forces_boots.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Shoes/NCR/ncr_special_forces_boots.rsi
+
+- type: entity
+  parent: N14ClothingUniformNCRDesert
+  id: MisfitsClothingUniformNCRSpecialForces
+  name: NCR special forces uniform
+  description: A hard wearing uniform worn under the armor of NCR special forces teams.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/NCR/ncr_special_forces_uniform.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/NCR/ncr_special_forces_uniform.rsi

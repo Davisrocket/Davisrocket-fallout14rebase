@@ -1,0 +1,17 @@
+- type: species
+  id: Ghoul
+  name: species-name-ghoul
+  roundStart: true
+  order: 1 # #Misfits Change: sort after Human
+  prototype: N14MobGhoul
+  dollPrototype: F14AppearanceGhoul
+  skinColoration: HumanToned
+  minAge: 18 # Corvax-Change
+  oldAge: 250 # Corvax-Change
+  maxAge: 300 # Corvax-Change
+# The lack of a layer means that
+# this person cannot have round-start anything
+# applied to that layer. It has to instead
+# be defined as a 'custom base layer'
+# in either the mob's starting marking prototype,
+# or it has to be added in C#.

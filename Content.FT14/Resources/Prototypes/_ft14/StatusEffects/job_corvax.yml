@@ -1,0 +1,311 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/StatusEffects/job.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconKhan
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: Khan
+
+# #Misfits Change - Eighties icon now uses its own RSI state (I-80 highway shield design).
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconEighties
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: eighties
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconBosMCommander
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: bosMCommander
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconBosMKnight
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: bosMKnight
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconBosMPaladin
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: bosMPaladin
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconBosMScriptor
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: bosMScriptor
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconBosMSquire
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: bosMSquire
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNcrCadet
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: ncrCadet
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNcrLeader
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: ncrLeader
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNcrMedic
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: ncrMedic
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNcrSerg
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: ncrSerg
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNcrSoldier
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: ncrSoldier
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNcrSpec
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: ncrSpec
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNcrRanger
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: ncrRanger
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTownDeputy
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townDeputy
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTownMayor
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townMayor
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTownMechanic
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townMechanic
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTownMedic
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townMedic
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTownPerson
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townPerson
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTownReporter
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townReporter
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTownSheriff
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townSheriff
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTownShopKeeper
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townShopKeeper
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTribal
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: tribal
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTribalFarmer
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: tribalFarmer
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTribalLeader
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: tribalLeader
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconTribalMedic
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: tribalMedic
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconVaulDweller
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: vaulDweller
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconVaultEngineer
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: vaultEngineer
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconVaultMedic
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: vaultMedic
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconVaultOverseer
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: vaultOverseer
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconVaultSecurity
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: vaultSecurity
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconWastelandChaplain
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: wastelandChaplain
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconWastelander
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: wastelander
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconWastelandFarmer
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: wastelandFarmer
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconlegionerRecruit
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: legionerRecruit
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconlegionerWarrior
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: legionerWarrior
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconlegionerVeteran
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: legionerVeteran
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconlegionerDean
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: dean
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconlegionerVenator
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: venator
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconlegionerCenturion
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: centurion
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNCRPrisoner
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: Prisoner
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconRabMBos
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: Serf
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconLegionSlave
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: Slave
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNCRMPInvestegator
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: investigator

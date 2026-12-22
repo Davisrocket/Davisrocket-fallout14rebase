@@ -1,0 +1,23 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Flavors/flavors.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: flavor
+  id: seeds
+  flavorType: Base
+  description: flavor-base-seeds
+
+- type: flavor
+  id: vanilla
+  flavorType: Complex
+  description: flavor-complex-vanilla
+
+- type: flavor
+  id: sublime
+  flavorType: Complex
+  description: flavor-complex-sublime
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: flavor
+  id: corncob
+  flavorType: Complex
+  description: flavor-complex-corncob

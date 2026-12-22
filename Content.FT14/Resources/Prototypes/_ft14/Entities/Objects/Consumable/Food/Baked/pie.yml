@@ -1,0 +1,137 @@
+# Im fixing and migrating chocolate recipes from _Nuclear14
+
+- type: entity
+  name: chocolate lava tart
+  parent: N14CookedFoodPieBase
+  id: N14CookedFoodTartCoco # tmp, changing ID means replacing prototype in all map files!
+  description: A tasty dessert made of chocolate, with a liquid core.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - chocolate
+  - type: Sprite
+    state: cocolava
+  - type: Solution
+    solution:
+      maxVol: 26
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 15
+      - ReagentId: Theobromine
+        Quantity: 2
+
+- type: entity
+  parent: [N14CookedFoodPieBase, BaseSlicingRefinableFood]
+  id: MisfitsFoodTourtiere
+  name: tourtiere
+  description: Looks like Christmas came early!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: tourtiere
+  - type: ToolRefinable
+    refineResult:
+    - id: MisfitsFoodTourtiereSlice
+      amount: 4
+  - type: Solution
+    solution:
+      maxVol: 40
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 20
+      - ReagentId: Protein
+        Quantity: 10
+      - ReagentId: Vitamin
+        Quantity: 5
+  - type: FlavorProfile
+    flavors:
+    - tourtiere
+    - meaty
+  - type: Tag
+    tags:
+    - Meat
+    - Pie
+
+- type: entity
+  parent: N14CookedFoodPieSliceBase
+  id: MisfitsFoodTourtiereSlice
+  name: slice of tourtiere
+  description: A wedge of spiced meat pie.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: tourtiere-slice
+  - type: Solution
+    solution:
+      maxVol: 10
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 5
+      - ReagentId: Protein
+        Quantity: 2.5
+      - ReagentId: Vitamin
+        Quantity: 1.25
+  - type: FlavorProfile
+    flavors:
+    - tourtiere
+    - meaty
+  - type: Tag
+    tags:
+    - Meat
+    - Pie
+    - Slice
+
+- type: entity
+  parent: [N14CookedFoodPieBase, BaseSlicingRefinableFood]
+  id: MisfitsFoodButterTarts
+  name: tin of butter tarts
+  description: A tin of gooey little tarts.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: buttertarts
+  - type: ToolRefinable
+    refineResult:
+    - id: MisfitsFoodButterTart
+      amount: 4
+  - type: Solution
+    solution:
+      maxVol: 32
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 16
+      - ReagentId: Sugar
+        Quantity: 8
+      - ReagentId: MapleSyrup
+        Quantity: 4
+  - type: FlavorProfile
+    flavors:
+    - buttertart
+    - sweet
+  - type: Tag
+    tags:
+    - Pie
+
+- type: entity
+  parent: N14CookedFoodBakedBase
+  id: MisfitsFoodButterTart
+  name: butter tart
+  description: Its going to drip on your shirt, get over it.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: buttertart
+  - type: Solution
+    solution:
+      maxVol: 8
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 4
+      - ReagentId: Sugar
+        Quantity: 2
+      - ReagentId: MapleSyrup
+        Quantity: 1
+  - type: FlavorProfile
+    flavors:
+    - buttertart
+    - sweet

@@ -1,0 +1,25 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Neck/mantles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckOldMantle
+  name: old wrap
+  description: A tattered fabric wrap, faded over the years. Smells faintly of cigars.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/mantles/oldmantle.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/mantles/oldmantle.rsi
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckUnathiMantle
+  name: hide mantle
+  description: A rather grisly selection of cured hides and skin, sewn together to form a ragged mantle.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/mantles/unathimantle_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/mantles/unathimantle_ee.rsi

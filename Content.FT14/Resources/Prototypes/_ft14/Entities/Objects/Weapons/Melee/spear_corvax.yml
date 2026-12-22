@@ -1,0 +1,26 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Objects/Weapons/Melee/spear.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: Spear
+  id: N14PilumSpear
+  name: pilum
+  description: An ancient spear of the Roman Empire, now used by the Legion.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/pilum.rsi
+    netsync: false
+    state: spear
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Piercing: 40
+  - type: MeleeWeapon
+    damage:
+      types:
+        Piercing: 24
+  - type: GrantActionOnWield       # Misfits Add
+    actions: [ MisfitsActionMeleeCharge ]
+  - type: SolutionContainerVisuals
+    inHandsMaxFillLevels: 0
+    equippedMaxFillLevels: 0

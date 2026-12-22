@@ -1,0 +1,303 @@
+- type: construction
+  id: N14TableDeskSchoolDamaged
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableDeskSchoolDamaged
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/schooldesk.rsi
+    state: desk_2
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableWoodEnd
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableWoodEnd
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/tables.rsi
+    state: table_wood_end
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableWoodRound
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableWoodRound
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/tables.rsi
+    state: table_wood_round
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableWoodSquare
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableWoodSquare
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/tables.rsi
+    state: table_wood_square
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableWoodLow
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableWoodLow
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/tables.rsi
+    state: table_wood_low
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableWoodStand
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableWoodStand
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/tables.rsi
+    state: table_wood_stand
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableWoodCabledrum
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableWoodCabledrum
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/tables.rsi
+    state: cable_reel
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableDeskWood
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableDeskWood
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/desks.rsi
+    state: desk_wood
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableDeskWood2
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableDeskWood2
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/64x64_furniture.rsi
+    state: desk_wood
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableDeskWoodSmall
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableDeskWoodSmall
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/64x64_furniture.rsi
+    state: desk_wood_small
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableCasinoCards
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableCasinoCards
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/64x64_furniture.rsi
+    state: table_cards
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableCasinoPool
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableCasinoPool
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/64x64_furniture.rsi
+    state: table_pool
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableWoodenOvalWide
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableWoodenOvalWide
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/64x64_furniture.rsi
+    state: table_wood_wide_oval
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableWoodenSquareWide
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableWoodenSquareWide
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/64x64_furniture.rsi
+    state: table_wood_wide_square
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableCounterCraft
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableCounterCraft
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/counters.rsi
+    state: craft_counter
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableCounterCraftBend
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableCounterCraftBend
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/counters.rsi
+    state: craft_counter_bend
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableCounterCraftIntersect
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableCounterCraftIntersect
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/counters.rsi
+    state: craft_counter_intersect
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableCounterCraftCross
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableCounterCraftCross
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/counters.rsi
+    state: craft_counter_cross
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false
+
+- type: construction
+  id: N14TableCasinoDice
+  graph: N14WoodTableRecipes
+  startNode: start
+  targetNode: TableCasinoDice
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/tables.rsi
+    state: dice_dirty
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false

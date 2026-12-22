@@ -1,0 +1,300 @@
+- type: stack
+  id: Circuitry
+  name: f14-stack-circuitry-name
+  icon: { sprite: _ft14/Objects/Misc/materials.rsi, state: circuits_3 }
+  spawn: N14MaterialCircuitry1
+  maxCount: 15
+
+- type: stack
+  id: BrahminHide
+  name: f14-stack-brahminhide-name
+  icon: { sprite: _ft14/Objects/Misc/mob_drops.rsi, state: hide_brahmin_2 }
+  spawn: N14MaterialBrahminHide1
+  maxCount: 4
+  itemSize: 1
+
+- type: stack
+  id: N14Gunpowder
+  name: f14-stack-n14gunpowder-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: powder_lead }
+  spawn: N14Gunpowder1
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: N14Paper
+  name: f14-stack-n14paper-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/clutter.rsi", state: paper }
+  spawn: N14Paper1
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: N14Timber
+  name: f14-stack-n14timber-name
+  icon: { sprite: "_ft14/Structures/Decoration/flora.rsi", state: tree_timber }
+  spawn: N14FloraLogTimber
+  maxCount: 6
+  itemSize: 1
+
+- type: stack
+  id: Compost
+  name: f14-stack-compost-name
+  icon: { sprite: "_ft14/Objects/Misc/crafting_material.rsi", state: compost }
+  spawn: N14CompostRotted
+  maxCount: 5
+  itemSize: 1
+
+- type: stack
+  id: Leather
+  name: f14-stack-leather-name
+  icon: { sprite: _ft14/Objects/Misc/materials.rsi, state: leather_3 }
+  spawn: N14MaterialLeather1
+  maxCount: 15
+  itemSize: 1
+
+- type: stack
+  id: RawLeather
+  name: f14-stack-rawleather-name
+  icon: { sprite: _ft14/Objects/Misc/materials.rsi, state: raw_leather_2 }
+  spawn: N14MaterialRawLeather1
+  maxCount: 15
+  itemSize: 1
+
+- type: stack
+  id: AntChitin
+  name: f14-stack-antchitin-name
+  icon: { sprite: _ft14/Objects/Misc/mob_drops.rsi, state: chitin_3 }
+  spawn: N14MaterialAntChitin1
+  maxCount: 3
+  itemSize: 1
+
+- type: stack
+  id: Thread
+  name: f14-stack-thread-name
+  icon: { sprite: /Textures/_ft14/Objects/Misc/materials.rsi, state: thread }
+  spawn: N14MaterialThread1
+  maxCount: 10
+  itemSize: 1
+
+# Ores
+- type: stack
+  id: N14LeadOre
+  name: f14-stack-n14leadore-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: lead }
+  spawn: N14LeadOre1
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: N14CopperOre
+  name: f14-stack-n14copperore-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: copper }
+  spawn: N14CopperOre1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14IronOre
+  name: f14-stack-n14ironore-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: iron }
+  spawn: N14IronOre1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14GoldOre
+  name: f14-stack-n14goldore-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: gold }
+  spawn: N14GoldOre1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14SilverOre
+  name: f14-stack-n14silverore-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: silver }
+  spawn: N14SilverOre1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: SulfurOre
+  name: f14-stack-sulfurore-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: sulfur }
+  spawn: SulfurOre1
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: FertilizerOre
+  name: f14-stack-fertilizerore-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/crafting_material.rsi", state: ore_fertilizer }
+  spawn: FertilizerOre1
+  maxCount: 10
+  itemSize: 1 # Misfits Fix - re-enabled fertilizer ore stack
+
+
+# Metals etc
+- type: stack
+  id: Lead
+  name: f14-stack-lead-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: ingot_lead }
+  spawn: N14IngotLead1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: Aluminum
+  name: f14-stack-aluminum-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: ingot_aluminum }
+  spawn: N14IngotAluminum1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14Copper
+  name: f14-stack-n14copper-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: ingot_copper }
+  spawn: N14IngotCopper1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14Brass
+  name: f14-stack-n14brass-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: ingot_brass }
+  spawn: N14IngotBrass1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14Gold
+  name: f14-stack-n14gold-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: ingot_gold }
+  spawn: N14IngotGold1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14Iron
+  name: f14-stack-n14iron-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: ingot_iron }
+  spawn: N14IngotIron1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14Silver
+  name: f14-stack-n14silver-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: ingot_silver }
+  spawn: N14IngotSilver1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: Sulfur
+  name: f14-stack-sulfur-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: powder_brass }
+  spawn: SulfurPowder1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: Charcoal
+  name: f14-stack-charcoal-name
+  icon: { sprite: /Textures/_ft14/Objects/Misc/materials.rsi, state: powder_lead }
+  spawn: Charcoal1
+  maxCount: 30
+  itemSize: 1
+
+#Scrap
+- type: stack
+  id: N14ScrapElectronic
+  name: f14-stack-n14scrapelectronic-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: scrap_electronic_2 }
+  spawn: N14ScrapElectronic1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14ScrapSteel
+  name: f14-stack-n14scrapsteel-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: scrap_steel_2 }
+  spawn: N14ScrapSteel1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14ScrapGold
+  name: f14-stack-n14scrapgold-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: scrap_gold }
+  spawn: N14ScrapGold1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14ScrapCopper
+  name: f14-stack-n14scrapcopper-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: scrap_copper }
+  spawn: N14ScrapCopper1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14ScrapBrass
+  name: f14-stack-n14scrapbrass-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: scrap_brass }
+  spawn: N14ScrapBrass1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14Scrap
+  name: f14-stack-n14scrap-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: scrap_3 }
+  spawn: N14Scrap1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14ScrapLead
+  name: f14-stack-n14scraplead-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: scrap_lead }
+  spawn: N14ScrapLead1
+  maxCount: 30
+  itemSize: 1
+
+# #Misfits Add: Construction materials for building
+- type: stack
+  id: N14Cement
+  name: f14-stack-n14cement-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: powder_brass }
+  spawn: N14MaterialCement1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14Concrete
+  name: f14-stack-n14concrete-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: scrap_3 }
+  spawn: N14MaterialConcrete1
+  maxCount: 30
+  itemSize: 1
+
+- type: stack
+  id: N14Brick
+  name: f14-stack-n14brick-name
+  icon: { sprite: "/Textures/_ft14/Objects/Misc/materials.rsi", state: scrap_copper }
+  spawn: N14MaterialBrick1
+  maxCount: 30
+  itemSize: 1
+
+# #Misfits Add: Legendary tribal hunt material stack.
+- type: stack
+  id: TribalLegendaryLeather
+  name: f14-stack-triballegendaryleather-name
+  icon: { sprite: /Textures/_ft14/Objects/Misc/materials.rsi, state: leather_3 }
+  spawn: TribalLegendaryLeather
+  maxCount: 10
+  itemSize: 1

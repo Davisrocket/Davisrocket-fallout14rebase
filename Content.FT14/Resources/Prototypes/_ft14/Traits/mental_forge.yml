@@ -1,0 +1,22 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Forge/Traits/mental.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: trait
+  id: N14PetDogLegion  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetDogLegion
+  description: trait-description-N14PetDogLegion
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory; #Misfits Change - moved from Mental to Pets tab; job restriction (Houndmaster + Legion ranks) retained
+# #Qevie Edited - job restriction lifted by virtue of legion playerbase demand.
+  requirements:
+    - !type:CharacterDepartmentRequirement
+      departments:
+       - CaesarLegion
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+       - CaesarLegionSlave
+  cost: -6
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerDogLegion

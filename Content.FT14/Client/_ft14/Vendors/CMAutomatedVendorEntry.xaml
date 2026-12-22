@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- #Cythisiax Added - ported from fork Content.Client/_RMC/Vendors/CMAutomatedVendorEntry.xaml (x:Class added: FT14 XAML needs it) -->
+<PanelContainer xmlns="https://spacestation14.io" x:Class="Content.Client._ft14.Vendors.CMAutomatedVendorEntry"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" HorizontalExpand="True">
+  <BoxContainer Orientation="Horizontal" SeparationOverride="8" HorizontalExpand="True">
+    <TextureRect Name="ItemIcon" SetSize="40 40" Stretch="KeepAspectCentered" />
+    <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+      <Label Name="NameLabel" HorizontalExpand="True" />
+      <Label Name="DetailLabel" />
+    </BoxContainer>
+    <Button Name="ActionButton" MinWidth="90" />
+  </BoxContainer>
+</PanelContainer>

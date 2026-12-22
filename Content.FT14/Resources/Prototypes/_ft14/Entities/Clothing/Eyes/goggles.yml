@@ -1,0 +1,18 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Eyes/goggles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# Night Vision Goggles
+- type: entity
+  parent: ClothingEyesBase
+  id: ClothingEyesNightVisionGoggles
+  name: night vision goggles
+  description: An advanced heads-up display which provides id data and vision in complete darkness.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Goggles/nightvision.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Goggles/nightvision.rsi
+  - type: SwitchableNightVision
+    isEquipment: true
+  - type: IdentityBlocker
+    coverage: EYES

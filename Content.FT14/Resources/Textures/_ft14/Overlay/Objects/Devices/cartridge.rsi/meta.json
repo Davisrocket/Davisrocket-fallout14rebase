@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from vgstation at https://github.com/vgstation-coders/vgstation13/commit/1cdfb0230cc96d0ba751fa002d04f8aa2f25ad7d and tgstation at tgstation at https://github.com/tgstation/tgstation/commit/0c15d9dbcf0f2beb230eba5d9d889ef2d1945bb8, cart-log made by Skarletto (github), cart-sec made by dieselmohawk (discord), cart-nav, cart-med made by ArchRBX (github) | Fork-only states (cart-a, cart-b, cart-c, cart-ce, cart-chem, cart-clown, cart-cmo, cart-e, cart-eye, cart-h, cart-hos, cart-j, cart-lib, cart-m, cart-mi, cart-q, cart-rd, cart-s, cart-tear, cart-tox, cart-psi) from fallout14: Taken from vgstation at https://github.com/vgstation-coders/vgstation13/commit/1cdfb0230cc96d0ba751fa002d04f8aa2f25ad7d and tgstation at tgstation at https://github.com/tgstation/tgstation/commit/0c15d9dbcf0f2beb230eba5d9d889ef2d1945bb8, cart-log made by Skarletto (github), cart-sec made by dieselmohawk (discord), cart-nav, cart-med made by ArchRBX (github), cart-psi made by CerberusWolfie (github/discord)",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "cart"
+    },
+    {
+      "name": "cart-log"
+    },
+    {
+      "name": "cart-med"
+    },
+    {
+      "name": "cart-nav"
+    },
+    {
+      "name": "cart-sec"
+    },
+    {
+      "name": "cart-y"
+    },
+    {
+      "name": "cart-a"
+    },
+    {
+      "name": "cart-b"
+    },
+    {
+      "name": "cart-c"
+    },
+    {
+      "name": "cart-ce"
+    },
+    {
+      "name": "cart-chem"
+    },
+    {
+      "name": "cart-clown"
+    },
+    {
+      "name": "cart-cmo"
+    },
+    {
+      "name": "cart-e"
+    },
+    {
+      "name": "cart-eye"
+    },
+    {
+      "name": "cart-h"
+    },
+    {
+      "name": "cart-hos"
+    },
+    {
+      "name": "cart-j"
+    },
+    {
+      "name": "cart-lib"
+    },
+    {
+      "name": "cart-m"
+    },
+    {
+      "name": "cart-mi"
+    },
+    {
+      "name": "cart-q"
+    },
+    {
+      "name": "cart-rd"
+    },
+    {
+      "name": "cart-s"
+    },
+    {
+      "name": "cart-tear"
+    },
+    {
+      "name": "cart-tox"
+    },
+    {
+      "name": "cart-psi"
+    }
+  ]
+}

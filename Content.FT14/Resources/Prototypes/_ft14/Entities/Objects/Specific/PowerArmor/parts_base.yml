@@ -1,0 +1,112 @@
+# #Cythisiax Added - Base prototypes for modular power armour parts. Model sets are generated into
+# parts_generated.yml by Tools/f14port/pa_frame_gen.py.
+
+- type: entity
+  abstract: true
+  parent: BaseItem
+  id: BasePowerArmorPart
+  name: power armor part
+  description: A piece of power armor plating. It fits onto a power armor frame at a power armor station.
+  components:
+  - type: Item
+    size: Large
+  - type: Damageable
+  - type: Repairable
+    fuelCost: 10
+    doAfterDelay: 6
+    qualityNeeded: Welding
+  - type: StaticPrice
+    price: 250
+  - type: Tag
+    tags:
+    - PowerArmorPart
+
+- type: entity
+  abstract: true
+  parent: BasePowerArmorPart
+  id: BasePowerArmorPartHelmet
+  name: power armor helmet
+  components:
+  - type: Item
+    size: Normal
+  - type: PowerArmorPart
+    slot: Helmet
+    maxIntegrity: 50
+  - type: Tag
+    tags:
+    - PowerArmorPart
+    - PowerArmorPartHelmet
+
+- type: entity
+  abstract: true
+  parent: BasePowerArmorPart
+  id: BasePowerArmorPartTorso
+  name: power armor torso
+  components:
+  - type: Item
+    size: Huge
+  - type: PowerArmorPart
+    slot: Torso
+    maxIntegrity: 175
+  - type: StaticPrice
+    price: 500
+  - type: Tag
+    tags:
+    - PowerArmorPart
+    - PowerArmorPartTorso
+
+- type: entity
+  abstract: true
+  parent: BasePowerArmorPart
+  id: BasePowerArmorPartArmLeft
+  name: power armor left arm
+  components:
+  - type: PowerArmorPart
+    slot: LeftArm
+    maxIntegrity: 62.5
+  - type: Tag
+    tags:
+    - PowerArmorPart
+    - PowerArmorPartArmLeft
+
+- type: entity
+  abstract: true
+  parent: BasePowerArmorPart
+  id: BasePowerArmorPartArmRight
+  name: power armor right arm
+  components:
+  - type: PowerArmorPart
+    slot: RightArm
+    maxIntegrity: 62.5
+  - type: Tag
+    tags:
+    - PowerArmorPart
+    - PowerArmorPartArmRight
+
+- type: entity
+  abstract: true
+  parent: BasePowerArmorPart
+  id: BasePowerArmorPartLegLeft
+  name: power armor left leg
+  components:
+  - type: PowerArmorPart
+    slot: LeftLeg
+    maxIntegrity: 75
+  - type: Tag
+    tags:
+    - PowerArmorPart
+    - PowerArmorPartLegLeft
+
+- type: entity
+  abstract: true
+  parent: BasePowerArmorPart
+  id: BasePowerArmorPartLegRight
+  name: power armor right leg
+  components:
+  - type: PowerArmorPart
+    slot: RightLeg
+    maxIntegrity: 75
+  - type: Tag
+    tags:
+    - PowerArmorPart
+    - PowerArmorPartLegRight

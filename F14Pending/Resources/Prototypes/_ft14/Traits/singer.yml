@@ -1,0 +1,22 @@
+# #Cythisiax Added - 16a: the Singer trait stays pending. Singing needs an Instrument component and the MIDI bound UI
+# (enum.InstrumentUiKey.Key + ActivatableUI) on the character; the fork's species base had that UI, Wizden's species_base.yml
+# has none, and AddComponentSpecial cannot add a second UserInterface to a mob that already has one. Port it together with
+# the UI on the species base, a SingerInstrument prototype, the Play MIDI action and a client/server pair of systems.
+
+- type: trait
+  id: N14Singer  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Singer
+  description: trait-description-N14Singer
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: Singer
+          proto: NormalSinger
+      removeExisting: false
+  cost: 0
+  category: Auditory
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14Muted

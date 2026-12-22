@@ -1,0 +1,12 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Eyes/misc.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingEyesBlindfold
+  id: ClothingEyesBlindfoldColor
+  suffix: colorable
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Misc/blindfold_color_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Misc/blindfold_color_ee.rsi

@@ -1,0 +1,29 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Consumable/Food/snacks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: baked cheese platter
+  parent: FoodBakingBase
+  id: FoodMothBakedCheesePlatter
+  description: A favourite for sharing. Usually served with crispy bread slices for dipping, because the only thing better than good cheese is good cheese on bread.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - cheesy
+      - bread
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Snacks/moth_nyano.rsi
+    state: bakedcheeseplatter
+  - type: Solution
+    solution:
+        maxVol: 25
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 16
+        - ReagentId: Vitamin
+          Quantity: 5
+        - ReagentId: Protein
+          Quantity: 2
+  - type: Tag
+    tags:
+      - ClothMade # Mothic Food

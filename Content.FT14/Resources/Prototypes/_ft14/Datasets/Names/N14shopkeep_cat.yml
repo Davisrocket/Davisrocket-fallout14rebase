@@ -1,0 +1,8 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Datasets/Names/N14shopkeep_cat.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: localizedDataset
+  id: names_N14shopkeep_cat
+  values:
+    prefix: f14-dataset-names-n14shopkeep-cat-
+    count: 21

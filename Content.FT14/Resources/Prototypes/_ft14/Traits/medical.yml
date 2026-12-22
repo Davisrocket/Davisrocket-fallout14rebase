@@ -1,0 +1,87 @@
+# #Misfits Change - Ported from Delta-V: chronic pain trait
+
+- type: trait
+  id: FiremanCarry  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-FiremanCarry
+  description: trait-description-FiremanCarry
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: CanFiremanCarry
+
+      removeExisting: false
+  cost: -2
+
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerGuard
+        - FollowerVolunteer
+        - SuperMutantFollowerDoctor
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+
+- type: trait
+  id: ChronicPain  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-ChronicPain
+  description: trait-description-ChronicPain
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: ChronicPain
+
+      removeExisting: false
+  cost: 2
+
+  category: Physical
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - IPC
+
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - IPC
+
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - IPC
+
+- type: trait
+  id: MisfitsFeralRage  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-MisfitsFeralRage
+  description: trait-description-MisfitsFeralRage
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: FeralGhoulifyOverTime
+      removeExisting: false
+  cost: 4
+  category: Physical
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Ghoul
+        - GhoulGlowing

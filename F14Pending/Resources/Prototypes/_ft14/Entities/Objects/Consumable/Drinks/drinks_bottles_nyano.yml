@@ -1,0 +1,16 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Consumable/Drinks/drinks_bottles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: DrinkHolyWaterFull
+  name: flask of holy water
+  description: A flask of holy water.
+  components:
+  - type: Solution
+    solution:
+        reagents:
+        - ReagentId: HolyWater
+          Quantity: 100
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Drinks/flaskholywater.rsi

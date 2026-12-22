@@ -1,0 +1,58 @@
+# #Cythisiax Added - the glowing one, a huge irradiated ghoul that leads the ghoul expeditions
+
+- type: entity
+  parent: N14MobGhoulFeralReaver
+  id: M14MobGhoulGlowingOneBoss
+  name: the glowing one
+  description: A ghoul swollen with radiation, its skin blazing a sickly green. Everything near it feels the heat of its rot.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: glowghoul
+      sprite: _ft14/Mobs/Ghouls/glowghoul.rsi
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: glowghoul
+      Critical:
+        Base: glowghoul
+      Dead:
+        Base: dead
+  - type: PointLight
+    radius: 4
+    energy: 2
+    color: "#79d34f"
+  - type: RadiationSource
+    intensity: 1
+    slope: 0.5
+
+# #Cythisiax Added - the lockdown sentry, a sentry bot that locks down the robot expeditions
+# The parent already has its own sprite, gatling laser and a main point light the overload system controls.
+- type: entity
+  parent: N14MobRobotSentryBot
+  id: M14MobRobotSentryBoss
+  name: lockdown sentry
+  description: A pre-war sentry bot that never stood down. Its plating is scorched and its optics glare a steady, hateful red.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: PointLight
+    enabled: true
+    radius: 4
+    energy: 2
+    color: "#ff2a2a"
+
+# #Cythisiax Added - the matriarch, a huge albino deathclaw that rules the deathclaw expeditions
+- type: entity
+  parent: N14MobDeathclawAlbino
+  id: M14MobDeathclawMatriarchBoss
+  name: the matriarch
+  description: A scarred pale deathclaw, larger than any of her brood. She guards this place and she wants you out of it.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: PointLight
+    radius: 3
+    energy: 1.5
+    color: "#e8a050"

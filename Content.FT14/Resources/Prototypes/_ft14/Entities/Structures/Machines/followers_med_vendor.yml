@@ -1,0 +1,137 @@
+# #Cythisiax Added - Followers rep proposal. A med vendor in the clinic's public area so outsiders can buy
+# meds when no Followers are on, instead of breaking in. It has no power or damage, so it works in a blackout
+# and can't be smashed. Selling meds into it refills its stock up to where it started.
+# Followers can restock it but get no caps for doing so, so they can't farm caps off their own meds
+- type: entity
+  id: MisfitsFollowersMedVendor
+  parent: Trademachine
+  name: Followers clinic dispensary
+  description: A sturdy dispensary the Followers keep stocked for anyone who needs patching up. Pay in caps, or sell spare meds back to fill its shelves.
+  suffix: Followers, restock vendor
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/VendingMachines/medical.rsi
+    layers:
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.Base"]
+    - state: "normal-unshaded"
+      map: ["enum.VendingMachineVisualLayers.BaseUnshaded"]
+      shader: unshaded
+  - type: PointLight
+    radius: 2.5
+    energy: 1
+    color: "#7fd1ff"
+  - type: NcStore
+    buyPresets:
+    - FollowersMed_Buy
+    sellPresets:
+    - FollowersMed_Sell
+  - type: MisfitsRestockVendor
+    noPayDepartment: FollowersOfTheApocalypse
+
+# What players buy. count is the stock for the round, amount is how many come per purchase
+- type: storeCategoryStructured
+  id: FollowersMedBuy_Medicine
+  name: "Medicine"
+  entries:
+  - proto: N14Stimpak
+    price: 35
+    count: 10
+  - proto: N14HealingPowder
+    price: 30
+    count: 5
+  - proto: N14HealingPoultice
+    price: 40
+    count: 5
+  - proto: Brutepack
+    amount: 1 # #Cythisiax Fixed - lets people buy one pack at a time
+    price: 7 # #Cythisiax Fixed - same per piece price as before
+    count: 50 # #Cythisiax Fixed - same total stock as the old 5 packs
+  - proto: Ointment
+    amount: 1 # #Cythisiax Fixed - lets people buy one at a time
+    price: 7 # #Cythisiax Fixed - same per piece price as before
+    count: 50 # #Cythisiax Fixed - same total stock as the old 5 packs
+  - proto: N14CleanGauze10
+    amount: 1 # #Cythisiax Fixed - lets people buy one at a time
+    price: 5 # #Cythisiax Fixed - same per piece price as before
+    count: 50 # #Cythisiax Fixed - same total stock as the old 5 packs
+  - proto: N14Med-X
+    price: 150
+    count: 3
+  - proto: N14Bitterdrink
+    price: 100
+    count: 3
+  - proto: N14Antidote
+    price: 35
+    count: 6
+
+- type: storeCategoryStructured
+  id: FollowersMedBuy_Radiation
+  name: "Radiation"
+  entries:
+  - proto: N14RadAwayInhaler
+    price: 40
+    count: 10
+  - proto: N14RadXPill
+    price: 10
+    count: 10
+
+- type: storeCategoryStructured
+  id: FollowersMedBuy_Tools
+  name: "Tools"
+  entries:
+  - proto: N14HandheldHealthAnalyzer
+    price: 150
+    count: 3
+  - proto: N14SmellingSalts
+    price: 15
+    count: 25
+
+- type: storePresetStructured
+  id: FollowersMed_Buy
+  currency: Caps
+  categories:
+  - FollowersMedBuy_Medicine
+  - FollowersMedBuy_Radiation
+  - FollowersMedBuy_Tools
+
+# What players sell back. Roughly half the buy price, and it only takes what it has room for
+- type: storeCategoryStructured
+  id: FollowersMedSell_Medicine
+  name: "Restock"
+  entries:
+  - proto: N14Stimpak
+    price: 17
+  - proto: N14HealingPowder
+    price: 15
+  - proto: N14HealingPoultice
+    price: 20
+  - proto: Brutepack
+    amount: 1 # #Cythisiax Fixed - lets people sell one at a time
+    price: 4 # #Cythisiax Fixed - per piece price, rounded up from 3.5
+  - proto: Ointment
+    amount: 1 # #Cythisiax Fixed - lets people sell one at a time
+    price: 4 # #Cythisiax Fixed - per piece price, rounded up from 3.5
+  - proto: N14CleanGauze10
+    amount: 1 # #Cythisiax Fixed - lets people sell one at a time
+    price: 3 # #Cythisiax Fixed - per piece price, rounded up from 2.5
+  - proto: N14Med-X
+    price: 75
+  - proto: N14Bitterdrink
+    price: 50
+  - proto: N14Antidote
+    price: 17
+  - proto: N14RadAwayInhaler
+    price: 20
+  - proto: N14RadXPill
+    price: 5
+  - proto: N14HandheldHealthAnalyzer
+    price: 75
+  - proto: N14SmellingSalts
+    price: 7
+
+- type: storePresetStructured
+  id: FollowersMed_Sell
+  currency: Caps
+  categories:
+  - FollowersMedSell_Medicine

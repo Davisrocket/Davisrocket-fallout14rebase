@@ -1,0 +1,62 @@
+# #Cythisiax Edited - split a shared base so laser flashes keep their sprites while ballistic guns use the shader flash
+- type: entity
+  abstract: true
+  id: BaseMuzzleFlashEffect
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    drawdepth: Effects
+    layers:
+    - shader: unshaded
+      map: [ "enum.EffectLayers.Unshaded" ]
+      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
+      state: muzzle_bullet
+  - type: TimedDespawn
+    lifetime: 0.4
+  - type: Tag
+    tags:
+    - HideContextMenu
+  - type: AnimationPlayer
+  - type: EffectVisuals
+
+- type: entity
+  parent: BaseMuzzleFlashEffect
+  id: MuzzleFlashEffect
+  categories: [ HideSpawnMenu ]
+  components:
+  # #Cythisiax Added - look numbers for the crisp shader muzzle flash, the sprite above stays as a fallback
+  - type: MuzzleFlashLook
+    flashTime: 0.07
+    smokeTime: 0.6
+    length: 0.9
+    width: 0.4
+    sparks: 3
+    smoke: 0.6
+
+- type: entity
+  parent: BaseMuzzleFlashEffect
+  id: MuzzleFlashEffectOmnilaser
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    drawdepth: BelowMobs
+    offset: 0.15, 0
+    layers:
+    - shader: unshaded
+      map: [ "enum.EffectLayers.Unshaded" ]
+      sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
+      state: omnilaser_flash
+
+- type: entity
+  parent: BaseMuzzleFlashEffect
+  id: MuzzleFlashEffectHeavyLaser
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    drawdepth: BelowMobs
+    offset: 0.15, 0
+    layers:
+    - shader: unshaded
+      map: [ "enum.EffectLayers.Unshaded" ]
+      sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
+      state: heavylaser_flash

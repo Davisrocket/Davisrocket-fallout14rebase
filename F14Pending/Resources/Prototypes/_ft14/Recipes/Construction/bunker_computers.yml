@@ -1,0 +1,31 @@
+- type: construction
+  id: F14BunkerTerminalCompact
+  hide: false
+  graph: F14BunkerTerminalCompact
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Machines/Terminals/terminal_new.rsi
+    state: computer
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  conditions:
+  - !type:TileNotBlocked
+
+- type: construction
+  id: F14BunkerTerminalClassic
+  hide: false
+  graph: F14BunkerTerminalClassic
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Machines/Terminals/terminal.rsi
+    state: computer
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  conditions:
+  - !type:TileNotBlocked

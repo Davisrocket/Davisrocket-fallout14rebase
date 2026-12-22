@@ -1,0 +1,44 @@
+- type: entity
+  parent: N14CookedFoodBreadSliceBase
+  id: N14FoodCrackerBase
+  name: cracker
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Tins/crackers.rsi
+    layers:
+    - state: c_cracker
+  - type: StaticPrice
+    price: 1
+
+# C Cracker
+
+- type: entity
+  name: c ration cracker
+  parent: N14FoodCrackerBase
+  id: N14FoodCrackerCSlice
+  description: A c type cracker, plain and old cracker. Little stale.
+  components:
+  - type: Edible
+- type: entity
+  name: k ration cracker
+  parent: N14FoodCrackerBase
+  id: N14FoodCrackerKSlice
+  description: A k type cracker, also called ranger cracker due to it's buttery flavour.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - butter
+    - bread
+  - type: Edible
+  - type: Sprite
+    layers:
+    - state: k_cracker
+  - type: Solution
+    solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 5
+        - ReagentId: Vitamin
+          Quantity: 1

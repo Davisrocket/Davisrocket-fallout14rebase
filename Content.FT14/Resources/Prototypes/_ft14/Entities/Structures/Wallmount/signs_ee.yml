@@ -1,0 +1,23 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Wallmount/signs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: SignBase
+  id: SignNotice
+  name: notice sign
+  description: NOTICE!
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/walldecor_ee.rsi
+    state: notice_sign
+
+- type: entity
+  parent: SignNotice
+  id: WallDecorExitsign
+  name: exit sign
+  description: A sign that says EXIT. I wonder what it means.
+  components:
+  - type: Sprite
+    snapCardinals: false
+    state: exit
+    noRot: true

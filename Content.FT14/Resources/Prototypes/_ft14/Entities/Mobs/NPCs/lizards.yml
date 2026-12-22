@@ -1,0 +1,826 @@
+# Gecko variants
+- type: entity
+  name: Gecko
+  id: N14MobGecko
+  parent: [N14MobBaseHostileScaley, BaseSlicingRefinableButchering]
+  description: These pests tend to attack in small groups, and remain a constant annoyance once they establish a nest locally. With how quickly they breed, they are almost impossible to truly wipe out.
+  components:
+  # #Cythisiax Added - this mob runs away when badly hurt, set by the health fraction left
+  - type: HTN
+    blackboard:
+      # #Cythisiax Fixed - a child blackboard replaces the parent one, so the base mob keys are copied here
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.5
+      FleeHealthFraction: !type:Single 0.25
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: gecko
+      sprite: _ft14/Mobs/Animals/gecko.rsi
+  - type: MovementSpeedModifier
+    baseWalkSpeed : 4                         # Forge-Change
+    baseSprintSpeed : 5                       # Forge-Change
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+            radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Dead
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: gecko
+      Critical:
+        Base: gecko
+      Dead:
+        Base: dead
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14GeckoAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcBite
+    wideAnimation: WeaponArcBite
+    damage:
+      types:
+        Slash: 8                        # Forge-Change
+  - type: IdleSound #Misfits Change
+  - type: SpamEmitSound #Misfits Change
+    minInterval: 10
+    maxInterval: 60
+    sound:
+      collection: N14GeckoIdle
+      params:
+        volume: -10
+        maxDistance: 5
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14GeckoAttack
+      params:
+        volume: -3
+        maxDistance: 10
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatGecko
+      amount: 3
+    - id: N14MaterialHideGecko
+      amount: 1
+  #- type: Reproductive
+    #breedChance: 0.05
+    #birthPopup: reproductive-laid-egg-popup
+    #makeOffspringInfant: false
+    #partnerWhitelist:
+      #tags:
+      #- Gecko
+    #offspring:
+    # id: N14FoodEggGeckoFertilized
+     #maxAmount: 3
+ #- type: ReproductivePartner
+ #- type: EggLayer
+   #eggSpawn:
+   #- id: N14FoodEggGecko
+#- type: Tag
+   # tags:
+    #- Gecko
+
+- type: entity
+  parent: [N14MobGecko, BaseSlicingRefinableButchering]
+  id: N14MobGeckoFire
+  name: Fire Gecko
+  description: A dangerous subspecies of the normal gecko, it is able to expel a flammable gas made from the indigestible parts of their meals, such as bone and hair stored in a special organ. It then sparks its tongue to make a gout of flame.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: gecko
+      sprite: _ft14/Mobs/Animals/firegecko.rsi
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14GeckoAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcBite
+    wideAnimation: WeaponArcBite
+    damage:
+      types:
+        Slash: 7                        # Forge-Change
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatGeckoFire
+      amount: 3
+    - id: N14MaterialHideGeckoFire
+      amount: 1
+  # - type: Reproductive
+    # breedChance: 0.05
+    # birthPopup: reproductive-laid-egg-popup
+    # makeOffspringInfant: false
+    # partnerWhitelist:
+      # tags:
+      # - Gecko
+    # offspring:
+    # - id: N14FoodEggGeckoFertilized
+      # maxAmount: 3
+  # - type: ReproductivePartner
+  # - type: EggLayer
+    # eggSpawn:
+    # - id: N14FoodEggGecko
+  # - type: Tag
+    # tags:
+     #- Gecko
+  - type: Gun
+    cameraRecoilScalar: 0 #no recoil
+    fireRate: 0.5 # Misfits balance: one fire breath every two seconds.
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    soundGunshot:
+      path: /Audio/_ft14/Weapons/Guns/Flames/flamer.ogg
+  - type: Solution
+    id: chamber
+    solution:
+        maxVol: 100
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 100
+  - type: FlamerAmmoProvider
+    solutionId: chamber
+    fireCost: 5
+    fireTilePrototype: MisfitsTileFire
+    range: 4
+  - type: SolutionRegeneration
+    solution: chamber
+    generated:
+      reagents:
+      - ReagentId: WeldingFuel
+        Quantity: 1
+    duration: 0.1
+    nextChargeTime: 10
+  - type: HTN
+    rootTask:
+      task: N14RangedHostileCompound
+  - type: Flammable
+    fireSpread: false
+    canResistFire: true
+    firestackFade: -1
+  - type: Damageable
+    damageModifierSet: N14ScaleFireresist
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14GeckoAttack
+      params:
+        volume: -3
+        maxDistance: 10
+
+- type: entity
+  name: Golden Gecko
+  id: N14MobGeckoGolden
+  parent: [N14MobGecko, BaseSlicingRefinableButchering]
+  description: This subspecies of the gecko has adapted to heavy radiation, its beautiful hide is actually a mutation that keeps it alive where its cousins would die. Their radiation-resistant hide is quite valuable, but they spread radiation with their attacks.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: gecko
+      sprite: _ft14/Mobs/Animals/goldengecko.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      190: Dead                            # Forge-Change
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14GeckoAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcBite
+    wideAnimation: WeaponArcBite
+    damage:
+      types:
+        Slash: 14                          # Forge-Change
+        Radiation: 5                       # Forge-Change
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatGeckoGolden
+      amount: 3
+    - id: N14MaterialHideGeckoGolden
+      amount: 1
+  # - type: Reproductive
+    # breedChance: 0.05
+    # birthPopup: reproductive-laid-egg-popup
+    # makeOffspringInfant: false
+    # partnerWhitelist:
+      # tags:
+      # - Gecko
+    # offspring:
+    # - id: N14FoodEggGeckoFertilized
+      # maxAmount: 3
+  # - type: ReproductivePartner
+  # - type: EggLayer
+    # eggSpawn:
+    # - id: N14FoodEggGecko
+   #- type: Tag
+ # tags:
+   #  - Gecko
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14GeckoAttack
+      params:
+        volume: -3
+        maxDistance: 10
+
+
+# Nightstalker Cub
+- type: entity
+  name: Young Nightstalker
+  id: N14MobNightstalkerCub
+  parent: N14MobBaseHostile
+  description: While FEV can explain away most of the wasteland creatures, there's no excusing this abomination. Coyote and rattlesnake DNA has been spliced together by some madman, and they are a menace to the fragile ecosystem. This one looks clumsy and small.
+  components:
+  # #Cythisiax Added - this mob runs away when badly hurt, set by the health fraction left
+  - type: HTN
+    blackboard:
+      # #Cythisiax Fixed - a child blackboard replaces the parent one, so the base mob keys are copied here
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.5
+      FleeHealthFraction: !type:Single 0.25
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: nightstalker
+      sprite: _ft14/Mobs/Animals/nightstalkercub.rsi
+  - type: Bloodstream
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: NightstalkerBlood
+        Quantity: 30
+  - type: MovementSpeedModifier
+    baseWalkSpeed : 3.5
+    baseSprintSpeed : 4.5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+            radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobState
+    allowedStates:
+      - Alive
+      - Critical
+      - Dead
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      150: Dead
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: nightstalker
+      Critical:
+        Base: dead
+      Dead:
+        Base: dead
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14NightstalkerAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcBite
+    wideAnimation: WeaponArcBite
+    damage:
+      types:
+        Slash: 3
+        Piercing: 3
+  - type: IdleSound #Misfits Change
+  - type: SpamEmitSound #Misfits Change
+    minInterval: 10
+    maxInterval: 60
+    sound:
+      collection: N14NightstalkerIdle
+      params:
+        volume: -10
+        maxDistance: 5
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14NightstalkerAttack
+      params:
+        volume: -3
+        maxDistance: 10
+  - type: SolutionManager
+    solutions:
+    - F14SolutionN14MobNightstalkerCubMelee
+    - F14SolutionN14MobNightstalkerCubUdder
+- type: entity
+  parent: Solution
+  id: F14SolutionN14MobNightstalkerCubMelee
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: melee
+    solution:
+        maxVol: 3
+        reagents:
+        - ReagentId: NightstalkerVenom
+          Quantity: 3
+  - type: SolutionRegeneration
+    generated:
+      reagents:
+      - ReagentId: NightstalkerVenom
+        Quantity: 1
+
+# Adult Nightstalker
+- type: entity
+  parent: Solution
+  id: F14SolutionN14MobNightstalkerCubUdder
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: udder
+    solution:
+      maxVol: 3
+      reagents:
+      - ReagentId: NightstalkerVenom
+        Quantity: 3
+  - type: SolutionRegeneration
+    generated:
+      reagents:
+      - ReagentId: NightstalkerVenom
+        Quantity: 1
+    duration: 30
+- type: entity
+  name: Nightstalker
+  id: N14MobNightstalker
+  parent: [N14MobBaseHostile, BaseSlicingRefinableButchering]
+  description: While FEV can explain away most of the wasteland creatures, there's no excusing this abomination. Coyote and rattlesnake DNA has been spliced together by some madman, and they are a menace to the fragile ecosystem.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: nightstalker-1
+      sprite: _ft14/Mobs/Animals/nightstalker.rsi
+  - type: Bloodstream
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: NightstalkerBlood
+        Quantity: 50
+  - type: MovementSpeedModifier
+    baseWalkSpeed : 3.5
+    baseSprintSpeed : 5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+            radius: 0.20
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobState
+    allowedStates:
+      - Alive
+      - Critical
+      - Dead
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      150: Critical
+      200: Dead
+  - type: ToolRefinable
+    refineResult:
+    - id: N14MaterialNightstalkerPelt
+      amount: 1
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: nightstalker-1
+      Critical:
+        Base: dead
+      Dead:
+        Base: dead
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14NightstalkerAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcBite
+    wideAnimation: WeaponArcBite
+    damage:
+      types:
+        Slash: 5
+        Piercing: 5
+  - type: IdleSound #Misfits Change
+  - type: SpamEmitSound #Misfits Change
+    minInterval: 10
+    maxInterval: 60
+    sound:
+      collection: N14NightstalkerIdle
+      params:
+        volume: -8
+        maxDistance: 5
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14NightstalkerAttack
+      params:
+        volume: -3
+        maxDistance: 10
+  - type: SolutionManager
+    solutions:
+    - F14SolutionN14MobNightstalkerMelee
+    - F14SolutionN14MobNightstalkerUdder
+  - type: MeleeChemicalInjector
+    solution: melee
+    transferAmount: 1
+ #- type: Reproductive
+   #breedChance: 0.05
+   #birthPopup: reproductive-laid-egg-popup
+   #makeOffspringInfant: false
+   #partnerWhitelist:
+   #   tags:
+   #  - Nightstalker
+   #offspring:
+   #- id: N14FoodEggNightstalkerFertilized
+     #maxAmount: 3
+ #- type: ReproductivePartner
+ #- type: EggLayer
+   #eggSpawn:
+   #- id: N14FoodEggNightstalker
+ # - type: Tag
+#    tags:
+ #   - Nightstalker
+
+# Deathclaw
+- type: entity
+  parent: Solution
+  id: F14SolutionN14MobNightstalkerMelee
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: melee
+    solution:
+      maxVol: 10
+      reagents:
+      - ReagentId: NightstalkerVenom
+        Quantity: 5
+  - type: SolutionRegeneration
+    generated:
+      reagents:
+      - ReagentId: NightstalkerVenom
+        Quantity: 0.25
+- type: entity
+  parent: Solution
+  id: F14SolutionN14MobNightstalkerUdder
+  categories: [HideSpawnMenu]
+  components:
+  - type: Solution
+    id: udder
+    solution:
+      maxVol: 10
+      reagents:
+      - ReagentId: NightstalkerVenom
+        Quantity: 10
+  - type: SolutionRegeneration
+    generated:
+      reagents:
+      - ReagentId: NightstalkerVenom
+        Quantity: 1
+    duration: 30
+- type: entity
+  name: Deathclaw
+  id: N14MobDeathclaw
+  parent: [N14MobBaseHostileScaley, BaseSlicingRefinableButchering]
+  description: Large and powerful ambush predators, they will slice to ribbons anything that moves near their nest. Standing still won't help you now.
+  components:
+  - type: NpcFactionMember #Misfits Add - Deathclaw is its own faction; hostile to everything except other deathclaws
+    factions:
+    - Deathclaw
+  - type: Damageable
+    damageModifierSet: N14ToughAnimal
+  - type: Injurable
+    damageContainer: Biological
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: deathclaw
+      sprite: _ft14/Mobs/Animals/deathclaw.rsi
+  - type: HTN
+    rootTask:
+      task: N14HostileCompound
+    blackboard:
+      NavClimb: !type:Bool true
+      NavPry: !type:Bool true
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+            radius: 0.4 # TODO: Test this can fit through doors
+        density: 100
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobState
+    allowedStates:
+      - Alive
+      - Critical
+      - Dead
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      400: Critical
+      500: Dead
+  - type: Stamina
+    baseCritThreshold: 999
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      100: 1.05
+      150: 1.1
+      200: 1.15
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: deathclaw
+      Critical:
+        Base: crit
+      Dead:
+        Base: dead
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14DeathclawAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcClaw
+    wideAnimation: WeaponArcClaw
+    damage:
+      types:
+        Blunt: 15
+        Slash: 25
+        Piercing: 5
+    range: 2
+  - type: IdleSound #Misfits Change
+  - type: SpamEmitSound #Misfits Change
+    minInterval: 10
+    maxInterval: 30
+    sound:
+      collection: N14DeathclawIdle
+      params:
+        volume: -8
+        maxDistance: 5
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14DeathclawAttack
+      params:
+        volume: -3
+        maxDistance: 10
+  - type: MovementSpeedModifier
+    baseWalkSpeed : 3
+    baseSprintSpeed : 6
+  - type: Hands
+  - type: Puller
+  - type: Tool
+    speedModifier: 1.5
+    qualities:
+      - Prying
+  - type: Prying
+    pryPowered: !type:Bool true
+    force: !type:Bool true
+    useSound:
+      path: /Audio/Items/crowbar.ogg
+  - type: Insulated
+  # - type: GhostRole
+    # prob: 0.5
+    # makeSentient: true
+    # name: deathclaw
+    # description: You're a smart killer. Use tactics to hunt and stalk.
+  - type: NoSlip
+  - type: NoPull #Misfits Add - Deathclaws are too powerful to be grabbed
+  # - type: Reproductive
+    # breedChance: 0.05
+    # birthPopup: reproductive-laid-egg-popup
+    # makeOffspringInfant: false
+    # partnerWhitelist:
+      # tags:
+      # - Deathclaw
+    # offspring:
+    # - id: N14FoodEggDeathclawFertilized
+      # maxAmount: 1
+  # - type: ReproductivePartner
+  # - type: EggLayer
+    # eggSpawn:
+    # - id: N14FoodEggDeathclaw
+  - type: Tag
+    tags:
+    - Deathclaw
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatRadRaw
+      amount: 12
+    - id: N14MaterialRawLeather1
+      amount: 8
+
+#MARK: Albino Deathclaw
+- type: entity
+  name: Albino Deathclaw
+  id: N14MobDeathclawAlbino
+  parent: N14MobDeathclaw
+  description: This one looks more dangerous than the average deathclaw, you better have a good plan in mind.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: deathclawalbino
+      sprite: _ft14/Mobs/Animals/deathclawalbino.rsi
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14DeathclawAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcClaw
+    wideAnimation: WeaponArcClaw
+    damage:
+      types:
+        Blunt: 17
+        Slash: 17
+        Piercing: 7
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      500: Critical
+      750: Dead
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      100: 1.1
+      150: 1.15
+      200: 1.2
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: deathclaw
+      Critical:
+        Base: dead # TODO: Crit sprite
+      Dead:
+        Base: dead
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14DeathclawAttack
+      params:
+        volume: -3
+        maxDistance: 10
+
+- type: entity
+  name: Maid Deathclaw
+  id: N14MobDeathclawMaid
+  parent: N14MobDeathclaw
+  description: This thing likely craves its own death by now, but it'll try to take you with it, and make it hurt.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: maidclaw
+      sprite: _ft14/Mobs/Animals/maidclaw.rsi
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: maidclaw
+      Critical:
+        Base: crit
+      Dead:
+        Base: dead
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14DeathclawAttack
+      params:
+        volume: -3
+        maxDistance: 10
+
+#MARK: Metal Deathclaw
+- type: entity
+  name: Metal Deathclaw
+  id: N14MobDeathclawMetal
+  parent: N14MobDeathclawAlbino
+  description: A deathclaw somehow wearing modified T-45 Power Armor, you have no idea why someone would think this combination was a good idea.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: deathclawmetal
+      sprite: _ft14/Mobs/Animals/deathclawmetal.rsi
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14DeathclawAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcClaw
+    wideAnimation: WeaponArcClaw
+    damage:
+      types:
+        Blunt: 15
+        Slash: 25
+        Piercing: 7
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      500: Critical
+      750: Dead
+  - type: Reflect
+    reflects:
+      - SmallCaliber
+      - MediumCaliber
+    reflectProb: 0.3
+    reflectProbByType:
+      SmallCaliber: 0.4
+      MediumCaliber: 0.2
+    innate: true
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      100: 1.1
+      150: 1.15
+      200: 1.2
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: deathclawmetal
+      Critical:
+        Base: crit
+      Dead:
+        Base: dead
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14DeathclawAttack
+      params:
+        volume: -3
+        maxDistance: 10
+
+
+# Fatass, aka the Lurker
+- type: entity
+  name: Lurker
+  id: N14MobRadLurker
+  parent: N14MobDeathclaw
+  description: It's a Lurker, the creature from the green waters. It might be fat, but is extremely fast and dangerous.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    scale: 0.8, 0.8
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: lurker
+      sprite: _ft14/Mobs/Animals/lurker.rsi
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: lurker
+      Critical:
+        Base: lurker_dead
+      Dead:
+        Base: lurker_dead
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14DeathclawAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcClaw
+    wideAnimation: WeaponArcClaw
+    damage:
+      types:
+        Blunt: 5
+        Slash: 15
+        Piercing: 5
+  - type: AggroSound #Misfits Change
+    sound:
+      collection: N14DeathclawAttack
+      params:
+        volume: -3
+        maxDistance: 10
+  - type: ProtectedFromStepTriggers

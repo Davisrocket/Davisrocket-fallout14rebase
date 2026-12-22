@@ -1,0 +1,15 @@
+- type: entity
+  parent: N14ComputerIDAccess
+  id: MisfitsComputerIDAccessNewCanaan
+  name: New Canaan access terminal
+  description: The chapel's record of who may go where in New Canaan. Only a priest's passport unlocks it.
+  components:
+  - type: AccessReader
+    access: [["NewCanaanPriest"]]
+  - type: IdCardConsole
+    accessLevels:
+    - NewCanaanite
+    - NewCanaanFarm
+    - NewCanaanChapelBackrooms
+    - NewCanaanStorage
+    - NewCanaanCraftingArea

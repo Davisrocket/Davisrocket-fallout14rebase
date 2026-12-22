@@ -1,0 +1,12 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Shitmed/Species/monkey.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: species
+  id: Monkey
+  name: species-name-monkey
+  roundStart: false # sad...
+  prototype: MobMonkey
+#   sprites: MobMonkeySprites # #Cythisiax Commented - not a Wizden species field (fork-only); Wizden ignores it
+  dollPrototype: MobMonkeyDummy
+  skinColoration: HumanToned
+#   markingLimits: MobMonkeyMarkingLimits # #Cythisiax Commented - not a Wizden species field (fork-only); Wizden ignores it

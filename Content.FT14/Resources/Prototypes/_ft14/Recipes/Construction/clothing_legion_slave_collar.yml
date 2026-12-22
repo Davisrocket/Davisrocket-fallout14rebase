@@ -1,0 +1,10 @@
+- type: construction
+  id: LegionSlaveCollar
+  description: construction-recipe-ft14-legionslavecollar-desc # #Cythisiax Added - the menu text the fork shows
+  graph: LegionSlaveCollar
+  startNode: start
+  targetNode: collar
+  category: construction-category-clothing
+  icon: { sprite: _ft14/Clothing/Bandage/bandageSerfMBOS.rsi, state: icon }
+  objectType: Item
+  hide: false

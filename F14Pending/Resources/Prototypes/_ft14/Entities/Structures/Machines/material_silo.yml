@@ -1,0 +1,15 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Machines/material_silo.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: BaseMaterialSiloUtilizer
+  abstract: true
+  components:
+  - type: DeviceNetwork
+    deviceNetId: Wireless
+  - type: WirelessNetwork
+    range: 1000
+  - type: DeviceLinkSink
+    ports:
+      - MaterialSiloUtilizer
+  - type: MaterialSiloUtilizer

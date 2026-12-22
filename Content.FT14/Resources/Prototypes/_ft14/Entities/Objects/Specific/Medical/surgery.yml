@@ -1,0 +1,145 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Specific/Medical/surgery.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: mechanical pinches
+  id: AdvancedRetractor
+  parent: Retractor
+  description: A retractor with mechanical pinches, also serves as a hemostat in its powered state.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Retractor: 1.5
+      Hemostat: 1.5
+      Tending: 1.5
+      Tweezers: 1.5
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+    endSound:
+      path: /Audio/_ft14/Medical/Surgery/retractor2.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/adv-retractor.rsi
+    state: adv-retractor-on
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/adv-retractor.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left-on
+      right:
+      - state: inhand-right-on
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 6.5
+        Heat: 1
+
+- type: entity
+  name: searing tool
+  id: EnergyCautery
+  parent: Cautery
+  description: A cautery with an energy tip, also serves as a drill in its powered state.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Drill: 1.5
+      Cautery: 1.5
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/cautery1.ogg
+    endSound:
+      path: /Audio/_ft14/Medical/Surgery/cautery2.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/e-cautery.rsi
+    state: e-cautery-on
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/e-cautery.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left-on
+      right:
+      - state: inhand-right-on
+  - type: MeleeWeapon
+    damage:
+      types:
+        Piercing: 10
+        Heat: 1
+
+- type: entity
+  name: energy scalpel
+  id: EnergyScalpel
+  parent: Scalpel
+  description: A scalpel which uses an energy blade, also serves as a saw in its powered state.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Scalpel: 1.5
+      BoneSaw: 1.5
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg
+    endSound:
+      path: /Audio/_ft14/Medical/Surgery/scalpel2.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/e-scalpel.rsi
+    state: e-scalpel-on
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/e-scalpel.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left-on
+      right:
+      - state: inhand-right-on
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 10
+        Heat: 1
+
+- type: entity
+  parent: OmnimedTool
+  id: OmnimedToolSyndie
+  components:
+  - type: Sprite
+    state: evil
+  - type: Item
+    size: Small
+    heldPrefix: evil
+
+- type: entity
+  name: medical multitool
+  id: OmnimedTool
+  parent: BaseToolSurgery
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Scalpel: 2
+      Retractor: 2
+      Hemostat: 2
+      Drill: 2
+      Cautery: 2
+      BoneSaw: 2
+      BoneSetter: 2
+      BoneGel: 2
+      Tending: 2
+      Tweezers: 2
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/saw.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/omnimed.rsi
+    state: omnimed
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/omnimed.rsi
+
+# Bone Gel - Shitmed Change
+- type: entity
+  parent: BaseToolSurgery
+  id: BoneGel
+  name: bottle of bone gel
+  description: A container for bone gel that often needs to be refilled from a specialized machine.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneGel: 1
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/bone-gel.rsi
+    state: bone-gel
+
+# Saws

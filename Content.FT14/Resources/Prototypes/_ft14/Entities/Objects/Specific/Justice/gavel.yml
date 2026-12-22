@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Objects/Specific/Justice/gavel.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseItem
+  id: Gavel
+  name: gavel
+  description: A hardwood mallet made to keep order in the court.
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Justice/gavel_deltav.rsi
+      layers:
+        - state: icon
+    - type: MeleeWeapon
+      wideAnimationRotation: -90
+      damage:
+        types:
+          Blunt: 2
+    - type: Item
+      size: Small
+      sprite: _ft14/Objects/Specific/Justice/gavel_deltav.rsi
+    - type: Tag
+      tags:
+        - Gavel

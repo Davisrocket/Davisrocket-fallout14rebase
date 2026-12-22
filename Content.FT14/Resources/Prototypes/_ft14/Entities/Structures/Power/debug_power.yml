@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Power/debug_power.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: DebugSubstation
+  parent: BaseSubstation
+  suffix: DEBUG
+  components:
+  - type: Tag
+    tags:
+      - Debug
+
+- type: entity
+  id: DebugAPC
+  parent: BaseAPC
+  suffix: DEBUG
+  components:
+  - type: Tag
+    tags:
+      - Debug

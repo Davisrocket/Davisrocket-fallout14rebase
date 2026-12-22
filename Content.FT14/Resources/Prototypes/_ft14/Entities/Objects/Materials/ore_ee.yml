@@ -1,0 +1,27 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Materials/ore.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BluespaceOre
+  id: BluespaceOre1
+  suffix: Single
+  components:
+  - type: Stack
+    count: 1
+
+- type: entity
+  parent: OreBase
+  id: BluespaceOre
+  name: bluespace ore
+  suffix: Full
+  components:
+  - type: Stack
+    stackType: BluespaceOre
+  - type: Sprite
+    state: bluespace
+    sprite: _ft14/Overlay/Objects/Materials/ore.rsi
+  - type: Item
+  - type: Material
+  - type: PhysicalComposition
+    materialComposition:
+      RawBluespace: 100

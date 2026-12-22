@@ -1,0 +1,2281 @@
+# #Cythisiax Changed - took every dog tag, medal and the commander pipboy off the living soldiers so nobody can loot a faction ID from them.
+# #Cythisiax Added - AI controlled NCR troopers for the War Zone map, they fight the Legion on their own.
+# Every rank has a mob here plus a random spawner the map generator can drop.
+# Copied the working pattern from the NCR Army Trooper NPC in faction_humanoids.yml.
+# The mob is its own gun, so the stock ranged HTN fires it with no held weapon needed.
+# The uniform and armor are the same pieces each rank wears in the real job gear.
+
+# ------------------------------------------------------------------ faction
+
+# NCR on its own is not hostile to the Legion from the NCR side, so these troopers get their own faction.
+# They also keep the NCR faction so the Legion side sees them as an enemy and keeps NCR players as friends.
+- type: npcFaction
+  id: WarZoneNCRAI
+  friendly:
+  - NCR
+  - NCRSecureArea
+  hostile:
+  - CaesarLegion
+  - Raider
+  - Enclave
+  - HostileRobot
+  - Feral
+  - Deathclaw
+  - WastelandInsect
+  - WastelandAnimal
+
+# ------------------------------------------------------------------ gear
+
+- type: startingGear
+  id: WarZoneNCRAIRecruit
+  equipment:
+    head: N14ClothingHeadHatNCRSidecap
+    jumpsuit: N14ClothingUniformNCRDesert
+    shoes: N14ClothingBootsLeatherFilled
+
+- type: startingGear
+  id: WarZoneNCRAIPrivate
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    neck: ClothingNeckPinNCRPrivate
+    jumpsuit: N14ClothingUniformNCRDesert
+    outerClothing: N14ClothingOuterNCRVestDesert
+    shoes: N14ClothingBootsLeatherFilled
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneNCRAIPrivateFirstClass
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    neck: ClothingNeckPinNCRPrivate1st
+    jumpsuit: N14ClothingUniformNCRDesert
+    outerClothing: MisfitsNCREnhancedVest
+    shoes: N14ClothingBootsLeatherFilled
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneNCRAISpecialist
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    jumpsuit: N14ClothingUniformNCRDesert
+    outerClothing: MisfitsNCRPouchedCombatArmor
+    shoes: N14ClothingBootsLeatherFilled
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneNCRAISergeant
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCRHeavyCombatArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneNCRAIStaffSergeant
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    neck: ClothingNeckPinNCRSergeant1st
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCREliteCombatArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneNCRAIFirstSergeant
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    neck: ClothingNeckPinNCRSergeant1st
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCRCommandArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneNCRAIHeavyTrooper
+  equipment:
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: MisfitsNCRHeavyTrooperSalvagedPowerArmorT45
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own and the old ones blocked that slot
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneNCRAIHeavyTrooperLead
+  equipment:
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: MisfitsNCRHeavyTrooperLeadPowerArmorT51
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own and the old ones blocked that slot
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneNCRAIMedic
+  equipment:
+    head: N14ClothingHeadHatNCRBeretMedic
+    jumpsuit: N14ClothingUniformNCRMedicVariant
+    outerClothing: MisfitsClothingOuterNCRMedicLabCoat
+    shoes: N14ClothingBootsLeatherFilled
+    belt: ClothingBeltNCR
+
+- type: startingGear
+  id: WarZoneNCRAILieutenant
+  equipment:
+    head: N14ClothingHeadHatNCRBeretOfficer
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: N14ClothingOuterNCRDressJacket
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+
+- type: startingGear
+  id: WarZoneNCRAIPlatoonLeader
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCRHeavyCombatArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+
+- type: startingGear
+  id: WarZoneNCRAICaptain
+  equipment:
+    head: N14ClothingHeadHatNCRBeretOfficer
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCRCommandArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+
+# ------------------------------------------------------------------ cosmetic extras
+# #Cythisiax Added - each rank gets its normal gear, sometimes with a knife in a pocket. No spare guns so they dont hand out free pistols.
+# Only looks, the mob itself is the gun. One of the three is picked at random each spawn like the Locust melee loadouts.
+
+- type: startingGear
+  id: WarZoneNCRAIRecruitKnife
+  equipment:
+    head: N14ClothingHeadHatNCRSidecap
+    jumpsuit: N14ClothingUniformNCRDesert
+    shoes: N14ClothingBootsLeatherFilled
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAIPrivateKnife
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    neck: ClothingNeckPinNCRPrivate
+    jumpsuit: N14ClothingUniformNCRDesert
+    outerClothing: N14ClothingOuterNCRVestDesert
+    shoes: N14ClothingBootsLeatherFilled
+    belt: ClothingBeltNCR
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAIPrivateFirstClassKnife
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    neck: ClothingNeckPinNCRPrivate1st
+    jumpsuit: N14ClothingUniformNCRDesert
+    outerClothing: MisfitsNCREnhancedVest
+    shoes: N14ClothingBootsLeatherFilled
+    belt: ClothingBeltNCR
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAISpecialistKnife
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    jumpsuit: N14ClothingUniformNCRDesert
+    outerClothing: MisfitsNCRPouchedCombatArmor
+    shoes: N14ClothingBootsLeatherFilled
+    belt: ClothingBeltNCR
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAISergeantKnife
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCRHeavyCombatArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAIStaffSergeantKnife
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    neck: ClothingNeckPinNCRSergeant1st
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCREliteCombatArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAIFirstSergeantKnife
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    neck: ClothingNeckPinNCRSergeant1st
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCRCommandArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAIHeavyTrooperKnife
+  equipment:
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: MisfitsNCRHeavyTrooperSalvagedPowerArmorT45
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own and the old ones blocked that slot
+    belt: ClothingBeltNCR
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAIHeavyTrooperLeadKnife
+  equipment:
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: MisfitsNCRHeavyTrooperLeadPowerArmorT51
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own and the old ones blocked that slot
+    belt: ClothingBeltNCR
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAIMedicKnife
+  equipment:
+    head: N14ClothingHeadHatNCRBeretMedic
+    jumpsuit: N14ClothingUniformNCRMedicVariant
+    outerClothing: MisfitsClothingOuterNCRMedicLabCoat
+    shoes: N14ClothingBootsLeatherFilled
+    belt: ClothingBeltNCR
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAILieutenantKnife
+  equipment:
+    head: N14ClothingHeadHatNCRBeretOfficer
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: N14ClothingOuterNCRDressJacket
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAIPlatoonLeaderKnife
+  equipment:
+    head: N14ClothingHeadHatNCRHelmetMetalDesert
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCRHeavyCombatArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    pocket2: N14CombatKnife
+
+- type: startingGear
+  id: WarZoneNCRAICaptainKnife
+  equipment:
+    head: N14ClothingHeadHatNCRBeretOfficer
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCRCommandArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    pocket2: N14CombatKnife
+
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseService
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 2
+    maxAngle: 30
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 2.0
+    soundGunshot:
+      collection: N14ServiceGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge556Rifle
+    capacity: 25
+    count: 25
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 2
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Rifles/servicerifle.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# Varmint rifle, same numbers as the Fern merc varmint
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseVarmint
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 4
+    maxAngle: 28
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 0.8
+    soundGunshot:
+      collection: N14SniperVarmintGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge556Rifle
+    capacity: 15
+    count: 15
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Snipers/varmint.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# Hunting rifle, same numbers as the Locust hunter
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseHunting
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 4
+    maxAngle: 28
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 0.6
+    soundGunshot:
+      collection: N14SniperHuntingGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge308Rifle
+    capacity: 8
+    count: 8
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Snipers/hunting.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# Assault carbine, slowed down like the Locust rifles
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseCarbine
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 8
+    maxAngle: 28
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 2.8
+    soundGunshot:
+      collection: N14CarbineGunshot
+    useKey: false
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge556Rifle
+    capacity: 35
+    count: 35
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Rifles/assaultcarbine.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# 9mm pistol, same numbers as the Locust 9mm
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBasePistol9mm
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 10
+    maxAngle: 20
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 1.9
+    soundGunshot:
+      collection: N14Pistol9mmGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14CartridgePistol9
+    capacity: 12
+    count: 12
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/_ft14/Weapons/Effects/Reload/Pistols/pistol_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Pistols/9mm.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# 10mm pistol, same numbers as the Locust 10mm
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBasePistol10mm
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 12
+    maxAngle: 28
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 1.6
+    soundGunshot:
+      collection: N14Pistol10mmGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14CartridgePistol10
+    capacity: 12
+    count: 12
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/_ft14/Weapons/Effects/Reload/Pistols/pistol_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Pistols/10mm.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# 9mm SMG, slowed down like the Locust SMGs
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseSMG9mm
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 8
+    maxAngle: 30
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 3.0
+    soundGunshot:
+      collection: N14Pistol9mmGunshot
+    useKey: false
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14CartridgePistol9
+    capacity: 32
+    count: 32
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/_ft14/Weapons/Effects/Reload/SMGs/smg_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/SMGs/9mmSMG.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# 10mm SMG, slowed down like the Locust SMGs
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseSMG10mm
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 8
+    maxAngle: 30
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 3.0
+    soundGunshot:
+      collection: N14Pistol10mmGunshot
+    useKey: false
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14CartridgePistol10
+    capacity: 35
+    count: 35
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/_ft14/Weapons/Effects/Reload/SMGs/smg_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/SMGs/10mmSMG.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# .357 revolver, same numbers as the Enforcer chief revolver
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseRevolver357
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 4
+    maxAngle: 18
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 1.9
+    soundGunshot: /Audio/_ft14/Weapons/Guns/Raiders/Firings/RevolverFire.ogg
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Bullet357
+    capacity: 6
+    count: 6
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 2
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/revolver_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Revolvers/peacekeeper.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# .44 magnum revolver, a little slower than the .357
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseRevolver44
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 6
+    maxAngle: 24
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 1.4
+    soundGunshot:
+      collection: N14RevolverMagnunGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge44Magnum
+    capacity: 6
+    count: 6
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 2
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/revolver_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Revolvers/magnum.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# Pump shotgun, same numbers as the Locust pump shotgun
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseShotgun
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 23
+    maxAngle: 104
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 0.8
+    soundGunshot:
+      collection: N14ShotgunGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14ShellShotgun12
+    capacity: 6
+    count: 6
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/_ft14/Weapons/Effects/Reload/Shotguns/shotgun_insert.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Shotguns/pump.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# Marksman rifle, same numbers as the Locust marksman
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseMarksman
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 8
+    maxAngle: 34
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 0.75
+    soundGunshot:
+      collection: N14MarksmanGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge308Rifle
+    capacity: 10
+    count: 10
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Rifles/marksman.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# 308 sniper rifle, same feel as the Locust hunter rifles
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseSniper
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 2
+    maxAngle: 28
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 0.5
+    soundGunshot:
+      collection: N14SniperHuntingGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge308Rifle
+    capacity: 8
+    count: 8
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Snipers/308SniperRifle.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# Light machine gun, same numbers as the Enforcer chief Bren
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseLMG
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 18
+    maxAngle: 42
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 1.8
+    soundGunshot:
+      collection: N14LMGGunshot
+    useKey: false
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge556Rifle
+    capacity: 40
+    count: 40
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/LMGs/lmg.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# Minigun, a bit slower than the sentry bot drum so it is fair
+- type: entity
+  parent: N14BaseMobWaster
+  id: MobWarZoneNCRAIBaseMinigun
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - NCR
+    - WarZoneNCRAI
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: Gun
+    minAngle: 3
+    maxAngle: 15
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 4.5
+    soundGunshot:
+      collection: N14MinigunGunshot
+    useKey: false
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Bullet5mm
+    capacity: 99999
+    count: 99999
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 0.05
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: Mobs/Species/Human/parts.rsi
+      - shader: StencilMask
+        map: ["enum.HumanoidVisualLayers.StencilMask"]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: unisex_full
+        visible: false
+      - map: ["jumpsuit"]
+      - map: ["enum.HumanoidVisualLayers.LFoot"]
+      - map: ["enum.HumanoidVisualLayers.RFoot"]
+      - map: ["enum.HumanoidVisualLayers.LHand"]
+      - map: ["enum.HumanoidVisualLayers.RHand"]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "innerBelt" ]
+      - map: [ "innerNeck" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "id" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - sprite: _ft14/Objects/Weapons/Guns/Heavy/minigun.rsi
+        state: inhand-right # only part that changes, the gun in hand
+
+# ------------------------------------------------------------------ the troopers
+# hp is crit then dead, higher ranks soak more
+# The plain id is the rank's main weapon and the extra ones are named with the gun on the end.
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseService
+  id: MobWarZoneNCRAI-Recruit
+  name: NCR recruit
+  suffix: AI, NCR, War Zone
+  description: A recruit of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIRecruit
+    - WarZoneNCRAIRecruitKnife
+- type: entity
+  parent: MobWarZoneNCRAIBaseVarmint
+  id: MobWarZoneNCRAI-RecruitVarmint
+  name: NCR recruit
+  suffix: AI, NCR, War Zone
+  description: A recruit of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIRecruit
+    - WarZoneNCRAIRecruitKnife
+- type: entity
+  parent: MobWarZoneNCRAIBasePistol9mm
+  id: MobWarZoneNCRAI-RecruitPistol9mm
+  name: NCR recruit
+  suffix: AI, NCR, War Zone
+  description: A recruit of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIRecruit
+    - WarZoneNCRAIRecruitKnife
+- type: entity
+  parent: MobWarZoneNCRAIBaseService
+  id: MobWarZoneNCRAI-Private
+  name: NCR private
+  suffix: AI, NCR, War Zone
+  description: A private of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPrivate
+    - WarZoneNCRAIPrivateKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      180: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseVarmint
+  id: MobWarZoneNCRAI-PrivateVarmint
+  name: NCR private
+  suffix: AI, NCR, War Zone
+  description: A private of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPrivate
+    - WarZoneNCRAIPrivateKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      180: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseHunting
+  id: MobWarZoneNCRAI-PrivateHunting
+  name: NCR private
+  suffix: AI, NCR, War Zone
+  description: A private of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPrivate
+    - WarZoneNCRAIPrivateKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      180: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseSMG9mm
+  id: MobWarZoneNCRAI-PrivateSMG9mm
+  name: NCR private
+  suffix: AI, NCR, War Zone
+  description: A private of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPrivate
+    - WarZoneNCRAIPrivateKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      180: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseService
+  id: MobWarZoneNCRAI-PrivateFirstClass
+  name: NCR private first class
+  suffix: AI, NCR, War Zone
+  description: A private first class of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPrivateFirstClass
+    - WarZoneNCRAIPrivateFirstClassKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      110: Critical
+      190: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseCarbine
+  id: MobWarZoneNCRAI-PrivateFirstClassCarbine
+  name: NCR private first class
+  suffix: AI, NCR, War Zone
+  description: A private first class of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPrivateFirstClass
+    - WarZoneNCRAIPrivateFirstClassKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      110: Critical
+      190: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseRevolver357
+  id: MobWarZoneNCRAI-PrivateFirstClassRevolver357
+  name: NCR private first class
+  suffix: AI, NCR, War Zone
+  description: A private first class of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPrivateFirstClass
+    - WarZoneNCRAIPrivateFirstClassKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      110: Critical
+      190: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseShotgun
+  id: MobWarZoneNCRAI-PrivateFirstClassShotgun
+  name: NCR private first class
+  suffix: AI, NCR, War Zone
+  description: A private first class of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPrivateFirstClass
+    - WarZoneNCRAIPrivateFirstClassKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      110: Critical
+      190: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseCarbine
+  id: MobWarZoneNCRAI-Specialist
+  name: NCR specialist
+  suffix: AI, NCR, War Zone
+  description: A specialist of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAISpecialist
+    - WarZoneNCRAISpecialistKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      120: Critical
+      200: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseMarksman
+  id: MobWarZoneNCRAI-SpecialistMarksman
+  name: NCR specialist
+  suffix: AI, NCR, War Zone
+  description: A specialist of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAISpecialist
+    - WarZoneNCRAISpecialistKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      120: Critical
+      200: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseSniper
+  id: MobWarZoneNCRAI-SpecialistSniper
+  name: NCR specialist
+  suffix: AI, NCR, War Zone
+  description: A specialist of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAISpecialist
+    - WarZoneNCRAISpecialistKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      120: Critical
+      200: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseShotgun
+  id: MobWarZoneNCRAI-SpecialistShotgun
+  name: NCR specialist
+  suffix: AI, NCR, War Zone
+  description: A specialist of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAISpecialist
+    - WarZoneNCRAISpecialistKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      120: Critical
+      200: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseCarbine
+  id: MobWarZoneNCRAI-Sergeant
+  name: NCR sergeant
+  suffix: AI, NCR, War Zone
+  description: A sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAISergeant
+    - WarZoneNCRAISergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Critical
+      220: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseShotgun
+  id: MobWarZoneNCRAI-SergeantShotgun
+  name: NCR sergeant
+  suffix: AI, NCR, War Zone
+  description: A sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAISergeant
+    - WarZoneNCRAISergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Critical
+      220: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseRevolver44
+  id: MobWarZoneNCRAI-SergeantRevolver44
+  name: NCR sergeant
+  suffix: AI, NCR, War Zone
+  description: A sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAISergeant
+    - WarZoneNCRAISergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Critical
+      220: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseCarbine
+  id: MobWarZoneNCRAI-StaffSergeant
+  name: NCR staff sergeant
+  suffix: AI, NCR, War Zone
+  description: A staff sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIStaffSergeant
+    - WarZoneNCRAIStaffSergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      230: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseMarksman
+  id: MobWarZoneNCRAI-StaffSergeantMarksman
+  name: NCR staff sergeant
+  suffix: AI, NCR, War Zone
+  description: A staff sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIStaffSergeant
+    - WarZoneNCRAIStaffSergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      230: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseRevolver357
+  id: MobWarZoneNCRAI-StaffSergeantRevolver357
+  name: NCR staff sergeant
+  suffix: AI, NCR, War Zone
+  description: A staff sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIStaffSergeant
+    - WarZoneNCRAIStaffSergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      230: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseSMG10mm
+  id: MobWarZoneNCRAI-StaffSergeantSMG10mm
+  name: NCR staff sergeant
+  suffix: AI, NCR, War Zone
+  description: A staff sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIStaffSergeant
+    - WarZoneNCRAIStaffSergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      230: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseCarbine
+  id: MobWarZoneNCRAI-FirstSergeant
+  name: NCR first sergeant
+  suffix: AI, NCR, War Zone
+  description: A first sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIFirstSergeant
+    - WarZoneNCRAIFirstSergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      150: Critical
+      250: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseRevolver44
+  id: MobWarZoneNCRAI-FirstSergeantRevolver44
+  name: NCR first sergeant
+  suffix: AI, NCR, War Zone
+  description: A first sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIFirstSergeant
+    - WarZoneNCRAIFirstSergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      150: Critical
+      250: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseShotgun
+  id: MobWarZoneNCRAI-FirstSergeantShotgun
+  name: NCR first sergeant
+  suffix: AI, NCR, War Zone
+  description: A first sergeant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIFirstSergeant
+    - WarZoneNCRAIFirstSergeantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      150: Critical
+      250: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseMinigun
+  id: MobWarZoneNCRAI-HeavyTrooper
+  name: NCR heavy trooper
+  suffix: AI, NCR, War Zone
+  description: A heavy trooper of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIHeavyTrooper
+    - WarZoneNCRAIHeavyTrooperKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      180: Critical
+      300: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseLMG
+  id: MobWarZoneNCRAI-HeavyTrooperLMG
+  name: NCR heavy trooper
+  suffix: AI, NCR, War Zone
+  description: A heavy trooper of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIHeavyTrooper
+    - WarZoneNCRAIHeavyTrooperKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      180: Critical
+      300: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseShotgun
+  id: MobWarZoneNCRAI-HeavyTrooperShotgun
+  name: NCR heavy trooper
+  suffix: AI, NCR, War Zone
+  description: A heavy trooper of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIHeavyTrooper
+    - WarZoneNCRAIHeavyTrooperKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      180: Critical
+      300: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseMinigun
+  id: MobWarZoneNCRAI-HeavyTrooperLead
+  name: NCR heavy trooper lead
+  suffix: AI, NCR, War Zone
+  description: A heavy trooper lead of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIHeavyTrooperLead
+    - WarZoneNCRAIHeavyTrooperLeadKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      200: Critical
+      330: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseLMG
+  id: MobWarZoneNCRAI-HeavyTrooperLeadLMG
+  name: NCR heavy trooper lead
+  suffix: AI, NCR, War Zone
+  description: A heavy trooper lead of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIHeavyTrooperLead
+    - WarZoneNCRAIHeavyTrooperLeadKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      200: Critical
+      330: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseMarksman
+  id: MobWarZoneNCRAI-HeavyTrooperLeadMarksman
+  name: NCR heavy trooper lead
+  suffix: AI, NCR, War Zone
+  description: A heavy trooper lead of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIHeavyTrooperLead
+    - WarZoneNCRAIHeavyTrooperLeadKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      200: Critical
+      330: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseSMG10mm
+  id: MobWarZoneNCRAI-Medic
+  name: NCR medic
+  suffix: AI, NCR, War Zone
+  description: A medic of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIMedic
+    - WarZoneNCRAIMedicKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      180: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBasePistol9mm
+  id: MobWarZoneNCRAI-MedicPistol9mm
+  name: NCR medic
+  suffix: AI, NCR, War Zone
+  description: A medic of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIMedic
+    - WarZoneNCRAIMedicKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      180: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseSMG9mm
+  id: MobWarZoneNCRAI-MedicSMG9mm
+  name: NCR medic
+  suffix: AI, NCR, War Zone
+  description: A medic of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIMedic
+    - WarZoneNCRAIMedicKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      180: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseSMG10mm
+  id: MobWarZoneNCRAI-Lieutenant
+  name: NCR lieutenant
+  suffix: AI, NCR, War Zone
+  description: A lieutenant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAILieutenant
+    - WarZoneNCRAILieutenantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Critical
+      220: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseRevolver357
+  id: MobWarZoneNCRAI-LieutenantRevolver357
+  name: NCR lieutenant
+  suffix: AI, NCR, War Zone
+  description: A lieutenant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAILieutenant
+    - WarZoneNCRAILieutenantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Critical
+      220: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseCarbine
+  id: MobWarZoneNCRAI-LieutenantCarbine
+  name: NCR lieutenant
+  suffix: AI, NCR, War Zone
+  description: A lieutenant of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAILieutenant
+    - WarZoneNCRAILieutenantKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Critical
+      220: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseCarbine
+  id: MobWarZoneNCRAI-PlatoonLeader
+  name: NCR platoon leader
+  suffix: AI, NCR, War Zone
+  description: A platoon leader of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPlatoonLeader
+    - WarZoneNCRAIPlatoonLeaderKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      230: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseSMG10mm
+  id: MobWarZoneNCRAI-PlatoonLeaderSMG10mm
+  name: NCR platoon leader
+  suffix: AI, NCR, War Zone
+  description: A platoon leader of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPlatoonLeader
+    - WarZoneNCRAIPlatoonLeaderKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      230: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseRevolver44
+  id: MobWarZoneNCRAI-PlatoonLeaderRevolver44
+  name: NCR platoon leader
+  suffix: AI, NCR, War Zone
+  description: A platoon leader of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAIPlatoonLeader
+    - WarZoneNCRAIPlatoonLeaderKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      230: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseCarbine
+  id: MobWarZoneNCRAI-Captain
+  name: NCR captain
+  suffix: AI, NCR, War Zone
+  description: A captain of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAICaptain
+    - WarZoneNCRAICaptainKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      160: Critical
+      260: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseRevolver44
+  id: MobWarZoneNCRAI-CaptainRevolver44
+  name: NCR captain
+  suffix: AI, NCR, War Zone
+  description: A captain of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAICaptain
+    - WarZoneNCRAICaptainKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      160: Critical
+      260: Dead
+
+- type: entity
+  parent: MobWarZoneNCRAIBaseMarksman
+  id: MobWarZoneNCRAI-CaptainMarksman
+  name: NCR captain
+  suffix: AI, NCR, War Zone
+  description: A captain of the NCR Army sent to hold the line against the Legion.
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneNCRAICaptain
+    - WarZoneNCRAICaptainKnife
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      160: Critical
+      260: Dead
+
+# ------------------------------------------------------------------ the spawner
+# Mostly privates and recruits, some sergeants and heavy troopers, rarely brass.
+# Repeating an entry in the list is what gives it more weight.
+# #Cythisiax Edited - now picks across every gun variant too.
+
+- type: entity
+  parent: SalvageHumanCorpseSpawner
+  id: SpawnerWarZoneNCRAI
+  name: War Zone NCR trooper spawner
+  suffix: War Zone, AI
+  components:
+  - type: ConditionalSpawner
+    prototypes:
+    - MobWarZoneNCRAI-Recruit
+    - MobWarZoneNCRAI-Recruit
+    - MobWarZoneNCRAI-Recruit
+    - MobWarZoneNCRAI-RecruitVarmint
+    - MobWarZoneNCRAI-RecruitVarmint
+    - MobWarZoneNCRAI-RecruitPistol9mm
+    - MobWarZoneNCRAI-RecruitPistol9mm
+    - MobWarZoneNCRAI-Private
+    - MobWarZoneNCRAI-Private
+    - MobWarZoneNCRAI-Private
+    - MobWarZoneNCRAI-PrivateVarmint
+    - MobWarZoneNCRAI-PrivateVarmint
+    - MobWarZoneNCRAI-PrivateHunting
+    - MobWarZoneNCRAI-PrivateHunting
+    - MobWarZoneNCRAI-PrivateSMG9mm
+    - MobWarZoneNCRAI-PrivateSMG9mm
+    - MobWarZoneNCRAI-PrivateFirstClass
+    - MobWarZoneNCRAI-PrivateFirstClass
+    - MobWarZoneNCRAI-PrivateFirstClassCarbine
+    - MobWarZoneNCRAI-PrivateFirstClassRevolver357
+    - MobWarZoneNCRAI-PrivateFirstClassShotgun
+    - MobWarZoneNCRAI-Specialist
+    - MobWarZoneNCRAI-SpecialistMarksman
+    - MobWarZoneNCRAI-SpecialistSniper
+    - MobWarZoneNCRAI-SpecialistShotgun
+    - MobWarZoneNCRAI-Sergeant
+    - MobWarZoneNCRAI-SergeantShotgun
+    - MobWarZoneNCRAI-SergeantRevolver44
+    - MobWarZoneNCRAI-StaffSergeant
+    - MobWarZoneNCRAI-FirstSergeant
+    - MobWarZoneNCRAI-HeavyTrooper
+    - MobWarZoneNCRAI-HeavyTrooperLMG
+    - MobWarZoneNCRAI-HeavyTrooperShotgun
+    - MobWarZoneNCRAI-Medic
+    - MobWarZoneNCRAI-Lieutenant
+    - MobWarZoneNCRAI-PlatoonLeader
+    - MobWarZoneNCRAI-Captain
+    - MobWarZoneNCRAI-HeavyTrooperLead

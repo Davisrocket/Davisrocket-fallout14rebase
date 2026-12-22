@@ -1,0 +1,89 @@
+- type: job
+  id: NCRCommander
+  # #Cythisiax Added - faction leader, needs a linked Discord
+  requiresDiscordLink: true
+  tier: NCRAOfficer # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideWithoutJobWhitelist: false
+  hideIfPlaytimeRequirementsNotMet: false
+  jobWhitelistBypassesRoleTimers: true
+  overrideConsoleVisibility: false
+  canBeAntag: true
+  name: job-name-ncr-commander
+  overwatchCategory: OverwatchNcrOfficers
+  description: job-description-ncr-commander
+  playTimeTracker: NCRCommander
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # T7 faction timelock (40h NCR)
+    department: NCR
+    time: 40h
+  - !type:CharacterLogicOrRequirement
+    requirements:
+    - !type:RoleTimeRequirement
+      role: NCRExecutiveOfficer
+      time: 8h
+    - !type:RoleTimeRequirement
+      role: NCRPlatoonLeader
+      time: 8h
+    - !type:RoleTimeRequirement
+      role: NCRRO
+      time: 8h
+  weight: 120
+  startingGear: NCRCommanderGear
+  icon: "JobIconNcrLeader"
+  supervisors: job-supervisors-ncr-commander
+  requireAdminNotify: true
+  alwaysUseSpawner: true
+  access:
+  - NCR
+  - NCRSGT
+  - NCRMedic
+  - NCRLT
+  - NCRCaptain
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: FactionRoster   # #Cythisiax Added - roster GUI: promote NCR job slots and rank pins
+      roster: NCR
+      action: ActionOpenFactionRosterNCR
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - NCR
+      # #Misfits Add - command voice: bigger chat text
+    - type: SpeechFontOverride
+      fontSizeBonus: 4
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinNCRCaptain}
+    - {pin: ClothingNeckPinNCRMajor, hours: 20}
+
+- type: startingGear
+  id: NCRCommanderGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatNCRBeretOfficer
+    ears: MisfitsClothingHeadsetNCRMaster # #Misfits Change - command key carries NCR, OSI and the command net, no Ranger net
+    back: N14ClothingBackpackNCR
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsNCRCommandArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    pocket1: NCRcaptainloadoutkits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away
+    id: N14NCRCommanderPipboy
+  innerClothingSkirt: N14ClothingOfficerUniformNCRDesert
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryNCR
+    - SyndicateWhistle
+    - N14Binoculars
+
+- type: playTimeTracker
+  id: NCRCommander

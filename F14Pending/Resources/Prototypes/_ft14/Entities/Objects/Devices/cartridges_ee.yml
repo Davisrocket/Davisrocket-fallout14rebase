@@ -1,0 +1,23 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Devices/cartridges.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseItem
+  id: PsiWatchCartridge
+  name: psi watch cartridge
+  description: A cartridge that tracks the status of currently documented psionics individuals.
+  components:
+  - type: Sprite
+    sprite: _ft14/Overlay/Objects/Devices/cartridge.rsi
+    state: cart-psi
+  - type: Icon
+    sprite: Objects/Devices/cartridge.rsi
+    state: cart-psi
+  - type: UIFragment
+    ui: !type:PsiWatchUi
+  - type: Cartridge
+    programName: psi-watch-program-name
+    icon:
+      sprite: _ft14/Structures/Machines/glimmer_machines_deltav.rsi
+      state: prober
+  - type: PsiWatchCartridge

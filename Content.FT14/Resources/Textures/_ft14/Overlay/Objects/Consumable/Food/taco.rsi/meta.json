@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Added by Phunny, dragon taco modified from beef taco by MisterImp (GitHub) | Fork-only states (tacoshell) from fallout14: Added by Phunny",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "beeftaco"
+    },
+    {
+      "name": "beeftacosupreme"
+    },
+    {
+      "name": "chickentaco"
+    },
+    {
+      "name": "chickentacosupreme"
+    },
+    {
+      "name": "fishtaco"
+    },
+    {
+      "name": "rattaco"
+    },
+    {
+      "name": "dragontaco"
+    },
+    {
+      "name": "tacoshell"
+    }
+  ]
+}

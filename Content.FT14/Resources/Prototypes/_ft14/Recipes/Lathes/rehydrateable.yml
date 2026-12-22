@@ -1,0 +1,100 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Shitmed/Recipes/Lathes/rehydrateable.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: SynthHeart
+  result: BioSynthHeart
+  completetime: 30
+  materials:
+    Biomass: 10
+
+- type: latheRecipe
+  id: SynthLungs
+  result: BioSynthLungs
+  completetime: 30
+  materials:
+    Biomass: 10
+
+- type: latheRecipe
+  id: SynthLiver
+  result: BioSynthLiver
+  completetime: 30
+  materials:
+    Biomass: 10
+
+- type: latheRecipe
+  id: SynthEyes
+  result: BioSynthEyes
+  completetime: 30
+  materials:
+    Biomass: 10
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: SynthLeftArm
+# pending-ref:   result: BioSynthLeftArm
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 10
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: SynthLeftHand
+# pending-ref:   result: BioSynthLeftHand
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 10
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: SynthRightArm
+# pending-ref:   result: BioSynthRightArm
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 10
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: SynthRightHand
+# pending-ref:   result: BioSynthRightHand
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 10
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: SynthLeftLeg
+# pending-ref:   result: BioSynthLeftLeg
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 10
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: SynthRightLeg
+# pending-ref:   result: BioSynthRightLeg
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 10
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: SynthLeftFoot
+# pending-ref:   result: BioSynthLeftFoot
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 10
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: SynthRightFoot
+# pending-ref:   result: BioSynthRightFoot
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 10
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: PizzaLeftArm
+# pending-ref:   result: PizzaLeftArm
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 5
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: PizzaRightArm
+# pending-ref:   result: PizzaRightArm
+# pending-ref:   completetime: 30
+# pending-ref:   materials:
+# pending-ref:     Biomass: 5

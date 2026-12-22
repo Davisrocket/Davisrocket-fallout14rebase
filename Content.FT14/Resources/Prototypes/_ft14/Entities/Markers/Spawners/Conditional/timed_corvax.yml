@@ -1,0 +1,59 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Markers/Spawners/Conditional/timed.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14TimedSpawnerMolerat
+  id: N14TimedSpawnerMirelurk
+  name: periodic mirelurk spawner
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: _ft14/Mobs/Animals/mirelurk_corvax.rsi
+          state: mirelurk
+        - state: timed
+    - type: TimedSpawner
+      prototypes:
+        - N14MobMirelurk
+      chance: 0.75
+      intervalSeconds: 2400
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 2
+
+- type: entity
+  parent: N14TimedSpawnerMolerat
+  id: N14TimedSpawnerRadMirelurk
+  name: periodic rad mirelurk spawner
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: _ft14/Mobs/Animals/radmirelurk_corvax.rsi
+          state: radmirelurk
+        - state: timed
+    - type: TimedSpawner
+      prototypes:
+        - N14MobRadMirelurk
+      chance: 0.75
+      intervalSeconds: 2400
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 2
+
+- type: entity
+  parent: N14TimedSpawnerMolerat
+  id: N14TimedSpawnerJackal
+  name: periodic jackal spawner
+  components:
+    - type: Sprite
+      layers:
+        - state: blue
+        - sprite: _ft14/Mobs/Animals/jackal_corvax.rsi
+          state: jackal
+        - state: timed
+    - type: TimedSpawner
+      prototypes:
+        - N14MobJackal
+      chance: 0.75
+      intervalSeconds: 2400
+      minimumEntitiesSpawned: 1
+      maximumEntitiesSpawned: 2

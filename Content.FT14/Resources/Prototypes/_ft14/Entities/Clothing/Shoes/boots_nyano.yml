@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/Shoes/boots.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingShoesBaseButcherable
+  id: ClothingShoesBootsMantis
+  name: mantis' boots
+  description: Soft, comfortable, and good for rough terrain.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Shoes/Boots/mantis_boots_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Shoes/Boots/mantis_boots_nyano.rsi

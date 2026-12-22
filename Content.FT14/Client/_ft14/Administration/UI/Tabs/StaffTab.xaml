@@ -1,0 +1,38 @@
+<!-- #Cythisiax Added - ported from fork. Staff Panel tab: quick action buttons + Activity Log + Train panel -->
+<!-- #Cythisiax Removed - Banlist button, the server-wide ban list (banlistall) stays pending, see done-9a.md -->
+<Control
+    xmlns="https://spacestation14.io"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="Content.Client._ft14.Administration.UI.Tabs.StaffTab"
+    xmlns:cc="clr-namespace:Content.Client.Administration.UI.CustomControls"
+    xmlns:train="clr-namespace:Content.Client._ft14.Train"
+    Margin="4"
+    MinSize="50 50">
+    <BoxContainer Orientation="Vertical" SeparationOverride="10">
+
+        <!-- Quick action buttons -->
+        <BoxContainer Orientation="Horizontal" SeparationOverride="8">
+            <cc:CommandButton Command="permissions" Text="{Loc misfits-staff-tab-permissions-btn}" MinWidth="180" />
+            <Label Text="{Loc misfits-staff-tab-permissions-desc}" VerticalAlignment="Center" StyleClasses="LabelSubText" />
+        </BoxContainer>
+
+        <!-- Audit Log: saved ahelp ticket history -->
+        <BoxContainer Orientation="Horizontal" SeparationOverride="8">
+            <Button Name="OpenAuditLog" Text="{Loc misfits-staff-tab-audit-log-btn}" MinWidth="180" />
+            <Label Text="{Loc misfits-staff-tab-audit-log-desc}" VerticalAlignment="Center" StyleClasses="LabelSubText" />
+        </BoxContainer>
+
+        <!-- Activity Log: opens the admin log window with the admin-action log types preselected -->
+        <BoxContainer Orientation="Horizontal" SeparationOverride="8">
+            <Button Name="OpenActivityLog" Text="{Loc misfits-staff-tab-activity-log-btn}" MinWidth="180" />
+            <Label Text="{Loc misfits-staff-tab-activity-log-desc}" VerticalAlignment="Center" StyleClasses="LabelSubText" />
+        </BoxContainer>
+
+
+        <!-- #Cythisiax Removed - Supporter Manager button, the supporter system is dropped in the Wizden port -->
+
+        <!-- #Cythisiax Added - Train panel, a line map of the train stops with a button under each one -->
+        <train:TrainPanel Margin="0 8 0 0" />
+
+    </BoxContainer>
+</Control>

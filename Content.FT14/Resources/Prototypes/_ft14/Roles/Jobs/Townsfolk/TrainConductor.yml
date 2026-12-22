@@ -1,0 +1,44 @@
+# #Cythisiax Added - Train Conductor, runs the Wendover Rail train, checks tickets and keeps riders safe
+
+- type: job
+  id: N14TrainConductor
+  setPreference: true
+  weight: 5
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-train-conductor
+  description: job-description-train-conductor
+  playTimeTracker: N14TrainConductor
+  startingGear: N14TrainConductorGear
+  icon: "JobIconTownPerson"
+  supervisors: job-supervisors-townsfolk
+  access:
+  - TrainConductor
+  - TownsPerson
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NpcFactionMember
+        factions:
+          - Wastelander
+          - Townsfolk
+
+# Only the basics here, the real outfit comes from the Loadout sheet
+- type: startingGear
+  id: N14TrainConductorGear
+  equipment:
+    wallet: N14Wallet
+    ears: MisfitsClothingHeadsetTown # #Cythisiax Added - bare basics: headset
+    jumpsuit: N14ClothingUniformJumpsuitMechanic
+    shoes: N14ClothingShoesBlack
+    id: N14ClothingNeckDogtags
+  innerClothingSkirt: N14ClothingUniformJumpskirtFalloutBlack
+  satchel: N14ClothingBackpackSatchelWastelanderFilled
+  duffelbag: N14ClothingBackpackDuffelFilled
+
+- type: playTimeTracker
+  id: N14TrainConductor
+
+- type: accessLevel
+  id: TrainConductor
+  name: id-card-access-level-train-conductor

@@ -1,0 +1,117 @@
+- type: entity
+  name: first aid kit
+  description: It's an emergency medical kit for those serious boo-boos.
+  parent: BaseStorageItem
+  id: Medkit
+  components:
+  - type: Sprite
+    # #Cythisiax Fixed - fork sprite swap (Fallout art)
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: ancientfirstaid
+  - type: Storage
+    maxItemSize: Small
+    grid:
+    - 0,0,3,2 # #Cythisiax Edited - the fork's medkits are one row taller; its kit fills need the room
+  - type: Item
+    size: Large
+    sprite: Objects/Specific/Medical/firstaidkits.rsi
+    heldPrefix: firstaid
+  - type: PhysicalComposition
+    materialComposition:
+      Plastic: 150
+  - type: Tag
+    tags:
+    - Medkit
+
+- type: entity
+  name: burn treatment kit
+  description: "A specialized medical kit for when the toxins lab spontaneously burns down."
+  parent: Medkit
+  id: MedkitBurn
+  components:
+  - type: Sprite
+    # #Cythisiax Fixed - fork sprite swap (Fallout art)
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: burn1
+  - type: Item
+    heldPrefix: burnkit
+
+- type: entity
+  name: toxin treatment kit
+  description: "Used to treat toxic blood content."
+  parent: Medkit
+  id: MedkitToxin
+  components:
+  - type: Sprite
+    # #Cythisiax Fixed - fork sprite swap (Fallout art)
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: toxin2
+  - type: Item
+    heldPrefix: toxinkit
+
+- type: entity
+  name: oxygen deprivation treatment kit
+  description: "A box full of oxygen goodies."
+  parent: Medkit
+  id: MedkitO2
+  components:
+  - type: Sprite
+    # #Cythisiax Fixed - fork sprite swap (Fallout art)
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: oxygen3
+  - type: Item
+    heldPrefix: o2kit
+
+- type: entity
+  name: brute trauma treatment kit
+  description: "A first aid kit for when you get toolboxed."
+  parent: Medkit
+  id: MedkitBrute
+  components:
+  - type: Sprite
+    # #Cythisiax Fixed - fork sprite swap (Fallout art)
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: brute3
+  - type: Item
+    heldPrefix: brutekit
+
+- type: entity
+  name: advanced first aid kit
+  description: "An advanced kit to help deal with advanced wounds."
+  parent: Medkit
+  id: MedkitAdvanced
+  components:
+  - type: Sprite
+    # #Cythisiax Fixed - fork sprite swap (Fallout art)
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: bezerk3
+  - type: Item
+    heldPrefix: advkit
+
+- type: entity
+  name: radiation treatment kit
+  description: "If you took your Rad-X you wouldn't need this."
+  parent: Medkit
+  id: MedkitRadiation
+  components:
+  - type: Sprite
+    # #Cythisiax Fixed - fork sprite swap (Fallout art)
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: radiation2
+  - type: Item
+    heldPrefix: radkit
+
+- type: entity
+  name: combat medical kit
+  description: "For the big weapons among us."
+  parent: Medkit
+  id: MedkitCombat
+  components:
+  - type: Sprite
+    # #Cythisiax Fixed - fork sprite swap (Fallout art)
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: ifak
+  - type: Item
+    heldPrefix: blackkit
+    size: Normal
+

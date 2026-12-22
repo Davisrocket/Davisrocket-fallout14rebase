@@ -1,0 +1,19 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Storage/Closets/Lockers/base_structurelockers.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: LockerBaseSecure
+  parent: LockerBase
+  abstract: true
+  components:
+  - type: Damageable
+    damageModifierSet: StructuralMetallic
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]

@@ -1,0 +1,5 @@
+# #Cythisiax Added - pixel snapped terrain seam blend shader
+- type: shader
+  id: FT14TileBlend
+  kind: source
+  path: "/Textures/_ft14/Shaders/tile_blend.swsl"

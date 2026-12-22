@@ -1,0 +1,17 @@
+- type: entity
+  id: MisfitsActionCatMeow
+  name: Meow
+  description: Let out a meow.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 5
+    checkCanInteract: false
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Emotes/meow.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:EmoteActionEvent
+      emote: Meow
+  parent: BaseAction

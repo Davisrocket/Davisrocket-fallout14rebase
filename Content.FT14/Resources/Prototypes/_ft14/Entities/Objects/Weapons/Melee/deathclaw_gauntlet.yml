@@ -1,0 +1,27 @@
+- type: entity
+  parent: ClothingHandsBase
+  id: N14ClothingHandsDeathclawGauntlet
+  name: deathclaw gauntlet
+  description: A brutal melee gauntlet built from a deathclaw hand, bone, and scrap bracing.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/deathclawgauntlet.rsi
+    state: icon
+  - type: Item
+    size: Normal
+    sprite: _ft14/Objects/Weapons/Melee/deathclawgauntlet.rsi
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/deathclawgauntlet.rsi
+    slots: [gloves]
+  - type: MeleeWeapon
+    soundHit:
+      collection: MetalThud
+    range: 1.2
+    attackRate: 0.9091 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.1 seconds per attack
+    damage:
+      types:
+        Slash: 24
+        Piercing: 6
+    animation: WeaponArcFist
+    wideAnimation: WeaponArcFist
+    mustBeEquippedToUse: true

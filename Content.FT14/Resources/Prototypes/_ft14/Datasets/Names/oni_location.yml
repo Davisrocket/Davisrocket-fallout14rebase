@@ -1,0 +1,34 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Datasets/Names/oni_location.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: dataset
+  id: names_oni_location
+  values:
+  - Amiboshi
+  - Amefuriboshi
+  - Aoboshi
+  - Ashitareboshi
+  - Chirikoboshi
+  - Chichiriboshi
+  - Ekieboshi
+  - Inamiboshi
+  - Hatsuinoshi
+  - Hikitsuboshi
+  - Hotohoriboshi
+  - Karasukiboshi
+  - Miboshi
+  - Namameboshi
+  - Nakagoboshi
+  - Nuriboshi
+  - Soiboshi
+  - Suboshi
+  - Subaruboshi
+  - Tamaonoboshi
+  - Tasukiboshi
+  - Tataraboshi
+  - Tomiteboshi
+  - Tomoboshi
+  - Tokakiboshi
+  - Torokiboshi
+  - Umiyameboshi
+  - Urukiboshi

@@ -1,0 +1,5 @@
+# #Cythisiax Added - the fork's mutfruit pies name a 'mutfruit' flavor no prototype defined
+- type: flavor
+  id: mutfruit
+  flavorType: Complex
+  description: flavor-complex-mutfruit

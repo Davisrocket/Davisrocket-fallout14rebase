@@ -1,0 +1,82 @@
+# #Misfits Add - Co-pilot turret actions.
+- type: entity
+  id: ActionVertibirdEnterTurret
+  name: Man turret
+  description: Drop into the gunner's sight and look down on the level below. Your body stays in the seat.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    checkCanInteract: false
+    useDelay: 2
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Actions/misc.rsi
+      state: z_down
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:VertibirdEnterTurretActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionVertibirdExitTurret
+  name: Leave turret
+  description: Return to your body in the crew chief seat.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    checkCanInteract: false
+    useDelay: 1
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Actions/misc.rsi
+      state: z_up
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:VertibirdExitTurretActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionVertibirdFireTurret
+  name: Fire turret
+  description: Rake the targeted ground with a burst from the chin gun.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    checkCanInteract: false
+    useDelay: 4
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Interface/Actions/flight.rsi
+      state: flight_on
+      map: [enum.ActionVisuals.Icon]
+  - type: WorldTargetAction
+    event: !type:VertibirdFireTurretActionEvent
+  - type: TargetAction
+    checkCanAccess: false
+    range: 32
+
+# #Misfits Add - Power armour combat drop.
+  parent: BaseAction
+- type: entity
+  id: ActionVertibirdCombatDrop
+  name: Combat drop
+  description: Step out of the cruising vertibird. Your power armour takes the landing for you.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    checkCanInteract: false
+    useDelay: 5
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Actions/misc.rsi
+      state: z_down
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:VertibirdCombatDropActionEvent
+  parent: BaseAction

@@ -1,0 +1,18 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/psionic_clothing.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: BedsheetInvisibilityCloak
+  parent: BedsheetBase
+  name: tattered bedsheet
+  description: A tattered bedsheet, It looks like its been through hell and back.
+  components:
+  - type: Sprite
+    state: sheetblack
+  - type: Clothing
+    sprite: Clothing/Neck/Bedsheets/black.rsi
+# - type: ClothingGrantPsionicPower  # #Cythisiax Commented - psionics are not in the port
+#   power: PsionicInvisibilityPower
+# - type: Psionic  # #Cythisiax Commented - psionics are not in the port
+#   removable: false
+#   roller: false

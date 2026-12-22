@@ -1,0 +1,97 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Body/Parts/skeleton.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: TorsoSkeleton
+  name: "skeleton torso"
+  parent: [PartSkeleton, OrganBaseTorso]
+  components:
+  - type: Sprite
+    sprite: Mobs/Species/Skeleton/parts.rsi
+    state: "torso_m"
+  - type: Icon
+    sprite: Mobs/Species/Skeleton/parts.rsi
+    state: "torso_m"
+  - type: VisualOrgan
+    data:
+      sprite: Mobs/Species/Skeleton/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: PartSkeleton
+  parent: BaseItem
+  name: "skeleton body part"
+  abstract: true
+  components:
+  - type: Damageable
+  - type: StaticPrice
+    price: 20
+  - type: Tag
+    tags:
+    - Trash
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTypeTrigger
+        damageType: Blunt
+        damage: 50
+      behaviors:
+      - !type:GibBehavior {}
+    - trigger: !type:DamageTypeTrigger
+        damageType: Slash
+        damage: 100
+      behaviors:
+      - !type:GibBehavior {}
+    - trigger: !type:DamageTypeTrigger
+        damageType: Heat
+        damage: 200
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawnInContainer: true
+        spawn:
+          Ash:
+            min: 1
+            max: 1
+      - !type:BurnBodyBehavior {}
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MeatLaserImpact
+
+- type: entity
+  id: HeadSkeleton
+  name: "skull"
+  description: Alas poor Yorick...
+  parent: [PartSkeleton, OrganBaseHead]
+  components:
+  - type: Sprite
+    sprite: Mobs/Species/Skeleton/parts.rsi
+    state: "skull_icon"
+    scale: 0.5, 0.5   # DeltaV - Scale down sprite because it looks too big
+  - type: Icon
+    sprite: Mobs/Species/Skeleton/parts.rsi
+    state: "skull_icon"
+  - type: Speech
+    speechVerb: Skeleton
+  - type: SkeletonAccent
+  - type: Actions
+  - type: Vocal
+    emoteSounds: Skeleton
+  - type: Emoting
+  - type: Grammar
+    attributes:
+      proper: true
+  - type: Examiner
+  - type: DoAfter
+  - type: MobState
+    allowedStates:
+    - Alive
+  - type: Tag
+    tags:
+    - MindTransferTarget
+    - Head
+  - type: VisualOrgan
+    data:
+      sprite: Mobs/Species/Skeleton/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human

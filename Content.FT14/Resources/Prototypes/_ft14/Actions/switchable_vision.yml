@@ -1,0 +1,18 @@
+# #Cythisiax Added - toggle for the fork's switchable night vision (goggles, power armour helmets), ported as
+# SwitchableNightVision: Wizden's own ToggleNightVision / ActionToggleNightVision drive Wizden's NightVision.
+- type: entity
+  parent: BaseAction
+  id: ToggleSwitchableNightVision
+  name: Switch night vision
+  description: Switches night vision.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: BigAction
+    priority: -20
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Goggles/nightvision.rsi
+    layers:
+    - state: icon
+  - type: InstantAction
+    event: !type:ToggleSwitchableNightVisionEvent

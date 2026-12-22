@@ -1,0 +1,68 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Mobs/Species/plasmaman.yml
+# and Entities/Mobs/Player/plasmaman.yml (shared EE-layer folder) by Tools/f14port/extract.py.
+# #Cythisiax Edited - ported to nubody: the body and profile come from F14AppearancePlasmaman (its Plasmaman-type lungs
+# breathe plasma, see Reagents/gases.yml), sprite layers come from Wizden's species base. Dropped (no Wizden
+# equivalent): the EE bloodless Bloodstream fields, DamageOnHit targetParts, LanguageKnowledge (Calcic), FootPrints
+# and the plasmaman inventory template (the human one is used).
+
+- type: entity
+  parent: [F14AppearancePlasmaman, BaseSpeciesMobOrganic]
+  id: BaseMobPlasmaman
+  name: Urist McPlasma
+  abstract: true
+  components:
+  - type: Icon
+    sprite: _ft14/Mobs/Species/Plasmaman/parts.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: Plasmaman
+  - type: DamageVisuals # Wizden species base form; container is Biological, which supports Brute and Burn
+    thresholds: [ 10, 20, 30, 50, 70, 100 ]
+    targetLayers:
+    - "enum.HumanoidVisualLayers.Chest"
+    - "enum.HumanoidVisualLayers.Head"
+    - "enum.HumanoidVisualLayers.LArm"
+    - "enum.HumanoidVisualLayers.LLeg"
+    - "enum.HumanoidVisualLayers.RArm"
+    - "enum.HumanoidVisualLayers.RLeg"
+    damageOverlayGroups:
+      Brute:
+        sprite: Mobs/Effects/brute_damage.rsi
+        color: "#555555AA"
+      Burn:
+        sprite: Mobs/Effects/burn_damage.rsi
+  - type: MeleeWeapon
+    soundHit:
+      collection: FirePunch
+    damage:
+      types: # oooh scarier extra damage~
+        Heat: 5
+        Blunt: 2.25
+  - type: Speech
+    speechVerb: Skeleton
+  - type: Vocal
+    emoteSounds: Skeleton
+  - type: Butcherable  # kitchen spike (EE butcheringType: Spike)
+    spawned:
+    - id: SheetPlasma1
+      amount: 8
+  - type: TemperatureDamage
+    heatDamageThreshold: 308    # 35 celsius, -17 from base heat damage threshold
+    coldDamageThreshold: 0      # the fork's plasmamen took no cold damage
+    heatDamage:
+      types:
+        Heat: 3
+  - type: TemperatureSpeed
+    thresholds:
+      243: 0.8
+  - type: ThermalRegulator
+    normalBodyTemperature: 270.15
+  - type: Flammable
+    firestackFade: -0.05
+
+- type: entity
+  save: false
+  parent: BaseMobPlasmaman
+  name: Urist McPlasma
+  id: MobPlasmaman
+  categories: [ HideSpawnMenu ]

@@ -1,0 +1,353 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Objects/Weapons/Melee/longblades.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14Machete
+  id: N14Gladius
+  name: gladius
+  description: The old sword of the Roman Empire. It is now in use by the Legion...
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/gladius_corvax.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - Back
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/gladius_corvax.rsi
+    state: icon
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 25
+  - type: MeleeWeapon
+    attackRate: 1.1111 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 0.9 seconds per attack
+    damage:
+      types:
+        Slash: 48
+    soundHit:
+        path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/gladius_corvax.rsi
+
+- type: entity
+  parent: BaseItem
+  id: N14WeaponThermospear
+  name: thermic lance
+  description: "A long two-handed thermic lance. Fuel is needed for use."
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/thermospear_corvax.rsi
+    layers:
+    - state: icon
+    - state: welder_flame
+      visible: false
+      shader: unshaded
+      map: ["enum.ToggleVisuals.Layer"]
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/thermospear_corvax.rsi
+    size: Huge
+    # Misfits Fix - explicit inhand visuals so the weapon sprite shows correctly when held
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/thermospear_corvax.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: GenericVisualizer
+    visuals:
+      enum.ToggleableVisuals.Enabled:
+        enum.ToggleableVisuals.Layer:
+          true: {visible: true}
+          false: {visible: false}
+  - type: ItemToggleSize
+    activatedSize: Huge
+  - type: ItemToggleHot
+  - type: UseDelay
+  - type: ItemToggle
+    predictable: false
+    soundActivate:
+      collection: WelderOn
+      params:
+        variation: 0.125
+        volume: -5
+    soundDeactivate:
+      collection: WelderOff
+      params:
+        variation: 0.125
+        volume: -5
+  - type: MeleeWeapon
+    soundHit:
+      path: "/Audio/Weapons/smash.ogg"
+      params:
+        volume: -3
+    damage:
+      types:
+        Blunt: 1.67
+        Slash: 1.67
+        Piercing: 1.67
+  - type: MultiHandedItem
+  - type: ItemToggleMeleeWeapon
+    activatedSoundOnHit:
+      path: /Audio/Weapons/Guns/Hits/energy_meat1.ogg
+      params:
+        variation: 0.250
+        volume: -10
+    activatedSoundOnHitNoDamage:
+      path: /Audio/Weapons/Guns/Hits/energy_meat1.ogg
+      params:
+        variation: 0.250
+        volume: -12
+    deactivatedSoundOnHitNoDamage:
+      collection: MetalThud
+    activatedDamage:
+        types:
+            Heat: 60
+            Shock: 20
+            Structural: 150 # Can-opener. KILL THOSE FUCKING PA CHUDS RIP THEM OPEN AND GORE THEM!
+  # Misfits Fix - WelderComponent restores fuel quantity display when held
+  - type: Welder
+    fuelConsumption: 1
+    fuelLitCost: 0.5
+  - type: RefillableSolution
+    solution: Welder
+  - type: Solution
+    id: Welder
+    solution:
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 60
+        maxVol: 60
+  - type: PointLight
+    enabled: false
+    radius: 2
+    color: orange
+    netsync: false
+  - type: Appearance
+  - type: RequiresEyeProtection
+  - type: IgnitionSource
+    temperature: 700
+
+- type: entity
+  parent: BaseItem
+  id: N14WeaponKebab
+  name: Shishkebab
+  description: "A one-handed homemade weapon powered by fuel."
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/kebab_corvax.rsi
+    layers:
+    - state: icon
+    - state: welder_flame
+      visible: false
+      shader: unshaded
+      map: ["enum.ToggleVisuals.Layer"]
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/kebab_corvax.rsi
+    size: Huge
+    # Misfits Fix - explicit inhand visuals so the weapon sprite shows correctly when held
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/kebab_corvax.rsi
+    quickEquip: false
+    slots:
+    - belt
+    - Back
+    - suitStorage
+  - type: GenericVisualizer
+    visuals:
+      enum.ToggleableVisuals.Enabled:
+        enum.ToggleableVisuals.Layer:
+          true: {visible: true}
+          false: {visible: false}
+  - type: ItemToggleSize
+    activatedSize: Huge
+  - type: ItemToggleHot
+  - type: ToggleableVisuals
+    spriteLayer: flame
+    inhandVisuals:
+      left:
+      - state: inhand-left-flame
+        shader: unshaded
+      right:
+      - state: inhand-right-flame
+        shader: unshaded
+  - type: UseDelay
+  - type: ItemToggle
+    predictable: false
+    soundActivate:
+      collection: WelderOn
+      params:
+        variation: 0.125
+        volume: -5
+    soundDeactivate:
+      collection: WelderOff
+      params:
+        variation: 0.125
+        volume: -5
+  - type: MeleeWeapon
+    attackRate: 1
+    soundHit:
+      path: "/Audio/Weapons/smash.ogg"
+      params:
+        volume: -3
+    damage:
+      types:
+        Blunt: 1.67
+        Slash: 1.67
+        Piercing: 1.67
+  - type: ItemToggleMeleeWeapon
+    activatedSoundOnHit:
+      path: /Audio/Weapons/Guns/Hits/energy_meat1.ogg
+      params:
+        variation: 0.250
+        volume: -10
+    activatedSoundOnHitNoDamage:
+      path: /Audio/Weapons/Guns/Hits/energy_meat1.ogg
+      params:
+        variation: 0.250
+        volume: -12
+    deactivatedSoundOnHitNoDamage:
+      collection: MetalThud
+    activatedDamage:
+        types:
+            Heat: 50
+  # Misfits Fix - WelderComponent restores fuel quantity display when held
+  - type: Welder
+  - type: RefillableSolution
+    solution: Welder
+  - type: Solution
+    id: Welder
+    solution:
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 250
+        maxVol: 250
+  - type: PointLight
+    enabled: false
+    radius: 1.5
+    color: orange
+    netsync: false
+  - type: Appearance
+  - type: RequiresEyeProtection
+  - type: IgnitionSource
+    temperature: 700
+
+- type: entity
+  parent: N14WeaponKebab
+  id: N14WeaponMarsblade
+  name: Blade of Mars
+  description: "An enhanced version of the shishkebab made and used by the Priesthood of Mars, said to be fueled by his own divine fire. in reality its gasoline."
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/marsblade_corvax.rsi
+    layers:
+    - state: icon
+    - state: welder_flame
+      visible: false
+      shader: unshaded
+      map: ["enum.ToggleVisuals.Layer"]
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/marsblade_corvax.rsi
+    size: Huge
+    # Misfits Fix - explicit inhand visuals so the weapon sprite shows correctly when held
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/marsblade_corvax.rsi
+    quickEquip: false
+    slots:
+    - belt
+    - Back
+    - suitStorage
+  - type: GenericVisualizer
+    visuals:
+      enum.ToggleableVisuals.Enabled:
+        enum.ToggleableVisuals.Layer:
+          true: {visible: true}
+          false: {visible: false}
+  - type: ItemToggleSize
+    activatedSize: Huge
+  - type: ItemToggleHot
+  - type: ToggleableVisuals
+    spriteLayer: flame
+    inhandVisuals:
+      left:
+      - state: inhand-left-flame
+        shader: unshaded
+      right:
+      - state: inhand-right-flame
+        shader: unshaded
+  - type: UseDelay
+  - type: ItemToggle
+    predictable: false
+    soundActivate:
+      collection: WelderOn
+      params:
+        variation: 0.125
+        volume: -5
+    soundDeactivate:
+      collection: WelderOff
+      params:
+        variation: 0.125
+        volume: -5
+  - type: MeleeWeapon
+    attackRate: 1
+    soundHit:
+      path: "/Audio/Weapons/smash.ogg"
+      params:
+        volume: -3
+    damage:
+      types:
+        Blunt: 1.67
+        Slash: 1.67
+        Piercing: 1.67
+  - type: ItemToggleMeleeWeapon
+    activatedSoundOnHit:
+      path: /Audio/Weapons/Guns/Hits/energy_meat1.ogg
+      params:
+        variation: 0.250
+        volume: -10
+    activatedSoundOnHitNoDamage:
+      path: /Audio/Weapons/Guns/Hits/energy_meat1.ogg
+      params:
+        variation: 0.250
+        volume: -12
+    deactivatedSoundOnHitNoDamage:
+      collection: MetalThud
+    activatedDamage:
+        types:
+            Heat: 55
+  # Misfits Fix - WelderComponent restores fuel quantity display when held
+  - type: Welder
+  - type: RefillableSolution
+    solution: Welder
+  - type: Solution
+    id: Welder
+    solution:
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 400
+        maxVol: 400
+  - type: PointLight
+    enabled: false
+    radius: 1.5
+    color: orange
+    netsync: false
+  - type: Appearance
+  - type: RequiresEyeProtection
+  - type: IgnitionSource
+    temperature: 700

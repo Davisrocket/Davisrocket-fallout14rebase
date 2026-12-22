@@ -1,0 +1,65 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Specific/Robotics/borg_parts.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: RightArmBorgMining
+  parent: BaseBorgArmRight
+  name: mining cyborg right arm
+  components:
+    - type: Sprite
+      state: mining_r_arm
+      sprite: _ft14/Overlay/Objects/Specific/Robotics/cyborg_parts.rsi
+    - type: Icon
+      state: mining_r_arm
+    - type: Tag
+      tags:
+        - Trash
+        - BorgArm
+        - BorgMiningRArm
+
+- type: entity
+  id: LeftLegBorgMining
+  parent: BaseBorgLegLeft
+  name: mining cyborg left leg
+  components:
+    - type: Sprite
+      state: mining_l_leg
+      sprite: _ft14/Overlay/Objects/Specific/Robotics/cyborg_parts.rsi
+    - type: Icon
+      state: mining_l_leg
+    - type: Tag
+      tags:
+        - Trash
+        - BorgLeg
+        - BorgMiningLLeg
+
+- type: entity
+  id: HeadBorgMining
+  parent: BaseBorgHead
+  name: mining cyborg head
+  components:
+    - type: Sprite
+      state: mining_head
+      sprite: _ft14/Overlay/Objects/Specific/Robotics/cyborg_parts.rsi
+    - type: Icon
+      state: mining_head
+    - type: Tag
+      tags:
+        - Trash
+        - BorgHead
+        - BorgMiningHead
+
+- type: entity
+  id: TorsoBorgMining
+  parent: BaseBorgTorso
+  name: mining cyborg torso
+  components:
+    - type: Sprite
+      state: mining_chest
+      sprite: _ft14/Overlay/Objects/Specific/Robotics/cyborg_parts.rsi
+    - type: Icon
+      state: mining_chest
+    - type: Tag
+      tags:
+        - Trash
+        - BorgMiningTorso

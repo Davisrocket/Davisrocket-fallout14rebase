@@ -1,0 +1,1453 @@
+# NCR Loadouts
+# Rank pins are NOT distributed via loadouts. FactionRankSystem equips the earned pin on spawn. # #Cythisiax Edited - new rank system
+# See: Resources/Prototypes/_Misfits/NCR/ncr_rank_ladders.yml
+
+# ── COSMETIC LOADOUTS ─────────────────────────────────────────────────────────
+# Shared cosmetics available to all active NCR roles.
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutClothingEyesGlassesGoggles
+  dummyEntity: N14ClothingEyesGlassesGoggles
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRO
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - SuperMutantRanger
+        - SuperMutantNCRRanger
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutClothingEyesGlassesGoggles
+  items:
+    - N14ClothingEyesGlassesGoggles
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutClothingHandsGlovesNCR
+  dummyEntity: N14ClothingHandsGlovesNCR
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRO
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutClothingHandsGlovesNCR
+  items:
+    - N14ClothingHandsGlovesNCR
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRWhiteBoonie
+  dummyEntity: N14ClothingHeadHatWinterBoonie
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRO
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRWhiteBoonie
+  items:
+    - N14ClothingHeadHatWinterBoonie
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRGreenBoonie
+  dummyEntity: N14ClothingHeadHatWoodBoonie
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRO
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRGreenBoonie
+  items:
+    - N14ClothingHeadHatWoodBoonie
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRBrownBoonie
+  dummyEntity: N14ClothingHeadHatDesertBoonie
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRO
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRBrownBoonie
+  items:
+    - N14ClothingHeadHatDesertBoonie
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRCloakNCR
+  dummyEntity: N14ClothingNeckCloakNCR
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRCloakNCR
+  items:
+    - N14ClothingNeckCloakNCR
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRCloakNCRSnow
+  dummyEntity: N14ClothingNeckCloakNCRSnow
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRCloakNCRSnow
+  items:
+    - N14ClothingNeckCloakNCRSnow
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRCloakNCRWoods
+  dummyEntity: N14ClothingNeckCloakNCRWoods
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRCloakNCRWoods
+  items:
+    - N14ClothingNeckCloakNCRWoods
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRMaskBalaclava
+  dummyEntity: N14ClothingMaskBrownBalaclava
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRMaskBalaclava
+  items:
+    - N14ClothingMaskBrownBalaclava
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRuniformPants
+  dummyEntity: N14ClothingUniformDesertPants
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRCitizen
+        - NCRTrader
+        - NCRRO
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRuniformPants
+  items:
+    - N14ClothingUniformDesertPants
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRuniformDesertPantsFull
+  dummyEntity: N14ClothingUniformDesertPantsFull
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRCitizen
+        - NCRTrader
+        - NCRRO
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRuniformDesertPantsFull
+  items:
+    - N14ClothingUniformDesertPantsFull
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRUniformNCRRecon
+  dummyEntity: N14ClothingUniformNCRRecon
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - NCRCitizen
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: NCR
+        time: 36000
+- type: f14LoadoutGear
+  id: LoadoutNCRUniformNCRRecon
+  items:
+    - N14ClothingUniformNCRRecon
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRUniformNCRReconLongSleeve
+  dummyEntity: N14ClothingUniformNCRReconLongSleeve
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - NCRCitizen
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: NCR
+        time: 36000
+- type: f14LoadoutGear
+  id: LoadoutNCRUniformNCRReconLongSleeve
+  items:
+    - N14ClothingUniformNCRReconLongSleeve
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRUniformNCRShorts
+  dummyEntity: N14ClothingUniformNCRShorts
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - NCRCitizen
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: NCR
+        time: 144000
+- type: f14LoadoutGear
+  id: LoadoutNCRUniformNCRShorts
+  items:
+    - N14ClothingUniformNCRShorts
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRUniformNCRUtilityShirt
+  dummyEntity: N14ClothingUniformNCRUtilityShirt
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - NCRCitizen
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: NCR
+        time: 36000
+- type: f14LoadoutGear
+  id: LoadoutNCRUniformNCRUtilityShirt
+  items:
+    - N14ClothingUniformNCRUtilityShirt
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRUniformNCRFatigueShirt
+  dummyEntity: N14ClothingUniformNCRFatigueShirt
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - NCRCitizen
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: NCR
+        time: 18000
+- type: f14LoadoutGear
+  id: LoadoutNCRUniformNCRFatigueShirt
+  items:
+    - N14ClothingUniformNCRFatigueShirt
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRUniformNCRFatiguePants
+  dummyEntity: N14ClothingUniformNCRFatiguePants
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - NCRCitizen
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: NCR
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutNCRUniformNCRFatiguePants
+  items:
+    - N14ClothingUniformNCRFatiguePants
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRUniformNCRMedic
+  dummyEntity: M14ClothingUniformNCRMedic
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRMedic
+        - NCRDoctor
+- type: f14LoadoutGear
+  id: LoadoutNCRUniformNCRMedic
+  items:
+    - M14ClothingUniformNCRMedic
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRUniformNCRMedicSkirt
+  dummyEntity: M14ClothingUniformNCRMedicSkirt
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRMedic
+        - NCRDoctor
+- type: f14LoadoutGear
+  id: LoadoutNCRUniformNCRMedicSkirt
+  items:
+    - M14ClothingUniformNCRMedicSkirt
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRBeltNCRHarness
+  dummyEntity: ClothingBeltNCRHarness
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRBeltNCRHarness
+  items:
+    - ClothingBeltNCRHarness
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRStetson
+  dummyEntity: N14ClothingHeadHatNCRStetson
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRO
+        - NCRCitizen
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: NCR
+        time: 144000
+    - !type:F14TraitLoadoutEffect
+      traits:
+        - N14RidingPerk
+- type: f14LoadoutGear
+  id: LoadoutNCRStetson
+  items:
+    - N14ClothingHeadHatNCRStetson
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRGoggles
+  dummyEntity: N14ClothingEyesNCRGoggles
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRCitizen
+        - NCRTrader
+        - NCRMilitaryPoliceCaptain
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceRecruit
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: NCR
+        time: 144000
+- type: f14LoadoutGear
+  id: LoadoutNCRGoggles
+  items:
+    - N14ClothingEyesNCRGoggles
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRRangerEliteArmor
+  dummyEntity: N14ClothingOuterRangerElite
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRVeteranRanger
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 108000
+- type: f14LoadoutGear
+  id: LoadoutNCRRangerEliteArmor
+  items:
+    - N14ClothingOuterRangerElite
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRRangerRedwood
+  dummyEntity: N14ClothingOuterRangerRedwood
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRRangerRedwood
+  items:
+    - N14ClothingOuterRangerRedwood
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRRangerCombat
+  dummyEntity: N14ClothingOuterRangerArmorOld
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutNCRRangerCombat
+  items:
+    - N14ClothingOuterRangerArmorOld
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRN14ClothingHeadHatRangerHelmetFox2
+  dummyEntity: N14ClothingHeadHatRangerHelmetFox
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutNCRN14ClothingHeadHatRangerHelmetFox2
+  items:
+    - N14ClothingHeadHatRangerHelmetFox
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNCRN14ClothingHeadHatRangerHelmetPrice2
+  dummyEntity: N14ClothingHeadHatRangerHelmetPrice
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutNCRN14ClothingHeadHatRangerHelmetPrice2
+  items:
+    - N14ClothingHeadHatRangerHelmetPrice
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingNeckRangerDuster
+  dummyEntity: N14ClothingNeckRangerDuster
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+        - NCRTrader
+        - NCRCitizen
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingNeckRangerDuster
+  items:
+    - N14ClothingNeckRangerDuster
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingNeckSaltRunnerDuster
+  dummyEntity: N14ClothingNeckSaltRunnerDuster
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+        - NCRCitizen
+        - NCRTrader
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingNeckSaltRunnerDuster
+  items:
+    - N14ClothingNeckSaltRunnerDuster
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingHatSaltRunnerHelmet
+  dummyEntity: N14ClothingHatSaltRunnerHelmet
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingHatSaltRunnerHelmet
+  items:
+    - N14ClothingHatSaltRunnerHelmet
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingHeadFourLeafRangerHelmet
+  dummyEntity: N14ClothingHeadFourLeafRangerHelmet
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingHeadFourLeafRangerHelmet
+  items:
+    - N14ClothingHeadFourLeafRangerHelmet
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingHeadHighlandRangerHelmet
+  dummyEntity: N14ClothingHeadHighlandRangerHelmet
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingHeadHighlandRangerHelmet
+  items:
+    - N14ClothingHeadHighlandRangerHelmet
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingHeadCanOpenerRangerHelmet
+  dummyEntity: N14ClothingHeadCanOpenerRangerHelmet
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingHeadCanOpenerRangerHelmet
+  items:
+    - N14ClothingHeadCanOpenerRangerHelmet
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingHeadTheDevoutRangerHelmet
+  dummyEntity: N14ClothingHeadTheDevoutRangerHelmet
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 46800
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingHeadTheDevoutRangerHelmet
+  items:
+    - N14ClothingHeadTheDevoutRangerHelmet
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingHeadDemoExpertRangerHelmet
+  dummyEntity: N14ClothingHeadDemoExpertRangerHelmet
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingHeadDemoExpertRangerHelmet
+  items:
+    - N14ClothingHeadDemoExpertRangerHelmet
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingHeadHardCaseRangerHelmet
+  dummyEntity: N14ClothingHeadHardCaseRangerHelmet
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingHeadHardCaseRangerHelmet
+  items:
+    - N14ClothingHeadHardCaseRangerHelmet
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingHatTheDevoutMask
+  dummyEntity: N14ClothingHatTheDevoutMask
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 46800
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingHatTheDevoutMask
+  items:
+    - N14ClothingHatTheDevoutMask
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingOuterCaliforniaGirlVetRangerRiotArmor
+  dummyEntity: N14ClothingOuterCaliforniaGirlVetRangerRiotArmor
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingOuterCaliforniaGirlVetRangerRiotArmor
+  items:
+    - N14ClothingOuterCaliforniaGirlVetRangerRiotArmor
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingOuterCanOpenerVetRangerRiotArmor
+  dummyEntity: N14ClothingOuterCanOpenerVetRangerRiotArmor
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingOuterCanOpenerVetRangerRiotArmor
+  items:
+    - N14ClothingOuterCanOpenerVetRangerRiotArmor
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingOuterDemoExpertVetRangerRiotArmor
+  dummyEntity: N14ClothingOuterDemoExpertVetRangerRiotArmor
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingOuterDemoExpertVetRangerRiotArmor
+  items:
+    - N14ClothingOuterDemoExpertVetRangerRiotArmor
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingOuterTheDevoutVetRangerRiotArmor
+  dummyEntity: N14ClothingOuterTheDevoutVetRangerRiotArmor
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 46800
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingOuterTheDevoutVetRangerRiotArmor
+  items:
+    - N14ClothingOuterTheDevoutVetRangerRiotArmor
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingNeckHighlandRangerDuster
+  dummyEntity: N14ClothingNeckHighlandRangerDuster
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+        - NCRTrader
+        - NCRCitizen
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingNeckHighlandRangerDuster
+  items:
+    - N14ClothingNeckHighlandRangerDuster
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingNeckFourLeafDuster
+  dummyEntity: N14ClothingNeckFourLeafDuster
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+        - NCRTrader
+        - NCRCitizen
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingNeckFourLeafDuster
+  items:
+    - N14ClothingNeckFourLeafDuster
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingNeckCaliforniaGirlDuster
+  dummyEntity: N14ClothingNeckCaliforniaGirlDuster
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+        - NCRTrader
+        - NCRCitizen
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Rangers
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingNeckCaliforniaGirlDuster
+  items:
+    - N14ClothingNeckCaliforniaGirlDuster
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingMaskWeatheredGasMask
+  dummyEntity: ClothingMaskGasRangerWeathered
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+        - NCRCitizen
+        - NCRTrader
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingMaskWeatheredGasMask
+  items:
+    - ClothingMaskGasRangerWeathered
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingMaskGasRangerBroken
+  dummyEntity: ClothingMaskGasRangerBroken
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+        - NCRCitizen
+        - NCRTrader
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingMaskGasRangerBroken
+  items:
+    - ClothingMaskGasRangerBroken
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingBeltNCRPouches
+  dummyEntity: ClothingBeltNCRPouches
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - SuperMutantRanger
+        - SuperMutantNCRRanger
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: ClothingBeltNCRPouches
+  items:
+    - ClothingBeltNCRPouches
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingBeltNCRBandolier
+  dummyEntity: ClothingBeltNCRBandolier
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - SuperMutantRanger
+        - SuperMutantNCRRanger
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: ClothingBeltNCRBandolier
+  items:
+    - ClothingBeltNCRBandolier
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingBeltMilitary
+  dummyEntity: ClothingBeltMilitary
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - SuperMutantRanger
+        - SuperMutantNCRRanger
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: ClothingBeltMilitary
+  items:
+    - ClothingBeltMilitary
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingBeltRevolver
+  dummyEntity: ClothingBeltRevolver
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCommander
+        - NCRDoctor
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRNCO
+        - NCREngineer
+        - NCRMedic
+        - NCRWS
+        - NCRHeavyTrooper
+        - NCRCadet
+        - NCRMilitaryPoliceRecruit
+        - NCRMilitaryPoliceSergeant
+        - NCRMilitaryPoliceCaptain
+        - NCRRangerRecruit
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRVeteranRanger
+        - NCRRO
+        - SuperMutantRanger
+        - SuperMutantNCRRanger
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: ClothingBeltRevolver
+  items:
+    - ClothingBeltRevolver
+  exclusive: true
+  customColorTint: true

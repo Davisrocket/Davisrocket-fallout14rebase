@@ -1,0 +1,45 @@
+# #Cythisiax Added - results of the waster burrito hand recipes
+
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodWasterBurrito_super
+  components:
+  - type: Item
+    size: Large
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: wasterBurritoSuper
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 25
+        - ReagentId: Vitamin
+          Quantity: 10
+        - ReagentId: Protein
+          Quantity: 5
+  - type: Construction
+    graph: WasterBurritoGraph_super
+    node: WasterBurrito_super
+
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodWasterBurrito
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: wasterBurrito
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 15
+        - ReagentId: Protein
+          Quantity: 5
+  - type: Construction
+    graph: WasterBurritoGraph
+    node: WasterBurrito

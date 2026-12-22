@@ -1,0 +1,66 @@
+# Super Mutant species definition.
+# Large FEV-mutated humanoids with hands and full clothing support.
+# Uses displacement maps to warp normal 32x32 clothing onto the bulkier 32x32 mutant body. # #Cythisiax Fixed - old note said 32x48, the maps now live in SuperMutant/displacement.rsi
+
+- type: species
+  id: SuperMutant
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - MisfitsSuperMutantEmotes
+  - MisfitsSuperMutantEmotes
+  - MisfitsSuperMutantEmotes
+  voices:
+  - MisfitsSuperMutantEmotes
+  name: species-name-supermutant
+  roundStart: true
+  order: 3 # #Misfits Change: sort after Glowing Ghoul
+  whitelistRequired: true # #Misfits Change
+  restrictedCustomization: true # #Misfits Change
+  # allowedLoadoutCategories: # #Misfits Change # #Cythisiax Commented - no such SpeciesPrototype field in Wizden; loadout groups gate gear per species instead
+  # - Roles
+  # - Weapons
+  # - Bags
+  # - Backpacks
+  # - Duffel
+  # - Satchel
+  # - Items
+  # - Uniform
+  # - Outer
+  # - Hands
+  # - Shoes
+  # - Head
+  # - Mask
+  # - Accessories
+  allowedTraitCategories: # #Misfits Change: allow traits via same mechanism as loadouts
+  # - Uncategorized # #Cythisiax Commented - no such trait category in Wizden
+  - Auditory
+  - Mental
+  - Physical
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups (TraitsSpeech*)
+  - Visual
+  # - Language # #Cythisiax Commented - no such trait category in Wizden
+  - Pets
+  jobWhitelistUnlock: SuperMutant # #Misfits Change: job whitelist for SuperMutant unlocks this species
+  restrictedJobs: # #Misfits Change
+  - SuperMutant
+  - SuperMutantGladiator
+  - SuperMutantRanger
+  - SuperMutantTrooper
+  - SuperMutantNCRRanger
+  - SuperMutantNCRTrooper
+  - SuperMutantTribal
+  - SuperMutantFollowerDoctor
+  - SuperMutantEnclave
+  prototype: N14MobSuperMutant
+  dollPrototype: F14AppearanceSuperMutantFitted # #Cythisiax Edited - nubody appearance plus the mutant inventory and stretch maps, so the lobby doll wears gear like the mob
+  skinColoration: Hues
+  defaultSkinTone: "#6b8e23"
+  # averageHeight: 220 # #Cythisiax Commented - no such SpeciesPrototype field in Wizden (no height sliders)
+  # averageWidth: 70 # #Cythisiax Commented - no such SpeciesPrototype field in Wizden (no height sliders)
+  maxAge: 300 # #Cythisiax Changed - raised from 280, still fits the lore. did the math, possible but they would have been quite old when dipped assuming they were put in a vault
+  sexes:
+  - Male
+  - Female
+
+# Body sprite layers for the super mutant species.

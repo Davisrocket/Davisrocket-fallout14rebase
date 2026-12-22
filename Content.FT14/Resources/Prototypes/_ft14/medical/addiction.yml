@@ -1,0 +1,10 @@
+# Misfits Change — Addiction status effect and withdrawal message dataset
+
+- type: localizedDataset
+  id: AddictionEffects
+  values:
+    prefix: addiction-effect-
+    count: 10
+
+# #Cythisiax Removed - EE `statusEffect` Addicted: addiction is the Wizden status effect entity
+# StatusEffectAddicted (_ft14/StatusEffects/drugs.yml).

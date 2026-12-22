@@ -1,0 +1,200 @@
+# #Cythisiax Added - new roles from the Enclave rework draft. A doctor and an engineer for R&D,
+# and the Intelligence Specialist Officer for the army. Kit choices for each come later.
+# Port: kit pockets are commented as pending-ref until the lobby Loadout sheet entries replace the loadout kits.
+
+# R&D Doctor, the combat medic, physician or geneticist of the science branch
+
+- type: job
+  id: EnclaveDoctor
+  tier: EnclaveScientists
+  setPreference: true
+  jobWhitelistBypassesRoleTimers: true
+  whitelisted: true # #Cythisiax Added - every Enclave job needs a whitelist, recruiting and roster promotions hand it out
+  weight: 106
+  displayWeight: 131
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-enclave-doctor
+  description: job-description-enclave-doctor
+  playTimeTracker: EnclaveDoctor
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement
+    department: Enclave
+    time: 8h
+  startingGear: EnclaveDoctorGear
+  icon: "JobIconEnclaveScientist"
+  supervisors: job-supervisors-enclave-scientist
+  alwaysUseSpawner: true
+  accessGroups:
+  - EnclaveScientist
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+      - Wastelander
+    - type: ReplacementAccent
+      accent: n14Enclave
+    - type: CPRTraining
+  rank:
+    pins:
+    - {pin: ClothingNeckPinEnclaveScientist}
+
+- type: startingGear
+  id: EnclaveDoctorGear
+  equipment:
+    wallet: N14Wallet
+    back: N14ClothingBackpackSatchelMilitary
+    jumpsuit: N14ClothingUniformJumpsuitEnclave
+    outerClothing: ClothingOuterCoatLab
+    gloves: ClothingHandsGlovesLatex
+    shoes: N14ClothingBootsLeatherFilled
+    neck: ClothingNeckPinEnclaveScientist
+    belt: N14ClothingBeltMedicalFilled
+    ears: N14ClothingHeadsetEnclave
+    pocket2: EnclaveScientistloadoutkits
+    id: N14EnclaveNoncombatPipboy
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: EnclaveDoctor
+
+# R&D Engineer, the combat engineer, mechanic or technician of the science branch
+
+- type: job
+  id: EnclaveEngineer
+  tier: EnclaveScientists
+  setPreference: true
+  jobWhitelistBypassesRoleTimers: true
+  whitelisted: true # #Cythisiax Added - every Enclave job needs a whitelist, recruiting and roster promotions hand it out
+  weight: 106
+  displayWeight: 130
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-enclave-engineer
+  description: job-description-enclave-engineer
+  playTimeTracker: EnclaveEngineer
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement
+    department: Enclave
+    time: 8h
+  startingGear: EnclaveEngineerGear
+  icon: "JobIconEnclaveScientist"
+  supervisors: job-supervisors-enclave-scientist
+  alwaysUseSpawner: true
+  accessGroups:
+  - EnclaveScientist
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+      - Wastelander
+    - type: ReplacementAccent
+      accent: n14Enclave
+  rank:
+    pins:
+    - {pin: ClothingNeckPinEnclaveScientist}
+
+- type: startingGear
+  id: EnclaveEngineerGear
+  equipment:
+    wallet: N14Wallet
+    back: N14ClothingBackpackMilitary
+    jumpsuit: N14ClothingUniformJumpsuitEnclaveGrey
+    gloves: N14ClothingHandsGlovesCombat
+    shoes: N14ClothingBootsCombatFilled
+    neck: ClothingNeckPinEnclaveScientist
+    belt: ClothingBeltUtilityFilled
+    ears: N14ClothingHeadsetEnclave
+    pocket2: EnclaveScientistloadoutkits
+    id: N14EnclaveNoncombatPipboy
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: EnclaveEngineer
+
+# Intelligence Specialist Officer, scout, signalman or assassin. No power armor, works in the shadows
+
+- type: job
+  id: EnclaveISO
+  tier: EnclaveOfficer
+  setPreference: true
+  jobWhitelistBypassesRoleTimers: true
+  whitelisted: true # #Cythisiax Added - every Enclave job needs a whitelist, recruiting and roster promotions hand it out
+  weight: 109
+  displayWeight: 126
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-enclave-iso
+  description: job-description-enclave-iso
+  playTimeTracker: EnclaveISO
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement
+    department: Enclave
+    time: 12h
+  startingGear: EnclaveISOGear
+  icon: "JobIconEnclaveJuniorOfficer"
+  supervisors: job-supervisors-enclave-iso
+  alwaysUseSpawner: true
+  accessGroups:
+  - EnclaveNCO
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+      - Wastelander
+    - type: ReplacementAccent
+      accent: n14Enclave
+  rank:
+    pins:
+    - {pin: ClothingNeckPinEnclaveSergeant}
+    - {pin: ClothingNeckPinEnclaveStaffSergeant, hours: 20}
+    - {pin: ClothingNeckPinEnclaveSFC, hours: 40}
+    - {pin: ClothingNeckPinEnclaveMasterSergeant, hours: 60}
+
+- type: startingGear
+  id: EnclaveISOGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatEnclaveIntel
+    back: N14ClothingBackpackMilitary
+    jumpsuit: N14ClothingUniformJumpsuitEnclave
+    outerClothing: N14ClothingOuterEnclaveCombatArmor
+    shoes: N14ClothingBootsCombatFilled
+    gloves: N14ClothingHandsGlovesCombat
+    belt: ClothingBeltMilitary
+    ears: N14ClothingHeadsetEnclave
+    pocket1: EnclaveSoldierloadoutkits
+    pocket2: RadioHandheld
+    id: N14EnclaveTrooperPipboy
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: EnclaveISO

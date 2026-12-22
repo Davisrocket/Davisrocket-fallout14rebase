@@ -1,0 +1,14 @@
+# #Misfits Add - Improvised road-spike construction.
+
+- type: construction
+  id: MisfitsRoadSpikesConstruction
+  description: construction-recipe-ft14-misfitsroadspikesconstruction-desc # #Cythisiax Added - the menu text the fork shows
+  graph: MisfitsRoadSpikesConstruction
+  startNode: start
+  targetNode: roadSpikes
+  category: construction-category-weapons
+  icon:
+    sprite: _ft14/Objects/Misc/road_spikes.rsi
+    state: road_spikes
+  objectType: Item
+  hide: false

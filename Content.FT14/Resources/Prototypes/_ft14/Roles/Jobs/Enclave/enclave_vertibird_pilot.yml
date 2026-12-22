@@ -1,0 +1,76 @@
+# #Misfits Add - Enclave Vertibird Pilot. Commissioned aviator track (2LT -> 1LT -> Captain).
+# Rank pins are spawned by NCRRankPinSpawnSystem, see _Misfits/Enclave/enclave_rank_pin_progressions.yml.
+
+- type: job
+  id: EnclaveVertibirdPilot
+  tier: EnclaveNCO # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  jobWhitelistBypassesRoleTimers: false # #Cythisiax Changed - Enclave ranks past Enlisted unlock on Enclave hours only, no skipping
+  whitelisted: true # #Cythisiax Added - every Enclave job needs a whitelist, recruiting and roster promotions hand it out
+  weight: 106
+  displayWeight: 124
+  showBorder: true
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-enclave-vertibird-pilot
+  description: job-description-enclave-vertibird-pilot
+  playTimeTracker: EnclaveVertibirdPilot
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # longer than NCO as it's a 1 slot role
+    department: Enclave
+    time: 12h
+  startingGear: EnclaveVertibirdPilotGear
+  icon: "JobIconEnclaveNCO"
+  supervisors: job-supervisors-enclave-nco # Same as NCO
+  alwaysUseSpawner: true
+  accessGroups:
+  - EnclaveNCO
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+    - type: ReplacementAccent
+      accent: n14Enclave
+      # - type: PowerArmorProficiency # #Cythisiax Removed - Enclave rework draft takes power armor training off pilots, officers and the CO
+    - type: VertibirdPilotPerk   # #Misfits Add - pilot perk granted free with the role
+    - type: VertibirdCrew   # #Misfits Add - trained crew repair the airframe faster
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinEnclaveSergeant}
+    - {pin: ClothingNeckPinEnclaveStaffSergeant, hours: 20}
+    - {pin: ClothingNeckPinEnclaveSFC, hours: 40}
+    - {pin: ClothingNeckPinEnclaveMasterSergeant, hours: 60}
+    - {pin: ClothingNeckPinEnclaveSergeantMajor, hours: 80}
+
+- type: startingGear
+  id: EnclaveVertibirdPilotGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatEnclaveHelmet
+    mask: N14ClothingMaskBreather
+    back: N14ClothingBackpackMilitary
+    jumpsuit: N14ClothingUniformJumpsuitEnclave
+    outerClothing: N14ClothingOuterEnclaveCombatArmorMK2
+    shoes: N14ClothingBootsCombatFilled
+    gloves: N14ClothingHandsGlovesCombat
+    eyes: N14ClothingEyesGlassesPilot
+    belt: ClothingBeltMilitary
+    ears: N14ClothingHeadsetEnclave
+    pocket1: EnclaveSoldierloadoutkits
+    pocket2: RadioHandheld
+    id: N14EnclaveTrooperPipboy
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: EnclaveVertibirdPilot

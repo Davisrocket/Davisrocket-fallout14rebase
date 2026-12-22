@@ -1,0 +1,15 @@
+#Misfits Add: Construction prototype for body bag in G-menu crafting under medical category.
+# Uses cloth as the primary obtainable material — represents field-stitched cadaver transport bags.
+
+# Body Bag
+- type: construction
+  id: MisfitsBodyBag
+  graph: MisfitsBodyBagGraph
+  startNode: start
+  targetNode: bodybag
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: Objects/Specific/Medical/Morgue/bodybags.rsi
+    state: bag_folded
+  objectType: Item

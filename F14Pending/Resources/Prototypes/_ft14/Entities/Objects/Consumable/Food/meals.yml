@@ -1,0 +1,92 @@
+#Lasagna: 1 Tato, 1 Dough Slice, 1 Irradiated Meat, 1 Cheese Wedge -> 15 sec
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodLasagna
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: lasagna
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 30
+        - ReagentId: Protein
+          Quantity: 10
+
+#- Kebab Wrap: 3 Kebab Slices, 1 onion, 1 cabbage, 1 dough slice -> 5 sec
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodKebabWrap
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: durumKebab
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 36
+        - ReagentId: Protein
+          Quantity: 6
+        - ReagentId: Vitamin
+          Quantity: 8
+        - ReagentId: Allicin
+          Quantity: 4
+
+# waster super burrito
+# waster burrito
+- type: entity
+  parent: N14CookedFoodMealBase
+  id: MisfitsFoodPoutine
+  name: poutine
+  description: Fries and cheese curds drowned in gravy, eh?
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: poutine
+  - type: Solution
+    solution:
+        maxVol: 40
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 25
+        - ReagentId: MisfitsGravy
+          Quantity: 5
+        - ReagentId: TableSalt
+          Quantity: 2
+  - type: FlavorProfile
+    flavors:
+    - poutine
+    - salty
+
+- type: entity
+  parent: N14CookedFoodMealBase
+  id: MisfitsFoodGingerBeef
+  name: ginger beef
+  description: Your fingers are going to smell like this for a week.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: gingerbeef
+  - type: Solution
+    solution:
+        maxVol: 35
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 15
+        - ReagentId: Protein
+          Quantity: 8
+        - ReagentId: Sugar
+          Quantity: 3
+        - ReagentId: Vitamin
+          Quantity: 5
+  - type: FlavorProfile
+    flavors:
+    - gingerbeef
+    - rice
+    - spicy

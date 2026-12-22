@@ -1,0 +1,11 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Reagents/Materials/materials.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# pending-ref: - type: material
+# pending-ref:   id: Bluespace
+# pending-ref:   stackEntity: MaterialBluespace1
+# pending-ref:   name: materials-bluespace
+# pending-ref:   unit: materials-unit-piece
+# pending-ref:   icon: {sprite: _ft14/Overlay/Objects/Materials/materials.rsi, state: bluespace}
+# pending-ref:   color: "#53a9ff"
+# pending-ref:   price: 7.5

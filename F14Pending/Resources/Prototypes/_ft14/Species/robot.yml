@@ -1,0 +1,219 @@
+- type: species
+  id: RobotMrHandyZAX
+  name: species-name-robot-mr-handy-zax
+  roundStart: true
+  order: 10
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticMrHandy
+  prototype: N14MobZaxPlayerMrHandy
+  dollPrototype: N14MobZaxPlayerMrHandy
+  skinColoration: Hues
+  maleFirstNames: RobotMrHandyFirst
+  femaleFirstNames: RobotMrHandyFirst
+  naming: First
+
+- type: species
+  id: RobotProtectronBuilderZAX
+  name: species-name-robot-protectron-builder-zax
+  roundStart: true
+  order: 15
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticProtectron
+  prototype: N14MobZaxPlayerProtectronBuilder
+  dollPrototype: N14MobZaxPlayerProtectronBuilder
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst
+  femaleFirstNames: RobotProtectronFirst
+  naming: First
+
+- type: species
+  id: RobotProtectronFireZAX
+  name: species-name-robot-protectron-fire-zax
+  roundStart: true
+  order: 16
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticProtectron
+  prototype: N14MobZaxPlayerProtectronFire
+  dollPrototype: N14MobZaxPlayerProtectronFire
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst
+  femaleFirstNames: RobotProtectronFirst
+  naming: First
+
+- type: species
+  id: RobotProtectronPoliceZAX
+  name: species-name-robot-protectron-police-zax
+  roundStart: true
+  order: 14
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticProtectron
+  prototype: N14MobZaxPlayerProtectronPolice
+  dollPrototype: N14MobZaxPlayerProtectronPolice
+  skinColoration: Hues
+  maleFirstNames: RobotProtectronFirst
+  femaleFirstNames: RobotProtectronFirst
+  naming: First
+
+- type: species
+  id: RobotMrGutsyZAX
+  name: species-name-robot-mr-gutsy-zax
+  roundStart: true
+  order: 12
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticMrGutsy
+  prototype: N14MobZaxPlayerMrGutsy
+  dollPrototype: N14MobZaxPlayerMrGutsy
+  skinColoration: Hues
+  maleFirstNames: RobotMrGutsyFirst
+  femaleFirstNames: RobotMrGutsyFirst
+  naming: First
+
+- type: species
+  id: RobotAssaultronZAX
+  name: species-name-robot-assaultron-zax
+  roundStart: true
+  order: 13
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticAssaultron
+  prototype: N14MobZaxPlayerAssaultron
+  dollPrototype: N14MobZaxPlayerAssaultron
+  skinColoration: Hues
+  maleFirstNames: RobotAssaultronFirst
+  femaleFirstNames: RobotAssaultronFirst
+  naming: First
+
+- type: species
+  id: RobotAssaultronTeslaZAX
+  name: species-name-robot-assaultron-tesla-zax
+  roundStart: true
+  order: 14
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticAssaultron
+  prototype: N14MobZaxPlayerAssaultronTesla
+  dollPrototype: N14MobZaxPlayerAssaultronTesla
+  skinColoration: Hues
+  maleFirstNames: RobotAssaultronFirst
+  femaleFirstNames: RobotAssaultronFirst
+  naming: First
+
+- type: species
+  id: RobotSentryBotZAX
+  name: species-name-robot-sentrybot-zax
+  roundStart: true
+  order: 17
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticSentryBot
+  prototype: N14MobZaxPlayerSentryBotMinigun
+  dollPrototype: N14MobZaxPlayerSentryBotMinigun
+  skinColoration: Hues
+  maleFirstNames: RobotSentryBotFirst
+  femaleFirstNames: RobotSentryBotFirst
+  naming: First
+
+- type: species
+  id: RobotSentryBotLaserZAX
+  name: species-name-robot-sentrybot-laser-zax
+  roundStart: true
+  order: 18
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticSentryBot
+  prototype: N14MobZaxPlayerSentryBotLaser
+  dollPrototype: N14MobZaxPlayerSentryBotLaser
+  skinColoration: Hues
+  maleFirstNames: RobotSentryBotFirst
+  femaleFirstNames: RobotSentryBotFirst
+  naming: First
+
+- type: species
+  id: RobotRobobrainZAX
+  name: species-name-robot-robobrain-zax
+  roundStart: true
+  order: 19
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticRobobrain
+  prototype: N14MobZaxPlayerRobobrain
+  dollPrototype: N14MobZaxPlayerRobobrain
+  skinColoration: Hues
+  maleFirstNames: RobotRobobrainFirst
+  femaleFirstNames: RobotRobobrainFirst
+  naming: First
+
+- type: species
+  id: RobotRobobrainLaserZAX
+  name: species-name-robot-robobrain-laser-zax
+  roundStart: true
+  order: 20
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups
+  jobWhitelistUnlock: C27ZAX # #Cythisiax Changed - ZAX models only come with the ZAX whitelist, never with a normal robot whitelist
+  restrictedJobs:
+  - SyntheticRobobrain
+  prototype: N14MobZaxPlayerRobobrainLaser
+  dollPrototype: N14MobZaxPlayerRobobrainLaser
+  skinColoration: Hues
+  maleFirstNames: RobotRobobrainFirst
+  femaleFirstNames: RobotRobobrainFirst
+  naming: First

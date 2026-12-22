@@ -1,0 +1,63 @@
+# #Cythisiax Added - nubody port of the fork IPC chassis (EE Body/Parts/ipc.yml). Same layout as Wizden's human
+# outer parts, drawn from the IPC parts sprite, in their own IPC markings group so Human-whitelisted markings stay off.
+# The fork's IPC screen/antenna markings were not ported: IPC is not playable (roundStart: false).
+- type: markingsGroup
+  id: IPC
+  onlyGroupWhitelisted: true # nothing is whitelisted for IPC, so the chassis takes no hair or human markings
+
+- type: entity
+  parent: OrganBase
+  id: F14OrganIPCExternal
+  abstract: true
+  suffix: ipc
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/IPC/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/IPC/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: IPC
+  - type: StaticPrice
+    price: 50
+
+- type: entity
+  parent: [ OrganBaseTorsoSexed, OrganBaseTorso, F14OrganIPCExternal ]
+  id: F14OrganIPCTorso
+
+- type: entity
+  parent: [ OrganBaseHeadSexed, OrganBaseHead, F14OrganIPCExternal ]
+  id: F14OrganIPCHead
+
+- type: entity
+  parent: [ OrganBaseArmLeft, F14OrganIPCExternal ]
+  id: F14OrganIPCArmLeft
+
+- type: entity
+  parent: [ OrganBaseArmRight, F14OrganIPCExternal ]
+  id: F14OrganIPCArmRight
+
+- type: entity
+  parent: [ OrganBaseHandLeft, F14OrganIPCExternal ]
+  id: F14OrganIPCHandLeft
+
+- type: entity
+  parent: [ OrganBaseHandRight, F14OrganIPCExternal ]
+  id: F14OrganIPCHandRight
+
+- type: entity
+  parent: [ OrganBaseLegLeft, F14OrganIPCExternal ]
+  id: F14OrganIPCLegLeft
+
+- type: entity
+  parent: [ OrganBaseLegRight, F14OrganIPCExternal ]
+  id: F14OrganIPCLegRight
+
+- type: entity
+  parent: [ OrganBaseFootLeft, F14OrganIPCExternal ]
+  id: F14OrganIPCFootLeft
+
+- type: entity
+  parent: [ OrganBaseFootRight, F14OrganIPCExternal ]
+  id: F14OrganIPCFootRight

@@ -1,0 +1,28 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Clothing/Eyes/glasses.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: [ClothingEyesBase, ShowSecurityIcons, ShowMedicalIcons]
+  id: ClothingEyesGlassesMedSec
+  name: medsecglasses
+  description: Sunglasses with a medical and security hud
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Glasses/medglasses.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Glasses/medglasses.rsi
+  - type: FlashImmunity
+  - type: EyeProtection
+    protectionTime: 5
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+    - HudMedical
+  - type: IdentityBlocker
+    coverage: EYES
+  - type: ShowHealthBars
+    damageContainers:
+    - Biological
+  - type: ShowHealthIcons
+    damageContainers:
+    - Biological

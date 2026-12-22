@@ -1,0 +1,27 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/Uniforms/costumes.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformMNKBlackOveralls
+  name: MNK black overalls
+  description: A comfy undershirt and thick black MNK overalls.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Misc/black_overall.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Misc/black_overall.rsi
+    femaleMask: NoMask
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformMartialGi
+  name: gi
+  description: A white top and bottom traditionally used in martial arts, often paired with a belt.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Costume/gi.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Costume/gi.rsi
+
+## kimono

@@ -1,0 +1,32 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/WhiteDream/tiles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: tile
+  id: CultFloor
+  name: tiles-cult-floor
+  sprite: /Textures/_ft14/WhiteDream/BloodCult/Tiles/cult_tile/cult_ee.png
+  variants: 1
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemSteel
+  heatCapacity: 10000
+
+- type: tile
+  id: CultFloorConcealed
+  name: tiles-steel-floor
+  sprite: /Textures/_ft14/WhiteDream/BloodCult/Tiles/cult_tile/concealed_ee.png
+  variants: 3
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemSteel
+  heatCapacity: 10000

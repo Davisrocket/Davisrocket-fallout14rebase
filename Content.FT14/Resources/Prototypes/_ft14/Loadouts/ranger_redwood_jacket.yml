@@ -1,0 +1,17 @@
+# #Misfits Add - loadout for the neck-slot Redwood jacket
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutN14ClothingNeckRangerRedwoodJacket
+  dummyEntity: N14ClothingNeckRangerRedwoodJacket
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+- type: f14LoadoutGear
+  id: LoadoutN14ClothingNeckRangerRedwoodJacket
+  items:
+    - N14ClothingNeckRangerRedwoodJacket
+  exclusive: true

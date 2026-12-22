@@ -1,0 +1,1646 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckDesertScarf
+    dummyEntity: ClothingNeckDesertMask
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckDesertScarf
+    items:
+      - ClothingNeckDesertMask
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckRedScarf
+    dummyEntity: ClothingNeckRedScarf
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckRedScarf
+    items:
+      - ClothingNeckRedScarf
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckBlueScarf
+    dummyEntity: ClothingNeckBlueScarf
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckBlueScarf
+    items:
+      - ClothingNeckBlueScarf
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckGreenScarf
+    dummyEntity: ClothingNeckGreenScarf
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckGreenScarf
+    items:
+      - ClothingNeckGreenScarf
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckOrangeScarf
+    dummyEntity: ClothingNeckOrangeScarf
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckOrangeScarf
+    items:
+      - ClothingNeckOrangeScarf
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckBrownScarf
+    dummyEntity: ClothingNeckBrownScarf
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckBrownScarf
+    items:
+      - ClothingNeckBrownScarf
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckPatriotScarf
+    dummyEntity: ClothingNeckPatriotScarf
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckPatriotScarf
+    items:
+      - ClothingNeckPatriotScarf
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckTownGuardMantle
+    dummyEntity: N14ClothingNeckTownGuardMantle
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckTownGuardMantle
+    items:
+      - N14ClothingNeckTownGuardMantle
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutEyesPilotGoggles
+    dummyEntity: N14ClothingEyesGlassesPilot
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutEyesPilotGoggles
+    items:
+      - N14ClothingEyesGlassesPilot
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHandsGlovesDriver
+    dummyEntity: N14ClothingHandsGlovesDriver
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+          - VaultDweller
+          - VaultSecurity
+          - VaultEngineer
+          - Overseer
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHandsGlovesDriver
+    items:
+      - N14ClothingHandsGlovesDriver
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHandsBlackBiker
+    dummyEntity: N14ClothingHandsGlovesBlackBiker
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHandsBlackBiker
+    items:
+      - N14ClothingHandsGlovesBlackBiker
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHandsBrownBiker
+    dummyEntity: N14ClothingHandsGlovesBrownBiker
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHandsBrownBiker
+    items:
+      - N14ClothingHandsGlovesBrownBiker
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHandsMountie
+    dummyEntity: N14ClothingHandsGlovesMountie
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHandsMountie
+    items:
+      - N14ClothingHandsGlovesMountie
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHandsCombat
+    dummyEntity: N14ClothingHandsGlovesCombat
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+          - VaultDweller
+          - VaultEngineer
+          - Overseer
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHandsCombat
+    items:
+      - N14ClothingHandsGlovesCombat
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHandsPatrol
+    dummyEntity: N14ClothingHandsGlovesPatrol
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHandsPatrol
+    items:
+      - N14ClothingHandsGlovesPatrol
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHandsNCR
+    dummyEntity: N14ClothingHandsGlovesNCR
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRCadet
+          - NCRSoldier
+          - NCRPrivateFirstClass
+          - NCRWS
+          - NCREngineer
+          - NCRMedic
+          - NCRNCO
+          - NCRFirstSergeant
+          - NCRHeavyTrooper
+          - NCRExecutiveOfficer
+          - NCRPlatoonLeader
+          - NCRVertibirdPilot
+          - NCRCommander
+          - NCRMajor
+          - NCRDoctor
+          - NCRRO
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHandsNCR
+    items:
+      - N14ClothingHandsGlovesNCR
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHandsTribal
+    dummyEntity: N14ClothingHandsGlovesTribal
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - Tribal
+          - TribalFarmer
+          - TribalShaman
+          - TribalGreatShaman
+          - TribalElder
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHandsTribal
+    items:
+      - N14ClothingHandsGlovesTribal
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutEyesGoggles
+    dummyEntity: N14ClothingEyesGlassesGoggles
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutEyesGoggles
+    items:
+      - N14ClothingEyesGlassesGoggles
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadWoodBoonie
+    dummyEntity: N14ClothingHeadHatWoodBoonie
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadWoodBoonie
+    items:
+      - N14ClothingHeadHatWoodBoonie
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadWinterBoonie
+    dummyEntity: N14ClothingHeadHatWinterBoonie
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadWinterBoonie
+    items:
+      - N14ClothingHeadHatWinterBoonie
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadDesertBoonie
+    dummyEntity: N14ClothingHeadHatDesertBoonie
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadDesertBoonie
+    items:
+      - N14ClothingHeadHatDesertBoonie
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadArmyBeret
+    dummyEntity: N14ClothingHeadHatArmyBeret
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadArmyBeret
+    items:
+      - N14ClothingHeadHatArmyBeret
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadArmyBeretAirborne
+    dummyEntity: N14ClothingHeadHatArmyBeretAirborne
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadArmyBeretAirborne
+    items:
+      - N14ClothingHeadHatArmyBeretAirborne
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadArmyBeretSpecial
+    dummyEntity: N14ClothingHeadHatArmyBeretSpecial
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadArmyBeretSpecial
+    items:
+      - N14ClothingHeadHatArmyBeretSpecial
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadAntlerSkull
+    dummyEntity: MisfitsClothingHeadAntlerSkull
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadAntlerSkull
+    items:
+      - MisfitsClothingHeadAntlerSkull
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadRedBandana
+    dummyEntity: MisfitsClothingHeadRedBandana
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadRedBandana
+    items:
+      - MisfitsClothingHeadRedBandana
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadNCRSidecap
+    dummyEntity: N14ClothingHeadHatNCRSidecap
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRCadet
+          - NCRSoldier
+          - NCRPrivateFirstClass
+          - NCRWS
+          - NCREngineer
+          - NCRMedic
+          - NCRNCO
+          - NCRFirstSergeant
+          - NCRHeavyTrooper
+          - NCRExecutiveOfficer
+          - NCRPlatoonLeader
+          - NCRVertibirdPilot
+          - NCRCommander
+          - NCRMajor
+          - NCRDoctor
+          - NCRRO
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadNCRSidecap
+    items:
+      - N14ClothingHeadHatNCRSidecap
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadNCRBeretOfficer
+    dummyEntity: N14ClothingHeadHatNCRBeretOfficer
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRExecutiveOfficer
+          - NCRPlatoonLeader
+          - NCRVertibirdPilot
+          - NCRCommander
+          - NCRMajor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadNCRBeretOfficer
+    items:
+      - N14ClothingHeadHatNCRBeretOfficer
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadNCRBeretMedic
+    dummyEntity: N14ClothingHeadHatNCRBeretMedic
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadNCRBeretMedic
+    items:
+      - N14ClothingHeadHatNCRBeretMedic
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadNCRBeretQM
+    dummyEntity: N14ClothingHeadHatNCRBeretQM
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRWS
+          - NCREngineer
+          - NCRMedic
+          - NCRNCO
+          - NCRRO
+          - NCRFirstSergeant
+          - NCRHeavyTrooper
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadNCRBeretQM
+    items:
+      - N14ClothingHeadHatNCRBeretQM
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckNCRmantleQM
+    dummyEntity: N14ClothingNeckROmantleNCR
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRRO
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckNCRmantleQM
+    items:
+      - N14ClothingNeckROmantleNCR
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadNCRSlouch
+    dummyEntity: N14ClothingHeadHatNCRSlouch
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRCommander
+          - NCRDoctor
+          - NCRExecutiveOfficer
+          - NCRPlatoonLeader
+          - NCRVertibirdPilot
+          - NCRNCO
+          - NCREngineer
+          - NCRMedic
+          - NCRWS
+          - NCRHeavyTrooper
+          - NCRCadet
+          - NCRMilitaryPoliceRecruit
+          - NCRMilitaryPoliceSergeant
+          - NCRMilitaryPoliceCaptain
+          - NCRRangerRecruit
+          - NCRRangerStandard
+          - NCRChiefRanger
+          - NCRVeteranRanger
+          - NCRRangerMedic
+          - NCRCitizen
+          - NCRTrader
+          - NCRRO
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadNCRSlouch
+    items:
+      - N14ClothingHeadHatNCRSlouch
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadArmyBeretRanger
+    dummyEntity: N14ClothingHeadHatArmyBeretRanger
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRRangerStandard
+          - NCRRangerRecruit
+          - NCRVeteranRanger
+          - NCRRangerMedic
+          - NCRChiefRanger
+          - NCRDagger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadArmyBeretRanger
+    items:
+      - N14ClothingHeadHatArmyBeretRanger
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadNCRBeretRecon
+    dummyEntity: N14ClothingHeadHatNCRBeretRecon
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRRangerStandard
+          - NCRRangerRecruit
+          - NCRVeteranRanger
+          - NCRRangerMedic
+          - NCRChiefRanger
+          - NCRDagger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadNCRBeretRecon
+    items:
+      - N14ClothingHeadHatNCRBeretRecon
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadRanger
+    dummyEntity: N14ClothingHeadHatRanger
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRRangerStandard
+          - NCRRangerRecruit
+          - NCRVeteranRanger
+          - NCRRangerMedic
+          - NCRChiefRanger
+          - NCRDagger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadRanger
+    items:
+      - N14ClothingHeadHatRanger
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadRangerB
+    dummyEntity: N14ClothingHeadHatRangerB
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRRangerStandard
+          - NCRRangerRecruit
+          - NCRVeteranRanger
+          - NCRRangerMedic
+          - NCRChiefRanger
+          - NCRDagger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadRangerB
+    items:
+      - N14ClothingHeadHatRangerB
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadBrotherhoodCap
+    dummyEntity: N14ClothingHeadHatBrotherhoodCap
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSOffDuty
+          - BoSInitiate
+          - BoSMidSquire
+          - BoSKnight
+          - BoSScribe
+          - BoSPaladin
+          - BoSMidKnight
+          - BoSLancerKnight
+          - BoSMidPaladin
+          - BoSWestScribe
+          - BoSArchivist
+          - BoSMidScribe
+          - BoSHeadKnight
+          - BoSMidPaladinCommander
+          - BoSHonorGuard
+          - BoSWestElderCommander
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadBrotherhoodCap
+    items:
+      - N14ClothingHeadHatBrotherhoodCap
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadBrotherhoodBeret
+    dummyEntity: N14ClothingHeadHatBrotherhoodBeret
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSOffDuty
+          - BoSInitiate
+          - BoSMidSquire
+          - BoSKnight
+          - BoSScribe
+          - BoSPaladin
+          - BoSMidKnight
+          - BoSMidPaladin
+          - BoSWestScribe
+          - BoSMidScribe
+          - BoSHeadKnight
+          - BoSMidPaladinCommander
+          - BoSHonorGuard
+          - BoSArchivist
+          - BoSWestElderCommander
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadBrotherhoodBeret
+    items:
+      - N14ClothingHeadHatBrotherhoodBeret
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadBrotherhoodFieldCap
+    dummyEntity: N14ClothingHeadHatBrotherhoodFieldCap
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSOffDuty
+          - BoSInitiate
+          - BoSMidSquire
+          - BoSKnight
+          - BoSScribe
+          - BoSPaladin
+          - BoSMidKnight
+          - BoSLancerKnight
+          - BoSMidPaladin
+          - BoSWestScribe
+          - BoSMidScribe
+          - BoSHeadKnight
+          - BoSMidPaladinCommander
+          - BoSWestElderCommander
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadBrotherhoodFieldCap
+    items:
+      - N14ClothingHeadHatBrotherhoodFieldCap
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutMaskBrotherhoodHeadCover
+    dummyEntity: N14ClothingMaskBrotherhoodHeadCover
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSOffDuty
+          - BoSInitiate
+          - BoSMidSquire
+          - BoSKnight
+          - BoSScribe
+          - BoSPaladin
+          - BoSMidKnight
+          - BoSLancerKnight
+          - BoSMidPaladin
+          - BoSWestScribe
+          - BoSArchivist
+          - BoSMidScribe
+          - BoSHeadKnight
+          - BoSMidPaladinCommander
+          - BoSWestElderCommander
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutMaskBrotherhoodHeadCover
+    items:
+      - N14ClothingMaskBrotherhoodHeadCover
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSquireWebbingBlack
+    dummyEntity: MisfitsClothingBeltSquireWebbingBlack
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSquire
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSquireWebbingBlack
+    items:
+      - MisfitsClothingBeltSquireWebbingBlack
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSquireWebbingBrown
+    dummyEntity: MisfitsClothingBeltSquireWebbingBrown
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSquire
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSquireWebbingBrown
+    items:
+      - MisfitsClothingBeltSquireWebbingBrown
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEnclaveIntel
+    dummyEntity: N14ClothingHeadHatEnclaveIntel
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EnclaveEnlisted
+          - EnclaveNCO
+          - EnclaveJuniorOfficer
+          - EnclaveVertibirdPilot
+          - EnclaveSeniorOfficer
+          - EnclaveCommander
+          - EnclaveReformer
+          - EnclaveScientist
+          - EnclaveJuniorScientist
+          - EnclaveHeadScientist
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEnclaveIntel
+    items:
+      - N14ClothingHeadHatEnclaveIntel
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEnclavePeacekeeperCap
+    dummyEntity: N14ClothingHeadHatEnclavePeacekeeperCap
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EnclaveEnlisted
+          - EnclaveNCO
+          - EnclaveJuniorOfficer
+          - EnclaveVertibirdPilot
+          - EnclaveSeniorOfficer
+          - EnclaveCommander
+          - EnclaveReformer
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEnclavePeacekeeperCap
+    items:
+      - N14ClothingHeadHatEnclavePeacekeeperCap
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEnclaveOfficer
+    dummyEntity: N14ClothingHeadHatEnclaveOfficer
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EnclaveJuniorOfficer
+          - EnclaveVertibirdPilot
+          - EnclaveSeniorOfficer
+          - EnclaveCommander
+          - EnclaveReformer
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEnclaveOfficer
+    items:
+      - N14ClothingHeadHatEnclaveOfficer
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEnclaveScientist
+    dummyEntity: N14ClothingHeadHatEnclaveScientist
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EnclaveScientist
+          - EnclaveJuniorScientist
+          - EnclaveHeadScientist
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEnclaveScientist
+    items:
+      - N14ClothingHeadHatEnclaveScientist
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadDeputy
+    dummyEntity: N14ClothingHeadHatDeputy
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownDeputy
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadDeputy
+    items:
+      - N14ClothingHeadHatDeputy
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadSheriff
+    dummyEntity: N14ClothingHeadHatSheriff
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownSheriff
+          - TownMayor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadSheriff
+    items:
+      - N14ClothingHeadHatSheriff
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutShoesJamrock
+    dummyEntity: N14ClothingShoesJamrock
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+          - VaultDoctor
+          - VaultSecurity
+          - VaultEngineer
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutShoesJamrock
+    items:
+      - N14ClothingShoesJamrock
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutShoesLeatherBoots
+    dummyEntity: N14ClothingBootsLeather
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutShoesLeatherBoots
+    items:
+      - N14ClothingBootsLeather
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutMilitaryCowboyBoots
+    dummyEntity: MisfitsMilitaryCowboyBoots
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutMilitaryCowboyBoots
+    items:
+      - MisfitsMilitaryCowboyBoots
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutMilitarySteelTippedBoots
+    dummyEntity: MisfitsMilitarySteelTippedBoots
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutMilitarySteelTippedBoots
+    items:
+      - MisfitsMilitarySteelTippedBoots
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutShoesTribal
+    dummyEntity: N14ClothingShoesTribal
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - Tribal
+          - TribalFarmer
+          - TribalShaman
+          - TribalGreatShaman
+          - TribalElder
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutShoesTribal
+    items:
+      - N14ClothingShoesTribal
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutShoesRaider
+    dummyEntity: N14ClothingShoesRaider
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+          - GreatKhan
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutShoesRaider
+    items:
+      - N14ClothingShoesRaider
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEightiesHelmetBlue
+    dummyEntity: MisfitsClothingHeadBikeHelmet
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEightiesHelmetBlue
+    items:
+      - MisfitsClothingHeadBikeHelmet
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEightiesHelmetWhite
+    dummyEntity: MisfitsClothingHeadBikeHelmetWhite
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEightiesHelmetWhite
+    items:
+      - MisfitsClothingHeadBikeHelmetWhite
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEightiesHelmetRed
+    dummyEntity: MisfitsClothingHeadBikeHelmetRed
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEightiesHelmetRed
+    items:
+      - MisfitsClothingHeadBikeHelmetRed
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEightiesHelmetBlack
+    dummyEntity: MisfitsClothingHeadBikeHelmetBlack
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEightiesHelmetBlack
+    items:
+      - MisfitsClothingHeadBikeHelmetBlack
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEightiesHelmetYellow
+    dummyEntity: MisfitsClothingHeadBikeHelmetYellow
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEightiesHelmetYellow
+    items:
+      - MisfitsClothingHeadBikeHelmetYellow
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEightiesHelmetOlive
+    dummyEntity: MisfitsClothingHeadBikeHelmetOlive
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEightiesHelmetOlive
+    items:
+      - MisfitsClothingHeadBikeHelmetOlive
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadEightiesHelmetBeige
+    dummyEntity: MisfitsClothingHeadBikeHelmetBeige
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadEightiesHelmetBeige
+    items:
+      - MisfitsClothingHeadBikeHelmetBeige
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniform80sPants
+    dummyEntity: MisfitsClothingUniform80sPants
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniform80sPants
+    items:
+      - MisfitsClothingUniform80sPants
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterCoatJacketBiker
+    dummyEntity: ClothingOuterCoatJacketBiker
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EightiesPitChief
+          - EightiesTheBlock
+          - EightiesCylinders
+          - EightiesPistons
+          - EightiesOilers
+          - EightiesRoadRash
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterCoatJacketBiker
+    items:
+      - ClothingOuterCoatJacketBiker
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterArmorKit
+    dummyEntity: M14ClothingOuterArmorKit
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterArmorKit
+    items:
+      - M14ClothingOuterArmorKit
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterArmorKitPunk
+    dummyEntity: M14ClothingOuterArmorKitPunk
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterArmorKitPunk
+    items:
+      - M14ClothingOuterArmorKitPunk
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterArmorKitShoulder
+    dummyEntity: M14ClothingOuterArmorKitShoulder
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterArmorKitShoulder
+    items:
+      - M14ClothingOuterArmorKitShoulder
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformEnclaveUniformBlue
+    dummyEntity: N14ClothingUniformJumpsuitEnclaveBlue
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EnclaveEnlisted
+          - EnclaveNCO
+          - EnclaveJuniorOfficer
+          - EnclaveVertibirdPilot
+          - EnclaveSeniorOfficer
+          - EnclaveCommander
+          - EnclaveReformer
+          - EnclaveJuniorScientist
+          - EnclaveScientist
+          - EnclaveHeadScientist
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformEnclaveUniformBlue
+    items:
+      - N14ClothingUniformJumpsuitEnclaveBlue
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformEnclaveUniformGrey
+    dummyEntity: N14ClothingUniformJumpsuitEnclaveGrey
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - EnclaveEnlisted
+          - EnclaveNCO
+          - EnclaveJuniorOfficer
+          - EnclaveVertibirdPilot
+          - EnclaveSeniorOfficer
+          - EnclaveCommander
+          - EnclaveReformer
+          - EnclaveJuniorScientist
+          - EnclaveScientist
+          - EnclaveHeadScientist
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformEnclaveUniformGrey
+    items:
+      - N14ClothingUniformJumpsuitEnclaveGrey
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckCloakNCR
+    dummyEntity: N14ClothingNeckCloakNCR
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRCadet
+          - NCRSoldier
+          - NCRPrivateFirstClass
+          - NCRWS
+          - NCREngineer
+          - NCRMedic
+          - NCRNCO
+          - NCRFirstSergeant
+          - NCRHeavyTrooper
+          - NCRExecutiveOfficer
+          - NCRPlatoonLeader
+          - NCRVertibirdPilot
+          - NCRCommander
+          - NCRMajor
+          - NCRDoctor
+          - NCRRO
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckCloakNCR
+    items:
+      - N14ClothingNeckCloakNCR
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckCloakNCRSnow
+    dummyEntity: N14ClothingNeckCloakNCRSnow
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRCadet
+          - NCRSoldier
+          - NCRPrivateFirstClass
+          - NCRWS
+          - NCREngineer
+          - NCRMedic
+          - NCRNCO
+          - NCRFirstSergeant
+          - NCRHeavyTrooper
+          - NCRExecutiveOfficer
+          - NCRPlatoonLeader
+          - NCRVertibirdPilot
+          - NCRCommander
+          - NCRMajor
+          - NCRDoctor
+          - NCRRO
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckCloakNCRSnow
+    items:
+      - N14ClothingNeckCloakNCRSnow
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckMantleNCR
+    dummyEntity: N14ClothingNeckMantleNCR
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRNCO
+          - NCRFirstSergeant
+          - NCRHeavyTrooper
+          - NCRExecutiveOfficer
+          - NCRPlatoonLeader
+          - NCRVertibirdPilot
+          - NCRCommander
+          - NCRMajor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckMantleNCR
+    items:
+      - N14ClothingNeckMantleNCR
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckCloakNCRWoods
+    dummyEntity: N14ClothingNeckCloakNCRWoods
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - NCRRangerStandard
+          - NCRRangerRecruit
+          - NCRVeteranRanger
+          - NCRRangerMedic
+          - NCRChiefRanger
+          - NCRDagger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckCloakNCRWoods
+    items:
+      - N14ClothingNeckCloakNCRWoods
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutNeckCloakTribal
+    dummyEntity: N14ClothingNeckCloakTribal
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - Tribal
+          - TribalFarmer
+          - TribalShaman
+          - TribalGreatShaman
+          - TribalElder
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutNeckCloakTribal
+    items:
+      - N14ClothingNeckCloakTribal
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterCloakWesternPoncho
+    dummyEntity: M14ClothingNeckCloakWesternPoncho
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Vault
+        inverted: true
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - BoSMidSerf
+          - CaesarLegionSlave
+          - NCRPrisoner
+        inverted: true
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterCloakWesternPoncho
+    items:
+      - M14ClothingNeckCloakWesternPoncho
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   - type: loadout
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     id: MisfitsLoadoutOuterEightiesBlockRaiderPowerArmor
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     dummyEntity: N14ClothingOuterPowerArmorRaider
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     effects:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - !type:PointsCostLoadoutEffect
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):         cost: 8
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - !type:F14JobLoadoutEffect
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):         jobs:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):           - EightiesTheBlock
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   - type: f14LoadoutGear
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     id: MisfitsLoadoutOuterEightiesBlockRaiderPowerArmor
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     items:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - N14ClothingOuterPowerArmorRaider
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - WastelandPowerArmor
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     exclusive: true

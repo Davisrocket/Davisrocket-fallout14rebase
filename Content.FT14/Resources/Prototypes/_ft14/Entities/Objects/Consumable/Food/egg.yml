@@ -1,0 +1,260 @@
+# Base
+
+- type: entity
+  parent: FoodEggBase
+  id: N14FoodEggBase
+  description: An egg!
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - Egg
+    - Meat
+  - type: Edible
+    trash:
+    - Eggshells
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+  - type: Item
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    size: Tiny
+  - type: Solution
+    solution:
+        maxVol: 6
+        reagents:
+        - ReagentId: Egg
+          Quantity: 6
+  - type: DrawableSolution
+    solution: food
+  - type: SolutionSpiker
+    sourceSolution: food
+    ignoreEmpty: true
+    popup: spike-solution-egg
+  # egg fragile
+  - type: DamageOnHighSpeedImpact
+    minimumSpeed: 0.1
+    damage:
+      types:
+        Blunt: 1
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Biological
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 1
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: desecration
+      - !type:SpillBehavior
+        solution: food
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          Eggshells:
+            min: 1
+            max: 1
+          # Wow double-yolk you're so lucky!
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  # all below are for egg cooking/exploding
+  - type: AtmosExposed
+  - type: Temperature
+    temperature: 290
+  - type: InternalTemperature
+    # ~1mm shell and ~1cm of albumen
+- type: entity
+  parent: N14FoodEggBase
+  id: N14FoodEggChicken
+  name: chicken egg
+  components:
+  - type: Sprite
+    state: egg
+  - type: Construction
+    graph: Egg
+    node: start
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+- type: entity
+  id: N14FoodEggChickenFertilized
+  parent: N14FoodEggChicken
+  suffix: Fertilized, Chicken
+  components:
+  - type: TimedSpawner
+    prototypes:
+    - N14MobChicken # #Cythisiax Fixed - always one chick, it used to pick chick or eggshells at random twice
+    intervalSeconds: 20
+    ignoreSpawnBlock: true # Forge-Change
+  - type: TimedDespawn #delete the egg after the chicken spawns
+    lifetime: 21
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+- type: entity
+  parent: N14FoodEggChicken
+  id: N14CookedFoodEggChickenBoiled
+  name: boiled chicken egg
+  description: A delicious hardboiled egg.
+  components:
+  - type: Solution
+    solution:
+        maxVol: 6
+        reagents:
+        - ReagentId: EggCooked
+          Quantity: 6
+  - type: Temperature
+    # preserve temperature from the boiling step
+    temperature: 344
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+# Deathclaw
+- type: entity
+  parent: N14FoodEggBase
+  id: N14FoodEggDeathclaw
+  name: deathclaw egg
+  components:
+  - type: Sprite
+    state: egg_deathclaw
+  - type: Construction
+    graph: Egg
+    node: start
+  - type: StaticPrice # Forge-Change
+    price: 25
+
+- type: entity
+  id: N14FoodEggDeathclawFertilized
+  parent: N14FoodEggDeathclaw
+  suffix: Fertilized, Deathclaw
+  components:
+  - type: TimedSpawner
+    prototypes:
+    - N14MobDeathclaw
+    - Eggshells
+    intervalSeconds: 60
+    minimumEntitiesSpawned: 2
+    maximumEntitiesSpawned: 2
+    ignoreSpawnBlock: true # Forge-Change
+  - type: TimedDespawn #delete the egg after the death claw spawns
+    lifetime: 61
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+- type: entity
+  parent: N14FoodEggDeathclaw
+  id: N14CookedFoodEggDeathclawBoiled
+  name: boiled deathclaw egg
+  description: ARE YOU FUCKING NUTS?? YOU BOILED A DEATHCLAW EGG???
+  components:
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: EggCooked
+          Quantity: 20
+  - type: Temperature
+    # preserve temperature from the boiling step
+    temperature: 344
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+# Gecko
+- type: entity
+  parent: N14FoodEggBase
+  id: N14FoodEggGecko
+  name: gecko egg
+  components:
+  - type: Sprite
+    state: egg_mirelurk
+  - type: Construction
+    graph: Egg
+    node: start
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+- type: entity
+  id: N14FoodEggGeckoFertilized
+  parent: N14FoodEggGecko
+  suffix: Fertilized, Gecko
+  components:
+  - type: TimedSpawner
+    prototypes:
+    - N14MobGecko
+    - Eggshells
+    intervalSeconds: 60
+    minimumEntitiesSpawned: 2
+    maximumEntitiesSpawned: 2
+    ignoreSpawnBlock: true # Forge-Change
+  - type: TimedDespawn #delete the egg after the chicken spawns
+    lifetime: 61
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+- type: entity
+  parent: N14FoodEggGecko
+  id: N14CookedFoodEggGeckoBoiled
+  name: boiled gecko egg
+  description: A delicious hardboiled egg.
+  components:
+  - type: Solution
+    solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: EggCooked
+          Quantity: 10
+  - type: Temperature
+    # preserve temperature from the boiling step
+    temperature: 344
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+# Nightstalker
+- type: entity
+  parent: N14FoodEggBase
+  id: N14FoodEggNightstalker
+  name: nightstalker egg
+  components:
+  - type: Sprite
+    state: egg_nightstalker
+  - type: Construction
+    graph: Egg
+    node: start
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+- type: entity
+  id: N14FoodEggNightstalkerFertilized
+  parent: N14FoodEggNightstalker
+  suffix: Fertilized, Nightstalker
+  components:
+  - type: TimedSpawner
+    prototypes:
+    - N14MobNightstalkerCub
+    - Eggshells
+    intervalSeconds: 60
+    minimumEntitiesSpawned: 2
+    maximumEntitiesSpawned: 2
+    ignoreSpawnBlock: true # Forge-Change
+  - type: TimedDespawn #delete the egg after the chicken spawns
+    lifetime: 61
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH
+
+- type: entity
+  parent: N14FoodEggNightstalker
+  id: N14CookedFoodEggNightstalkerBoiled
+  name: boiled nightstalker egg
+  description: A delicious hardboiled egg.
+  components:
+  - type: Solution
+    solution:
+        maxVol: 13
+        reagents:
+        - ReagentId: EggCooked
+          Quantity: 13
+  - type: Temperature
+    # preserve temperature from the boiling step
+    temperature: 344
+  - type: StaticPrice # Forge-Change
+    price: 1 # PH

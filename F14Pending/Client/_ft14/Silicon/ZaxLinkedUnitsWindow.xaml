@@ -1,0 +1,31 @@
+<!-- #Cythisiax Edited - promoted from F14Pending: explicit x:Class on the DefaultWindow root, text moved to locale. -->
+<DefaultWindow xmlns="https://spacestation14.io"
+               xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+               x:Class="Content.Client._ft14.Silicon.ZaxLinkedUnitsWindow"
+               Title="{Loc 'zax-linked-units-window-title'}"
+               MinWidth="520"
+               MinHeight="420"
+               SetSize="520 420">
+    <BoxContainer Orientation="Vertical" Margin="8">
+        <BoxContainer Orientation="Horizontal" Margin="0 0 0 8">
+            <Label Text="{Loc 'zax-linked-units-window-header'}"
+                   HorizontalExpand="True" />
+            <Button Name="RefreshButton"
+                    Text="{Loc 'zax-linked-units-window-refresh'}"
+                    MinWidth="90" />
+        </BoxContainer>
+
+        <Label Name="EmptyLabel"
+               Text="{Loc 'zax-linked-units-window-empty'}"
+               HorizontalAlignment="Center"
+               VerticalAlignment="Center"
+               VerticalExpand="True" />
+
+        <ScrollContainer HorizontalExpand="True"
+                         VerticalExpand="True">
+            <BoxContainer Name="UnitList"
+                          Orientation="Vertical"
+                          HorizontalExpand="True" />
+        </ScrollContainer>
+    </BoxContainer>
+</DefaultWindow>

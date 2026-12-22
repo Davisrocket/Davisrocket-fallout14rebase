@@ -1,0 +1,230 @@
+# #Cythisiax Added - Fallout14 height and weight sliders. How tall (height) and broad (width) each species may be,
+# as a sprite scale where 1 is the sprite as drawn. The id is the species id; "Default" covers every species
+# without its own entry. Ranges are the fork's old species values. averageHeight (cm) and averageWeight (kg) are
+# only the editor's readout at the default size.
+# A species with min equal to max for both gets no sliders and its sprite is left as its prototype draws it.
+
+- type: f14BodyScale
+  id: Default
+
+- type: f14BodyScale
+  id: Human
+  minHeight: 0.937
+  maxHeight: 1.249
+  minWidth: 0.825
+  maxWidth: 1.05
+
+- type: f14BodyScale
+  id: Ghoul
+  minHeight: 0.937
+  maxHeight: 1.249
+  minWidth: 0.825
+  maxWidth: 1.05
+  averageWeight: 65
+
+- type: f14BodyScale
+  id: GhoulGlowing
+  minHeight: 0.937
+  maxHeight: 1.249
+  minWidth: 0.825
+  maxWidth: 1.05
+  averageWeight: 65
+
+- type: f14BodyScale
+  id: SuperMutant
+  minHeight: 1.35
+  defaultHeight: 1.5
+  maxHeight: 1.65
+  minWidth: 1.35
+  defaultWidth: 1.5
+  maxWidth: 1.65
+  averageHeight: 220
+  averageWeight: 300
+
+- type: f14BodyScale
+  id: Nightkin
+  minHeight: 1.35
+  defaultHeight: 1.5
+  maxHeight: 1.65
+  minWidth: 1.35
+  defaultWidth: 1.5
+  maxWidth: 1.65
+  averageHeight: 220
+  averageWeight: 280
+
+- type: f14BodyScale
+  id: C27
+  minHeight: 1.0
+  defaultHeight: 1.25
+  maxHeight: 1.5
+  minWidth: 1.0
+  defaultWidth: 1.25
+  maxWidth: 1.5
+  averageHeight: 210
+  averageWeight: 250
+
+- type: f14BodyScale
+  id: C27NCR
+  minHeight: 1.0
+  defaultHeight: 1.25
+  maxHeight: 1.5
+  minWidth: 1.0
+  defaultWidth: 1.25
+  maxWidth: 1.5
+  averageHeight: 210
+  averageWeight: 250
+
+- type: f14BodyScale
+  id: C27BoS
+  minHeight: 1.0
+  defaultHeight: 1.25
+  maxHeight: 1.5
+  minWidth: 1.0
+  defaultWidth: 1.25
+  maxWidth: 1.5
+  averageHeight: 210
+  averageWeight: 250
+
+- type: f14BodyScale
+  id: C27Integrator
+  minHeight: 1.0
+  defaultHeight: 1.25
+  maxHeight: 1.5
+  minWidth: 1.0
+  defaultWidth: 1.25
+  maxWidth: 1.5
+  averageHeight: 210
+  averageWeight: 250
+
+- type: f14BodyScale
+  id: C27Assault
+  minHeight: 1.0
+  defaultHeight: 1.25
+  maxHeight: 1.5
+  minWidth: 1.0
+  defaultWidth: 1.25
+  maxWidth: 1.5
+  averageHeight: 210
+  averageWeight: 250
+
+- type: f14BodyScale
+  id: C27Recon
+  minHeight: 1.0
+  defaultHeight: 1.25
+  maxHeight: 1.5
+  minWidth: 1.0
+  defaultWidth: 1.25
+  maxWidth: 1.5
+  averageHeight: 210
+  averageWeight: 250
+
+- type: f14BodyScale
+  id: Dwarf
+  minHeight: 0.6
+  defaultHeight: 0.8
+  maxHeight: 0.8
+  minWidth: 0.55
+  defaultWidth: 0.8
+  maxWidth: 0.85
+  averageHeight: 135
+  averageWeight: 60
+
+- type: f14BodyScale
+  id: Oni
+  minHeight: 0.9
+  defaultHeight: 1.2
+  maxHeight: 1.3
+  minWidth: 0.85
+  defaultWidth: 1.2
+  maxWidth: 1.35
+  averageHeight: 205
+  averageWeight: 110
+
+- type: f14BodyScale
+  id: RatFolk
+  minHeight: 0.8
+  defaultHeight: 1.15
+  maxHeight: 1.25
+  minWidth: 0.7
+  defaultWidth: 0.8
+  maxWidth: 0.9
+  averageHeight: 150
+  averageWeight: 45
+
+- type: f14BodyScale
+  id: RatMonarch
+  minHeight: 0.8
+  defaultHeight: 1.15
+  maxHeight: 1.25
+  minWidth: 0.7
+  defaultWidth: 0.8
+  maxWidth: 0.9
+  averageHeight: 150
+  averageWeight: 45
+
+- type: f14BodyScale
+  id: Reptilian
+  minHeight: 0.7
+  defaultHeight: 0.95
+  maxHeight: 1.25
+  minWidth: 0.65
+  defaultWidth: 0.95
+  maxWidth: 1.3
+  averageWeight: 80
+
+# fixed sizes: no sliders, the prototype's own sprite scale stays
+- type: f14BodyScale
+  id: Deathclaw
+  minHeight: 1.0
+  maxHeight: 1.0
+  minWidth: 1.0
+  maxWidth: 1.0
+  averageHeight: 210
+  averageWeight: 400
+
+- type: f14BodyScale
+  id: DeathclawAdolescent
+  minHeight: 1.0
+  maxHeight: 1.0
+  minWidth: 1.0
+  maxWidth: 1.0
+  averageHeight: 170
+  averageWeight: 200
+
+- type: f14BodyScale
+  id: DeathclawHatchling
+  minHeight: 1.0
+  maxHeight: 1.0
+  minWidth: 1.0
+  maxWidth: 1.0
+  averageHeight: 120
+  averageWeight: 60
+
+- type: f14BodyScale
+  id: BwonsamdiDeathclaw
+  minHeight: 1.0
+  defaultHeight: 1.0
+  maxHeight: 1.6
+  minWidth: 0.9
+  defaultWidth: 1.0
+  maxWidth: 1.5
+  averageHeight: 210
+  averageWeight: 400
+
+- type: f14BodyScale
+  id: RobotSentryBot
+  minHeight: 1.5
+  defaultHeight: 1.5
+  maxHeight: 1.5
+  minWidth: 1.5
+  defaultWidth: 1.5
+  maxWidth: 1.5
+
+- type: f14BodyScale
+  id: RobotSentryBotLaser
+  minHeight: 1.5
+  defaultHeight: 1.5
+  maxHeight: 1.5
+  minWidth: 1.5
+  defaultWidth: 1.5
+  maxWidth: 1.5

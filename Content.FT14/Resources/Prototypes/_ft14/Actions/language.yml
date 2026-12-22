@@ -1,0 +1,16 @@
+# #Cythisiax Added - the port's language system:
+# opens the language picker; given to anyone who speaks two or more languages.
+- type: entity
+  parent: BaseMentalAction
+  id: ActionLanguageMenu
+  name: Languages
+  description: Choose the language you speak in.
+  components:
+  - type: Action
+    priority: -50
+    clientExclusive: true # only opens a window
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/language.png
+  - type: InstantAction
+    event: !type:OpenLanguageMenuActionEvent

@@ -1,0 +1,6 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Access/cargo.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: accessLevel
+  id: Orders
+  name: id-card-access-level-orders # Custom access level that allows the approval of orders

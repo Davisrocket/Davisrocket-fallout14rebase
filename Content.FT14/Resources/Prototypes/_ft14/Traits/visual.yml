@@ -1,0 +1,239 @@
+- type: trait
+  id: N14Blindness  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Blindness
+  description: trait-description-N14Blindness
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: PermanentBlindness
+
+    removeExisting: false
+  cost: 5
+
+  category: Visual
+  requirements:
+  - !type:CharacterDepartmentRequirement
+    inverted: true
+    departments:
+    - BrotherhoodOfSteel
+    - BrotherhoodOfSteelLancers
+  - !type:CharacterJobRequirement
+    inverted: true
+    jobs:
+    - WastelandReporter
+    - TribalElder
+    - TownMayor
+    - TownSheriff
+    - NCRCommander
+    - NCRExecutiveOfficer
+    - NCRPlatoonLeader
+    - NCRVertibirdPilot
+    - NCRDoctor
+    - NCRVeteranRanger
+    - NCRFieldRanger
+    - NCRPatrolRanger
+    - NCRRangerRecruit
+    - NCRFirstSergeant
+    - NCRStaffSergeant
+    - NCRNCO
+    - NCRRO
+    - NCRWS
+    - NCRHeavyTrooper
+    - NCREngineer
+    - NCRMedic
+    - NCRPrivateFirstClass
+    - NCRSoldier
+    - NCRCadet
+    - BoSMidPaladinCommander
+    - BoSMidPaladin
+    - BoSMidScribe
+    - BoSMidKnight
+    - BoSLancerKnight
+    - BoSMidSquire
+    - CaesarLegionCenturion
+    - CaesarLegionLegate
+    - CaesarLegionVeteranDecanus
+    - CaesarLegionFrumentarii
+    - CaesarLegionSpeculatore
+    - CaesarLegionPrimeDecanus
+    - CaesarLegionVexillarius
+    - CaesarLegionExplorer
+    - CaesarLegionOptio
+    - CaesarLegionDean
+    - CaesarLegionForgemaster
+    - CaesarLegionLegionnaireVeteran
+    - CaesarLegionLegionnaireWarrior
+    - CaesarLegionLegionnaireRecruit
+# pending-ref:     - CaesarLegionHoundmaster
+    - CaesarLegionAuxilia
+    - CaesarLegionTempleGuard
+    - Overseer
+    - VaultSecurity
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14Photophobia
+    - N14Nearsighted
+    - N14GooglyEyes
+
+  - !type:CharacterJobRequirement
+    inverted: true
+    jobs:
+    - WastelandReporter
+    - TribalElder
+    - TownMayor
+    - TownSheriff
+    - NCRCommander
+    - NCRExecutiveOfficer
+    - NCRPlatoonLeader
+    - NCRVertibirdPilot
+    - NCRDoctor
+    - NCRVeteranRanger
+    - NCRFieldRanger
+    - NCRPatrolRanger
+    - NCRRangerRecruit
+    - NCRFirstSergeant
+    - NCRStaffSergeant
+    - NCRNCO
+    - NCRRO
+    - NCRWS
+    - NCRHeavyTrooper
+    - NCREngineer
+    - NCRMedic
+    - NCRPrivateFirstClass
+    - NCRSoldier
+    - NCRCadet
+    - BoSMidPaladinCommander
+    - BoSMidPaladin
+    - BoSMidScribe
+    - BoSMidKnight
+    - BoSLancerKnight
+    - BoSMidSquire
+    - CaesarLegionCenturion
+    - CaesarLegionLegate
+    - CaesarLegionVeteranDecanus
+    - CaesarLegionFrumentarii
+    - CaesarLegionSpeculatore
+    - CaesarLegionPrimeDecanus
+    - CaesarLegionVexillarius
+    - CaesarLegionExplorer
+    - CaesarLegionOptio
+    - CaesarLegionDean
+    - CaesarLegionForgemaster
+    - CaesarLegionLegionnaireVeteran
+    - CaesarLegionLegionnaireWarrior
+    - CaesarLegionLegionnaireRecruit
+# pending-ref:     - CaesarLegionHoundmaster
+    - CaesarLegionAuxilia
+    - CaesarLegionTempleGuard
+    - Overseer
+    - VaultSecurity
+
+  - !type:CharacterJobRequirement
+    inverted: true
+    jobs:
+    - WastelandReporter
+    - TribalElder
+    - TownMayor
+    - TownSheriff
+    - NCRCommander
+    - NCRExecutiveOfficer
+    - NCRPlatoonLeader
+    - NCRVertibirdPilot
+    - NCRDoctor
+    - NCRVeteranRanger
+    - NCRFieldRanger
+    - NCRPatrolRanger
+    - NCRRangerRecruit
+    - NCRFirstSergeant
+    - NCRStaffSergeant
+    - NCRNCO
+    - NCRRO
+    - NCRWS
+    - NCRHeavyTrooper
+    - NCREngineer
+    - NCRMedic
+    - NCRPrivateFirstClass
+    - NCRSoldier
+    - NCRCadet
+    - BoSMidPaladinCommander
+    - BoSMidPaladin
+    - BoSMidScribe
+    - BoSMidKnight
+    - BoSLancerKnight
+    - BoSMidSquire
+    - CaesarLegionCenturion
+    - CaesarLegionLegate
+    - CaesarLegionVeteranDecanus
+    - CaesarLegionFrumentarii
+    - CaesarLegionSpeculatore
+    - CaesarLegionPrimeDecanus
+    - CaesarLegionVexillarius
+    - CaesarLegionExplorer
+    - CaesarLegionOptio
+    - CaesarLegionDean
+    - CaesarLegionForgemaster
+    - CaesarLegionLegionnaireVeteran
+    - CaesarLegionLegionnaireWarrior
+    - CaesarLegionLegionnaireRecruit
+# pending-ref:     - CaesarLegionHoundmaster
+    - CaesarLegionAuxilia
+    - CaesarLegionTempleGuard
+    - Overseer
+    - VaultSecurity
+
+- type: trait
+  id: N14Nearsighted  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Nearsighted
+  description: trait-description-N14Nearsighted
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: PermanentBlindness
+      blindness: 4
+
+    removeExisting: false
+  cost: 2
+
+  category: Visual
+  requirements:
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14Blindness
+    - N14GooglyEyes
+
+- type: trait
+  id: N14GooglyEyes  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14GooglyEyes
+  description: trait-description-N14GooglyEyes
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: FlashImmunity
+    - type: EyeProtection
+
+    removeExisting: false
+  cost: -2
+
+  category: Visual
+
+- type: trait
+  id: N14Photophobia  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Photophobia
+  description: trait-description-N14Photophobia
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: Flashable
+      eyeDamageChance: 0.3
+      eyeDamage: 1
+      durationMultiplier: 1.5
+  cost: 1
+  category: Visual
+  requirements:
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14GooglyEyes
+    - N14Blindness

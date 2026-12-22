@@ -1,0 +1,12 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Structures/Machines/vending_machines.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+# #Cythisiax Edited - the fork's BoozeOMatUnlockedInventory was an old flat copy of the booze-o-mat stock; the unlocked
+# machine stocks Wizden's own BoozeOMatInventory and only drops the access lock.
+
+- type: entity
+  parent: VendingMachineBooze
+  id: VendingMachineBoozeUnlocked
+  suffix: Unlocked
+  components:
+  - type: AccessReader
+    enabled: false

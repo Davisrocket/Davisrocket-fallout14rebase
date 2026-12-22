@@ -1,0 +1,20 @@
+- type: entity
+  parent: BaseSpeciesAppearance
+  id: F14AppearanceC27ZAX
+  categories: [HideSpawnMenu]
+  name: c-27 humanoid robot (z.a.x) appearance
+  components:
+    - type: InitialBody
+      organs:
+        Head: MisfitsHeadC27
+        Brain: OrganHumanBrain
+        Eyes: OrganHumanEyes
+        Torso: MisfitsTorsoC27
+        ArmRight: MisfitsRightArmC27
+        ArmLeft: MisfitsLeftArmC27
+        HandRight: MisfitsRightHandC27
+        HandLeft: MisfitsLeftHandC27
+        LegRight: MisfitsRightLegC27ZAX
+        LegLeft: MisfitsLeftLegC27ZAX
+    - type: HumanoidProfile
+      species: C27ZAX

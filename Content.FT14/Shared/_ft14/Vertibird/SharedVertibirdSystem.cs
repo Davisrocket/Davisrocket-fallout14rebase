@@ -1,0 +1,107 @@
+using Content.Shared.Buckle; // #Cythisiax Added
+using Content.Shared.Buckle.Components;
+using Content.Shared.Interaction; // #Cythisiax Added
+using Content.Shared.Projectiles;
+using Content.Shared.Storage.Components;
+using Content.Shared.Storage.EntitySystems;
+using Robust.Shared.Containers;
+
+namespace Content.Shared._ft14.Vertibird;
+
+/// <summary>
+/// Shared Vertibird rules that both sides need to agree on: collision handling for
+/// weapons fired from inside the cabin, and whether a crate may be loaded into the
+/// cargo bay (the client uses it to decide if a drag is a valid drop, the server to
+/// validate the drop it is handed).
+/// </summary>
+public sealed partial class SharedVertibirdSystem : EntitySystem
+{
+    /// <summary>Container holding crates loaded into the cargo bay.</summary>
+    public const string CargoContainerId = "vertibird-cargo";
+
+    [Dependency] private SharedContainerSystem _container = default!;
+    [Dependency] private SharedInteractionSystem _interaction = default!; // #Cythisiax Added
+
+    /// <summary>
+    /// A closed crate can be loaded while the bay still has room. Open crates are
+    /// refused: their contents are sitting on the floor, so only the empty shell
+    /// would travel.
+    /// </summary>
+    public bool CanStoreCargo(Entity<VertibirdComponent> vertibird, EntityUid crate)
+    {
+        // #Cythisiax Edited - Wizden's entity storage has no ResolveStorage; use TryComp on EntityStorageComponent.
+        if (!TryComp<EntityStorageComponent>(crate, out var storage) || storage.Open)
+            return false;
+
+        return GetCargo(vertibird).Count < vertibird.Comp.CargoCapacity;
+    }
+
+    /// <summary>
+    /// Crates currently in the bay. Empty until something has been loaded, since the
+    /// container is only created on the first insertion.
+    /// </summary>
+    public IReadOnlyList<EntityUid> GetCargo(EntityUid vertibird)
+    {
+        return _container.TryGetContainer(vertibird, CargoContainerId, out var container)
+            ? container.ContainedEntities
+            : Array.Empty<EntityUid>();
+    }
+
+    public override void Initialize()
+    {
+        base.Initialize();
+        // #Misfits Edited - Subscribe to the broadcast ProjectilePreventCollideEvent instead of
+        // PreventCollideEvent directly (the event bus allows only one directed subscription per
+        // component/event pair, which the base SharedProjectileSystem already owns).
+        SubscribeLocalEvent<ProjectilePreventCollideEvent>(OnProjectilePreventCollide);
+
+        // #Cythisiax Added - has to run before the seat rule that unstraps you when you click your own seat
+        SubscribeLocalEvent<VertibirdComponent, InteractHandEvent>(OnCraftClicked,
+            before: new[] { typeof(SharedBuckleSystem) });
+    }
+
+    // #Cythisiax Fixed - clicking the craft you're strapped into counts as getting up, that's the normal seat
+    // rule. People clicked the vertibird mid-air to open its panel (to unload a crate and so on), got unstrapped
+    // by that same click and fell to their death. In the air, clicking the craft now just opens the panel.
+    // Getting out on purpose still works through the unbuckle option, and on the ground nothing changes
+    private void OnCraftClicked(Entity<VertibirdComponent> ent, ref InteractHandEvent args)
+    {
+        if (args.Handled || ent.Comp.State is VertibirdFlightState.Grounded or VertibirdFlightState.Starting)
+            return;
+
+        if (!TryComp<BuckleComponent>(args.User, out var buckle) || buckle.BuckledTo != ent.Owner)
+            return;
+
+        args.Handled = true;
+        _interaction.InteractionActivate(args.User, ent.Owner);
+    }
+
+    private void OnProjectilePreventCollide(ref ProjectilePreventCollideEvent args)
+    {
+        var projectile = args.Projectile;
+
+        // The aircraft has no projectile health pool: rounds pass through its
+        // broad fixture and strike the occupants sharing its cabin origin.
+        if (HasComp<VertibirdComponent>(args.OtherEntity))
+        {
+            args.Cancelled = true;
+            return;
+        }
+
+        // A passenger firing outward should not immediately hit another
+        // passenger stacked at the same hidden cabin origin.
+        if (projectile.Comp.Shooter is not { } shooter ||
+            !TryComp<BuckleComponent>(shooter, out var shooterBuckle) ||
+            shooterBuckle.BuckledTo is not { } vertibird ||
+            !HasComp<VertibirdComponent>(vertibird))
+        {
+            return;
+        }
+
+        if (TryComp<BuckleComponent>(args.OtherEntity, out var otherBuckle) &&
+            otherBuckle.BuckledTo == vertibird)
+        {
+            args.Cancelled = true;
+        }
+    }
+}

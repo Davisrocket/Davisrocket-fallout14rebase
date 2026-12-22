@@ -1,0 +1,228 @@
+# red fish cutlet
+# red fish cutlet RARE
+- type: entity
+  parent: [FoodMeatBase, BaseSlicingRefinableFood]
+  id: MisfitsRedfishRareRaw
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: redFishCut
+  - type: Solution
+    solution:
+        reagents:
+        - ReagentId: Vitamin
+          Quantity: 10 # Red fish has vitamins even when raw
+  - type: ToolRefinable
+    refineResult:
+    - id: N14RedfishCutletRaw
+      amount: 5
+# sausage
+- type: entity
+  parent: MisfitsFoodSmallBase
+  id: MisfitsFoodSausage
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: sausage
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: N14UncookedAnimalProteinsRad
+          Quantity: 4
+        - ReagentId: Fat
+          Quantity: 2
+  - type: Construction
+    graph: GraphCookAny
+    node: start
+    defaultTarget: CookNode
+
+# sausage cooked
+- type: entity
+  parent: MisfitsFoodSmallBase
+  id: MisfitsFoodSausageCooked
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: sausageFried
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Protein
+          Quantity: 4
+        - ReagentId: Nutriment
+          Quantity: 2
+  - type: Construction
+    graph: GraphCookAny
+    node: CookNode
+    defaultTarget: start
+
+#Sausage Chain: 20u Ground Animal Protein, Ruminant/Animal Stomach -> 5 sec
+- type: entity
+  parent: [MisfitsFoodBase, BaseSlicingRefinableFood]
+  id: MisfitsFoodSausageChain
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: sausageChain
+  - type: ToolRefinable
+    refineResult:
+    - id: MisfitsFoodSausage
+      amount: 4
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: N14UncookedAnimalProteinsRad
+          Quantity: 20
+        - ReagentId: Fat
+          Quantity: 8
+
+#- Meat Jerky: 1 meat cutlet, 5u salt -> 15 sec
+- type: entity
+  parent: MisfitsFoodBase
+
+  id: MisfitsFoodMeatJerky
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: meatJerky
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 2
+        - ReagentId: Protein
+          Quantity: 2
+        - ReagentId: TableSalt
+          Quantity: 4
+
+#Sausage Roll: 5u Raw Egg, 1 sausage, 1 dough slice -> 10 sec
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodSausageRoll
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: sausageRoll
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Protein
+          Quantity: 15
+        - ReagentId: BubGames
+          Quantity: 1
+
+#- Kebab Slice: slice a kebab pilar
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodKebabSlice
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: kebabSlice
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 12
+        - ReagentId: Protein
+          Quantity: 2
+
+#- Kebab Pilar: 5 raw brahmin steaks, 1 wood -> 30 sec
+- type: entity
+  parent: [MisfitsFoodBase, BaseSlicingRefinableFood]
+  id: MisfitsFoodKebabPilar
+  components:
+  - type: Item
+    size: Huge
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: kebabPilar
+  - type: ToolRefinable
+    refineResult:
+    - id: MisfitsFoodKebabSlice
+      amount: 15
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 90
+        - ReagentId: Protein
+          Quantity: 45
+
+- type: entity
+  parent: [MisfitsFoodBase, BaseSlicingRefinableFood]
+  id: MisfitsFoodPeamealBacon
+  name: peameal bacon
+  description: How the hell is this bacon?
+  components:
+  - type: Item
+    size: Small
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: peameal
+  - type: ToolRefinable
+    refineResult:
+    - id: MisfitsFoodPeamealBaconSlice
+      amount: 4
+  - type: Solution
+    id: food
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 12
+        - ReagentId: Protein
+          Quantity: 12
+        - ReagentId: TableSalt
+          Quantity: 2
+  - type: FlavorProfile
+    flavors:
+    - peameal
+    - meaty
+  - type: Tag
+    tags:
+    - Meat
+
+- type: entity
+  parent: MisfitsFoodSmallBase
+  id: MisfitsFoodPeamealBaconSlice
+  name: slice of peameal bacon
+  description: Eh, now you kind of see it.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canadian.rsi
+    state: peameal-slice
+  - type: Solution
+    id: food
+    solution:
+        maxVol: 8
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 3
+        - ReagentId: Protein
+          Quantity: 3
+        - ReagentId: TableSalt
+          Quantity: 0.5
+  - type: FlavorProfile
+    flavors:
+    - peameal
+    - meaty
+  - type: Tag
+    tags:
+    - Meat
+    - Slice

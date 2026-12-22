@@ -1,0 +1,70 @@
+# #Cythisiax Added - the three mutant abilities from the rebalance doc, given to player super mutants and nightkin
+
+- type: entity
+  id: ActionMutantWaargh
+  name: WAARGH!
+  description: Let out a huge roar. You and every super mutant or nightkin near you take less damage for 10 seconds. More mutants roaring stacks it. Costs a little hunger.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 60
+  - type: Sprite
+    layers:
+    - texture: Interface/Actions/scream.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:MutantWaarghActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionMutantHeadbutt
+  name: "'EADBUTT!"
+  description: Wind up, then charge a few tiles at where you clicked. The first person in the way takes a hit and gets shoved back. Miss and you stumble for a second. Costs a little hunger.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 12
+    raiseOnUser: true
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Interface/Actions/melee_charge.rsi
+      state: charge
+      map: [enum.ActionVisuals.Icon]
+  - type: WorldTargetAction
+    event: !type:MutantHeadbuttActionEvent
+  - type: TargetAction
+    range: 5
+    checkCanAccess: false
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionMutantGetArd
+  name: GET 'ARD!
+  description: Plant your feet. You take less damage and can't be knocked over, but you can only walk at half speed. Eats hunger the whole time you hold it. Press again to let go.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 1
+  - type: Sprite
+    layers:
+    - sprite: Objects/Weapons/Melee/shields.rsi
+      state: riot-icon
+      map: [enum.ActionVisuals.Icon]
+    - sprite: Objects/Weapons/Melee/shields.rsi
+      state: riot-icon
+      map: [enum.ActionVisuals.IconToggled]
+      visible: false
+  - type: InstantAction
+    event: !type:MutantGetArdActionEvent
+
+  parent: BaseAction
+
+- type: speechVerb
+  id: MutantWaargh
+  name: chat-speech-verb-name-mutant-waargh
+  speechVerbStrings:
+  - chat-speech-verb-mutant-waargh
+  bold: true
+  fontSize: 20

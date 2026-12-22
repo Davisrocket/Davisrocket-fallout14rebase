@@ -1,0 +1,105 @@
+# Adapted from Frontier Station (AGPL-3.0); sprite by BombasterDS (CC-BY-SA-3.0).
+# https://github.com/new-frontiers-14/frontier-station-14
+- type: entity
+  id: F14Mannequin
+  parent: BaseStructureDynamic
+  name: mannequin
+  description: It can wear any clothing with style.
+  components:
+  - type: Strippable
+  - type: UserInterface
+    interfaces:
+      enum.StrippingUiKey.Key:
+        type: StrippableBoundUserInterface
+  - type: InventorySlots
+  - type: Appearance
+  - type: Sprite
+    sprite: Structures/Decoration/mannequin.rsi
+    state: mannequin
+    noRot: true
+    layers:
+    - sprite: Structures/Decoration/mannequin.rsi
+      state: mannequin
+      shader: StencilClear
+    - map: [ "mannequin" ]
+      sprite: Structures/Decoration/mannequin.rsi
+      state: mannequin
+    - map: ["enum.HumanoidVisualLayers.StencilMask"]
+      shader: StencilMask
+      sprite: Mobs/Customization/masking_helpers.rsi
+      state: unisex_full
+      visible: false
+    - map: [ "jumpsuit" ]
+    - map: [ "outerClothing" ]
+    - map: [ "eyes" ]
+    - map: [ "neck" ]
+    - map: [ "back" ]
+    - map: [ "mask" ]
+    - map: [ "head" ]
+  - type: Rotatable
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.2
+        density: 200
+        mask:
+        - MachineMask
+        layer:
+        - MidImpassable
+        - BulletImpassable
+  - type: InteractionOutline
+  - type: Construction
+    graph: Mannequin
+    node: mannequin
+  - type: Damageable
+    damageModifierSet: Wood
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:EmptyAllContainersBehaviour
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: ContainerContainer
+    containers:
+      jumpsuit: !type:ContainerSlot
+        showEnts: false
+        occludes: false
+        ent:
+      outerClothing: !type:ContainerSlot
+        showEnts: false
+        occludes: false
+        ent:
+      neck: !type:ContainerSlot
+        showEnts: false
+        occludes: false
+        ent:
+      mask: !type:ContainerSlot
+        showEnts: false
+        occludes: false
+        ent:
+      eyes: !type:ContainerSlot
+        showEnts: false
+        occludes: false
+        ent:
+      head: !type:ContainerSlot
+        showEnts: false
+        occludes: false
+        ent:
+      suitstorage: !type:ContainerSlot
+        showEnts: false
+        occludes: false
+        ent:
+      back: !type:ContainerSlot
+        showEnts: false
+        occludes: false
+        ent:
+  - type: Inventory
+    templateId: mannequin

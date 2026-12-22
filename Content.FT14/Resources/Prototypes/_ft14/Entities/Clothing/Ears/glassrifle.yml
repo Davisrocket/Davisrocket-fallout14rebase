@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/Ears/glassrifle.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingEyesBase
+  id: N14ClothingEyesGlassesMachinegun 
+  name: machine gun glasses
+  description: Machine gun goggles that protect the eyes from flashes and dust
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/rifleglass_corvax.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/rifleglass_corvax.rsi

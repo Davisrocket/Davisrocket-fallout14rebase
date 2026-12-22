@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Catalog/Fills/Paper/manuals.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: Paper
+  id: PaperWrittenNoteFromMumGeneric
+  name: note from mom
+  suffix: Lunchbox, Generic
+  components:
+  - type: Paper
+    content: book-text-lunchbox-generic
+
+- type: entity
+  parent: PaperWrittenNoteFromMumGeneric
+  id: PaperWrittenNoteFromMumHealthy
+  name: note from mom
+  suffix: Lunchbox, Healthy
+  components:
+  - type: Paper
+    content: book-text-lunchbox-healthy

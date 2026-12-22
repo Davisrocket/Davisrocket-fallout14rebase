@@ -1,0 +1,36 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Tiles/chasm.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: FloorChasmEntity
+  id: FloorDesertChasm
+  suffix: Desert
+  components:
+  - type: Sprite
+    sprite: Tiles/Planet/Chasms/desert_chasm.rsi
+  - type: Icon
+    sprite: Tiles/Planet/Chasms/desert_chasm.rsi
+  # #Cythisiax Added - Wizden's chasm smooths with chasm_N states; the planet chasm sprites name theirs chasmN
+  - type: IconSmooth
+    key: chasm
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ chasm, walls ]
+      base: chasm
+
+- type: entity
+  parent: FloorChasmEntity
+  id: FloorSnowChasm
+  suffix: Snow
+  components:
+  - type: Sprite
+    sprite: Tiles/Planet/Chasms/snow_chasm.rsi
+  - type: Icon
+    sprite: Tiles/Planet/Chasms/snow_chasm.rsi
+  # #Cythisiax Added - Wizden's chasm smooths with chasm_N states; the planet chasm sprites name theirs chasmN
+  - type: IconSmooth
+    key: chasm
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ chasm, walls ]
+      base: chasm

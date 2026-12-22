@@ -1,0 +1,441 @@
+# #Cythisiax Edited - each rank pin carries its own rank, whoever wears it gets the prefix in chat
+- type: entity
+  parent: ClothingNeckPinBase
+  id: ClothingNeckPinNCRRecruit
+  name: ncr recruit rank pin
+  description: This shiny rank pin is handed out to those who have just joined the NCRA. Don't forget to pin it to your clothes!
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: recruit
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi # #Cythisiax Fixed - leading slash pointed outside /Textures, worn pins showed the error sprite
+    clothingVisuals:
+      neck:
+      - state: empty-equipped
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Recruit
+    prefix: RCT
+    paygrade: E-1
+    color: "#d77715"
+
+- type: entity
+  parent: ClothingNeckPinNCRRecruit
+  id: ClothingNeckPinNCRPrivate
+  name: ncr private rank pin
+  description: This rank pin designates the owner as a private in the NCRA. You've got a lot to learn, don't forget to ask your superiors what to do.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: private
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    clothingVisuals:
+      neck:
+      - state: gold-equipped
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Private
+    prefix: PV2
+    paygrade: E-2
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRPrivate1st
+  name: ncr private first class rank pin
+  description: This rank pin denotes the owner as a private first class in the NCRA. You're making good progress, remember to ask for direction when you need something to do.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: private1st
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Private First Class
+    prefix: PFC
+    paygrade: E-3
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRCorporal
+  name: ncr corporal rank pin
+  description: This rank pin designates the owner as a corporal in the NCRA. You've got responsibilities to attend to, you're expected to start teaching and leading recruits.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: corporal
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Corporal
+    prefix: CPL
+    paygrade: E-4
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRSpecialist
+  name: ncr specialist rank pin
+  description: This rank pin denotes the owner as a specialist in the NCRA. You're a skilled member of the military's enlisted ranks now, so the expectations are starting to rise.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: specialist
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Specialist
+    prefix: SPC
+    paygrade: E-4
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRSergeant
+  name: ncr sergeant rank pin
+  description: This rank pin designates the owner as a sergeant in the NCRA. Welcome to middle management, ensure the lower ranks of the enlisted behave properly and know how to do their jobs.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: sergeant
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Sergeant
+    prefix: SGT
+    paygrade: E-5
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRStaffSergeant
+  name: ncr staff sergeant rank pin
+  description: This rank pin denotes the owner as a staff sergeant in the NCRA. Ensure the soldiers aren't causing trouble with the locals and start spending your funds on a personal motorcycle.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: mastersergeant
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Staff Sergeant
+    prefix: SSG
+    paygrade: E-6
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRSergeant1st
+  name: ncr sergeant first class rank pin
+  description: This rank pin designates the owner as a sergeant first class in the NCRA. At this point you are expected to lead the lower ranks, and advise the officers while not getting in their way.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: sergeant1st
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Sergeant First Class
+    prefix: SFC
+    paygrade: E-7
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRMasterSergeant
+  name: ncr master sergeant rank pin
+  description: This rank pin denotes the owner as a master sergeant in the NCRA. There's no screwing around at this stage of your career, you're expected to act as a model soldier, as you represent the NCR to the wasteland.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: sergeant1st
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Master Sergeant
+    prefix: MSG
+    paygrade: E-8
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCR1stSergeant
+  name: ncr first sergeant rank pin
+  description: This rank pin designates the owner as a first sergeant in the NCRA. People expect only the best from someone of your station, so don't disappoint them. You need to be competent in combat, leadership, and negotiations.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: sergeantmajor
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: First Sergeant
+    prefix: 1SG
+    paygrade: E-8
+    max: 1 # #Cythisiax Added - only one wearer at a time per round
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRSergeantMajor
+  name: ncr sergeant major rank pin
+  description: This rank pin denotes the owner as a sergeant major in the NCRA. Your job now is to ensure the enlisted men perform their duties, and keep the officers from stepping into trouble.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: sergeantmajor
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Sergeant Major
+    prefix: SGM
+    paygrade: E-9
+    max: 1 # #Cythisiax Added - only one wearer at a time per round
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRCommandSergeantMajor
+  name: ncr command sergeant major rank pin
+  description: This rank pin denotes the owner as a command sergeant major in the NCRA. You are responsible for all those beneath you, and the expectations are immense. Don't disappoint your country.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: sergeantmajor
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Command Sergeant Major
+    prefix: CSM
+    paygrade: E-9
+    max: 1 # #Cythisiax Added - only one wearer at a time per round
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRWarrantOfficer
+  name: ncr warrant officer rank pin
+  description: This rank pin designates the owner as a warrant officer in the NCRA. You're too high of a rank to be yelled at by the sergeants, but too low of a rank to have any serious responsibilities.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: secondlieutenant
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Warrant Officer
+    prefix: WO1
+    paygrade: W-1
+
+# #Misfits Add - Chief Warrant Officer grades for the NCR aviation track.
+# No warrant-specific sprites exist, so these borrow officer pin art the same way
+# ClothingNeckPinNCRWarrantOfficer already borrows the second lieutenant state.
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRChiefWarrantOfficer2
+  name: ncr chief warrant officer 2 rank pin
+  description: This rank pin denotes the owner as a chief warrant officer 2 in the NCRA. You are a highly skilled specialist, with technical expertise the army needs. You're still not bulletproof from reprimands, so behave.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: firstlieutenant
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    clothingVisuals:
+      neck:
+      - state: silver-equipped
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Chief Warrant Officer 2
+    prefix: CW2
+    paygrade: W-2
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRChiefWarrantOfficer3
+  name: ncr chief warrant officer 3 rank pin
+  description: This rank pin denotes the owner as a chief warrant officer 3 in the NCRA. The equipment under your care is your top priority, and command respects your ability to get the job done. They might start asking you to teach others.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: captain
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    clothingVisuals:
+      neck:
+      - state: silver-equipped
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Chief Warrant Officer 3
+    prefix: CW3
+    paygrade: W-3
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRSecondLieutenant
+  name: ncr second lieutenant rank pin
+  description: This rank pin denotes the owner as a second lieutenant in the NCRA. You are expected to lead the soldiers, and to learn from any officers above you. Remember, dead men get no glory, so don't get yourself or your subordinates killed.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: secondlieutenant
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Second Lieutenant
+    prefix: 2LT
+    paygrade: O-1
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRFirstLieutenant
+  name: ncr first lieutenant rank pin
+  description: This rank pin denotes the owner as a first lieutenant in the NCRA. You've got a lot of responsibilities to answer to now, and your subordinates need to know you can get them home alive. Don't let them down now.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: firstlieutenant
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    clothingVisuals:
+      neck:
+      - state: silver-equipped
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: First Lieutenant
+    prefix: 1LT
+    paygrade: O-2
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRCaptain
+  name: ncr captain rank pin
+  description: This rank pin denotes the owner as a captain in the NCRA. Lead the troopers out of danger and ensure the mission objective is achieved. At this point in your career, you're expected to take the lead and make the hard choices.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: captain
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    clothingVisuals:
+      neck:
+      - state: silver-equipped
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Captain
+    prefix: CPT
+    paygrade: O-3
+    max: 1 # #Cythisiax Added - only one wearer at a time per round
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRMajor
+  name: ncr major rank pin
+  description: This rank pin denotes the owner as a major in the NCRA. You are among the highest ranking officers in the region, and what you do reflects on the country as a whole. Remember to listen to your subordinates, and to lead by example.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: major
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Major
+    prefix: MAJ
+    paygrade: O-4
+    max: 1 # #Cythisiax Added - only one wearer at a time per round
+
+- type: entity
+  parent: ClothingNeckPinNCRFirstLieutenant
+  id: ClothingNeckPinNCRLtColonel
+  name: ncr lieutenant colonel rank pin
+  description: This rank pin denotes the owner as a lieutenant colonel in the NCRA. You are among the very best of military high command, and it is your job to ensure the soldiers here don't ruin the reputation you've worked so hard to build.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: major
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Lieutenant Colonel
+    prefix: LTC
+    paygrade: O-5
+    max: 1 # #Cythisiax Added - only one wearer at a time per round
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRDoctor
+  name: ncr doctor rank pin
+  description: This rank pin denotes the owner as a doctor in the NCRA. While you aren't expected to act as infantry normally, you are still part of the military and should follow orders according to your rank and mission priorities.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: doctor
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    clothingVisuals:
+      neck:
+      - state: red-equipped
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Corpsman
+    prefix: Doc
+    paygrade: ""
+
+- type: entity
+  parent: ClothingNeckPinNCRPrivate
+  id: ClothingNeckPinNCRChiefPhysician
+  name: ncr chief physician rank pin
+  description: This rank pin designates the owner as a chief physician in the NCRA. The other medics need to learn from your teachings, and there's a flood of injured troopers to tend to. At the very least, people respect your dedication and skills.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/pins.rsi
+    layers:
+    - state: chiefphysician
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: FactionRank
+    name: Chief Physician
+    prefix: Dr.
+    paygrade: ""

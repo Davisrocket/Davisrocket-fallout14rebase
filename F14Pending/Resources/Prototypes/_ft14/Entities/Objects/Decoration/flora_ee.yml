@@ -1,0 +1,18 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Decoration/flora.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseTreeLarge
+  id: FloraTreeLarge01
+  name: large tree
+  components:
+  - type: Sprite
+    state: treelarge01
+
+- type: entity
+  parent: BaseTreeLarge
+  id: FloraTreeLarge03
+  name: large tree
+  components:
+  - type: Sprite
+    state: treelarge03

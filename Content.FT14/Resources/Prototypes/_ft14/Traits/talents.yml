@@ -1,0 +1,95 @@
+# #Misfits Add - Talent Tree: Fallout-inspired perk traits.
+
+# MENTAL tree - Scholar branch
+- type: trait
+  id: TraitSwiftLearner  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-TraitSwiftLearner
+  description: trait-description-TraitSwiftLearner
+  tier: 1
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: TraitSwiftLearner
+      removeExisting: false
+  cost: -2
+  category: Mental
+- type: trait
+  id: TraitScrounger  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-TraitScrounger
+  description: trait-description-TraitScrounger
+  tier: 2
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: TraitScrounger
+      removeExisting: false
+  cost: -3
+  category: Mental
+  requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+        - TraitSwiftLearner
+- type: trait
+  id: TraitEducated  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-TraitEducated
+  description: trait-description-TraitEducated
+  tier: 3
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: TraitEducated
+      removeExisting: false
+  cost: -4
+  category: Mental
+  requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+        - TraitScrounger
+- type: trait
+  id: TraitJunkerFinder  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-TraitJunkerFinder
+  description: trait-description-TraitJunkerFinder
+  tier: 3
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: TraitJunkerFinder
+      removeExisting: false
+  cost: -3
+  category: Mental
+  requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+        - TraitScrounger
+- type: trait
+  id: TraitNerdRage  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-TraitNerdRage
+  description: trait-description-TraitNerdRage
+  tier: 4
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: TraitNerdRage
+      removeExisting: false
+  cost: -5
+  category: Mental
+  requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+        - TraitEducated
+- type: trait
+  id: TraitFortunesFavor  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-TraitFortunesFavor
+  description: trait-description-TraitFortunesFavor
+  tier: 5
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: TraitFortunesFavor
+      removeExisting: false
+  cost: -8
+  category: Mental
+  requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+        - TraitNerdRage

@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/Shoes/misc.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingShoesBaseButcherable
+  id: ClothingShoesGeta
+  name: geta sandals
+  description: A pair of traditional japanese sandals.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Shoes/Misc/geta.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Shoes/Misc/geta.rsi

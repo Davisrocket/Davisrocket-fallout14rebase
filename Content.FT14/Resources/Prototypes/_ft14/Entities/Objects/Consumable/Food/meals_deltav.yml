@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Objects/Consumable/Food/meals.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: grilled cheese
+  parent: FoodMealBase
+  id: FoodMealGrilledCheese
+  description: Two slices of bread cooked in butter with a lofty wedge of cheese in the middle.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - butter
+      - cheesy
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/Baked/grilledcheese_deltav.rsi
+    state: grilledcheese
+  - type: Solution
+    solution:
+        maxVol: 15
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 6
+        - ReagentId: Vitamin
+          Quantity: 2

@@ -1,0 +1,468 @@
+- type: entity
+  parent: BaseItem
+  id: N14BaseToolSurgery
+  abstract: true
+  components:
+  - type: Sprite
+  - type: Tag
+    tags:
+    - SurgeryTool
+  - type: StaticPrice
+    price: 20
+
+# Cautery
+
+- type: entity
+  name: cautery
+  id: N14Cautery
+  suffix: N14, New
+  parent: N14BaseToolSurgery
+  description: A surgical tool used to cauterize open wounds.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Cautery: 1
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/cautery1.ogg
+    endSound:
+      path: /Audio/_ft14/Medical/Surgery/cautery2.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/cautery.rsi
+    state: cautery
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/cautery.rsi
+    storedRotation: 90
+  - type: MeleeWeapon
+    damage:
+       types:
+        Heat: 5
+    soundHit:
+      path: /Audio/Effects/lightburn.ogg
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Heat: 5
+  - type: ThrowingAngle
+    angle: 45
+  - type: StaticPrice
+    price: 40
+
+- type: entity
+  name: cautery
+  id: N14CauteryRust
+  suffix: N14, Old
+  parent: N14Cautery
+  description: A surgical tool used to cauterize open wounds. It's covered in rust.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Cautery: 0.8
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/cautery.rsi
+    state: cautery
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/cautery.rsi
+    storedRotation: 90
+  - type: StaticPrice
+    price: 25
+
+# Drill
+
+- type: entity
+  name: drill
+  id: N14Drill
+  suffix: N14, New
+  parent: N14BaseToolSurgery
+  description: A surgical drill for making holes into hard material.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Drill: 1
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/saw.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/drill.rsi
+    state: drill
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/drill.rsi
+    shape:
+    - 0,0,1,0
+    - 1,1,1,1
+  - type: MeleeWeapon
+    attackRate: 0.75 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.3333 seconds per attack
+    range: 1.4
+    damage:
+      types:
+        Piercing: 6
+        Blunt: 2
+    angle: 20
+    soundHit:
+      path: /Audio/Items/drill_hit.ogg
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Piercing: 9
+        Blunt: 2
+    staminaCost: 8
+  - type: EmbeddableProjectile
+  - type: ThrowingAngle
+    angle: 90
+  - type: StaticPrice
+    price: 30
+
+- type: entity
+  name: drill
+  id: N14DrillRusted
+  suffix: N14, Old
+  parent: N14Drill
+  description: A surgical drill for making holes into hard material. It's covered in rust.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Drill: 0.8
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/drill.rsi
+    state: drill
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/drill.rsi
+    shape:
+    - 0,0,1,0
+    - 1,1,1,1
+  - type: StaticPrice
+    price: 20
+
+# Scalpel
+
+- type: entity
+  name: scalpel
+  id: N14Scalpel
+  suffix: N14, New
+  parent: N14BaseToolSurgery
+  description: A surgical tool used to make incisions into flesh.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Scalpel: 1
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg
+    endSound:
+      path: /Audio/_ft14/Medical/Surgery/scalpel2.ogg
+  - type: Tool
+    qualities:
+    - Slicing
+  - type: Utensil
+    types:
+      - Knife
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/scalpel.rsi
+    state: scalpel
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/scalpel.rsi
+    storedRotation: 90
+  - type: MeleeWeapon
+    wideAnimationRotation: 90
+    swingLeft: true
+    attackRate: 1.25 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used .8 seconds per attack
+    range: 1.4
+    damage:
+      types:
+        Slash: 3
+        Piercing: 2
+    angle: 20
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: DamageOtherOnHit
+    staminaCost: 5
+    damage:
+      types:
+        Slash: 3
+        Piercing: 2
+  - type: EmbeddableProjectile
+  - type: ThrowingAngle
+    angle: 90
+  - type: StaticPrice
+    price: 20
+
+- type: entity
+  name: scalpel
+  id: N14ScalpelRusted
+  suffix: N14, Old
+  parent: N14Scalpel
+  description: A surgical tool used to make incisions into flesh. It's covered in rust.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Scalpel: 0.8
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/scalpel.rsi
+    state: scalpel
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/scalpel.rsi
+    storedRotation: 90
+  - type: StaticPrice
+    price: 12
+
+# Retractor
+
+- type: entity
+  name: retractor
+  id: N14Retractor
+  suffix: N14, New
+  parent: N14BaseToolSurgery
+  description: A surgical tool used to hold open incisions.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Retractor: 1
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+    endSound:
+      path: /Audio/_ft14/Medical/Surgery/retractor2.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/retractor.rsi
+    state: retractor
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/retractor.rsi
+    storedRotation: 90
+  - type: MeleeWeapon
+    wideAnimationRotation: 90
+    attackRate: 0.8 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.25 seconds per attack
+    range: 1.4
+    damage:
+      types:
+        Slash: 2.5
+        Blunt: 2.0
+    angle: 20
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: DamageOtherOnHit
+    staminaCost: 5
+    damage:
+      types:
+        Slash: 2.5
+        Blunt: 2.0
+  - type: ThrowingAngle
+    angle: 315
+  - type: EmbeddableProjectile
+  - type: StaticPrice
+    price: 30
+
+- type: entity
+  name: retractor
+  id: N14RetractorRusted
+  suffix: N14, Old
+  parent: N14Retractor
+  description: A surgical tool used to hold open incisions. It's covered in rust.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Retractor: 0.8
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/retractor.rsi
+    state: retractor
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/retractor.rsi
+    storedRotation: 90
+  - type: StaticPrice
+    price: 30
+
+# Hemostat
+
+- type: entity
+  name: hemostat
+  id: N14Hemostat
+  suffix: N14, New
+  parent: N14BaseToolSurgery
+  description: A surgical tool used to compress blood vessels to prevent bleeding.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Hemostat: 1
+      Tending: 1
+      Tweezers: 1
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+    endSound:
+      path: /Audio/_ft14/Medical/Surgery/hemostat1.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  - type: Item
+    heldPrefix: hemostat
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    storedRotation: 90
+  - type: MeleeWeapon
+    wideAnimationRotation: 90
+    attackRate: 0.8 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.25 seconds per attack
+    range: 1.4
+    damage:
+      types:
+        Slash: 2
+        Piercing: 2
+    angle: 20
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: DamageOtherOnHit
+    staminaCost: 5
+    damage:
+      types:
+        Slash: 2
+        Piercing: 2
+  - type: EmbeddableProjectile
+  - type: ThrowingAngle
+    angle: 35
+  - type: StaticPrice
+    price: 40
+
+- type: entity
+  name: hemostat
+  id: N14HemostatRusted
+  suffix: N14, Old
+  parent: N14BaseToolSurgery
+  description: A surgical tool used to compress blood vessels to prevent bleeding. It's covered in rust
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Hemostat: 0.8
+      Tending: 0.8
+      Tweezers: 0.8
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  - type: Item
+    heldPrefix: hemostat
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    storedRotation: 90
+  - type: StaticPrice
+    price: 30
+
+# Bone setter
+
+- type: entity
+  parent: N14BaseToolSurgery
+  id: N14Bonesetter
+  suffix: N14, New
+  name: bone setter
+  description: Used for setting bones back into place.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneSetter: 1
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/bonesetter.rsi
+    state: bonesetter
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/bonesetter.rsi
+  - type: StaticPrice
+    price: 35
+
+- type: entity
+  parent: N14Bonesetter
+  id: N14BonesetterRusted
+  suffix: N14, Old
+  name: bone setter
+  description: Used for setting bones back into place. It's covered in rust.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneSetter: 0.8
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/bonesetter.rsi
+    state: bonesetter
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/bonesetter.rsi
+  - type: StaticPrice
+    price: 20
+
+# Bone Gel
+
+- type: entity
+  parent: N14BaseToolSurgery
+  id: N14BoneGel
+  suffix: N14
+  name: bottle of bone gel
+  description: A container for bone gel.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneGel: 1
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/bone-gel.rsi
+    state: bone-gel
+  - type: StaticPrice
+    price: 30
+
+# Circular Saws
+
+- type: entity
+  name: circular saw
+  id: N14SawElectric
+  suffix: N14, New
+  parent: N14BaseToolSurgery
+  description: For heavy duty cutting.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneSaw: 1
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
+    state: circular-saw
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
+    storedRotation: 90
+  - type: MeleeWeapon
+    attackRate: 1.1628 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used .86 seconds per attack
+    range: 1.5
+    bluntStaminaDamageFactor: 3.0
+    damage:
+      types:
+        Blunt: 4.5
+        Slash: 5.5
+    angle: 360
+    soundHit:
+      path: /Audio/Items/drill_hit.ogg
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 8
+        Blunt: 2
+    staminaCost: 14
+  - type: ThrowingAngle
+    angle: 90
+  - type: Tool
+    qualities:
+      - Sawing
+    speedModifier: 1.5
+
+- type: entity
+  name: circular saw
+  id: N14SawElectricRusted
+  suffix: N14, Old
+  parent: N14SawElectric
+  description: For heavy duty cutting. It's covered in rust.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneSaw: 0.8
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
+    state: circular-saw
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
+    storedRotation: 90
+    
+# BoneGel
+- type: entity
+  parent: BaseItem
+  id: N14BioMedGel
+  name: bio med gel
+  description: A sticky biogel for mending bones and organic tissue.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneGel: 1
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/Surgery/bone-gel.rsi
+    state: bone-gel # N14:TODO: Replace me

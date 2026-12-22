@@ -1,0 +1,101 @@
+- type: job
+  id: CaesarLegionOptio
+  tier: LegionOfficiales # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  weight: 180
+  showBorder: true  # Starts the "Support Officers" tier block below Centurion/Legate
+  name: job-name-caesar-legion-optio
+  description: job-description-caesar-legion-optio
+  playTimeTracker: CaesarLegionOptio
+  requirements:
+  - !type:DepartmentTimeRequirement # Legion total timelock
+    department: CaesarLegion
+    time: 45h
+  - !type:RoleTimeRequirement
+    role: CaesarLegionVeteranDecanus
+    time: 8h
+  - !type:SpeciesRequirement
+    species:
+    - Human
+  - !type:CharacterSexRequirement
+    sex: Male
+  - !type:CharacterGenderRequirement
+    gender: Male
+  startingGear: CaesarLegionOptioGear
+  alwaysUseSpawner: true
+  icon: "JobIconlegionerVenator"
+  supervisors: job-name-caesar-legion-supervisors # #Misfits Fix - Optio outranks Decanus, should not be listed as obeying Decani
+  canBeAntag: false
+  accessGroups:
+  - CaesarLegionOptio
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - CaesarLegion
+    - type: GrantLegionGladiatorial   # #Cythisiax Added - Legion rep proposal, only the top two get the Legion fighting style so it stays close to Ranger numbers
+      # #Misfits Add - command voice: bigger chat text
+    - type: SpeechFontOverride
+      fontSizeBonus: 4
+    - type: ReplacementAccent
+      accent: latin
+    - type: Warcry
+      action: ActionLegionWarcry
+      targetDepartment: CaesarLegion
+      range: 6
+      speedBonus: 0.30   # #Misfits Tweak - reduced from 0.50, was too strong
+      duration: 10
+      overlayColor: "#D64545"
+      speechVerb: MisfitsLegionWarcry
+      warcryMessage: warcry-message-legion
+      warcryMessageCount: 6
+      buffPopup: warcry-popup-buffed-legion
+      excludedJobs:
+      - SuperMutantGladiator
+      cautionPopup: true
+      activatorJobs:
+      - CaesarLegionVexillarius
+      - CaesarLegionSpeculatore
+      - CaesarLegionDean
+      - CaesarLegionPrimeDecanus
+      - CaesarLegionVeteranDecanus
+      - CaesarLegionCenturion
+      - CaesarLegionLegate
+      - CaesarLegionOptio
+      - CaesarLegionPriestessOfMars
+      - CaesarLegionAcolyteOfMars
+  - !type:AddTraitSpecial
+    traits: [LanguageLatin, N14RidingPerk]   # #Cythisiax Changed - Decanus and up know how to ride a brahmin, like Rangers do
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Optio
+    prefix: Opt.
+    color: "#8b0000"
+
+- type: startingGear
+  id: CaesarLegionOptioGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: MisfitsOptioTunic
+    ears: N14ClothingHeadsetLegion
+    neck: MisfitsOptioScarf
+    back: N14ClothingBackpackMilitary
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireOptioArmor #gave the optio his old drip back because the new outfit just doesnt match legion aesthetic
+    gloves: N14ClothingHandsGlovesTribal                 #the newer optio drip can still be picked in loadouts for those who want it.
+    belt: N14Gladius
+    suitstorage: N14PilumSpear
+    pocket1: LegionOptioloadoutkits
+    id: N14IDLegionaryMedalOptio
+  innerClothingSkirt: N14ClothingUniformJumpsuitLegionnaireOther
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryLegion #Misfits Change /Tweak/: Legion uses tribal medicine, not stimpaks
+    - N14HealingPowder
+
+- type: playTimeTracker
+  id: CaesarLegionOptio

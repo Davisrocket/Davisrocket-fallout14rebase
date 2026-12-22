@@ -1,0 +1,161 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutHandsGlovesCloth
+  dummyEntity: N14ClothingHandsGlovesCloth
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: N14LoadoutHandsGlovesCloth
+  items:
+    - N14ClothingHandsGlovesCloth
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutHandsGlovesLeather
+  dummyEntity: N14ClothingHandsGlovesLeather
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14LoadoutHandsGlovesLeather
+  items:
+    - N14ClothingHandsGlovesLeather
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutHandsGlovesFur
+  dummyEntity: N14ClothingHandsGlovesFur
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: N14LoadoutHandsGlovesFur
+  items:
+    - N14ClothingHandsGlovesFur
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutHandsGlovesBlackLeather
+  dummyEntity: N14ClothingHandsGlovesBlackLeather
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14LoadoutHandsGlovesBlackLeather
+  items:
+    - N14ClothingHandsGlovesBlackLeather
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutHandsGlovesNitrile
+  dummyEntity: N14ClothingHandsGlovesNitrile
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+        - VaultDweller
+        - VaultSecurity
+        - VaultEngineer
+        - Overseer
+      inverted: true
+- type: f14LoadoutGear
+  id: N14LoadoutHandsGlovesNitrile
+  items:
+    - N14ClothingHandsGlovesNitrile
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutHandsGlovesNitrilePurple
+  dummyEntity: N14ClothingHandsGlovesNitrilePurple
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+        - VaultDweller
+        - VaultSecurity
+        - VaultEngineer
+        - Overseer
+      inverted: true
+- type: f14LoadoutGear
+  id: N14LoadoutHandsGlovesNitrilePurple
+  items:
+    - N14ClothingHandsGlovesNitrilePurple
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14GoliathFistLeader
+  dummyEntity: N14ClothingHandsPowerFistGoliath
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionCenturion
+        - TribalElder
+- type: f14LoadoutGear
+  id: N14GoliathFistLeader
+  items:
+    - N14ClothingHandsPowerFistGoliath

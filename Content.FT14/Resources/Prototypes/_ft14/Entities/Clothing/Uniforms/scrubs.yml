@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/Uniforms/scrubs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingUniformBase
+  id: UniformScrubsColorCyan
+  name: cyan scrubs
+  description: A combination of comfort and utility intended to make removing every last organ someone has and selling them to a space robot much more official looking.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Scrubs/cyan.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Scrubs/cyan.rsi

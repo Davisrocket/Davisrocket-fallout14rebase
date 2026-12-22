@@ -1,0 +1,66 @@
+- type: job
+  id: NCRRanger
+  requiredJobWhitelist: NCRRangerRecruit # #Cythisiax Added - every Ranger rank needs the Ranger Recruit whitelist first, then the hours unlock the rank
+  setPreference: false
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-ncr-ranger
+  overwatchCategory: OverwatchNcrRangers
+  description: job-description-ncr-ranger
+  playTimeTracker: NCRRanger
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement
+    department: Rangers
+    time: 0s
+  - !type:CharacterWhitelistRequirement
+  startingGear: NCRRangerGear
+  icon: "JobIconNcrRanger" # Corvax-Change
+  supervisors: job-supervisors-ncr-ranger
+  requireAdminNotify: true
+  access:
+  - NCR
+  - NCRSGT
+  - NCRMedic
+  - NCRRanger
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Rangers     # #Misfits Change - Rangers are their own faction, not NCR Army (keeps them out of NCR wars/raids)
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: NCR Ranger
+    prefix: Rgr.
+    color: "#6B8E23"
+
+- type: startingGear
+  id: NCRRangerGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: N14ClothingUniformRangerPatrol
+    shoes: N14ClothingBootsCombatFilled
+    ears: MisfitsClothingHeadsetNCRRanger
+    belt: ClothingBeltRevolverdesertfilled
+    eyes: ClothingEyesGlassesSunglasses
+    neck: N14ClothingNeckCloakRangerPoncho
+    pocket1: MagazineBox45-70
+    pocket2: NCRrangerloadoutkits # #Cythisiax Changed - kept as the default for anyone who picks nothing, the loadout screen deletes it once they pick weapons
+    outerClothing: N14ClothingOuterRangerArmor
+    head: N14ClothingHeadHatRanger
+    id: N14IDBadgeNCRRanger
+    back: N14ClothingBackpackMilitary # Corvax-Change
+  innerClothingSkirt: N14ClothingUniformRangerV3 #placeholder
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage: # Corvax-Change
+    back:
+    - N14BoxPlasticFilledMilitary
+    - N14Binoculars # #Misfits Add - Rangers spawn with binoculars for scouting
+
+- type: playTimeTracker
+  id: NCRRanger

@@ -1,0 +1,11 @@
+# #Cythisiax Edited - wired Wizden DeliverySpawner to the ported mail pool
+- type: entity
+  id: HumanitarianAidMailTeleporter
+  parent: MailTeleporter
+  name: humanitarian aid mail
+  description: Delivers aid packages addressed to residents outside the vault.
+  components:
+  # #Cythisiax Added - spawn packages from the ported fork mail pool via Wizden DeliverySpawner (fork MailTeleporter component not ported)
+  - type: DeliverySpawner
+    table: !type:NestedSelector
+      tableId: WastelandMailDeliveryTable

@@ -1,0 +1,18 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Reagents/Consumable/Drink/drinks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: reagent
+  id: KiraSpecial
+  name: reagent-name-kira-special
+  parent: BaseDrink
+  desc: reagent-desc-kira-special
+  physicalDesc: reagent-physical-desc-strong-smelling
+  flavor: sweet
+  color: "#CCCC99"
+  metamorphicSprite:
+    sprite: _ft14/Objects/Consumable/Drinks/kiraspecial_ee.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+  fizziness: 0.3

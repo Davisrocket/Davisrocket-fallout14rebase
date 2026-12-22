@@ -1,0 +1,46 @@
+# #Cythisiax Added - ported from fork Specific/Mail/base_mail.yml; the fork Mail component is replaced by Wizden
+# BaseDelivery (Delivery, FingerprintReader, DeliveryModifierTable). Fork access/food/sound extras dropped.
+
+- type: entity
+  abstract: true
+  parent: BaseDelivery
+  id: BaseMail
+  name: mail
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Cargo/mail.rsi
+    layers:
+    - state: icon
+      map: [ "enum.DeliveryVisualLayers.Icon" ]
+    - state: trash
+      map: [ "enum.DeliveryVisualLayers.Trash" ]
+      visible: false
+    - state: priority
+      map: [ "enum.DeliveryVisualLayers.PriorityTape" ]
+      visible: false
+      shader: unshaded
+    - state: fragile
+      map: [ "enum.DeliveryVisualLayers.FragileStamp" ]
+      visible: false
+    - state: postmark
+    - map: [ "enum.DeliveryVisualLayers.JobStamp" ]
+      offset: -0.125, -0.0625
+    - state: locked
+      map: [ "enum.DeliveryVisualLayers.Lock" ]
+    - state: broken
+      map: [ "enum.DeliveryVisualLayers.Breakage" ]
+      visible: false
+    - state: bomb
+      map: [ "enum.DeliveryVisualLayers.Bomb" ]
+      visible: false
+    - state: bomb_unshaded
+      map: [ "enum.DeliveryVisualLayers.BombPrimed" ]
+      shader: unshaded
+      visible: false
+  - type: Item
+    storedRotation: -90
+  - type: Delivery
+    baseSpesoReward: 750
+    baseSpesoPenalty: 250
+  - type: Speech
+    speechVerb: Robotic

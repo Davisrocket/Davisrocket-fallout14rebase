@@ -1,0 +1,18 @@
+// #Cythisiax Added - ported from fork Content.Server/GameTicking/Rules/Components/WaveMobComponent.cs
+namespace Content.Server._ft14.GameTicking.Rules.Components;
+
+/// <summary>
+/// This is used for tagging a mob as a wave defense candidate
+/// </summary>
+[RegisterComponent]
+public sealed partial class WaveMobComponent : Component
+{
+    [DataField("group")]
+    public string Group = "";
+
+    [DataField("difficulty")]
+    public float Difficulty = 1f;
+
+    [DataField("unique")]
+    public bool Unique = false;
+}

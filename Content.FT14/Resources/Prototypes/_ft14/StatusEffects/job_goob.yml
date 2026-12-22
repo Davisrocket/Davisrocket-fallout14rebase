@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/StatusEffects/job.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNanotrasenRepresentative
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons_goob.rsi
+    state: nanotrasenrepresentative
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconBlueshield
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons_goob.rsi
+    state: blueshield
+  jobName: job-name-bs
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconMagistrate
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons_goob.rsi
+    state: magistrate

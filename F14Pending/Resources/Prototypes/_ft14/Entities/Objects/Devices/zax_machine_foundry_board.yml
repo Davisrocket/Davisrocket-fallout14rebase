@@ -1,0 +1,15 @@
+# pending-ref: - type: entity
+# pending-ref:   id: MisfitsZaxMachineFoundryCircuitboard
+# pending-ref:   parent: BaseMachineCircuitboard
+# pending-ref:   name: Z.A.X Machine Foundry machine board
+# pending-ref:   components:
+# pending-ref:   - type: Sprite
+# pending-ref:     state: science
+# pending-ref:   - type: MachineBoard
+# pending-ref:     prototype: MisfitsZaxMachineFoundry
+# pending-ref:     requirements:
+# pending-ref:       MatterBin: 1
+# pending-ref:       Manipulator: 3
+# pending-ref:     materialRequirements:
+# pending-ref:       Glass: 5
+

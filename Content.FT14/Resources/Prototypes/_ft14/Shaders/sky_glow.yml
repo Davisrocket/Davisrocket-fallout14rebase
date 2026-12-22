@@ -1,0 +1,5 @@
+# sky light shader used by the aurora, noctilucent cloud and heat shimmer weathers
+- type: shader
+  id: SkyGlow
+  kind: source
+  path: "/Textures/_ft14/Shaders/sky_glow.swsl"

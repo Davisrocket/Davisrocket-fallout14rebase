@@ -1,0 +1,97 @@
+- type: job
+  id: BoSWestElderCommander
+  # #Cythisiax Added - faction leader, needs a linked Discord
+  requiresDiscordLink: true
+  setPreference: true # #Misfits Tweak - visible in job selection
+  hideWithoutJobWhitelist: true # #Misfits Change - Elder is whitelist-only; hidden from job picker without it
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  weight: 120
+  name: job-name-bos-west-elder-comm
+  overwatchCategory: OverwatchBosElder
+  description: job-description-bos-west-elder-comm
+  playTimeTracker: BoSWestElderCommander
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+  - !type:DepartmentTimeRequirement
+    department: BrotherhoodOfSteel
+    time: 70h
+  startingGear: BoSWestElderCommanderGear
+  alwaysUseSpawner: true
+  icon: "JobIconBosMCommander"
+  supervisors: job-supervisors-bos-west-elder
+  canBeAntag: false
+  requireAdminNotify: true
+  accessGroups:
+  - BOSElder
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: FactionRoster   # #Cythisiax Added - roster GUI: Elder manages the whole Brotherhood
+      roster: BrotherhoodOfSteel
+      action: ActionOpenFactionRosterBoS
+    - type: NpcFactionMember
+      factions:
+      - BrotherhoodOfSteel
+    - type: PowerArmorProficiency   # #Misfits Add: Elder can equip power armor.
+    - type: LanguageKnowledge   # #Misfits Add / #Cythisiax Kept - Elders speak and understand Brotherhood Code; only Elders and Scribes may speak it.
+      speaks:
+      - English
+      - N14BrotherBeep
+      understands:
+      - English
+      - N14BrotherBeep
+    - type: Warcry
+      action: ActionBrotherhoodWarcry
+      targetDepartment: BrotherhoodOfSteel
+      range: 8
+      speedBonus: 0.30
+      duration: 15   # Elders are pretty insparational
+      overlayColor: "#3B72BF"
+      speechVerb: MisfitsBrotherhoodWarcry
+      warcryMessage: warcry-message-brotherhood
+      warcryMessageCount: 6
+      buffPopup: warcry-popup-buffed-brotherhood
+      cautionPopup: true
+      activatorJobs:
+      - BoSWestElderCommander
+      - BoSHeadKnight
+      - BoSMidPaladinCommander
+      - BoSHonorGuard   # #Cythisiax Added - personal-whitelist HONOR GUARD warcry
+      - BoSWestScribe
+      - BoSArchivist
+      - BoSInitiate
+      - BoSKnight
+      - BoSPaladin
+      - BoSScribe
+      - BoSMidKnight
+      - BoSMidPaladin
+      - BoSMidScribe
+      - BoSMidSquire
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Elder
+    prefix: Eld.
+    color: "#3B72BF"
+
+- type: startingGear
+  id: BoSWestElderCommanderGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: M14ClothingUniformBrotherhoodParade  #Misfits Change /Tweak/: New consolidated BoS gear
+    back: N14ClothingBackpackMilitary
+    shoes: N14ClothingBootsCombatMK2Filled
+    outerClothing: MisfitsClothingOuterBrotherhoodElderBomber
+    hands: N14ClothingHandsGlovesCombat
+    pocket1: BoSBrotherhoodElderKits
+    id: N14Elder_PipBoy # #Cythisiax Changed - Elders had no Pip-Boy, this one holds the same Elder holotags
+    ears: N14ClothingHeadsetBrotherhoodOfSteel
+    belt: N14ClothingBeltBoSWebbing
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: BoSWestElderCommander

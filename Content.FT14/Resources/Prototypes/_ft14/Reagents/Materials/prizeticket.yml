@@ -1,0 +1,9 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Reagents/Materials/prizeticket.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: material
+  id: PrizeTicket
+  stackEntity: PrizeTicket1
+  name: prize ticket
+  icon: { sprite: _ft14/Objects/Fun/prizeticket.rsi, state: ticket }
+  price: 0

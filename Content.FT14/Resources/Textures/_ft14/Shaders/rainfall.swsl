@@ -1,0 +1,327 @@
+// #Cythisiax Added - rain version of the snowfall shader, thin slanted streaks, ground splashes, rain sheets and lightning flashes
+uniform sampler2D MASK_TEXTURE;
+
+uniform highp vec2 eyePos;
+uniform highp vec2 eyePixel;
+uniform highp float pixelsPerTile;
+
+uniform highp float intensity;
+uniform highp float fall;
+uniform highp float slant;
+uniform highp float sheetDrift;
+
+uniform highp float density;
+uniform highp float streakLength;
+uniform highp float haze;
+uniform highp float splash;
+uniform highp float flash;
+
+uniform highp vec3 rainColor;
+uniform highp vec3 hazeColor;
+
+// #Cythisiax Added - radioactive look, glow makes the drops shimmer green and flashColor tints the lightning
+uniform highp float glow;
+uniform highp vec3 flashColor;
+
+// #Cythisiax Added - extra looks, sleet pellets, acid sizzle and sunshine, all 0 means plain rain
+uniform highp float sleet;
+uniform highp float sizzle;
+uniform highp float sunlit;
+
+uniform highp float clearRadius;
+uniform highp float clearBuffer;
+
+const highp float ART = 32.0;
+
+highp float hash12(highp vec2 p) {
+    highp vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.x + p3.y) * p3.z);
+}
+
+highp vec2 hash22(highp vec2 p) {
+    highp vec3 p3 = fract(vec3(p.xyx) * vec3(0.1031, 0.1030, 0.0973));
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.xx + p3.yz) * p3.zy);
+}
+
+highp float valueNoise(highp vec2 p) {
+    highp vec2 i = floor(p);
+    highp vec2 f = fract(p);
+    f = f * f * (3.0 - 2.0 * f);
+    highp float a = hash12(i);
+    highp float b = hash12(i + vec2(1.0, 0.0));
+    highp float c = hash12(i + vec2(0.0, 1.0));
+    highp float d = hash12(i + vec2(1.0, 1.0));
+    return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+}
+
+// one layer of streaks, the world is skewed so every streak leans with the wind and falls along its own line
+highp float streakLayer(highp vec2 world, highp float depth, highp float colTiles, highp float rowTiles,
+                        highp float speed, highp float lengthArt, highp float chance, highp float seed) {
+    highp vec2 p = eyePos + (world - eyePos) * depth;
+    p = floor(p * ART) / ART;
+
+    highp vec2 q = vec2(p.x + p.y * slant, p.y + fall * speed);
+    highp vec2 cellPos = vec2(q.x / colTiles, q.y / rowTiles) + seed;
+    highp vec2 cell = floor(cellPos);
+
+    if (hash12(cell * 1.3 + seed) > chance) {
+        return 0.0;
+    }
+
+    highp vec2 r = hash22(cell + seed * 2.7);
+    highp vec2 local = fract(cellPos) * vec2(colTiles, rowTiles) * ART;
+
+    highp float x = r.x * (colTiles * ART - 1.0);
+    highp float len = lengthArt * (0.6 + 0.8 * r.y);
+    highp float y = r.y * max(rowTiles * ART - len, 0.0);
+
+    highp float across = step(abs(local.x - x - 0.5), 0.5);
+    highp float along = (local.y - y) / len;
+    if (along < 0.0 || along > 1.0) {
+        return 0.0;
+    }
+
+    // brighter at the leading bottom end, fading up the tail
+    return across * (0.35 + 0.65 * (1.0 - along));
+}
+
+highp float splashes(highp vec2 world) {
+    highp vec2 p = floor(world * ART) / ART;
+    highp float cellTiles = 0.5;
+    highp vec2 cellPos = p / cellTiles;
+    highp vec2 cell = floor(cellPos);
+
+    highp float rate = 1.2 + 1.6 * splash;
+    highp float phase = TIME * rate + hash12(cell * 1.91);
+    highp float cycle = floor(phase);
+    highp float age = fract(phase);
+
+    if (hash12(cell + cycle * 5.3) > clamp(splash * 0.55, 0.0, 0.9)) {
+        return 0.0;
+    }
+
+    highp vec2 r = hash22(cell + cycle * 13.0);
+    highp vec2 d = (fract(cellPos) - (0.15 + 0.7 * r)) * cellTiles * ART;
+    d.y *= 1.8;
+
+    // a tiny ring that opens out and fades, flattened so it sits on the ground
+    highp float radius = 0.5 + age * 3.0;
+    highp float ring = 1.0 - step(0.75, abs(length(d) - radius));
+    highp float dot0 = (1.0 - step(0.8, length(d))) * (1.0 - step(0.25, age));
+    // #Cythisiax Added - hot rain splashes fade out slower so they linger a bit
+    highp float fade = mix(1.0 - age, sqrt(1.0 - age), glow * 0.6);
+    return max(ring, dot0) * fade * 0.7;
+}
+
+// #Cythisiax Added - one layer of small hard ice pellets falling with the rain
+highp float pelletLayer(highp vec2 world, highp float depth, highp float cellTiles, highp float speed,
+                        highp float chance, highp float seed) {
+    highp vec2 p = eyePos + (world - eyePos) * depth;
+    p = vec2(p.x + p.y * slant, p.y + fall * speed);
+    p = floor(p * ART) / ART;
+
+    highp vec2 cellPos = p / cellTiles + seed;
+    highp vec2 cell = floor(cellPos);
+
+    if (hash12(cell * 1.9 + seed) > chance) {
+        return 0.0;
+    }
+
+    highp vec2 r = hash22(cell + seed * 2.3);
+    highp vec2 d = (fract(cellPos) - (0.15 + 0.7 * r)) * cellTiles * ART;
+
+    // a tiny hard square with a very short faint tail above it
+    highp float body = 1.0 - step(1.1, max(abs(d.x), abs(d.y)));
+    highp float tail = (1.0 - step(0.6, abs(d.x))) * step(0.0, d.y) * (1.0 - step(3.5, d.y)) * 0.4;
+    return max(body, tail);
+}
+
+// #Cythisiax Added - pellets that tick on the ground and hop back up before they fade
+highp float pelletBounce(highp vec2 world) {
+    highp vec2 p = floor(world * ART) / ART;
+    highp float cellTiles = 0.5;
+    highp vec2 cellPos = p / cellTiles;
+    highp vec2 cell = floor(cellPos);
+
+    highp float phase = TIME * (2.2 + sleet) + hash12(cell * 2.41);
+    highp float cycle = floor(phase);
+    highp float age = fract(phase);
+
+    if (hash12(cell + cycle * 6.1) > clamp(sleet * 0.5, 0.0, 0.7)) {
+        return 0.0;
+    }
+
+    highp vec2 r = hash22(cell + cycle * 19.0);
+    highp vec2 d = (fract(cellPos) - (0.15 + 0.7 * r)) * cellTiles * ART;
+    highp float hop = 4.0 * age * (1.0 - age) * 5.0;
+    d.y -= hop;
+    d.x -= (r.y - 0.5) * age * 8.0;
+
+    highp float hit = 1.0 - step(1.1, max(abs(d.x), abs(d.y)));
+    return hit * (1.0 - step(0.7, age)) * (1.0 - age * 0.6);
+}
+
+// #Cythisiax Added - acid drops fizz on the ground, a bright crackle then a few wisps of steam that curl upward
+highp float sizzleWisps(highp vec2 world) {
+    highp vec2 p = floor(world * ART) / ART;
+    highp float cellTiles = 0.9;
+    highp vec2 cellPos = p / cellTiles;
+    highp vec2 cell = floor(cellPos);
+
+    highp float phase = TIME * (0.45 + 0.3 * sizzle) + hash12(cell * 2.17);
+    highp float cycle = floor(phase);
+    highp float age = fract(phase);
+
+    if (hash12(cell + cycle * 7.9) > clamp(sizzle * 0.35, 0.0, 0.6)) {
+        return 0.0;
+    }
+
+    highp vec2 r = hash22(cell + cycle * 11.0);
+    highp vec2 d = (fract(cellPos) - vec2(0.2 + 0.6 * r.x, 0.05 + 0.2 * r.y)) * cellTiles * ART;
+
+    highp float steam = 0.0;
+    for (int i = 0; i < 3; i++) {
+        highp float fi = float(i);
+        highp float a = clamp(age * 1.4 - fi * 0.12, 0.0, 1.0);
+        highp vec2 c = vec2(sin(a * 5.0 + fi * 2.0 + r.x * 6.0) * (1.0 + a * 2.0), a * (7.0 + fi * 3.0));
+        highp float rad = 1.2 + a * 2.2;
+        highp float life = smoothstep(0.0, 0.1, a) * (1.0 - a);
+        steam = max(steam, (1.0 - smoothstep(rad * 0.5, rad, length(d - c))) * life * 0.55);
+    }
+
+    highp float crackle = (1.0 - step(0.8, length(d))) * (1.0 - step(0.12, age))
+        * step(0.5, hash12(vec2(floor(TIME * 12.0)) + cell));
+    return max(steam, crackle * 0.9);
+}
+
+// #Cythisiax Added - sparkle glints on sunlit drops, little crosses that blink on and off
+highp float sunGlints(highp vec2 world) {
+    highp vec2 p = floor(world * ART) / ART;
+    highp float cellTiles = 0.4;
+    highp vec2 cellPos = p / cellTiles;
+    highp vec2 cell = floor(cellPos);
+
+    highp float phase = TIME * 1.6 + hash12(cell * 3.3);
+    highp float cycle = floor(phase);
+    highp float age = fract(phase);
+
+    if (hash12(cell + cycle * 4.7) > 0.07 * sunlit) {
+        return 0.0;
+    }
+
+    highp vec2 r = hash22(cell + cycle * 9.0);
+    highp vec2 d = abs((fract(cellPos) - (0.2 + 0.6 * r)) * cellTiles * ART);
+    highp float sparkle = max((1.0 - step(0.6, d.y)) * (1.0 - step(2.6, d.x)),
+                            (1.0 - step(0.6, d.x)) * (1.0 - step(2.6, d.y)));
+    highp float blink = sin(age * 3.14159);
+    return sparkle * blink;
+}
+
+void fragment() {
+    highp vec2 world = eyePos + (FRAGCOORD.xy - eyePixel) / pixelsPerTile;
+
+    // sheets of heavier rain rolling through with the wind
+    highp float sheets = valueNoise(world * 0.22 + vec2(-sheetDrift, fall * 0.04));
+    sheets = sheets * 0.65 + valueNoise(world * 0.7 + vec2(-sheetDrift * 1.8, fall * 0.07)) * 0.35;
+    highp float gustDensity = density * (0.65 + 0.7 * sheets);
+
+    highp float far = streakLayer(world, 0.8, 0.35, 1.6, 0.75, 4.0 + streakLength * 4.0, gustDensity * 0.9, 13.0);
+    highp float mid = streakLayer(world, 1.0, 0.5, 2.0, 1.0, 6.0 + streakLength * 7.0, gustDensity * 0.6, 41.0);
+    highp float near = streakLayer(world, 1.3, 0.8, 2.6, 1.35, 9.0 + streakLength * 10.0, gustDensity * 0.35, 79.0);
+    highp float ground = splash > 0.0 ? splashes(world) : 0.0;
+
+    // #Cythisiax Added - sleet thins the streaks and mixes in ice pellets that hop on the ground
+    highp float pellets = 0.0;
+    if (sleet > 0.0) {
+        far *= 1.0 - 0.5 * sleet;
+        mid *= 1.0 - 0.5 * sleet;
+        near *= 1.0 - 0.5 * sleet;
+        pellets = max(max(pelletLayer(world, 0.85, 0.5, 1.1, gustDensity * sleet * 0.7, 23.0) * 0.6,
+                          pelletLayer(world, 1.05, 0.6, 1.5, gustDensity * sleet * 0.5, 57.0) * 0.85),
+                      splash > 0.0 ? pelletBounce(world) : 0.0); // #Cythisiax Edited - no ground to hop on when looking up
+    }
+
+    // #Cythisiax Added - drops drift between dim and bright green and the odd near drop glints
+    highp float pulse = 0.5 + 0.5 * sin(TIME * 1.1 + world.x * 0.12 + world.y * 0.09);
+    highp float glowAmt = glow * (0.3 + 0.4 * pulse);
+    highp float glint = step(0.94, hash12(floor(world * 2.0) + floor(TIME * 3.0)));
+    near = near * (1.0 + glow * 1.2 * glint);
+
+    highp float drops = max(max(far * 0.35, mid * 0.55), max(near * 0.7, ground));
+    drops = min(drops * (1.0 + glowAmt * 0.5), 1.0); // #Cythisiax Added - brighter when glowing
+
+    // #Cythisiax Added - pellets, steam wisps and sun glints join the drops
+    highp float steamW = 0.0;
+    highp float glintW = 0.0;
+    if (sleet > 0.0) {
+        drops = max(drops, pellets);
+    }
+    if (sizzle > 0.0) {
+        steamW = sizzleWisps(world);
+        drops = max(drops, steamW);
+    }
+    if (sunlit > 0.0) {
+        glintW = sunGlints(world);
+        drops = max(drops, glintW);
+    }
+
+    highp float spread;
+    if (clearRadius > 0.0) {
+        highp float dist = length(world - eyePos);
+        spread = smoothstep(clearRadius, clearRadius + max(clearBuffer, 0.5) * 3.0, dist);
+    } else {
+        highp vec2 sc = FRAGCOORD.xy * SCREEN_PIXEL_SIZE - 0.5;
+        spread = clamp(length(sc) * 1.4, 0.0, 1.0);
+    }
+    highp float hazeA = haze * (0.3 + 0.7 * spread) * (0.5 + sheets);
+    hazeA = hazeA * (1.0 + glow * 0.3 * sin(TIME * 0.5 + world.x * 0.05)); // #Cythisiax Added - haze breathes slowly when glowing
+    hazeA = clamp(hazeA, 0.0, 0.8);
+    if (sunlit > 0.0) {
+        hazeA *= 1.0 - 0.9 * sunlit; // #Cythisiax Added - sunny rain hardly hazes at all
+    }
+
+    highp float outA = drops + hazeA * (1.0 - drops);
+    // #Cythisiax Edited - glow pushes the drop and haze colours brighter, no change when glow is 0
+    highp vec3 litRain = rainColor * (1.0 + glowAmt * 0.8);
+    highp vec3 litHaze = hazeColor * (1.0 + glow * 0.25 * pulse);
+    if (sunlit > 0.0) {
+        litRain = min(mix(litRain, vec3(1.0, 0.93, 0.72) * 1.15, sunlit * 0.6), vec3(1.0)); // #Cythisiax Added - warm lit drops
+    }
+    highp vec3 rgb = (litRain * drops + litHaze * hazeA * (1.0 - drops)) / max(outA, 0.001);
+    if (sleet > 0.0) {
+        rgb = mix(rgb, vec3(0.88, 0.93, 1.0), clamp(pellets * 1.2, 0.0, 1.0)); // #Cythisiax Added - pale ice pellets
+    }
+    if (sizzle > 0.0) {
+        rgb = mix(rgb, vec3(0.86, 0.95, 0.55), clamp(steamW * 1.3, 0.0, 1.0)); // #Cythisiax Added - yellow green steam
+    }
+    if (sunlit > 0.0) {
+        rgb = mix(rgb, vec3(1.0, 0.98, 0.88), clamp(glintW * 1.5, 0.0, 1.0)); // #Cythisiax Added - bright sparkle
+        // very faint rainbow bands across the upper screen
+        highp vec2 rs = FRAGCOORD.xy * SCREEN_PIXEL_SIZE;
+        highp float rd = length((rs - vec2(0.5, -0.55)) * vec2(1.6, 1.0));
+        highp float rt = (rd - 0.95) / 0.12;
+        highp float rbBand = step(0.0, rt) * (1.0 - step(1.0, rt));
+        highp vec3 rbCol = 0.5 + 0.5 * cos(6.28318 * (rt + vec3(0.0, 0.33, 0.67)));
+        highp float rbA = rbBand * sin(clamp(rt, 0.0, 1.0) * 3.14159) * 0.07 * sunlit;
+        highp float mixedA = outA + rbA * (1.0 - outA);
+        rgb = (rgb * outA + rbCol * rbA * (1.0 - outA)) / max(mixedA, 0.001);
+        outA = mixedA;
+    }
+
+    // lightning washes the open sky white for a moment
+    highp float flashA = clamp(flash, 0.0, 1.0) * 0.55;
+    rgb = mix(rgb, flashColor, flashA); // #Cythisiax Edited - flash colour comes from the weather so storms can be green
+    outA = outA + flashA * (1.0 - outA);
+
+    highp vec2 maskUv = FRAGCOORD.xy * SCREEN_PIXEL_SIZE;
+    highp float maskAlpha = texture2D(MASK_TEXTURE, maskUv).a;
+    outA *= (1.0 - maskAlpha) * intensity;
+
+    if (outA <= 0.002) {
+        discard;
+    }
+
+    COLOR = vec4(rgb, outA);
+}

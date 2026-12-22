@@ -1,0 +1,16 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Decals/flora.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: decal
+  id: Rock
+  parent: Flora
+  abstract: true
+
+- type: decal
+  id: Flora
+  abstract: true
+
+- type: decal
+  id: Flower
+  parent: Flora
+  abstract: true

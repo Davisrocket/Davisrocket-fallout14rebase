@@ -1,0 +1,165 @@
+# #Cythisiax Added - Securitron rework from the faction proposals. Securitrons were just recoloured Protectrons.
+# Now they get a Mark I style weapons kit. All three guns are built in and refill on their own, no ammo to find.
+# Each one is weaker than the real gun it copies so a Securitron stands out without being a second Sentry Bot
+
+# Built-in 10mm SMG. Close range only, slower and sprayier than a real 10mm SMG, 20 shots that refill
+# about one every two seconds
+- type: entity
+  id: MisfitsSecuritronWeaponSMG
+  parent: BaseItem
+  name: integrated 10mm submachine gun
+  description: A 10mm submachine gun built into the Securitron's arm. It sprays more than it aims, and its internal ammo feed slowly refills itself.
+  suffix: borg, integrated
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/SMGs/10mmSMG.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Guns/SMGs/10mmSMG.rsi
+    size: Normal
+  - type: Battery
+    maxCharge: 2000
+    startingCharge: 2000
+  - type: BatterySelfRecharger
+    autoRechargeRate: 50
+  - type: BatteryAmmoProvider
+    proto: N14Bullet10mm
+    fireCost: 100
+  - type: Gun
+    fireRate: 5
+    minAngle: 12
+    maxAngle: 34
+    angleIncrease: 6
+    angleDecay: 14
+    soundGunshot:
+      collection: N14Pistol10mmGunshot
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: FollowDistance
+    backStrength: 5
+
+# The red laser at the damage robots have always had
+- type: entity
+  parent: RedLaser
+  id: N14RobotRedLaser
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: HitscanBasicDamage
+    damage:
+      types:
+        Heat: 15
+
+# The gatling laser beam, a weaker version of the red laser
+- type: entity
+  parent: LaserHitscanBase
+  id: N14RedLaserLight
+  name: laser ray
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: HitscanBasicDamage
+    damage:
+      types:
+        Heat: 14
+  - type: HitscanBasicVisuals
+    muzzleFlash:
+      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
+      state: muzzle_laser
+    travelFlash:
+      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
+      state: beam
+    impactFlash:
+      sprite: Objects/Weapons/Guns/Projectiles/projectiles.rsi
+      state: impact_laser
+
+# Built-in gatling laser. Medium range, half the fire rate of a real gatling laser with a light beam,
+# 30 shots that refill about one and a half a second
+- type: entity
+  id: MisfitsSecuritronWeaponGatlingLaser
+  parent: BaseItem
+  name: integrated gatling laser
+  description: A small gatling laser built into the Securitron's other arm. It can't keep up with a real one, but it keeps heads down at medium range.
+  suffix: borg, integrated
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Battery/laser_gatling.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Guns/Battery/laser_gatling.rsi
+    size: Normal
+  - type: Battery
+    maxCharge: 3000
+    startingCharge: 3000
+  - type: BatterySelfRecharger
+    autoRechargeRate: 75
+  - type: BatteryAmmoProvider
+    proto: N14RedLaserLight
+    fireCost: 100
+  - type: Gun
+    fireRate: 4
+    minAngle: 4
+    maxAngle: 16
+    angleIncrease: 3
+    angleDecay: 10
+    soundGunshot:
+      collection: N14LaserGatlingGunshot
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: FollowDistance
+    backStrength: 5
+
+# Built-in grenade launcher. One HEDP grenade, then a full minute before the next one is ready
+- type: entity
+  id: MisfitsSecuritronWeaponGrenadeLauncher
+  parent: BaseItem
+  name: integrated grenade launcher
+  description: A shoulder mounted grenade launcher. It builds one grenade at a time, and the next takes a full minute.
+  suffix: borg, integrated
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Heavy/grenadelauncher.rsi
+    state: icon
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Guns/Heavy/grenadelauncher.rsi
+    size: Normal
+  - type: Battery
+    maxCharge: 100
+    startingCharge: 100
+  - type: BatterySelfRecharger
+    autoRechargeRate: 1.67 # one grenade every 60 seconds
+  - type: BatteryAmmoProvider
+    proto: Misfits40mmHEDPProjectile
+    fireCost: 100
+  - type: Gun
+    fireRate: 0.5
+    soundGunshot:
+      collection: N14LauncherGrenadeGunshot
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: FollowDistance
+    backStrength: 7
+
+- type: entity
+  id: MisfitsBorgModuleSecuritron
+  parent: [ BaseBorgModule, BaseProviderBorgModule ]
+  name: securitron weapons module
+  description: A Mark I Securitron weapons package. A 10mm submachine gun, a light gatling laser and a slow grenade launcher, all built in and self refilling.
+  components:
+  - type: Sprite
+    layers:
+    - state: generic
+    - state: icon-radiation
+  - type: ItemBorgModule
+    hands:
+    - item: MisfitsSecuritronWeaponSMG
+    - item: MisfitsSecuritronWeaponGatlingLaser
+    - item: MisfitsSecuritronWeaponGrenadeLauncher

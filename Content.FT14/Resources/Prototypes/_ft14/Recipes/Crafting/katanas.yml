@@ -1,0 +1,47 @@
+- type: construction
+  id: N14WasterKatanaT1
+  graph: N14WasterKatanaT1
+  startNode: start
+  targetNode: wasterkatana1
+  category: construction-category-weapons
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Weapons/Melee/wasterkatanat1.rsi
+    state: icon
+  objectType: Item
+
+- type: construction
+  id: N14WasterKatanaT2
+  graph: N14WasterKatanaT2
+  startNode: start
+  targetNode: wasterkatana2
+  category: construction-category-weapons
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Weapons/Melee/wasterkatanat2.rsi
+    state: icon
+  objectType: Item
+
+- type: construction
+  id: N14WasterKatanaBeltT1
+  graph: N14WasterKatanaBeltT1
+  startNode: start
+  targetNode: wasterkatanabelt1
+  category: construction-category-storage
+  hide: false
+  icon:
+    sprite: _ft14/Clothing/Belt/Wastersheatt1.rsi
+    state: sheath
+  objectType: Item
+
+- type: construction
+  id: N14WasterKatanaBeltT2
+  graph: N14WasterKatanaBeltT2
+  startNode: start
+  targetNode: wasterkatanabelt2
+  category: construction-category-storage
+  hide: false
+  icon:
+    sprite: _ft14/Clothing/Belt/Wastersheatt2.rsi
+    state: sheath
+  objectType: Item

@@ -1,0 +1,9 @@
+# #Cythisiax Added - ported from ColonialMarines14 (CMU) Content.CMU/Resources/Prototypes/CMU14/ZLevels/Entities/z_levels.yml @ 6b9050983c; see ATTRIBUTION.md
+# #Cythisiax Removed - CMU stairs (RMC/CMU stair sprites not in this fork) and the deployable ladder (not ported)
+- type: entity
+  id: CMUZLevelEye
+  save: false
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Transform
+    gridTraversal: false

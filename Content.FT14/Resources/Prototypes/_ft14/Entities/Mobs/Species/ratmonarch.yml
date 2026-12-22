@@ -1,0 +1,31 @@
+- type: entity
+  save: false
+  name: RatMonarch
+  id: N14BaseMobRatMonarch
+  parent: [F14AppearanceRatMonarch, BaseSpeciesMobOrganic]
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Icon
+    sprite: _ft14/Mobs/Species/RatMonarch/parts.rsi
+    state: full
+  - type: Speech
+    speechSounds: Squeak
+    speechVerb: SmallMob
+    allowedEmotes: ['Squeak']
+  - type: Vocal
+    emoteSounds: Mouse
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/RatMonarch/parts.rsi
+    netsync: false
+    noRot: true
+    drawdepth: Mobs
+  - type: Damageable
+    damageModifierSet: GhoulGlowing
+  - type: Injurable
+    damageContainer: Biological
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      150: Critical
+      250: Dead
+

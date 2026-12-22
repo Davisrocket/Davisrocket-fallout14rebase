@@ -1,0 +1,246 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Loadouts/backpaks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackTrekker
+  dummyEntity: N14ClothingBackpackTrekker
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRPrisoner
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingBackpackTrekker
+  items:
+    - N14ClothingBackpackTrekker
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackHiking
+  dummyEntity: N14ClothingBackpackHiking
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRPrisoner
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingBackpackHiking
+  items:
+    - N14ClothingBackpackHiking
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackExplorer
+  dummyEntity: N14ClothingBackpackExplorer
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRPrisoner
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingBackpackExplorer
+  items:
+    - N14ClothingBackpackExplorer
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackMilitary
+  dummyEntity: N14ClothingBackpackMilitary
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRPrisoner
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingBackpackMilitary
+  items:
+    - N14ClothingBackpackMilitary
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackTribal
+  dummyEntity: N14ClothingBackpackTribal
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRPrisoner
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingBackpackTribal
+  items:
+    - N14ClothingBackpackTribal
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackVaultBlueDark
+  dummyEntity: N14ClothingBackpackVaultBlueDark
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+- type: f14LoadoutGear
+  id: N14ClothingBackpackVaultBlueDark
+  items:
+    - N14ClothingBackpackVaultBlueDark
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackVaultOrange
+  dummyEntity: N14ClothingBackpackVaultOrange
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+- type: f14LoadoutGear
+  id: N14ClothingBackpackVaultOrange
+  items:
+    - N14ClothingBackpackVaultOrange
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackVaultGreen
+  dummyEntity: N14ClothingBackpackVaultGreen
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+- type: f14LoadoutGear
+  id: N14ClothingBackpackVaultGreen
+  items:
+    - N14ClothingBackpackVaultGreen
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackVaultGreenDark
+  dummyEntity: N14ClothingBackpackVaultGreenDark
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+- type: f14LoadoutGear
+  id: N14ClothingBackpackVaultGreenDark
+  items:
+    - N14ClothingBackpackVaultGreenDark
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackVaultPurple
+  dummyEntity: N14ClothingBackpackVaultPurple
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+- type: f14LoadoutGear
+  id: N14ClothingBackpackVaultPurple
+  items:
+    - N14ClothingBackpackVaultPurple
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackVaultRed
+  dummyEntity: N14ClothingBackpackVaultRed
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+- type: f14LoadoutGear
+  id: N14ClothingBackpackVaultRed
+  items:
+    - N14ClothingBackpackVaultRed
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackRadioNCR
+  dummyEntity: N14ClothingBackpackRadioNCR
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRNCO
+- type: f14LoadoutGear
+  id: N14ClothingBackpackRadioNCR
+  items:
+    - N14ClothingBackpackRadioNCR
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}

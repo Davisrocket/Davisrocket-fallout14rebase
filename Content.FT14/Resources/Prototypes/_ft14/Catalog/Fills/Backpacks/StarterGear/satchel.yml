@@ -1,0 +1,357 @@
+# Wastelanders and Misc
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelExplorer
+  id: N14ClothingBackpackSatchelWastelanderFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelTrekker
+  id: N14ClothingBackpackSatchelChaplainFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelTrekker
+  id: N14ClothingBackpackSatchelMusicianFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+            - id: AcousticGuitarInstrument
+            - id: SaxophoneInstrument
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelTrekker
+  id: N14ClothingBackpackSatchelCaravanFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelMilitary
+  id: N14ClothingBackpackSatchelMilitaryFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledMilitary
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelNCR
+  id: N14ClothingBackpackSatchelNCRFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledMilitaryNCR
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelExplorer
+  id: N14ClothingBackpackSatchelMayorFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelMilitary
+  id: N14ClothingBackpackSatchelDeputyFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+            - id: N14CombatKnife
+            - id: MagazineBox10mm
+            - id: MagazineBox44
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelMilitary
+  id: N14ClothingBackpackSatchelSheriffFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelTrekker
+  id: N14ClothingBackpackSatchelTribalFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: Torch
+            - id: Torch
+            - id: Torch
+            - id: N14CleanGauze10
+            - id: N14Ointment10
+            - id: N14HealingPowder
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelTrekker
+  id: N14ClothingBackpackSatchelTribalHealerFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: Torch
+            - id: Torch
+            - id: Torch
+            - id: N14CleanGauze10
+            - id: N14CleanGauze10
+            - id: N14Ointment10
+            - id: N14HealingPowder
+            - id: N14HealingPowder
+            - id: N14HealingPoultice
+            - id: N14HealingPoultice
+            - id: N14Bitterdrink
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackSatchelTrekker
+  id: N14ClothingBackpackSatchelTribalElderFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: Torch
+            - id: Torch
+            - id: Torch
+            - id: N14CleanGauze10
+            - id: N14Ointment10
+            - id: N14HealingPowder
+- type: entity #Misfits added by wassuy. this satchel are loots, for raiders.
+  parent: N14ClothingBackpackSatchelExplorer
+  id: M14ClothingSatchelRandomFill
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14BoxPlasticFilledWastelander
+                  weight: 0.9
+                - id: N14BoxPlasticFilledMilitary
+                  weight: 0.8
+            - !type:GroupSelector
+              children:
+                - id: N14CurrencyCap
+                  amount: !type:RangeNumberSelector
+                    range: 1, 99
+                  weight: 0.10
+            - !type:GroupSelector
+              children:
+                - id: N14CleanGauze10
+                  weight: 0.15
+                - id: Bloodpack
+                  weight: 0.15
+                - id: Syringe
+                  weight: 0.1
+                - id: N14ChemicalSyringeAntidote
+                  weight: 0.35
+                - id: N14Stimpak
+                  weight: 0.2
+                - id: N14RadAwayBloodbag
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14CleanGauze10
+                  weight: 0.15
+                - id: Bloodpack
+                  weight: 0.15
+                - id: Syringe
+                  weight: 0.1
+                - id: N14ChemicalSyringeAntidote
+                  weight: 0.35
+                - id: N14Stimpak
+                  weight: 0.2
+                - id: N14RadAwayBloodbag
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox20gauge
+                  weight: 0.2
+                - id: MagazineBox12gauge
+                  weight: 0.2
+                - id: MagazineBox12
+                  weight: 0.2
+                - id: MagazineBox10mm
+                  weight: 0.2
+                - id: MagazineBox9mm
+                  weight: 0.3
+                - id: MagazineBox762
+                  weight: 0.2
+                - id: MagazineBox556
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14SmellingSalts
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14BuffoutCanisterFilled
+                  weight: 0.2
+                - id: N14FixerCanisterFilled
+                  weight: 0.2
+                - id: N14CateyeCanisterFilled
+                  weight: 0.2
+                - id: N14RadXCanisterFilled
+                  weight: 0.3
+                - id: N14MentatsCanisterFilled
+                  weight: 0.2
+                - id: N14SuperStimpak
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14FloraWildBrocFlowerClippingSeed
+                  weight: 0.1
+                - id: N14FloraWildXanderRootClippingSeed
+                  weight: 0.1
+                - id: N14FloraWildTarberryClippingSeed
+                  weight: 0.1
+                - id: N14FloraProduceWildCaveFungus
+                  weight: 0.05
+                - id: N14FloraProduceWildCaveFungusRad
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14DrinkNukaColaCherry
+                  weight: 0.2
+                - id: N14DrinkNukaCola
+                  amount: !type:RangeNumberSelector
+                    range: 1, 2
+                  weight: 0.4
+                - id: N14DrinkNukaColaGrape
+                  weight: 0.2
+                - id: N14DrinkNukaColaOrange
+                  weight: 0.2
+                - id: N14DrinkNukaColaYellow
+                  weight: 0.2
+                - id: N14DrinkNukaColaQuantum
+                  weight: 0.01
+                - id: N14DrinkNukaColaQuartz
+                  weight: 0.2
+                - id: N14DrinkNukaColaVictory
+                  weight: 0.2
+                - id: N14DrinkNukaColaWild
+                  weight: 0.2
+                - id: N14DrinkVim
+                  weight: 0.2
+                - id: N14DrinkVimCaptainsBlend
+                  weight: 0.2
+                - id: N14DrinkVimRefresh
+                  weight: 0.2
+                - id: N14DrinkVimQuartz
+                  weight: 0.2
+                - id: N14DrinkGammagulpBeer
+                  weight: 0.2
+                - id: N14DrinkRoentgenRum
+                  weight: 0.2
+                - id: N14DrinkWhisky
+                  weight: 0.2
+                - id: N14DrinkWine
+                  weight: 0.2
+                - id: N14DrinkNukaColaEmpty
+                  weight: 0.4
+                - id: N14FoodBlamcomaccheese
+                  weight: 0.2
+                - id: N14FoodBlamcomaccheeseLarge
+                  weight: 0.2
+                - id: N14FoodBubblegum
+                  weight: 0.2
+                - id: N14FoodCram
+                  weight: 0.2
+                - id: N14FoodCrisps
+                  weight: 0.2
+                - id: N14FoodDandyboyapples
+                  weight: 0.2
+                - id: N14FoodDogfood
+                  weight: 0.2
+                - id: N14FoodDinki-Di
+                  weight: 0.21
+                - id: N14FoodFancyladssnackcakes
+                  weight: 0.2
+                - id: N14FoodInstamash
+                  weight: 0.2
+                - id: N14FoodPorkBeans
+                  weight: 0.2
+                - id: N14FoodMouldy
+                  weight: 0.4
+                - id: N14FoodSalisburysteak
+                  weight: 0.2
+                - id: N14FoodSugarbombs
+                  weight: 0.2
+                - id: N14FoodYumyumdeviledeggs
+                  weight: 0.2
+                - id: N14FoodTinCanTrash
+                  weight: 0.2
+                - id: N14FoodBlamcomaccheeseTrash
+                  weight: 0.2
+                - id: N14FoodBlamcomaccheeseLargeTrash
+                  weight: 0.2
+                - id: N14FoodBubblegumTrash
+                  weight: 0.2
+                - id: N14FoodCramTrash
+                  weight: 0.2
+                - id: N14FoodCrispsTrash
+                  weight: 0.2
+                - id: N14FoodDandyboyapplesTrash
+                  weight: 0.2
+                - id: N14FoodFancyladssnackcakesTrash
+                  weight: 0.2
+                - id: N14FoodInstamashTrash
+                  weight: 0.2
+                - id: N14FoodSalisburysteakTrash
+                  weight: 0.2
+                - id: N14FoodSugarbombsTrash
+                  weight: 0.2
+                - id: N14FoodYumyumdeviledeggsTrash
+                  weight: 0.2
+                - id: N14DrinkNukaColaBroken
+                  weight: 0.4
+                - id: M14DrinkDirtyWaterBottleFull
+                  amount: !type:RangeNumberSelector
+                    range: 1, 2
+                  weight: 0.75
+                - id: DrinkWaterBottleFull
+                  amount: !type:RangeNumberSelector
+                    range: 1, 2
+                  weight: 0.1

@@ -1,0 +1,49 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_NF/Entities/Objects/Weapons/Guns/Revolvers/revolvers.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: WeaponRevolverArgenti
+  id: WeaponRevolverArgentiNonlethal
+  suffix: Non-lethal
+  components:
+  - type: RevolverAmmoProvider
+    capacity: 8
+    proto: CartridgeRifleRubber
+    chambers: [true, true, true, true, true, true, true, true]
+    ammoSlots: [ null, null, null, null, null, null, null, null ]
+
+- type: entity
+  name: Argenti
+  parent: BaseWeaponRevolver
+  id: WeaponRevolverArgenti
+  description: The civilian grade Argenti Type 20 revolver. Manufactured by Silver Industries. While the design with expanded cylinder is quite ancient, the right gunslinger will know how to utilise it well. Uses .20 rifle ammo.
+  components:
+  - type: Sprite
+    scale: 0.75 , 0.75
+    sprite: _ft14/Objects/Weapons/Guns/Revolvers/argenti.rsi
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Guns/Revolvers/argenti.rsi
+  - type: Gun
+    fireRate: 2.5
+    resetOnHandSelected: false
+  - type: RevolverAmmoProvider
+    whitelist:
+      tags:
+        - CartridgeRifle
+        - SpeedLoaderRifleHeavy
+    capacity: 8
+    proto: CartridgeRifle
+    chambers: [true, true, true, true, true, true, true, true]
+    ammoSlots: [ null, null, null, null, null, null, null, null ]
+  - type: StaticPrice
+    price: 200
+
+- type: entity
+  parent: WeaponRevolverArgenti
+  id: WeaponRevolverArgentiEmpty
+  suffix: Empty
+  components:
+  - type: RevolverAmmoProvider
+    chambers: [ True, True, True, True, True, True, True, True ] # #Cythisiax Fixed - Wizden's UninitializedSaveTest: declare what spawning sets
+    capacity: 8
+    ammoSlots: [ null, null, null, null, null, null, null, null ]

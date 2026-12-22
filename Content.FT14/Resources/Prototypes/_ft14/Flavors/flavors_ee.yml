@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Flavors/flavors.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: flavor
+  id: plasma
+  flavorType: Complex
+  description: flavor-complex-plasma
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: flavor
+  id: irishcarbomb
+  flavorType: Complex
+  description: flavor-complex-irish-car-bomb

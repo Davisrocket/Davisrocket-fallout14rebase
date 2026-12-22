@@ -1,0 +1,100 @@
+# Followers of the Apocalypse
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutDogTreatPouchFollowers
+  dummyEntity: MisfitsClothingBackDogTreatPouchFollowers
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - FollowersOfTheApocalypse
+- type: f14LoadoutGear
+  id: MisfitsLoadoutDogTreatPouchFollowers
+  items:
+    - MisfitsClothingBackDogTreatPouchFollowers
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutDogTreatPouchVault
+  dummyEntity: MisfitsClothingBackDogTreatPouchVault
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+- type: f14LoadoutGear
+  id: MisfitsLoadoutDogTreatPouchVault
+  items:
+    - MisfitsClothingBackDogTreatPouchVault
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutDogTreatPouchNCR
+  dummyEntity: MisfitsClothingBackDogTreatPouchNCR
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - NCR
+- type: f14LoadoutGear
+  id: MisfitsLoadoutDogTreatPouchNCR
+  items:
+    - MisfitsClothingBackDogTreatPouchNCR
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutDogTreatPouchLegion
+  dummyEntity: MisfitsClothingBackDogTreatPouchLegion
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - CaesarLegion
+- type: f14LoadoutGear
+  id: MisfitsLoadoutDogTreatPouchLegion
+  items:
+    - MisfitsClothingBackDogTreatPouchLegion
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutDogTreatPouchBrotherhood
+  dummyEntity: MisfitsClothingBackDogTreatPouchBrotherhood
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+- type: f14LoadoutGear
+  id: MisfitsLoadoutDogTreatPouchBrotherhood
+  items:
+    - MisfitsClothingBackDogTreatPouchBrotherhood
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutDogTreatPouchRanger
+  dummyEntity: MisfitsClothingBackDogTreatPouchRanger
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Rangers
+- type: f14LoadoutGear
+  id: MisfitsLoadoutDogTreatPouchRanger
+  items:
+    - MisfitsClothingBackDogTreatPouchRanger
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutDogTreatPouchEnclave
+  dummyEntity: MisfitsClothingBackDogTreatPouchEnclave
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Enclave
+- type: f14LoadoutGear
+  id: MisfitsLoadoutDogTreatPouchEnclave
+  items:
+    - MisfitsClothingBackDogTreatPouchEnclave

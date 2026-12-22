@@ -1,0 +1,117 @@
+# #Cythisiax Added - Eighties loadout list, picked on the lobby Loadout sheet instead of the old pocket kit.
+# Each role gets exactly the guns, melee and extras its old rank kit sets handed out, nothing more.
+# Road Rash 1, Oilers 2, Pistons 3, Cylinders 4, The Block 5
+- type: loadoutKit
+  id: Eighties
+  jobTiers:
+    EightiesRoadRash: 1
+    EightiesOilers: 2
+    EightiesPistons: 3
+    EightiesCylinders: 4
+    EightiesTheBlock: 5
+    EightiesPitChief: 6 # #Cythisiax Added - whitelist rep role above The Block, gets The Block's lists plus the Pit Chief clothing
+  parent: Default # #Cythisiax Added - slots come from the Default kit
+  sections:
+  # road captain, boss brawler and iron boss kits
+  - name: The Block
+    jobs: [EightiesTheBlock, EightiesPitChief] # #Cythisiax Changed - the Pit Chief shares The Block's weapons and extras
+    entries:
+    - { id: N14WeaponSMG12mm, slot: Primary, tier: 5 }
+    - { id: N14WeaponSniper50Pipe, slot: Primary, tier: 5 }
+    - { id: N14rippersword, slot: Primary, tier: 5 }
+    - { id: N14TribalBigClubDecorated, slot: Primary, tier: 5 }
+    - { id: N14WeaponRevolver45-70Hunter, slot: Secondary, tier: 5 }
+    - { id: N14rippersword, slot: Secondary, tier: 5 }
+    - { id: N14TribalBigClubDecorated, slot: Secondary, tier: 5 }
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21): - { id: N14ClothingOuterPowerArmorRaider, slot: Armor, tier: 5 }
+    - { id: PowerArmorFrameRaiderCore, slot: Armor, tier: 5 } # #Cythisiax Added - PA frame, replaced the old suit (2026-12-21)
+    - { id: TrainingManualPowerArmorOperation, slot: Misc, tier: 5 }
+    - { id: BoxHandcuff, slot: Misc, tier: 5 }
+    - { id: N14HealingPoultice, slot: Misc, tier: 5 }
+    - { id: N14SuperStimpak, slot: Misc, tier: 5 }
+    - { id: N14CleanGauze10, slot: Misc, tier: 5 }
+    - { id: N14FoodTinK, slot: Misc, tier: 5 }
+    - { id: N14JunkCeramicFlask, slot: Misc, tier: 5 }
+    - { id: SmokeGrenade, slot: Misc, tier: 5 }
+    - { id: GrenadeFrag, slot: Misc, tier: 5 }
+  # #Cythisiax Added - Pit Chief clothing, it was in the round start gear until gear moved to the Loadout sheet
+  - name: Pit Chief
+    jobs: [EightiesPitChief]
+    entries:
+    - { id: MisfitsClothingOuterTheBlockArmor, slot: Armor, tier: 6 }
+    - { id: N14ClothingHandsGlovesBlackBiker, slot: Gloves, tier: 6 }
+    - { id: MisfitsClothingTheBlockMask, slot: Mask, tier: 6 }
+    - { id: ClothingNeckBlackScarf, slot: Neck, tier: 6 }
+    - { id: N14ClothingHeadHatBeanie, slot: Helmet, tier: 6 }
+    - { id: ClothingBeltMilitary, slot: Belt, tier: 6 }
+  # tommy and shotcaller kits
+  - name: Cylinders
+    jobs: [EightiesCylinders]
+    entries:
+    - { id: N14WeaponSMGAmerican180, slot: Primary, tier: 4 }
+    - { id: N14WeaponSMG10mm, slot: Primary, tier: 4 }
+    - { id: N14TribalClub, slot: Primary, tier: 4 }
+    - { id: N14WeaponRevolver44TribalUpgraded, slot: Secondary, tier: 4 }
+    - { id: N14TribalClub, slot: Secondary, tier: 4 }
+    - { id: N14Turbo, slot: Misc, tier: 4 }
+    - { id: N14HealingPoultice, slot: Misc, tier: 4 }
+    - { id: N14Stimpak, slot: Misc, tier: 4 }
+    - { id: N14SuperStimpak, slot: Misc, tier: 4 }
+    - { id: N14CleanGauze10, slot: Misc, tier: 4 }
+    - { id: N14FoodTinK, slot: Misc, tier: 4 }
+    - { id: SmokeGrenade, slot: Misc, tier: 4 }
+    - { id: N14JunkCeramicFlask, slot: Misc, tier: 4 }
+  # skirmisher and scattergun kits
+  - name: Pistons
+    jobs: [EightiesPistons]
+    entries:
+    - { id: N14WeaponSMG10mm, slot: Primary, tier: 3 }
+    - { id: N14WeaponRifle556CarbineOld, slot: Primary, tier: 3 }
+    - { id: N14TribalClub, slot: Primary, tier: 3 }
+    - { id: N14WeaponRevolver44TribalUpgraded, slot: Secondary, tier: 3 }
+    - { id: N14TribalClub, slot: Secondary, tier: 3 }
+    - { id: N14ShieldMetalLight, slot: Misc, tier: 3 }
+    - { id: Bola, slot: Misc, tier: 3 }
+    - { id: N14Stimpak, slot: Misc, tier: 3 }
+    - { id: N14HealingPoultice, slot: Misc, tier: 3 }
+    - { id: N14CleanGauze10, slot: Misc, tier: 3 }
+    - { id: SmokeGrenade, slot: Misc, tier: 3 }
+    - { id: N14FoodTinK, slot: Misc, tier: 3 }
+    - { id: N14JunkCeramicFlask, slot: Misc, tier: 3 }
+  # mechanic, firebug and patch kits
+  - name: Oilers
+    jobs: [EightiesOilers]
+    entries:
+    - { id: N14WeaponShotgunLever, slot: Primary, tier: 2 }
+    - { id: N14WeaponSMG10mmPipe, slot: Primary, tier: 2 }
+    - { id: N14TribalBigClub, slot: Primary, tier: 2 }
+    - { id: N14TribalClub, slot: Primary, tier: 2 }
+    - { id: N14WeaponRevolver44TribalUpgraded, slot: Secondary, tier: 2 }
+    - { id: N14WeaponPistol10mmPipe, slot: Secondary, tier: 2 }
+    - { id: N14TribalBigClub, slot: Secondary, tier: 2 }
+    - { id: N14TribalClub, slot: Secondary, tier: 2 }
+    - { id: ToolboxMechanicalFilled, slot: Misc, tier: 2 }
+    - { id: N14ShieldMetalLight, slot: Misc, tier: 2 }
+    - { id: Bola, slot: Misc, tier: 2 }
+    - { id: N14Stimpak, slot: Misc, tier: 2 }
+    - { id: N14Psycho, slot: Misc, tier: 2 }
+    - { id: N14Jet, slot: Misc, tier: 2 }
+    - { id: N14CleanGauze10, slot: Misc, tier: 2 }
+    - { id: N14FoodTinK, slot: Misc, tier: 2 }
+    - { id: N14JunkCeramicFlask, slot: Misc, tier: 2 }
+  # scrapper and lookout kits
+  - name: Road Rash
+    jobs: [EightiesRoadRash]
+    entries:
+    - { id: N14ScrapMachete, slot: Primary, tier: 1 }
+    - { id: N14WeaponPistol10mmPipe, slot: Secondary, tier: 1 }
+    - { id: N14WeaponPistol9mm, slot: Secondary, tier: 1 }
+    - { id: N14ScrapMachete, slot: Secondary, tier: 1 }
+    - { id: N14TribalKnife, slot: Secondary, tier: 1 }
+    - { id: N14Stimpak, slot: Misc, tier: 1 }
+    - { id: N14Jet, slot: Misc, tier: 1 }
+    - { id: N14CleanGauze10, slot: Misc, tier: 1 }
+    - { id: N14FoodTinK, slot: Misc, tier: 1 }
+    - { id: N14JunkCeramicFlask, slot: Misc, tier: 1 }
+    - { id: SmokeGrenade, slot: Misc, tier: 1 }
+    - { id: N14Flare, slot: Misc, tier: 1 }

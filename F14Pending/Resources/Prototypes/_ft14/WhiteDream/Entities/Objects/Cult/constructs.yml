@@ -1,0 +1,29 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/WhiteDream/Entities/Objects/Cult/constructs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: ConstructShell
+  name: construct shell
+  description: empty construct shell
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _ft14/WhiteDream/BloodCult/Entities/Items/construct_shell_ee.rsi
+    state: icon
+  - type: ItemSlots
+  - type: ConstructShell
+    shardSlot:
+      ejectOnBreak: true
+      whitelist:
+        components:
+        - SoulShard
+  - type: UserInterface
+    interfaces:
+      enum.RadialSelectorUiKey.Key:
+        type: RadialSelectorMenuBUI
+  - type: ContainerContainer
+    containers:
+      Shard: !type:ContainerSlot
+  - type: CultItem
+  - type: Examiner
+    skipChecks: true

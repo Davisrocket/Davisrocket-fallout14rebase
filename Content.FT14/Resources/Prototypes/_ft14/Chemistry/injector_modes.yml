@@ -1,0 +1,7 @@
+# Fork parity: N14 chemical syringes (stimpak etc.) were Hyposprays with otherInjectionDelay 1s.
+# Injecting another mob takes 1 second; self-injection stays instant.
+- type: injectorMode
+  parent: HyposprayDynamicMode
+  id: N14HyposprayDynamicMode
+  mobTime: 1
+  selfModifier: 0

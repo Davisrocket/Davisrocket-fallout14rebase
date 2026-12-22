@@ -1,0 +1,10 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Recipes/Lathes/bandage.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: NCClothingBandageLegion
+  result: NCClothingBandageLegionRecruit
+  category: N14Identification
+  completetime: 5
+  materials:
+    Cloth: 200

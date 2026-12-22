@@ -1,0 +1,27 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Reagents/Consumable/Food/food.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: reagent
+  id: Nausium
+  name: reagent-name-nausium
+  group: Foods
+  desc: reagent-desc-nausium
+  physicalDesc: reagent-physical-desc-sickly
+  color: brown
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Vomit
+        probability: 0.9
+        conditions:
+        - !type:ReagentCondition
+          reagent: Nausium
+          min: 5
+      - !type:PopupMessage
+        type: Local
+        messages: [ "disease-sick-stomach" ]
+        probability: 0.25
+        conditions:
+        - !type:ReagentCondition
+          reagent: Nausium
+          min: 2.5

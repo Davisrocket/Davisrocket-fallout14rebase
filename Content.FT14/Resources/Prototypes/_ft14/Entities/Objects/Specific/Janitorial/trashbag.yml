@@ -1,0 +1,16 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Specific/Janitorial/trashbag.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: trash bag
+  id: TrashBagBlue
+  parent: TrashBag
+  components:
+  - type: Sprite
+    layers:
+      - state: blue-icon-0
+        map: ["enum.StorageFillLayers.Fill"]
+  - type: Item
+    heldPrefix: blue
+  - type: StorageFillVisualizer
+    fillBaseName: blue-icon

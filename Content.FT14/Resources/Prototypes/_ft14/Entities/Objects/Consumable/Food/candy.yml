@@ -1,0 +1,193 @@
+#- Toffee -> 1 Pinion nut, 15u sugar -> 15 sec
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodToffee
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: toffeeChunk
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 5
+        - ReagentId: Sugar
+          Quantity: 10
+
+#Toffee Sheet: 2 pinion nut, 40u sugar -> 30 sec
+- type: entity
+  parent: [MisfitsFoodBase, BaseSlicingRefinableFood]
+  id: MisfitsFoodToffeeSheet
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: toffeeSheet
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 30
+        - ReagentId: Sugar
+          Quantity: 60
+  - type: ToolRefinable
+    refineResult:
+    - id: MisfitsFoodToffee
+      amount: 6
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodLollipop_VaultTech
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: vaultLollipop
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Sugar
+          Quantity: 10
+
+#- Carrot Vitamin Gummy: 5u carrot juice, 5u sugar -> 5 sec
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodCarrotGummy
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: carrotCandy2
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: JuiceCarrot
+          Quantity: 5
+        - ReagentId: Sugar
+          Quantity: 5
+  - type: Tag
+    tags:
+    - Candy
+
+## CANDIES!!!
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodCarrotCandy
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: carrotCandy
+  - type: Tag
+    tags:
+    - Candy
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: PickledCarrots
+          Quantity: 5
+        - ReagentId: Sugar
+          Quantity: 5
+
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodBuffaloGourdCandy
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: buffaloGourdCandy
+  - type: Tag
+    tags:
+    - Candy
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: BuffaloGourdJam
+          Quantity: 5
+        - ReagentId: Sugar
+          Quantity: 5
+
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodBlackberryCandy
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: berryCandy
+  - type: Tag
+    tags:
+    - Candy
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: BlackberryJam
+          Quantity: 5
+        - ReagentId: Sugar
+          Quantity: 5
+
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodButterscotchCandy
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: butterscotchCandy
+  - type: Tag
+    tags:
+    - Candy
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Butterscotch
+          Quantity: 5
+        - ReagentId: Sugar
+          Quantity: 5
+
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodJawbreakerCandy
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: jetJawbreaker
+  - type: Tag
+    tags:
+    - Candy
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Sugar
+          Quantity: 10
+
+- type: entity
+  parent: MisfitsFoodBase
+  id: MisfitsFoodJetCandy
+  components:
+  - type: Edible
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi
+    state: jetJawbreaker
+  - type: Tag
+    tags:
+    - Candy
+  - type: Solution
+    id: food
+    solution:
+        reagents:
+        - ReagentId: Jet
+          Quantity: 5
+        - ReagentId: Sugar
+          Quantity: 10

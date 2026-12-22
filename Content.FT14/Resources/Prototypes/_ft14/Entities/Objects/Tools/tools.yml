@@ -1,0 +1,384 @@
+#MARK: Tools
+
+- type: entity
+  parent: PowerDrill
+  id: N14PowerDrill
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Drill: 0.8
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/saw.ogg
+  - type: StaticPrice # #Cythisiax Fixed - at least its materials' worth under Wizden parents/prices
+    price: 65
+
+
+- type: entity
+  name: wirecutters
+  parent: Wirecutter
+  id: N14Wirecutter
+  description: This kills the wire.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Scalpel: 0.4
+      Retractor: 0.35
+      Hemostat: 0.6
+      Tweezers: 0.6
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+    endSound:
+      path: /Audio/_ft14/Medical/Surgery/hemostat1.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Tools/wirecutters.rsi
+    netsync: false
+    layers:
+    - state: cutters
+      map: ["enum.DamageStateVisualLayers.Base"]
+    - state: cutters-cutty-thingy
+  - type: Item
+    sprite: _ft14/Objects/Tools/wirecutters.rsi
+    storedRotation: -90
+  - type: MeleeWeapon
+    wideAnimationRotation: -90
+    damage:
+      types:
+        Slash: 1
+        Piercing: 1
+    attackRate: 0.5 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 2 seconds per attack. Was: open and close that shit on their arm like hell! because you sure aren't doing any damage with this
+    soundHit:
+      path: "/Audio/Items/wirecutter.ogg"
+  # - type: Craftable # Corvax-Change  # #Misfits Remove: Stalker14 crafting system
+
+- type: entity
+  name: screwdriver
+  parent: Screwdriver
+  id: N14Screwdriver
+  description: Industrial grade torque in a small screwdriving package.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Retractor: 0.45
+      Hemostat: 0.4
+      Tending: 0.65
+      Tweezers: 0.4
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+    endSound:
+      path: /Audio/_ft14/Medical/Surgery/hemostat1.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Tools/screwdriver.rsi
+    netsync: false
+    layers:
+    - state: screwdriver
+      map: ["enum.DamageStateVisualLayers.Base"]
+    - state: screwdriver-screwybits
+  - type: Item
+    sprite: _ft14/Objects/Tools/screwdriver.rsi
+    storedRotation: -90
+  - type: MeleeWeapon
+    wideAnimationRotation: -90
+    attackRate: 1
+    damage:
+      types:
+        Piercing: 6
+    soundHit:
+      path: "/Audio/Weapons/bladeslice.ogg"
+  # - type: Craftable # Corvax-Change  # #Misfits Remove: Stalker14 crafting system
+
+- type: entity
+  name: wrench
+  parent: Wrench
+  id: N14Wrench
+  description: 'A common tool for assembly and disassembly. Remember: righty tighty, lefty loosey.'
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Tools/wrench.rsi
+    state: icon
+    netsync: false
+  - type: Item
+    sprite: _ft14/Objects/Tools/wrench.rsi
+    storedRotation: -90
+  - type: MeleeWeapon
+    wideAnimationRotation: 135
+    attackRate: 0.6667 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.5 seconds per attack
+    damage:
+      types:
+        Blunt: 8
+    soundHit:
+      collection: MetalThud
+  # - type: Craftable # Corvax-Change  # #Misfits Remove: Stalker14 crafting system
+
+- type: entity
+  name: crowbar
+  parent: Crowbar
+  id: N14Crowbar
+  description: A multipurpose tool to pry open doors and fighting inter uhh planet invaders from China?
+  components:
+  - type: MeleeWeapon
+    wideAnimationRotation: 135
+    attackRate: 1.0
+    damage:
+      types:
+        Blunt: 15
+    soundHit:
+      collection: MetalThud
+    bluntStaminaDamageFactor: 2
+  - type: DamageOtherOnHit
+    staminaCost: 6
+
+    damage:
+      types:
+        Blunt: 15
+
+- type: entity
+  name: multitool
+  parent: Multitool
+  id: N14Multitool
+  description: An advanced tool to copy, store, and send electrical pulses and signals through wires and machines.
+  components:
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Items/multitool_drop.ogg
+  - type: Sprite
+    sprite: _ft14/Objects/Tools/multitool.rsi
+    layers:
+    - state: icon
+    - state: green-unlit
+      shader: unshaded
+  - type: Item
+    sprite: _ft14/Objects/Tools/multitool.rsi
+    storedRotation: -90
+
+- type: entity
+  name: shovel
+  parent: BaseItem
+  id: N14Shovel
+  description: A hefty tool made to dig up graves or dig out brahmin pens.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/shovel.rsi
+    state: icon
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    damage:
+      types:
+        Blunt: 4
+        Slash: 1
+    soundHit:
+      collection: MetalThud
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 100
+      Wood: 50
+  - type: Tool
+    qualities:
+    - Digging
+    useSound:
+      path: /Audio/_ft14/Items/shovel_dig.ogg
+  - type: Wieldable
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Blunt: 12
+        Slash: 4
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/shovel.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Item
+    size: Large
+  - type: ToolTileCompatible
+  - type: Shovel
+  - type: GraveCreator # #Misfits Add: create a new grave on empty ground
+  - type: SandDigger # #Misfits Add: dig sand from desert tiles
+
+- type: entity
+  name: zappy shovel
+  parent: BaseItem
+  id: N14ShovelZappy
+  description: A shovel electrified with a battery and wires to make it more deadly in combat.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/shovel_zappy.rsi
+    state: icon
+  - type: StaminaDamageOnHit
+    damage: 25
+  - type: StaminaDamageOnCollide
+    damage: 25
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    damage:
+      types:
+        Blunt: 4
+        Shock: 1
+    soundHit:
+      collection: N14LargeSwing
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 100
+      Wood: 50
+  - type: Tool
+    qualities:
+    - Digging
+    useSound:
+      path: /Audio/_ft14/Items/shovel_dig.ogg
+  - type: Wieldable
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Blunt: 14
+        Shock: 8
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/shovel_zappy.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Item
+    size: Large
+  - type: ToolTileCompatible
+  - type: Shovel
+  - type: GraveCreator # #Misfits Add: create a new grave on empty ground
+  - type: SandDigger # #Misfits Add: dig sand from desert tiles
+
+
+#MARK: Saws
+
+- type: entity
+  name: saw
+  id: N14Saw
+  parent: Saw
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneSaw: 0.6
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+  - type: Utensil
+    types:
+    - Knife
+  - type: Sprite
+    sprite: Objects/Specific/Medical/Surgery/saw.rsi
+    state: saw
+  - type: Item
+    sprite: Objects/Specific/Medical/Surgery/saw.rsi
+    storedRotation: 90
+  - type: Tool
+    qualities:
+    - Sawing
+    - Slicing
+    speedModifier: 1.0
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    damage:
+      types:
+        Slash: 10
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+
+- type: entity
+  name: choppa
+  id: N14SawImprovised
+  parent: N14Saw
+  description: A wicked serrated blade made of whatever nasty sharp things you could find. # It would make a pretty decent weapon, given there are more space for some tool mods too.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneSaw: 0.5
+  - type: Sprite
+    state: improv
+  - type: Item
+    heldPrefix: improv
+  - type: Tool
+    qualities:
+    - Sawing
+    speedModifier: 0.5
+
+- type: entity
+  parent: N14Saw
+  id: N14SawAdvanced
+  name: advanced circular saw
+  description: You think you can cut anything with it.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneSaw: 0.8
+  - type: Sprite
+    state: advanced
+  - type: Item
+    heldPrefix: advanced
+    storedRotation: 90
+  - type: MeleeWeapon
+    attackRate: 0.6667 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.5 seconds per attack
+    damage:
+      types:
+        Slash: 12
+        Blunt: 3
+    soundHit:
+      path: /Audio/Items/drill_hit.ogg
+  - type: Tool
+    qualities:
+    - Sawing
+    speedModifier: 2.0
+
+- type: entity
+  parent: BaseItem
+  id: N14Chainsaw
+  name: chainsaw
+  description: A very large chainsaw. Usually you use this for cutting down trees... usually.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      BoneSaw: 0.6
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+  - type: Wieldable
+    wieldSound: !type:SoundPathSpecifier
+      path: /Audio/_ft14/Weapons/chainsawwield.ogg
+      params:
+        volume: -3
+  - type: Sprite
+    sprite: Objects/Weapons/Melee/chainsaw.rsi
+    state: icon
+  - type: MeleeWeapon
+    autoAttack: true
+    angle: 0
+    wideAnimationRotation: -135
+    attackRate: 0.25 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 4 seconds per attack
+    damage:
+      types:
+        Slash: 2
+        Blunt: 2
+        Structural: 4
+    soundHit:
+      path: /Audio/_ft14/Weapons/chainsaw.ogg
+      params:
+        volume: -3
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Slash: 4
+        Structural: 4
+  - type: Item
+    size: Huge
+    sprite: Objects/Weapons/Melee/chainsaw.rsi
+  - type: DisarmMalus
+  - type: RefillableSolution
+    solution: Welder
+  - type: Solution
+    id: Welder
+    solution:
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 300
+        maxVol: 300
+  - type: UseDelay
+    delay: 1
+  - type: Tool
+    qualities:
+    - Sawing
+    - Slicing
+    speedModifier: 3.0

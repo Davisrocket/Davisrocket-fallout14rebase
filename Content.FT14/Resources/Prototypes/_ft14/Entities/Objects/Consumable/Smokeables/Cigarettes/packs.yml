@@ -1,0 +1,32 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Consumable/Smokeables/Cigarettes/packs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: CigPackMixedMedical
+  parent: CigPackMixedBase
+  name: Dan's soaked smokes
+  suffix: Medical
+  description: Dan worked with NT chemistry to dispose of excess chemicals, ENJOY.
+  components:
+  - type: Sprite
+    sprite: Objects/Consumable/Smokeables/Cigarettes/Packs/mixed.rsi
+  - type: Item
+    sprite: Objects/Consumable/Smokeables/Cigarettes/Packs/mixed.rsi
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: CigaretteIron
+        - id: CigaretteTricordrazine
+        - id: CigaretteDylovene
+        - id: CigaretteDermaline
+        - id: CigaretteArithrazine
+        - id: CigaretteBicaridine
+        - id: CigaretteIpecac
+        - id: CigaretteOmnizine
+          prob: 0.25
+        - id: CigaretteDexalin
+          prob: 0.25
+        - id: CigarettePax
+          prob: 0.10

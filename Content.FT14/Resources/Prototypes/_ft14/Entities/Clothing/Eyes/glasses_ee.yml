@@ -1,0 +1,84 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Eyes/glasses.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingEyesGlassesCheapSunglasses
+  id: ClothingEyesGlassesCheapSunglassesAviator
+  name: cheap aviators
+  description: A pair of replica sunglasses. Doesn't block light well, more of an accessory than something useful.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Glasses/aviators.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Glasses/aviators.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingEyesGlasses
+  id: ClothingEyesGlassesHipster
+  name: hipster glasses
+  description: Made by Uncool. Co.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Glasses/hipster.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Glasses/hipster.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClothingEyesBase
+  id: ClothingEyesGlasses3D
+  name: 3D glasses
+  description: twiin armageddon2
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Glasses/3d_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Glasses/3d_ee.rsi
+
+- type: entity
+  parent: ClothingEyesGlasses
+  id: ClothingEyesGlassesMonocle
+  name: monocle
+  description: Such a dapper eyepiece!
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Glasses/monocle_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Glasses/monocle_ee.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingEyesGlassesSunglasses
+  id: ClothingEyesGlassesSunglassesAviator
+  name: aviators
+  description: A pair of designer sunglasses.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Glasses/aviators_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Glasses/aviators_ee.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingEyesGlassesSunglasses
+  id: ClothingEyesGlassesSunglassesBig
+  name: big sunglasses
+  description: A pair of black sunglasses with big lenses.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Glasses/sunglasses_big_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Glasses/sunglasses_big_ee.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon

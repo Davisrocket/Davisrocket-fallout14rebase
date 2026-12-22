@@ -1,0 +1,1457 @@
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltRevolver
+  id: ClothingBeltRevolverfilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14WeaponRevolver44Magnum
+            - id: SpeedLoader44
+            - id: SpeedLoader44
+            - id: SpeedLoader44
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltRevolver
+  id: ClothingBeltRevolverWebleyFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14WeaponRevolverWebley
+            - id: SpeedLoader44
+            - id: SpeedLoader44
+            - id: SpeedLoader44
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMilitary
+  id: ClothingBeltMilitaryPreventorFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: LongMagazine556Rifle
+            - id: LongMagazine556Rifle
+            - id: LongMagazine556Rifle
+            - id: N14MagazinePistol9mm
+            - id: N14MagazinePistol9mm
+            - id: MagazineBox9mm
+            - id: MagazineBox556
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltRevolver
+  id: ClothingBelt9mmfilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14WeaponRevolver9mm
+            - id: SpeedLoader9
+            - id: SpeedLoader9
+            - id: SpeedLoader9
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltRevolver
+  id: ClothingBelt10mmfilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14WeaponRevolver10mm
+            - id: SpeedLoader10
+            - id: SpeedLoader10
+            - id: SpeedLoader10
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltRevolver
+  id: ClothingBeltRevolvervetfilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14WeaponRevolver45-70RangerSequoia
+            - id: SpeedLoader45-70
+            - id: SpeedLoader45-70
+            - id: SpeedLoader45-70
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltRevolver
+  id: ClothingBeltRevolverdesertfilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14WeaponRevolver45-70Hunter
+            - id: SpeedLoader45-70
+            - id: SpeedLoader45-70
+            - id: SpeedLoader45-70
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltRevolver
+  id: ClothingBeltRevolverWildWhisper
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14WeaponRevolver45-70WildWhisper
+            - id: SpeedLoader45-70
+            - id: SpeedLoader45-70
+            - id: SpeedLoader45-70
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltRevolver
+  id: ClothingBeltRevolverCaptainfilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14WeaponRevolver44MagnumCaptain
+            - id: SpeedLoader44
+            - id: SpeedLoader44
+            - id: SpeedLoader44
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMedical
+  id: ClothingBeltMedicalfilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14ChemicalSyringeAntidote
+            - id: N14ChemicalSyringeAntidote
+            - id: N14DoctorSyringe
+            - id: N14Stimpak
+            - id: N14Stimpak
+            - id: N14Stimpak
+            - id: N14Stimpak
+            - id: N14RadXCanister
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMountie
+  id: ClothingBeltMountieFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: Magazine762Rifle
+            - id: Magazine762Rifle
+            - id: N14MagazinePistol9mm
+            - id: N14MagazinePistol9mm
+            - id: MagazineBox9mm
+            - id: MagazineBox762
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMountie
+  id: ClothingBeltMountieFilled2
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14MagazinePistol9mm
+            - id: N14MagazinePistol9mm
+            - id: N14MagazinePistol9mm
+            - id: MagazineBox9mm
+            - id: MagazineBox308
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMilitary
+  id: ClothingBeltMilitaryFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: Magazine762AmmoShort
+            - id: Magazine762AmmoShort
+            - id: Magazine762AmmoShort
+            - id: MagazineBox762
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMilitary
+  id: ClothingBeltMilitaryFilled2
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: Magazine762AmmoBelt
+            - id: MagazineBox762
+            - id: MagazineBox762
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMilitary
+  id: ClothingBeltMilitaryFilled3
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: Magazine762Rifle
+            - id: Magazine762Rifle
+            - id: MagazineBox762
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMilitary
+  id: ClothingBeltMilitaryFilled4
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: MagazineBox9mm
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMilitary
+  id: ClothingBeltMilitaryFilled5
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14TopMagazineSMG12mm
+            - id: N14TopMagazineSMG12mm
+            - id: N14TopMagazineSMG12mm
+            - id: MagazineBox9mm
+            - id: MagazineBox12
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltMilitary
+  id: ClothingBeltMilitaryFilled6
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: Magazine308Rifle
+            - id: Magazine308Rifle
+            - id: MagazineBox9mm
+            - id: MagazineBox308
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBeltRope
+  id: ClothingBeltElderRevolver
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: SpeedLoader45-70
+            - id: SpeedLoader45-70
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 22lr pistol, randomfill
+  id: M14ClothingBeltRaider22lrPistolRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol22
+                  amount: !type:RangeNumberSelector
+                    range: 0, 5
+                  weight: 0.2
+                - id: N14MagazinePistol22lr
+                  amount: 0
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: N14MagazinePistol22lrEmpty
+                  amount: 0
+                  weight: 0.15
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox22
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox22Empty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 9mm rounds, randomfill
+  id: M14ClothingBeltRaider9mmPistolRoundsRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol9
+                  amount: !type:RangeNumberSelector
+                    range: 0, 7
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox9mm
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox9mmEmpty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 9mm pistol, randomfill
+  id: M14ClothingBeltRaider9mmPistolRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14MagazinePistol9mmEmpty
+                  amount: 0
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14MagazinePistol9mm
+                  amount: 0
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol9
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox9mm
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox9mmEmpty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: N14ClothingBeltLeatherPouches
+  suffix: 9mm SMG, Randomfill
+  id: M14ClothingBeltRaider9mmSMGPouches
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineSMG9mm
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineSMG9mmEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol9
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox9mm
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox9mmEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltHolster
+  suffix: 10mm pistol, randomfill
+  id: M14ClothingBeltRaider10mmRevolverHolster
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        # #Cythisiax Fixed - overflowed the 8-cell holster 38% of the time (the fork's fill deleted the rest):
+        # empty speedloaders 0-2 -> 0-1, cartridges 0-3 -> 0-1, empty boxes 0-2 -> 0-1
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: SpeedLoader10
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: SpeedLoader10Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol10
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox10mm
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+                # #Cythisiax Fixed - a full or an empty ammo box, not both (they overflowed the holster together)
+                - id: N14AmmoBox10mmEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltMountie
+  suffix: 10mm pistol, randomfill
+  id: M14ClothingBeltRaider10mmRevolverMountie
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: SpeedLoader10
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: SpeedLoader10Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol10
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox10mm
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox10mmEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 10mm pistol, randomfill
+  id: M14ClothingBeltRaider10mmPistolRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14MagazinePistol10mm
+                  amount: 0
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14MagazinePistol10mmEmpty
+                  amount: 0
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol10
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox10mm
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox10mmEmpty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: N14ClothingBeltLeatherPouches
+  suffix: 45. pistol, randomfill
+  id: M14ClothingBeltRaider45PistolPouches
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        # #Cythisiax Fixed - worst case 15 cells in a 16-cell grid (the fork's fill deleted the rest): empty pistol magazines max 2 -> 1
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14MagazinePistol45
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14MagazinePistol45Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol45
+                  amount: !type:RangeNumberSelector
+                    range: 0, 5
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox45
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox45Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 10mm SMG, randomfill
+  id: M14ClothingBeltRaider10mmSMGRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineSMG10mm
+                  amount: 0
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineSMG10mmEmpty
+                  amount: 0
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol10
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox10mm
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox10mmEmpty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: N14ClothingBeltLeatherPouches
+  suffix: 10mm SMG, randomfill
+  id: M14ClothingBeltRaider10mmSMGPouches
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineSMG10mm
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineSMG10mmEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol10
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox10mm
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox10mmEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 762 long mag rifle, randomfill
+  id: M14ClothingBeltRaider762RifleRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: Magazine762Rifle
+                  amount: 0
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: Magazine762RifleEmpty
+                  amount: 0
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge762Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox762
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox762Empty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltMilitary
+  suffix: 762 belt rifle, randomfill
+  id: M14ClothingBeltRaider762BeltMilitary
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        # #Cythisiax Fixed - worst case was 19 cells in the 16-cell carrier (the fork's fill deleted the rest):
+        # empty ammo belts and empty boxes 0-2 -> 0-1
+        # #Cythisiax Fixed - worst case 15 cells in a 16-cell grid (the fork's fill deleted the rest): cartridge max 7 -> 4
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: Magazine762AmmoBelt
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.15
+            - !type:GroupSelector
+              children:
+                - id: Magazine762AmmoBeltEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.3
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge762Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 4
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox762
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox762Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 545 rifle, randomfill
+  id: M14ClothingBeltRaider545RifleRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: Magazine545Rifle
+                  amount: 0
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: Magazine545RifleEmpty
+                  amount: 0
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge545Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox545
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox545Empty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: N14ClothingBeltLeatherPouches
+  suffix: 545 rifle, randomfill
+  id: M14ClothingBeltRaider545RiflePouches
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: Magazine545Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: Magazine545RifleEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge545Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox545
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox545Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltMilitary
+  suffix: 545 rifle, randomfill
+  id: M14ClothingBeltRaider545RifleMilitary
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: Magazine545Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: Magazine545RifleEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge545Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox545
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox545Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 20gauge, randomfill
+  id: M14ClothingBeltRaider20gShotgunRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14ShellShotgun20
+                  amount: !type:RangeNumberSelector
+                    range: 0, 5
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MisfitsShellShotgun20Beanbag
+                  amount: 0
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox20gauge
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox20gaugeEmpty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: N14ClothingBeltLeatherPouches
+  suffix: 20gauge drum, randomfill
+  id: M14ClothingBeltRaider20gDrumShotgunPouches
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        # #Cythisiax Fixed - worst case 15 cells in a 16-cell grid (the fork's fill deleted the rest): empty shotgun magazines max 2 -> 1
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineShotgun20
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineShotgun20Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14ShellShotgun20
+                  amount: !type:RangeNumberSelector
+                    range: 0, 5
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MisfitsShellShotgun20Beanbag
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+                - id: MagazineBox20gaugeEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox20gauge
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 20gauge drum, randomfill
+  id: M14ClothingBeltRaider20gDrumShotgunRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineShotgun20
+                  amount: 0
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14MagazineShotgun20Empty
+                  amount: 0
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14ShellShotgun20
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MisfitsShellShotgun20Beanbag
+                  amount: 0
+                  weight: 0.1
+                - id: MagazineBox20gaugeEmpty
+                  amount: 0
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox20gauge
+                  amount: 0
+                  weight: 0.05
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 12gauge, randomfill
+  id: M14ClothingBeltRaider12gShotgunRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14ShellShotgun12
+                  amount: !type:RangeNumberSelector
+                    range: 0, 5
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox12gauge
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox12gaugeEmpty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltHolster
+  suffix: 357 revolver, randomfill
+  id: M14ClothingBeltRaider357RevolverHolster
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14SpeedLoader357
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14SpeedLoader357Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.4
+- type: entity
+  parent: ClothingBeltHolster
+  suffix: 357, randomfill
+  id: M14ClothingBeltRaider357Holster
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        # #Cythisiax Fixed - worst case was 13 cells in the 8-cell holster (the fork's fill deleted the rest):
+        # cartridges 0-7 -> 0-4, empty boxes 0-2 -> 0-1
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol357
+                  amount: !type:RangeNumberSelector
+                    range: 0, 4
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox357
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox357Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltMountie
+  suffix: 357 revolver, randomfill
+  id: M14ClothingBeltRaider357RevolverMountie
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14SpeedLoader357
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14SpeedLoader357Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox357
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox357Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltMountie
+  suffix: 357, randomfill
+  id: M14ClothingBeltRaider357Mountie
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol357
+                  amount: !type:RangeNumberSelector
+                    range: 0, 7
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox357
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox357Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltHolster
+  suffix: 44 revolver, randomfill
+  id: M14ClothingBeltRaider44RevolverHolster
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: SpeedLoader44
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14Speedloader44MagnumEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.4
+- type: entity
+  parent: ClothingBeltMountie
+  suffix: 44 revolver, randomfill
+  id: M14ClothingBeltRaider44RevolverMountie
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: SpeedLoader44
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14Speedloader44MagnumEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox44
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox44Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 44 pistol, randomfill
+  id: M14ClothingBeltRaider44PistolRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14MagazinePistol44
+                  amount: 0
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14MagazinePistol44Empty
+                  amount: 0
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge44Magnum
+                  amount: !type:RangeNumberSelector
+                    range: 0, 5
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox44Magnum
+                  amount: 0
+                  weight: 0.05
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 20gauge, randomfill
+  id: M14ClothingBeltRaider556RifleRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge556Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: Magazine556Rifle
+                  amount: 0
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: Magazine556RifleEmpty
+                  amount: 0
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox556
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox556Empty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: N14ClothingBeltLeatherPouches
+  suffix: 556 rifle, randomfill
+  id: M14ClothingBeltRaider556RiflePouches
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        # #Cythisiax Fixed - worst case 15 cells in a 16-cell grid (the fork's fill deleted the rest): empty rifle magazines max 2 -> 1
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge556Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 5
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: Magazine556Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: Magazine556RifleEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox556
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: N14AmmoBox556Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.05
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 308 rifle, randomfill
+  id: M14ClothingBeltRaider308RifleRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge308Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 7
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox308
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox308Empty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltRope
+  suffix: 308 rifle, randomfill
+  id: M14ClothingBeltRaider308MarkRifleRope
+  components:
+  # #Cythisiax Fixed - trimmed max amounts so the worst roll still fits the 6x2 rope belt, extra items used to get deleted and spam errors, full and empty pairs share a group now so there's room for loose rounds
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge308Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 5
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: Magazine308RifleSniper
+                  amount: 0
+                  weight: 0.025
+                - id: Magazine308RifleSniperEmpty
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineOver308RifleSniper
+                  amount: 0
+                  weight: 0.005
+                - id: MagazineOver308RifleSniperEmpty
+                  amount: 0
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox308
+                  amount: 0
+                  weight: 0.05
+                - id: MagazineBox308Empty
+                  amount: 0
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltMilitary
+  suffix: 308 short mag rifle, randomfill
+  id: M14ClothingBeltRaider308ShortMagMilitary
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        # #Cythisiax Fixed - worst case 15 cells in a 16-cell grid (the fork's fill deleted the rest): empty rifle magazines max 2 -> 1
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge308Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 7
+                  weight: 0.3
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox308
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox308Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: Magazine308Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: Magazine308RifleEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+- type: entity
+  parent: ClothingBeltMilitary
+  suffix: 308 long mag rifle, randomfill
+  id: M14ClothingBeltRaider308LongMagMilitary
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        # #Cythisiax Fixed - worst case 15 cells in a 16-cell grid (the fork's fill deleted the rest): empty long rifle magazines max 2 -> 1
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14Cartridge308Rifle
+                  amount: !type:RangeNumberSelector
+                    range: 0, 7
+                  weight: 0.3
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox308
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox308Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: Magazine308RifleLong
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: Magazine308RifleLongEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.1
+- type: entity
+  parent: N14ClothingBeltLeatherPouches
+  suffix: 45. auto SMG, Randomfill
+  id: M14ClothingBeltRaider45SMGPouches
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: Magazine45SubMachineGun
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: Magazine45SubMachineGunEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 3
+                  weight: 0.4
+            - !type:GroupSelector
+              children:
+                - id: N14CartridgePistol45
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox45
+                  amount: !type:RangeNumberSelector
+                    range: 0, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox45Empty
+                  amount: !type:RangeNumberSelector
+                    range: 0, 2
+                  weight: 0.1

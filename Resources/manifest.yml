@@ -1,0 +1,6 @@
+# #Cythisiax Changed - window title, taskbar icon set and splash logo now use the Fallout 14 branding
+defaultWindowTitle: "Fallout14"
+windowIconSet: /Textures/Logo/Fallout14/icon
+splashLogo: /Textures/Logo/Fallout14/Fallout14.png
+
+# PJB PLEASE

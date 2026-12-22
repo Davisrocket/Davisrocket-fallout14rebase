@@ -1,0 +1,61 @@
+# ============================================================================
+# CONSUMABLE ENTITY
+# ============================================================================
+
+- type: entity
+  parent: N14HealingPowder
+  id: Willowbark
+  name: willowbark analgesic
+  description: A bitter tin of crushed wasteland herbs used to dull persistent pain.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    layers:
+    - state: tin
+    - state: tin-fill
+  - type: Solution
+    id: food
+    solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Willowbark
+          Quantity: 10
+  - type: Construction
+    graph: Willowbark
+    node: willowbark
+
+# ============================================================================
+# CONSTRUCTION MENU
+# ============================================================================
+
+- type: construction
+  id: Willowbark
+  graph: Willowbark
+  startNode: start
+  targetNode: willowbark
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: tin
+  objectType: Item
+
+# ============================================================================
+# CONSTRUCTION GRAPH
+# ============================================================================
+
+- type: constructionGraph
+  id: Willowbark
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: willowbark
+      steps:
+      - material: BrocFlower
+      - material: XanderRoot
+      - material: AgaveLeaf
+        doAfter: 2
+
+  - node: willowbark
+    entity: Willowbark

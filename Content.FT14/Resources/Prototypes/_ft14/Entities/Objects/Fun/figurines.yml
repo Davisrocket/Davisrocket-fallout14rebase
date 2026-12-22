@@ -1,0 +1,34 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Fun/figurines.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyGriffin
+  name: griffin figure
+  description: An action figure modeled after 'The Griffin', criminal mastermind. The bombs dropped before the first comics could release.
+  components:
+  - type: Sprite
+    state: griffinprize
+
+    sprite: _ft14/Overlay/Objects/Fun/figurines.rsi
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyOwlman
+  name: owl figure
+  description: An action figure modeled after 'The Owl', defender of justice. The bombs dropped before the first comics could release.
+  components:
+  - type: Sprite
+    state: owlprize
+
+    sprite: _ft14/Overlay/Objects/Fun/figurines.rsi
+
+- type: entity
+  parent: BaseFigurine
+  id: ToySkeleton
+  name: skeleton figure
+  description: Spooked ya!
+  components:
+  - type: Sprite
+    state: skeletonprize
+    sprite: _ft14/Overlay/Objects/Fun/figurines.rsi

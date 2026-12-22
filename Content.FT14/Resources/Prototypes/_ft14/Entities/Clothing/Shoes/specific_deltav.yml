@@ -1,0 +1,17 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/Shoes/specific.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingShoesEnclosedChem
+  name: enclosed shoes
+  description: Those shoes will protect you from melting your feet while working.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Shoes/Specific/enclosedshoes_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Shoes/Specific/enclosedshoes_deltav.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Caustic: 0.95

@@ -1,0 +1,14 @@
+<!-- #Misfits Add — Toast notification for a new ticket -->
+<!-- Note: PanelOverride/StyleBoxFlat is set in code (not supported in SS14 XAML) -->
+<PanelContainer
+    xmlns="https://spacestation14.io"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="Content.Client._ft14.Administration.UI.TicketToastPopup"
+    MinWidth="300"
+    MaxWidth="350"
+    MouseFilter="Pass">
+    <BoxContainer Orientation="Vertical" SeparationOverride="4">
+        <RichTextLabel Name="ToastTitle" />
+        <RichTextLabel Name="ToastMessage" />
+    </BoxContainer>
+</PanelContainer>

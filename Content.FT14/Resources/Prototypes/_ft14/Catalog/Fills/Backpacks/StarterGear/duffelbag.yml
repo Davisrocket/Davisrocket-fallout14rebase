@@ -1,0 +1,449 @@
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackDuffel
+  id: N14ClothingBackpackDuffelFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackDuffel
+  id: N14ClothingBackpackDuffelChaplainFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+            - id: Bible
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackDuffel
+  id: N14ClothingBackpackDuffelMusicianFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+            - id: AcousticGuitarInstrument
+            - id: SaxophoneInstrument
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackDuffelSalvage
+  id: N14ClothingBackpackDuffelCaravanFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackDuffelMilitary
+  id: N14ClothingBackpackDuffelMilitaryFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledMilitary
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackDuffel
+  id: N14ClothingBackpackDuffelMayorFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackDuffelMilitary
+  id: N14ClothingBackpackDuffelSheriffFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+            - id: N14CombatKnife
+            - id: MagazineBox44
+            - id: MagazineBox308
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: N14ClothingBackpackDuffelMilitary
+  id: N14ClothingBackpackDuffelDeputyFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14BoxPlasticFilledWastelander
+            - id: N14CombatKnife
+            - id: MagazineBox10mm
+            - id: MagazineBox44
+- type: entity #Misfits added by wassuy
+  parent: N14ClothingBackpackDuffelSalvage
+  id: M14ClothingDuffelbagRandomFill
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        # #Cythisiax Fixed - worst case 38 cells in a 40-cell grid (the fork's fill deleted the rest): duplicate medical group, magazine boxes, Super Stimpak and the 4-cell drinks (rum, whisky, wine) cut to 1
+        storagebase: !type:AllSelector
+          children:
+            - !type:GroupSelector
+              children:
+                - id: N14BoxPlasticFilledWastelander
+                  weight: 0.9
+                - id: N14BoxPlasticFilledMilitary
+                  weight: 0.8
+            - !type:GroupSelector
+              children:
+                - id: N14CurrencyCap
+                  amount: !type:RangeNumberSelector
+                    range: 1, 99
+                  weight: 0.10
+            - !type:GroupSelector
+              children:
+                - id: N14CleanGauze10
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.15
+                - id: Bloodpack
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.15
+                - id: Syringe
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.1
+                - id: N14ChemicalSyringeAntidote
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.35
+                - id: N14Stimpak
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14RadAwayBloodbag
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14CleanGauze10
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.15
+                - id: Bloodpack
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.15
+                - id: Syringe
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.1
+                - id: N14ChemicalSyringeAntidote
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.35
+                - id: N14Stimpak
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+                - id: N14RadAwayBloodbag
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: MagazineBox20gauge
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+                - id: MagazineBox12gauge
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+                - id: MagazineBox12
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+                - id: MagazineBox10mm
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+                - id: MagazineBox9mm
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.3
+                - id: MagazineBox762
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+                - id: MagazineBox556
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14SmellingSalts
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: N14BuffoutCanisterFilled
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FixerCanisterFilled
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14CateyeCanisterFilled
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14RadXCanisterFilled
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.3
+                - id: N14MentatsCanisterFilled
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14SuperStimpak
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14FloraWildBrocFlowerClippingSeed
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.1
+                - id: N14FloraWildXanderRootClippingSeed
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.1
+                - id: N14FloraWildTarberryClippingSeed
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.1
+                - id: N14FloraProduceWildCaveFungus
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.05
+                - id: N14FloraProduceWildCaveFungusRad
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.05
+            - !type:GroupSelector
+              children:
+                - id: N14DrinkNukaColaCherry
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkNukaCola
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.4
+                - id: N14DrinkNukaColaGrape
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkNukaColaOrange
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkNukaColaYellow
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkNukaColaQuantum
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.01
+                - id: N14DrinkNukaColaQuartz
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkNukaColaVictory
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkNukaColaWild
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkVim
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkVimCaptainsBlend
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkVimRefresh
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkVimQuartz
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkGammagulpBeer
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkRoentgenRum
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+                - id: N14DrinkWhisky
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+                - id: N14DrinkWine
+                  amount: !type:RangeNumberSelector
+                    range: 1, 1
+                  weight: 0.2
+                - id: N14DrinkNukaColaEmpty
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.4
+                - id: N14FoodBlamcomaccheese
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodBlamcomaccheeseLarge
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodBubblegum
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodCram
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodCrisps
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodDandyboyapples
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodDogfood
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodDinki-Di
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.21
+                - id: N14FoodFancyladssnackcakes
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodInstamash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodPorkBeans
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodMouldy
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.4
+                - id: N14FoodSalisburysteak
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodSugarbombs
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodYumyumdeviledeggs
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodTinCanTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodBlamcomaccheeseTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodBlamcomaccheeseLargeTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodBubblegumTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodCramTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodCrispsTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodDandyboyapplesTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodFancyladssnackcakesTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodInstamashTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodSalisburysteakTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodSugarbombsTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14FoodYumyumdeviledeggsTrash
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.2
+                - id: N14DrinkNukaColaBroken
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.4
+                - id: M14DrinkDirtyWaterBottleFull
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.75
+                - id: DrinkWaterBottleFull
+                  amount: !type:RangeNumberSelector
+                    range: 1, 3
+                  weight: 0.1

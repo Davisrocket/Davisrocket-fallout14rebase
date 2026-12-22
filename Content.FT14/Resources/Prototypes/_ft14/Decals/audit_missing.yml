@@ -1,0 +1,17 @@
+# #Cythisiax Added - decals that maps place but no prototype defined (also missing in the fork).
+# Dirty: Wizden dirty.rsi "dirt" overlay (same texture as Dirt). N14GraffitiFort: the camp_north graffiti.
+- type: decal
+  id: Dirty
+  tags: ["station", "dirty"]
+  defaultCleanable: true
+  sprite:
+    sprite: Decals/dirty.rsi
+    state: dirt
+
+- type: decal
+  id: N14GraffitiFort
+  tags: ["graffiti"]
+  snapCardinals: true
+  sprite:
+    sprite: _ft14/Decals/graffiti.rsi
+    state: camp_north

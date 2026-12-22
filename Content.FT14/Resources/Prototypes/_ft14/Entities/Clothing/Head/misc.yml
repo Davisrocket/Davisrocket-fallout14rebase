@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Head/misc.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatHeadBandBasic
+  name: basic headband
+  description: Perfect for martial artists, sweaty rogue operators, and tunnel gangsters.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Misc/headband_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Misc/headband_ee.rsi

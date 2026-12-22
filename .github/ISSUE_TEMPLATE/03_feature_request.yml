@@ -1,0 +1,34 @@
+# #Cythisiax Added - feature request form, from the Fallout14 fork
+name: Feature request
+description: Suggest a gameplay, content, or technical improvement.
+title: "[Feature]: "
+body:
+  - type: textarea
+    attributes:
+      label: Summary
+      description: What is it, and what problem does it solve? 1-3 sentences.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Problem statement
+      description: What is frustrating, missing or slow today, and who does it affect (players, admins, mappers, maintainers)?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed solution
+      description: How should this work? Include what players or admins see and do.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Alternatives considered
+  - type: textarea
+    attributes:
+      label: Scope and acceptance criteria
+      description: Gameplay balance, new content, UI, performance, refactor or admin tooling, and clear checks for when it is done.
+  - type: textarea
+    attributes:
+      label: Additional context
+      description: Discord discussion, related issues or PRs, mockups, screenshots.

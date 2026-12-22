@@ -1,0 +1,185 @@
+// fog and haze in one shader, slow banks with clearer gaps, wispy edges, optional dark billows, specks and embers
+// everything snaps to 32 art pixels per tile so it keeps the pixel art look
+uniform sampler2D MASK_TEXTURE;
+
+uniform highp vec2 eyePos;
+uniform highp vec2 eyePixel;
+uniform highp float pixelsPerTile;
+
+uniform highp float intensity;
+uniform highp float drift;
+uniform highp float roll;
+
+uniform highp float density;
+uniform highp float bankScale;
+uniform highp float pulse;
+uniform highp float glow;
+uniform highp float motes;
+uniform highp float embers;
+uniform highp float dark;
+
+uniform highp vec3 fogColor;
+uniform highp vec3 glowColor;
+uniform highp vec3 darkColor;
+
+uniform highp float clearRadius;
+uniform highp float clearBuffer;
+
+const highp float ART = 32.0;
+const highp float TAU = 6.2832;
+
+highp float hash12(highp vec2 p) {
+    highp vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.x + p3.y) * p3.z);
+}
+
+highp vec2 hash22(highp vec2 p) {
+    highp vec3 p3 = fract(vec3(p.xyx) * vec3(0.1031, 0.1030, 0.0973));
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.xx + p3.yz) * p3.zy);
+}
+
+highp float valueNoise(highp vec2 p) {
+    highp vec2 i = floor(p);
+    highp vec2 f = fract(p);
+    f = f * f * (3.0 - 2.0 * f);
+    highp float a = hash12(i);
+    highp float b = hash12(i + vec2(1.0, 0.0));
+    highp float c = hash12(i + vec2(0.0, 1.0));
+    highp float d = hash12(i + vec2(1.0, 1.0));
+    return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+}
+
+// four octaves of value noise, bounded loop
+highp float fbm(highp vec2 p) {
+    highp float sum = 0.0;
+    highp float amp = 0.5;
+    highp float norm = 0.0;
+    for (int i = 0; i < 4; i++) {
+        sum += valueNoise(p) * amp;
+        norm += amp;
+        p = p * 2.03 + vec2(17.1, 9.7);
+        amp *= 0.5;
+    }
+    return sum / norm;
+}
+
+// one grid of tiny specks, each sits in its own cell and bobs about a little, returns premultiplied colour
+highp vec4 speckLayer(highp vec2 world, highp float cellTiles, highp float chance, highp float seed,
+                      highp vec3 col, highp float rise, highp float haloMul) {
+    highp vec2 p = world + vec2(-drift * 1.6, -TIME * rise);
+    highp vec2 u = floor(p * ART) / ART;
+    highp vec2 cellPos = u / cellTiles + seed;
+    highp vec2 cell = floor(cellPos);
+
+    if (hash12(cell * 1.7 + seed) > chance) {
+        return vec4(0.0);
+    }
+
+    highp vec4 r = vec4(hash22(cell + seed * 2.3), hash22(cell * 0.6 + seed * 4.1 + 9.0));
+    highp float cellPx = cellTiles * ART;
+    highp vec2 local = fract(cellPos) * cellPx;
+    highp float ph = r.z * TAU;
+
+    // stays well inside its cell and wanders in a slow loop
+    highp vec2 c = (vec2(0.5) + (r.xy - 0.5) * 0.4) * cellPx;
+    highp float ang = TIME * (0.3 + 0.5 * r.w) + ph;
+    c += 0.12 * cellPx * vec2(cos(ang), sin(ang * 0.7));
+
+    highp float dist = length(local - c);
+    highp float beat = 0.5 + 0.5 * sin(TIME * (0.8 + 2.2 * r.w) + ph * 3.0);
+    highp float tw = 0.35 + 0.65 * beat * beat;
+
+    highp float coreR = 0.9 + 0.5 * r.w;
+    highp float haloR = coreR * 3.2;
+    highp float body = (1.0 - smoothstep(coreR * 0.4, coreR, dist)) * tw;
+    highp float hs = 1.0 - smoothstep(0.0, haloR, dist);
+    highp float halo = hs * hs * 0.5 * haloMul * tw;
+
+    highp float a = body + halo * (1.0 - body);
+    highp vec3 rgb = mix(col, vec3(1.0), 0.45) * body + col * halo * (1.0 - body);
+    return vec4(rgb, a);
+}
+
+void fragment() {
+    highp vec2 world = eyePos + (FRAGCOORD.xy - eyePixel) / pixelsPerTile;
+
+    // snap to art pixels so the fog is blocky like the rest of the game
+    highp vec2 wp = floor(world * ART) / ART;
+    highp vec2 p = wp / bankScale;
+
+    // two layers rolling at different speeds so the banks shear past each other
+    highp float n1 = fbm(p + vec2(-drift / bankScale, 0.0));
+    highp float n2 = fbm(p * 1.7 + vec2(-roll / bankScale * 1.7, 7.3 + roll * 0.01));
+    highp float bank = n1 * 0.65 + n2 * 0.35;
+
+    // thicker weather lowers the bar so banks join up and gaps shrink
+    highp float lo = mix(0.7, 0.28, clamp(density, 0.0, 1.0));
+    highp float cover = smoothstep(lo, lo + 0.22, bank);
+
+    // edges fray into wisps, strongest where the bank is half there
+    highp float edge = cover * (1.0 - cover) * 4.0;
+    highp float wisp = valueNoise(wp * 0.7 + vec2(-drift * 1.3, roll * 0.6));
+    wisp = wisp * 0.6 + valueNoise(wp * 1.9 + vec2(-drift * 2.1, 4.0)) * 0.4;
+    cover = clamp(cover + (wisp - 0.5) * 0.5 * edge, 0.0, 1.0);
+
+    // a few crisp steps instead of a smooth gradient
+    cover = floor(cover * 6.0 + 0.5) / 6.0;
+
+    // slow breathing
+    highp float breathe = 0.5 + 0.5 * sin(TIME * 0.55 + n1 * 5.0);
+    highp float thick = cover * (1.0 + (breathe - 0.5) * 0.5 * clamp(pulse, 0.0, 1.0));
+
+    // clear bubble around the player or a soft vignette when there is no radius
+    highp float spread;
+    if (clearRadius > 0.0) {
+        highp float dist = length(world - eyePos);
+        spread = smoothstep(clearRadius, clearRadius + max(clearBuffer, 0.5) * 3.0, dist);
+    } else {
+        highp vec2 sc = FRAGCOORD.xy * SCREEN_PIXEL_SIZE - 0.5;
+        spread = clamp(length(sc) * 1.4, 0.0, 1.0);
+    }
+
+    highp float fogA = clamp(thick * (0.3 + 0.65 * clamp(density, 0.0, 1.0)) * (0.25 + 0.75 * spread), 0.0, 0.9);
+
+    // darker billows sit in the thick parts and drift on their own
+    highp float d = fbm(p * 0.75 + vec2(-roll / bankScale * 0.6, 3.1 + drift * 0.01));
+    highp float darkMix = smoothstep(0.48, 0.74, d) * clamp(dark, 0.0, 1.0) * cover;
+    darkMix = floor(darkMix * 4.0 + 0.5) / 4.0;
+
+    // glow slowly swells and fades and tints the fog
+    highp float swell = 0.65 + 0.35 * sin(TIME * 0.7 + n2 * 4.0);
+    highp float tint = clamp(glow, 0.0, 1.0) * swell * (0.35 + 0.65 * cover);
+
+    highp vec3 col = mix(fogColor, glowColor, tint);
+    col = mix(col, darkColor, darkMix);
+
+    // the sun shining through shows as a faint warm wash over the thin gaps
+    highp float wash = clamp(glow, 0.0, 1.0) * 0.18 * (1.0 - cover) * (0.3 + 0.7 * spread);
+    highp vec4 res = vec4(col * fogA + glowColor * wash, clamp(fogA + wash, 0.0, 0.92));
+
+    // tiny bright specks and drifting embers sit on top of the fog
+    if (motes > 0.0) {
+        highp vec4 m = speckLayer(world, 0.7, clamp(motes, 0.0, 1.0) * 0.35, 21.0, glowColor, 0.05, 1.0)
+                     + speckLayer(world, 1.3, clamp(motes, 0.0, 1.0) * 0.3, 57.0, glowColor, 0.03, 1.2);
+        m *= (0.4 + 0.6 * cover) * (0.4 + 0.6 * spread);
+        res = m + res * (1.0 - clamp(m.a, 0.0, 1.0));
+    }
+    if (embers > 0.0) {
+        highp vec4 e = speckLayer(world, 0.9, clamp(embers, 0.0, 1.0) * 0.3, 83.0, glowColor, 0.25, 1.6)
+                     + speckLayer(world, 1.6, clamp(embers, 0.0, 1.0) * 0.25, 109.0, glowColor, 0.4, 1.8);
+        e *= (0.5 + 0.5 * spread);
+        res = e + res * (1.0 - clamp(e.a, 0.0, 1.0));
+    }
+
+    highp vec2 maskUv = FRAGCOORD.xy * SCREEN_PIXEL_SIZE;
+    highp float maskAlpha = texture2D(MASK_TEXTURE, maskUv).a;
+    highp float outA = clamp(res.a, 0.0, 1.0) * (1.0 - maskAlpha) * intensity;
+
+    if (outA <= 0.002) {
+        discard;
+    }
+
+    COLOR = vec4(res.rgb / max(res.a, 0.001), outA);
+}

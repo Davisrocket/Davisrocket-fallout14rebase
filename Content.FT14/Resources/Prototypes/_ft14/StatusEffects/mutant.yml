@@ -1,0 +1,5 @@
+# #Cythisiax Added - the stumble after a super mutant's headbutt misses; Wizden's generic slowdown is abstract and cannot be applied
+- type: entity
+  parent: StatusEffectSlowdown
+  id: MutantHeadbuttMissStatusEffect
+  name: headbutt stumble

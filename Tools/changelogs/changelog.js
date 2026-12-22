@@ -1,0 +1,169 @@
+// Dependencies
+const fs = require("fs");
+const yaml = require("js-yaml");
+const axios = require("axios");
+
+// Path to the changelog file. Allows overriding via environment variable but
+// defaults to the Fallout14 server changelog.
+// #Cythisiax Edited - ported from the Fallout14 fork, the default is our own file so Wizden's stays untouched
+const CHANGELOG_PATH = process.env.CHANGELOG_DIR || "Content.FT14/Resources/Changelog/Fallout14.yml";
+
+// Use GitHub token if available
+if (process.env.GITHUB_TOKEN) axios.defaults.headers.common["Authorization"] = `Bearer ${process.env.GITHUB_TOKEN}`;
+
+// Regexes
+const HeaderRegex = /^\s*(?::cl:|🆑) *([a-z0-9_\- ]+)?\s+/im; // :cl: or 🆑 [0] followed by optional author name [1]
+const EntryRegex = /^ *[*-]? *(add|remove|tweak|fix): *([^\n\r]+)\r?$/img; // * or - followed by change type [0] and change message [1]
+const CommentRegex = /<!--.*?-->/gs; // HTML comments
+
+// Main function
+async function main() {
+    // Get PR details
+    const pr = await axios.get(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/pulls/${process.env.PR_NUMBER}`);
+    const { merged_at, body, user } = pr.data;
+
+    // Remove comments from the body
+    commentlessBody = (body || '').replace(CommentRegex, ''); // #Cythisiax Fixed - a PR with an empty description has a null body
+
+    // Get author
+    const headerMatch = HeaderRegex.exec(commentlessBody);
+    if (!headerMatch) {
+        console.log("No changelog entry found, skipping");
+        return;
+    }
+
+    let author = headerMatch[1];
+    if (!author) {
+        console.log("No author found, setting it to author of the PR\n");
+        author = user.login;
+    }
+
+    // Get all changes from the body
+    const entries = getChanges(commentlessBody);
+
+
+    // Time is something like 2021-08-29T20:00:00Z
+    // Time should be something like 2023-02-18T00:00:00.0000000+00:00
+    let time = merged_at;
+    if (time)
+    {
+        time = time.replace("z", ".0000000+00:00").replace("Z", ".0000000+00:00");
+    }
+    else
+    {
+        console.log("Pull request was not merged, skipping");
+        return;
+    }
+
+
+    // #Cythisiax Added - a :cl: with no usable lines adds nothing
+    if (entries.length === 0)
+    {
+        console.log("No changes found, skipping");
+        return;
+    }
+
+    // Construct changelog yml entry
+    const entry = {
+        author: author,
+        changes: entries,
+        id: getHighestCLNumber() + 1,
+        time: time,
+        url: `https://github.com/${process.env.GITHUB_REPOSITORY}/pull/${process.env.PR_NUMBER}`
+    };
+
+    // Write changelogs
+    writeChangelog(entry);
+
+    console.log(`Changelog updated with changes from PR #${process.env.PR_NUMBER}`);
+}
+
+
+// Code chunking
+
+// Get all changes from the PR body
+function getChanges(body) {
+    const matches = [];
+    const entries = [];
+
+    for (const match of body.matchAll(EntryRegex)) {
+        matches.push([match[1], match[2]]);
+    }
+
+    if (!matches)
+    {
+        console.log("No changes found, skipping");
+        return;
+    }
+
+
+    // Check change types and construct changelog entry
+    matches.forEach((entry) => {
+        let type;
+
+        switch (entry[0].toLowerCase()) {
+            case "add":
+                type = "Add";
+                break;
+            case "remove":
+                type = "Remove";
+                break;
+            case "tweak":
+                type = "Tweak";
+                break;
+            case "fix":
+                type = "Fix";
+                break;
+            default:
+                break;
+        }
+
+        if (type) {
+            entries.push({
+                type: type,
+                message: entry[1],
+            });
+        }
+    });
+
+    return entries;
+}
+
+// Get the highest changelog number from the changelogs file
+function getHighestCLNumber() {
+    // Read changelogs file
+    const file = fs.readFileSync(`../../${CHANGELOG_PATH}`, "utf8");
+
+    // Get list of CL numbers
+    const data = yaml.load(file);
+    const entries = data && data.Entries ? Array.from(data.Entries) : [];
+    const clNumbers = entries.map((entry) => entry.id);
+
+    // Return highest changelog number
+    return Math.max(...clNumbers, 0);
+}
+
+function writeChangelog(entry) {
+    let data = { Entries: [] };
+
+    // Create a new changelogs file if it does not exist
+    if (fs.existsSync(`../../${CHANGELOG_PATH}`)) {
+        const file = fs.readFileSync(`../../${CHANGELOG_PATH}`, "utf8");
+        data = yaml.load(file);
+    }
+
+    data.Entries.push(entry);
+
+    // Write updated changelogs file
+    // #Cythisiax Edited - keep the Name, Order and AdminOnly lines above Entries, the client needs them
+    const { Entries, ...header } = data;
+    fs.writeFileSync(
+        `../../${CHANGELOG_PATH}`,
+        (Object.keys(header).length ? yaml.dump(header) : "") +
+            "Entries:\n" +
+            yaml.dump(Entries, { indent: 2 })
+    );
+}
+
+// Run main
+main();

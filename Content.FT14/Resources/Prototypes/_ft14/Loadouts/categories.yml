@@ -1,0 +1,100 @@
+# See the following file for existing categories: Resources\Prototypes\Loadouts\categories.yml
+
+# Alphabetically ordered
+
+# #Cythisiax Edited - loadouts.py: EE loadoutCategory -> Wizden loadoutGroup
+- type: loadoutGroup
+  id: F14LoadoutAccessories
+  name: f14-loadout-group-F14LoadoutAccessories
+  minLimit: 0
+  maxLimit: 99
+  loadouts:
+    - MisfitsLoadoutSuperMutantCustomDuster
+    - MisfitsLoadoutSuperMutantNeckCapeTribal
+    - MisfitsLoadoutSuperMutantNeckGuard
+    - MisfitsLoadoutSuperMutantNeckTrinket
+- type: loadoutGroup
+  id: F14LoadoutRoles
+  name: f14-loadout-group-F14LoadoutRoles
+  minLimit: 0
+  maxLimit: 99
+  loadouts:
+    - ClothingBeltMilitary
+    - ClothingBeltMountie
+    - ClothingBeltNCRBandolier
+    - ClothingBeltNCRPouches
+    - ClothingBeltRevolver
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21): - LoadoutBoS509ElderT51BC
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21): - LoadoutBoS509HeadPaladinT51BC
+    - LoadoutClothingEyesGlassesGoggles
+    - LoadoutN14ClothingHatSaltRunnerHelmet
+    - LoadoutN14ClothingHatTheDevoutMask
+    - LoadoutN14ClothingHeadCanOpenerRangerHelmet
+    - LoadoutN14ClothingHeadDemoExpertRangerHelmet
+    - LoadoutN14ClothingHeadFourLeafRangerHelmet
+    - LoadoutN14ClothingHeadHardCaseRangerHelmet
+    - LoadoutN14ClothingHeadHighlandRangerHelmet
+    - LoadoutN14ClothingHeadTheDevoutRangerHelmet
+    - LoadoutN14ClothingMaskGasRangerBroken
+    - LoadoutN14ClothingMaskWeatheredGasMask
+    - LoadoutN14ClothingNeckCaliforniaGirlDuster
+    - LoadoutN14ClothingNeckFourLeafDuster
+    - LoadoutN14ClothingNeckHighlandRangerDuster
+    - LoadoutN14ClothingNeckRangerDuster
+    - LoadoutN14ClothingNeckRangerRedwoodJacket
+    - LoadoutN14ClothingNeckSaltRunnerDuster
+    - LoadoutN14ClothingOuterCaliforniaGirlVetRangerRiotArmor
+    - LoadoutN14ClothingOuterCanOpenerVetRangerRiotArmor
+    - LoadoutN14ClothingOuterDemoExpertVetRangerRiotArmor
+    - LoadoutN14ClothingOuterTheDevoutVetRangerRiotArmor
+    - LoadoutNCRBeltNCRHarness
+    - LoadoutNCRClothingMaskGasRanger2
+    - LoadoutNCRClothingMaskGasRangerPrice2
+    - LoadoutNCRClothingMaskGasRiot2
+    - LoadoutNCRClothingNeckOldMantle
+    - LoadoutNCRGoggles
+    - LoadoutNCRN14ClothingHeadHatRangerHelmetFox2
+    - LoadoutNCRN14ClothingHeadHatRangerHelmetPrice2
+    - LoadoutNCRN14ClothingNeckCloakRanger
+    - LoadoutNCRN14ClothingUniformRangerBlue
+    - LoadoutNCRN14ClothingUniformRangerModif
+    - LoadoutNCRN14ClothingUniformRangerVeteran
+    - LoadoutNCRN14ClothingUniformRangerVeteranBlack
+    - LoadoutNCRN14ClothingUniformRangerVeteranRed
+    - LoadoutNCRNeckCloakRangerPoncho
+    - LoadoutNCRRangerCombat
+    - LoadoutNCRRangerEliteArmor
+    - LoadoutNCRRangerMedkit
+    - LoadoutNCRRangerRedwood
+    - LoadoutNCRRangerRoman
+    - LoadoutNCRRangerSequoia
+    - LoadoutNCRRangerSequoiaWithBelt
+    - LoadoutNCRUniformNCRMedic
+    - LoadoutNCRUniformNCRMedicSkirt
+    - LoadoutNCRgloves
+    - LoadoutNCRhatB
+    - LoadoutNCRhatBeret
+    - LoadoutNCRuniformMaskDesert
+    - LoadoutNCRuniformV1
+    - LoadoutNCRuniformV2
+    - LoadoutNCRuniformV3
+    - MisfitsLoadoutSquireWebbingBlack
+    - MisfitsLoadoutSquireWebbingBrown
+    - LoadoutNCRClothingUniformNCRCFUniform
+    - MisfitsLoadoutFollowerResponderDuster
+    - MisfitsLoadoutFollowerCasualtyTracker
+    - MisfitsLoadoutFollowerRechargerPistol
+    - LoadoutLegionCloakBlack
+    - LoadoutNeckCloakLegionWhite
+    - LoadoutNeckCloakLegionRed
+    - LoadoutNeckLegionForgemaster
+    - LoadoutNeckLegionMedicus
+    - LoadoutNeckLegionTreasurer
+    - LoadoutUniformJumpsuitLegionnaireOther
+- type: loadoutGroup
+  id: F14LoadoutWeapons
+  name: f14-loadout-group-F14LoadoutWeapons
+  minLimit: 0
+  maxLimit: 99
+  loadouts:
+    - ThrowingBrick

@@ -1,0 +1,17 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Objects/Weapons/Guns/Ammunition/Magazines/5.56.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: Magazine556Rifle30
+  name: "magazine (5.56mm, 30 rounds)"
+  parent: Magazine556Rifle
+  components:
+  - type: Tag
+    tags:
+      - Magazine556Rifle30
+  - type: BallisticAmmoProvider
+    proto: N14Cartridge556Rifle
+    capacity: 30
+  - type: Sprite
+    netsync: false
+    sprite: _ft14/Objects/Weapons/Guns/Ammunition/Magazines/5.56/maglmg.rsi

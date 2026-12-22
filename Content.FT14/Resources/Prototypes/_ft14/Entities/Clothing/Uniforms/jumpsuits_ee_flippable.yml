@@ -1,0 +1,250 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Uniforms/jumpsuits.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingUniformBaseFlippable
+  id: ClothingUniformJumpsuitBartenderNt
+  name: bartender's nanotrasen uniform
+  description: A nice and tidy uniform. Shame about the bar though.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/bartender_nt_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/bartender_nt_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBaseFlippable
+  id: ClothingUniformJumpsuitBartenderOrion
+  name: bartender's orion express uniform
+  description: A nice and tidy uniform. Shame about the bar though.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/bartender_orion_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/bartender_orion_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBaseFlippable
+  id: ClothingUniformJumpsuitHydroponicsOrion
+  name: orion express hydroponics jumpsuit
+  description: Has a strong earthy smell to it. Hopefully it's merely dirty as opposed to soiled.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/hydro_orion_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/hydro_orion_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBaseFlippable
+  id: ClothingUniformJumpsuitLibrarianOrion
+  name: orion express librarian jumpsuit
+  description: A cosy brown jumper fit for a curator of books.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/librarian_orion_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/librarian_orion_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBaseFlippable
+  id: ClothingUniformJumpsuitLibrarianZav
+  name: zavodskoi interstellar librarian jumpsuit
+  description: A blood brown jumper fit for a curator of books.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/librarian_zav_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/librarian_zav_ee.rsi
+
+- type: entity
+  parent: [ ClothingUniformBaseFlipped, ClothingUniformJumpsuitLibrarianZav ]
+  id: ClothingUniformJumpsuitLibrarianZavFlipped
+  name: zavodskoi interstellar librarian jumpsuit
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitAristocratic
+  name: aristocratic suit
+  description: A dapper-looking suit with blue accents that make you feel like an aristocrat.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/aristocratic_suit_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/aristocratic_suit_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitAristocraticTuxedo
+  name: aristocratic tuxedo
+  description: You can almost smell the spesos this was sewn from.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/aristocratic_tuxedo_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/aristocratic_tuxedo_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitBarber
+  name: barber jumpsuit
+  description: Makes you want to cut hair.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/barber_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/barber_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitBlueBlazer
+  name: blue blazer
+  description: A bold yet conservative outfit, red corduroys, navy blazer and a tie.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/blue_blazer_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/blue_blazer_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitRegal
+  name: regal suit
+  description: An elegant red suit with yellow accents.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/regal_suit_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/regal_suit_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitRegalTuxedo
+  name: regal tuxedo
+  description: An elegant dapper suit with a red coat.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/regal_tuxedo_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/regal_tuxedo_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitRippedPunk
+  name: ripped punk jeans
+  description: Black ripped jeans and a fishnet top. How punk.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/rippedpunk_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/rippedpunk_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitStriped
+  name: striped suit
+  description: A red and white striped ensemble with dark suspenders.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/striped_suit_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/striped_suit_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitVictorianRedVest
+  name: red victorian suit
+  description: A Victorian-style suit, fancy!
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/victorian_red_vest_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/victorian_red_vest_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitVictorianVest
+  name: victorian suit
+  description: A Victorian-style suit, fancy!
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/victorian_vest_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/victorian_vest_ee.rsi
+
+# Nuclear 14 outfits
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitRolledSleeves
+  name: rolled sleeves suit
+  description: A dapper suit with a vest and a red tie, sleeves rolled up to show your forearms.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/FalloutSuits/detectivealt_n14.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/FalloutSuits/detectivealt_n14.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitCowboyBrown
+  name: brown cowboy outfit
+  description: Yeehaw, partner!
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/cowboybrown_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/cowboybrown_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitCowboyGrey
+  name: grey cowboy outfit
+  description: Yeehaw, partner!
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/cowboygrey_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/cowboygrey_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitCamouflageShirt
+  name: camouflage shirt
+  description: A long-sleeve camouflage shirt paired with a classic pair of jeans.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/FalloutSuits/fudd_n14.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/FalloutSuits/fudd_n14.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitDesertUniform
+  name: desert uniform
+  description: A replica of vintage Solarian combat uniforms, for LARPing purposes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/FalloutSuits/desertbdu_n14.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/FalloutSuits/desertbdu_n14.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitFlannelBlackJeans
+  name: black flannel shirt and jeans
+  description: Not just any flannel, a flannel shirt that's black! Daring today, aren't we?
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/black_flannel_jeans_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/black_flannel_jeans_ee.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitFlannelBlackKhakis
+  name: black flannel shirt and khakis
+  description: A black flannel shirt with tan khaki pants, a smart pairing.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/black_flannel_khakis_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/black_flannel_khakis_ee.rsi

@@ -1,0 +1,36 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/tags.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: Tag
+  id: HandLabeler
+
+- type: Tag
+  id: Skirt
+
+- type: Tag
+  id: BeltSlotNotBelt #not a 'belt'
+
+- type: Tag
+  id: CartridgeSpecial # For the .38 special ammo and revolver
+
+- type: Tag
+  id: SpeedLoaderSpecial
+
+- type: Tag
+  id: BulletBB
+
+- type: Tag
+  id: MagazinePistolSpecial # For the .38 special ammo and pistol
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: Tag
+  id: ForensicBeltEquip
+
+- type: Tag
+  id: Gavel
+
+- type: Tag
+  id: GasPipeHalf #Craftable Musket
+
+- type: Tag
+  id: PaperSlip

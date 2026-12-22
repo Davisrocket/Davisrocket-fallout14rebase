@@ -1,0 +1,19 @@
+- type: entity
+  parent: ClothingBeltRevolver
+  id: MisfitsClothingBeltNewCanaanHolster
+  name: New Canaanite holster
+  description: A leather belt and holster, fit with the colours of New Canaan. It is capable of holding not only revolvers but .45 calibre sidearms.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Belt/newcanaanholster.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Belt/newcanaanholster.rsi
+  - type: Storage
+    whitelist:
+      tags:
+        - Sidearm
+        - SpeedLoader
+        - N14AmmoCell
+        - MisfitsPistol45
+      components:
+        - BallisticAmmoProvider

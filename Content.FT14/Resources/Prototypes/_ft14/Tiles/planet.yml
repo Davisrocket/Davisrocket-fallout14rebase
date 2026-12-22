@@ -1,0 +1,39 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Tiles/planet.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: tile
+  id: FloorLowDesert
+  name: tiles-low-desert-floor
+  sprite: /Textures/_ft14/Tiles/Planet/Desert/low_desert_ee.png
+  variants: 6
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+# Dug snow
+- type: tile
+  id: FloorSnowDug
+  name: tiles-snow-dug
+  sprite: /Textures/_ft14/Tiles/Planet/Snow/snow_dug_ee.png
+  edgeSpritePriority: 1
+  edgeSprites:
+    South: /Textures/_ft14/Tiles/Planet/Snow/snow_dug_double_edge_south_ee.png
+    East: /Textures/_ft14/Tiles/Planet/Snow/snow_dug_double_edge_east_ee.png
+    North: /Textures/_ft14/Tiles/Planet/Snow/snow_dug_double_edge_north_ee.png
+    West: /Textures/_ft14/Tiles/Planet/Snow/snow_dug_double_edge_west_ee.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepSnow
+  heatCapacity: 10000
+  weather: true
+  indestructible: true

@@ -1,0 +1,7 @@
+# #Cythisiax Added - Fallout14 shovels dig grass to dirt (fork Nyanotrasen Digging quality); names are in Wizden's tool-qualities.ftl.
+- type: tool
+  id: Digging
+  name: tool-quality-digging-name
+  toolName: tool-quality-digging-tool-name
+  spawn: Shovel
+  icon: { sprite: Objects/Tools/shovel.rsi, state: icon }

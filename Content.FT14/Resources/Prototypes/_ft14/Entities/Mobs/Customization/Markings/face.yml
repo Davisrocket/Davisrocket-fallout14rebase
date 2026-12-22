@@ -1,0 +1,12 @@
+- type: marking
+  id: warboypaint
+  bodyPart: Head
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/face.rsi
+    state: warboypaint

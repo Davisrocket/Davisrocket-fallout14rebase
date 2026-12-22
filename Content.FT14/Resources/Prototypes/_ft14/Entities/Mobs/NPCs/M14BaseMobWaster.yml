@@ -1,0 +1,89 @@
+- type: entity                   #Netural Human Npc
+  parent: [F14AppearanceHuman, BaseSpeciesMobOrganic]
+  id: N14BaseMobWaster
+  abstract: true
+  name: Wastelander
+  suffix: AI
+  components:
+    #- type: RandomHumanoidAppearance #wassuy disabled for now may cause confusion
+  - type: Special
+  - type: Damageable      # Misfits Add - Override from BaseMobSpeciesOrganic to prevent hunger/thirst damage
+  - type: Injurable
+    damageContainer: MisfitsNPCBiological
+  - type: NpcFactionMember
+    factions:
+    - Wastelander
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Critical
+      160: Dead
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      60: 0.8
+    #- type: Destructible
+  - type: PassiveDamage
+    allowedStates:
+    - Critical   # takes a bit to get out of crit, but if no one kills you and you don't lose all your blood, you live!
+    damageCap: 300   # makes it works with life giver
+    damage:
+      types:            #Wassuy changes, nerfed regen, not raiders so its alright for them to have it.
+        Blunt: -0.5
+        Slash: -0.5
+        Piercing: -0.5
+        Heat: -0.5
+        Cold: -0.5
+        Shock: -0.5
+        Caustic: -0.5
+        Asphyxiation: -1
+        Bloodloss: -4
+        Poison: -0.5
+        Radiation: -0.5
+  - type: Bloodstream   #Wassuy changes, cannot farm blood from netural/friendly npcs
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: WastelandBlood
+        Quantity: 100
+  - type: MindContainer
+  - type: InputMover
+  - type: MobMover
+  - type: ProximityNPC   # Misfits Add — sleep distant NPCs to reduce tick load
+  - type: NPCRetaliation   # Aggro on the attacker when damaged from any range
+  - type: HTN
+    rootTask:
+      task: N14RangedHostileCompound
+    blackboard:
+      NavInteract: !type:Bool true
+      NavClimb: !type:Bool true
+      NavPry: !type:Bool false
+      NavSmash: !type:Bool false
+      VisionRadius: !type:Single 10.5
+      MeleeRange: !type:Single 1.5
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: Punch
+    attackRate: 0.6667 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.5 seconds per attack
+    range: 1.5
+    angle: 30
+    animation: WeaponArcPunch
+    damage:
+      types:
+        Blunt: 15
+  - type: Carriable # fork parity: fireman carry
+  - type: Perishable
+    rotAfter: 3600   # Rots after an in-game day
+  - type: RotInto
+    entity: N14FoodMeatHuman   # and becomes a single chunk of meat.
+  - type: Butcherable  # kitchen spike (EE butcheringType: Spike)
+    spawned:
+    - id: N14FoodMeatHuman
+      amount: 4
+      prob: 0.75
+    - id: MaterialBones1
+      amount: 8
+      prob: 0.75
+    - id: TorsoSkeleton
+      amount: 1
+      prob: 0.75
+  - type: Sprite

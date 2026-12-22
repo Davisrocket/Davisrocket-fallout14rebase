@@ -1,0 +1,26 @@
+# #Cythisiax Added - digs the Enclave charge out of the brain stem. Only works while an EMP has it knocked out, only shows
+# up on people who carry one, and leaves lasting damage behind.
+
+- type: f14Surgery
+  id: F14SurgeryRemoveEnclaveCharge
+  name: f14-surgery-remove-enclave-charge
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Head
+  needsEnclaveCharge: true
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepClampOrganBleeders
+  - F14SurgeryStepRemoveEnclaveCharge
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRemoveEnclaveCharge
+  name: f14-surgery-step-remove-enclave-charge
+  popup: f14-surgery-step-remove-enclave-charge-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Hemostat
+  duration: 8
+  action: RemoveEnclaveCharge
+  scream: true

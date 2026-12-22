@@ -1,0 +1,24 @@
+<!-- #Cythisiax Added - ported from fork Content.Client/_Misfits/VaultDoorConsole/VaultDoorConsoleWindow.xaml -->
+<!-- #Cythisiax Edited - added x:Class and xmlns:x; StyleNano/UiTheme references replaced with plain colours. -->
+<DefaultWindow xmlns="https://spacestation14.io"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            x:Class="Content.Client._ft14.VaultDoorConsole.VaultDoorConsoleWindow"
+            Title="Vault-Tec Security Terminal"
+            MinSize="640 560">
+    <PanelContainer Name="ScreenPanel">
+        <BoxContainer Orientation="Vertical" SeparationOverride="4" Margin="8 8 8 8">
+            <RichTextLabel Name="FlavorLabel" />
+            <Label Name="StatusLabel" />
+            <Control MinSize="0 6" />
+            <BoxContainer Orientation="Horizontal" SeparationOverride="24">
+                <BoxContainer Name="ColumnAContainer" Orientation="Vertical" HorizontalExpand="True" />
+                <BoxContainer Name="ColumnBContainer" Orientation="Vertical" HorizontalExpand="True" />
+            </BoxContainer>
+            <Control MinSize="0 8" />
+            <Label Text="TERMINAL LOG:" />
+            <ScrollContainer VerticalExpand="True" MinSize="0 140">
+                <RichTextLabel Name="HistoryLabel" />
+            </ScrollContainer>
+        </BoxContainer>
+    </PanelContainer>
+</DefaultWindow>

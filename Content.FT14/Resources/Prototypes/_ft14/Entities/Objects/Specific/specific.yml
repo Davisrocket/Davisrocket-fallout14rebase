@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Objects/Specific/specific.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseItem
+  id: LegionnaireStandard
+  name: legionary banner
+  description: Honor, greatness, the heritage of the Legion.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/romanstandard_corvax.rsi
+    state: icon
+  - type: Item
+    size: Ginormous
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 25
+    soundHit:
+        collection: MetalThud

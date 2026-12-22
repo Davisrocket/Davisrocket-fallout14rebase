@@ -1,0 +1,24 @@
+# Misfits Augments — Retractable Blade Weapon Entity
+# Spawned in-hand by the retractable blades augment when deployed.
+
+- type: entity
+  id: MisfitsAugmentBlade
+  name: retractable blade
+  description: A razor-sharp blade extended from a cybernetic arm implant.
+  parent: BaseItem
+  components:
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 18
+        Piercing: 7
+    angle: 30
+    attackRate: 0.6667 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.5 seconds per attack
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Sprite
+    sprite: Objects/Weapons/Melee/armblade.rsi
+    state: icon
+  - type: Item
+    size: Small
+  - type: Unremoveable

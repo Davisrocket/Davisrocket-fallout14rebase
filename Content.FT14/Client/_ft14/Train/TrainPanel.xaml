@@ -1,0 +1,60 @@
+<!-- #Cythisiax Added - Train panel for the admin Staff tab. A line map of the stops with a button under each. -->
+<BoxContainer x:Class="Content.Client._ft14.Train.TrainPanel" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns="https://spacestation14.io"
+    xmlns:train="clr-namespace:Content.Client._ft14.Train"
+    Orientation="Vertical"
+    SeparationOverride="4"
+    HorizontalExpand="True">
+
+    <Label Text="{Loc train-panel-title}" StyleClasses="LabelHeading" />
+
+    <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+        <Label Text="{Loc train-panel-war-zone}" HorizontalExpand="True" Align="Center" />
+        <Label Text="{Loc train-panel-wendover}" HorizontalExpand="True" Align="Center" />
+        <Label Text="{Loc train-panel-glowing-sea}" HorizontalExpand="True" Align="Center" />
+        <Label Text="{Loc train-panel-mohave}" HorizontalExpand="True" Align="Center" /> <!-- #Cythisiax Added -->
+    </BoxContainer>
+
+    <train:TrainLineMap Name="LineMap" />
+
+    <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+        <BoxContainer HorizontalExpand="True">
+            <Button Name="WarZoneButton" Text="{Loc train-panel-send}" HorizontalExpand="True" HorizontalAlignment="Center" MinWidth="110" />
+        </BoxContainer>
+        <BoxContainer HorizontalExpand="True">
+            <Button Name="WendoverButton" Text="{Loc train-panel-send}" HorizontalExpand="True" HorizontalAlignment="Center" MinWidth="110" />
+        </BoxContainer>
+        <BoxContainer HorizontalExpand="True">
+            <Button Name="GlowingSeaButton" Text="{Loc train-panel-send}" HorizontalExpand="True" HorizontalAlignment="Center" MinWidth="110" />
+        </BoxContainer>
+        <!-- #Cythisiax Added - Mohave Valley, past the Glowing Sea -->
+        <BoxContainer HorizontalExpand="True">
+            <Button Name="MohaveButton" Text="{Loc train-panel-send}" HorizontalExpand="True" HorizontalAlignment="Center" MinWidth="110" />
+        </BoxContainer>
+    </BoxContainer>
+
+    <!-- #Cythisiax Added - the random town branch, hanging below Wendover with its button under it -->
+    <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+        <Control HorizontalExpand="True" />
+        <train:TrainBranchMap Name="BranchMap" HorizontalExpand="True" />
+        <Control HorizontalExpand="True" />
+        <Control HorizontalExpand="True" /> <!-- #Cythisiax Added - keeps the branch under Wendover with four stops -->
+    </BoxContainer>
+    <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+        <Control HorizontalExpand="True" />
+        <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+            <Label Text="{Loc train-panel-random-town}" Align="Center" />
+            <Button Name="RandomTownButton" Text="{Loc train-panel-send}" HorizontalAlignment="Center" MinWidth="110" />
+            <Label Name="TownsLeftLabel" StyleClasses="LabelSubText" Align="Center" />
+        </BoxContainer>
+        <Control HorizontalExpand="True" />
+        <Control HorizontalExpand="True" /> <!-- #Cythisiax Added -->
+    </BoxContainer>
+
+    <BoxContainer Orientation="Horizontal" SeparationOverride="8">
+        <Button Name="LoadButton" Text="{Loc train-panel-load}" MinWidth="180" Visible="False" />
+        <Label Name="StatusLabel" Text="{Loc train-panel-checking}" VerticalAlignment="Center" />
+    </BoxContainer>
+
+    <Label Name="NoteLabel" StyleClasses="LabelSubText" Visible="False" />
+</BoxContainer>

@@ -1,0 +1,396 @@
+- type: entity
+  name: machete
+  parent: Machete
+  id: N14Machete
+  description: A large, vicious looking blade.
+  components:
+  - type: Tag
+    tags:
+    - Melee
+  - type: EmbeddableProjectile
+    sound: /Audio/Weapons/star_hit.ogg
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 28
+        Piercing: 10
+    soundHit:
+      collection: N14BladeMediumSwing
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/machete.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/machete.rsi
+    state: icon
+  - type: Item
+    size: Normal
+    shape: # #Cythisiax Fixed - a Wizden parent now sets a shape; the fork's Normal default
+    - 0,0,1,1
+    sprite: _ft14/Objects/Weapons/Melee/machete.rsi
+  - type: StaticPrice
+    price: 30
+
+- type: entity
+  name: tribal machete
+  parent: N14Machete
+  id: N14TribalMachete
+  description: A tribal machete, made from the materials given by nature, this long blade has the perfect balance between tool and weapon.
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/tribal_machete.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/tribal_machete.rsi
+    state: icon
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 30
+        Piercing: 10
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 32
+        Piercing: 6
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/tribal_machete.rsi
+  - type: StaticPrice
+    price: 30
+
+- type: entity
+  name: scrap machete
+  parent: N14Machete
+  id: N14ScrapMachete
+  description: A makeshift long blade machete, not the sharpest blade but it can still cut some meat.
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/scrap_machete.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/scrap_machete.rsi
+    state: icon
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 16
+        Piercing: 5
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 32
+        Piercing: 4
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/scrap_machete.rsi
+  - type: StaticPrice
+    price: 15
+
+- type: entity
+  name: ripper
+  parent: N14Machete
+  id: N14ripper
+  description: A light one-handed chainsaw originally designed for the pre-war army sappers to clean selvatic and wooded paths, it also works well against flesh.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Scalpel: 0.5
+      BoneSaw: 0.75
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/ripper.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/ripper.rsi
+    state: icon
+  - type: EmbeddableProjectile
+    sound: /Audio/_ft14/Weapons/Melee/Swing/ripper.ogg
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 20
+        Piercing: 9
+  - type: MeleeWeapon
+    autoAttack: true
+    angle: 0
+    wideAnimationRotation: -135
+    attackRate: 4 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 0.25 seconds per attack
+    damage:
+      types:
+        Slash: 8
+        Piercing: 2
+        Structural: 27
+    soundHit:
+      path: /Audio/_ft14/Weapons/Melee/Swing/ripper.ogg
+  - type: Item
+    size: Large
+    sprite: _ft14/Objects/Weapons/Melee/ripper.rsi
+  - type: DisarmMalus
+  - type: RefillableSolution
+    solution: Welder
+  - type: Solution
+    id: Welder
+    solution:
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 300
+        maxVol: 300
+  - type: UseDelay
+    delay: 1
+  - type: Tool
+    qualities:
+    - Sawing
+    - Slicing
+    speedModifier: 3.0
+  - type: StaticPrice
+    price: 50
+
+- type: entity
+  name: Gorehew
+  parent: N14Machete
+  id: M14Gorehew
+  description: A well used ripper, caked in rust and gore. A sign of status among the 80s gang.
+  components:
+  - type: F14SurgeryTool
+    kinds:
+      Scalpel: 0.5
+      BoneSaw: 0.75
+    startSound:
+      path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/Gorehew.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/Gorehew.rsi
+    state: icon
+  - type: EmbeddableProjectile
+    sound: /Audio/_ft14/Weapons/Melee/Swing/ripper.ogg
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 25
+        Piercing: 11
+  - type: MeleeWeapon
+    autoAttack: true
+    angle: 0
+    wideAnimationRotation: -135
+    attackRate: 4 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 0.25 seconds per attack
+    damage:
+      types:
+        Slash: 10
+        Piercing: 4
+        Structural: 35
+    soundHit:
+      path: /Audio/_ft14/Weapons/Melee/Swing/ripper.ogg
+  - type: Item
+    size: Large
+    sprite: _ft14/Objects/Weapons/Melee/Gorehew.rsi
+  - type: DisarmMalus
+  - type: RefillableSolution
+    solution: Welder
+  - type: Solution
+    id: Welder
+    solution:
+        reagents:
+        - ReagentId: WeldingFuel
+          Quantity: 300
+        maxVol: 300
+  - type: UseDelay
+    delay: 1
+  - type: Tool
+    qualities:
+    - Sawing
+    - Slicing
+    speedModifier: 3.0
+  - type: StaticPrice
+    price: 50
+
+- type: entity
+  name: ceremonial sword
+  parent: N14Machete
+  id: N14CeremonialSword
+  description: "An impressive double-edged sword, this weapon's size and sharpness make you think it could cleave a man in two."
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/ceremonialsword.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/ceremonialsword.rsi
+    state: icon
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 32
+        Piercing: 18
+  - type: MeleeWeapon
+    attackRate: 1.1111 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 0.9 seconds per attack
+    damage:
+      types:
+        Slash: 40
+        Piercing: 15
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/ceremonialsword.rsi
+  - type: StaticPrice
+    price: 70
+
+- type: entity
+  name: chinese officer sword
+  parent: N14Machete
+  id: N14ChineseSword
+  description: "An impressive double-edged sword used by pre-war chinese officers, this weapon's size and sharpness make you think it could cleave a man in two."
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/chinesesword.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/chinesesword.rsi
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Slash: 32
+        Piercing: 18
+  - type: MeleeWeapon
+    attackRate: 1.1111 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 0.9 seconds per attack
+    damage:
+      types:
+        Slash: 40
+        Piercing: 15
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/chinesesword.rsi
+  - type: StaticPrice
+    price: 70
+
+- type: entity
+  name: longsword
+  parent: N14Machete
+  id: N14LongSword
+  description: You feel like you're in the medieval ages already...
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/long_sword.rsi
+    state: icon
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 40
+        Piercing: 8
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/long_sword.rsi
+  - type: StaticPrice
+    price: 70
+
+- type: entity
+  name: Sawtooth Sword
+  parent: N14Machete
+  id: N14TribalSword
+  description: Fashioned together from claws and teeth bound to an old piece of wood, this weapon is more used as a last resort when actual metal is in scarce supply for a tribe.
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Melee/tribal_sword.rsi
+    quickEquip: false
+    slots:
+    - Belt
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/tribal_sword.rsi
+    state: icon
+  - type: MeleeWeapon
+    damage:
+      types:
+        Piercing: 24
+        Slash: 18
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/tribal_sword.rsi
+    storedSprite: # #Cythisiax Fixed - showed the machete it inherits from while in a bag
+      sprite: _ft14/Objects/Weapons/Melee/tribal_sword.rsi
+      state: icon
+  - type: StaticPrice
+    price: 50
+
+- type: entity
+  name: waster katana
+  parent: N14Machete
+  id: N14WasterKatanaT1
+  description: A crudely made katana, this weapon is a simple blade with a simple hilt, but it can still cut through flesh and bone.
+  components:
+  - type: Tag
+    tags:
+    - WasterKatanaT1
+    - Melee
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/wasterkatanat1.rsi
+    state: icon
+  - type: MeleeWeapon
+    damage:
+      types:
+        Piercing: 25
+        Slash: 20
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/wasterkatanat1.rsi
+  - type: Construction
+    graph: N14WasterKatanaT1
+    node: wasterkatana1
+  - type: StaticPrice
+    price: 50
+
+- type: entity
+  name: superior waster katana
+  parent: N14Machete
+  id: N14WasterKatanaT2
+  description: A crudely made katana, this weapon is a simple blade with a simple hilt. This one appears upgraded with a better hilt and a sharper blade, making it more effective.
+  components:
+  - type: Tag
+    tags:
+    - WasterKatanaT2
+    - Melee
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/wasterkatanat2.rsi
+    state: icon
+  - type: MeleeWeapon
+    damage:
+      types:
+        Piercing: 30
+        Slash: 25
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    sprite: _ft14/Objects/Weapons/Melee/wasterkatanat2.rsi
+  - type: Construction
+    graph: N14WasterKatanaT2
+    node: wasterkatana2
+  - type: StaticPrice
+    price: 75

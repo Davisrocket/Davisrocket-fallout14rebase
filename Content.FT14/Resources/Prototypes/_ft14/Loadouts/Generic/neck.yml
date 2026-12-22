@@ -1,0 +1,455 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckHeadphones
+  dummyEntity: ClothingNeckHeadphones
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckHeadphones
+  items:
+    - ClothingNeckHeadphones
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckUnathiMantle
+  dummyEntity: ClothingNeckUnathiMantle
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckUnathiMantle
+  items:
+    - ClothingNeckUnathiMantle
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckScarfStripedOrange
+  dummyEntity: ClothingNeckScarfStripedOrange
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckScarfStripedOrange
+  items:
+    - ClothingNeckScarfStripedOrange
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckScarfStripedPurple
+  dummyEntity: ClothingNeckScarfStripedPurple
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckScarfStripedPurple
+  items:
+    - ClothingNeckScarfStripedPurple
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckScarfStripedZebra
+  dummyEntity: ClothingNeckScarfStripedZebra
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckScarfStripedZebra
+  items:
+    - ClothingNeckScarfStripedZebra
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckTieBowTie
+  dummyEntity: ClothingNeckTieBowTie
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckTieBowTie
+  items:
+    - ClothingNeckTieBowTie
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPrideLGBTPin
+  dummyEntity: ClothingNeckLGBTPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPrideLGBTPin
+  items:
+    - ClothingNeckLGBTPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPrideAromanticPin
+  dummyEntity: ClothingNeckAromanticPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPrideAromanticPin
+  items:
+    - ClothingNeckAromanticPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPrideAsexualPin
+  dummyEntity: ClothingNeckAsexualPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPrideAsexualPin
+  items:
+    - ClothingNeckAsexualPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPrideBisexualPin
+  dummyEntity: ClothingNeckBisexualPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPrideBisexualPin
+  items:
+    - ClothingNeckBisexualPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPrideGayPin
+  dummyEntity: ClothingNeckGayPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPrideGayPin
+  items:
+    - ClothingNeckGayPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPrideIntersexPin
+  dummyEntity: ClothingNeckIntersexPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPrideIntersexPin
+  items:
+    - ClothingNeckIntersexPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPrideLesbianPin
+  dummyEntity: ClothingNeckLesbianPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPrideLesbianPin
+  items:
+    - ClothingNeckLesbianPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPrideNonBinaryPin
+  dummyEntity: ClothingNeckNonBinaryPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPrideNonBinaryPin
+  items:
+    - ClothingNeckNonBinaryPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPridePansexualPin
+  dummyEntity: ClothingNeckPansexualPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPridePansexualPin
+  items:
+    - ClothingNeckPansexualPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsPrideTransPin
+  dummyEntity: ClothingNeckTransPin
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsPrideTransPin
+  items:
+    - ClothingNeckTransPin
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckCrucifixColorSaintPeter
+  dummyEntity: ClothingNeckCrucifixColorSaintPeter
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckCrucifixColorSaintPeter
+  items:
+    - ClothingNeckCrucifixColorSaintPeter
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckCrucifixGold
+  dummyEntity: ClothingNeckCrucifixGold
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckCrucifixGold
+  items:
+    - ClothingNeckCrucifixGold
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckCrucifixSilver
+  dummyEntity: ClothingNeckCrucifixSilver
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckCrucifixSilver
+  items:
+    - ClothingNeckCrucifixSilver
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckScapular
+  dummyEntity: ClothingNeckScapular
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckScapular
+  items:
+    - ClothingNeckScapular
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckBedsheetCosmos
+  dummyEntity: BedsheetCosmos
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Civilian
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckBedsheetCosmos
+  items:
+    - BedsheetCosmos
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckBedsheetRainbow
+  dummyEntity: BedsheetRainbow
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Civilian
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckBedsheetRainbow
+  items:
+    - BedsheetRainbow
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckBedsheetWhite
+  dummyEntity: BedsheetWhite
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Civilian
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckBedsheetWhite
+  items:
+    - BedsheetWhite
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckBedsheetNT
+  dummyEntity: BedsheetNT
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Civilian
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckBedsheetNT
+  items:
+    - BedsheetNT
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckNecklaceGold
+  dummyEntity: ClothingNeckNecklaceGold
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckNecklaceGold
+  items:
+    - ClothingNeckNecklaceGold
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckNecklaceSilver
+  dummyEntity: ClothingNeckNecklaceSilver
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutNeckNecklaceSilver
+  items:
+    - ClothingNeckNecklaceSilver
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true

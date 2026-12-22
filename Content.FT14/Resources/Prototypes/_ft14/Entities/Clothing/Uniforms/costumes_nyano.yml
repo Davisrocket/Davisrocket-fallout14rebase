@@ -1,0 +1,98 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/Uniforms/costumes.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingUniformBase
+  id: UniformJabroni
+  name: jabroni outfit
+  description: For artists, performance artists.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Costume/jabroni_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Costume/jabroni_nyano.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingCostumeNaota
+  name: turquoise hoodie and shorts
+  description: A hoodie with a small kangaroo pouch.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Costume/naota_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Costume/naota_nyano.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformDressRed
+  name: red dress
+  description: A voluminous, fancy red dress.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Costume/red_dress_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Costume/red_dress_nyano.rsi
+    femaleMask: NoMask
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformSwimsuitBlue
+  name: blue swimsuit
+  description: A form-fitting, hydrodynamic blue swimsuit.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Costume/swimsuit_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Costume/swimsuit_nyano.rsi
+    femaleMask: UniformTop
+
+## old schoolgirl uniforms
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformKendoHakama
+  name: hakama
+  description: An elegant black and blue hakama that could be worn for kendo or formal events.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Costume/hakama_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Costume/hakama_nyano.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformSchoolGakuranBlack
+  name: gakuran uniform
+  description: A sleek school uniform.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Costume/gakuran_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Costume/gakuran_nyano.rsi
+    femaleMask: NoMask
+
+## mnk
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformMNKUnderGarment
+  name: MNK under garment
+  description: MNK ensured comfort for the important bits.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Misc/under_garments_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Misc/under_garments_nyano.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformMNKTracksuitBlack
+  name: MNK black tracksuit
+  description: A set of light MNK athletic clothing.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Misc/tracksuit_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Misc/tracksuit_nyano.rsi
+    femaleMask: NoMask

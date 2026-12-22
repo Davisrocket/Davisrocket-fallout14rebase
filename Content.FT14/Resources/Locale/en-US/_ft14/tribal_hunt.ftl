@@ -1,0 +1,53 @@
+# #Cythisiax Changed - hunt rework, unused keys dropped and the window reads the pool numbers
+action-name-tribal-start-hunt = Begin Hunt Rite
+action-desc-tribal-start-hunt = Declare a tribal hunt and open a 2 minute join-up call. The legendary beast comes for the rite.
+action-name-tribal-start-minor-hunt = Call a Hunt
+action-desc-tribal-start-minor-hunt = Call a hunt for the tribe. The more hunters join, the bigger the prey.
+action-name-tribal-toggle-hunt-gui = Tribal Hunt Tracker
+action-desc-tribal-toggle-hunt-gui = Open or close the tribal hunt tracker.
+
+tribal-hunt-popup-cannot-lead = Only a tribal elder may begin the hunt rite.
+tribal-hunt-popup-cannot-start-minor = Only tribal members may call a hunt.
+tribal-hunt-popup-already-active = A hunt is already active.
+tribal-hunt-popup-not-tribe = Only tribal members can join the hunt.
+tribal-hunt-popup-complete = The hunt is complete. The tribe is blessed with speed for {$seconds} seconds.
+tribal-hunt-popup-failed = The hunt failed. No blessing was earned.
+tribal-hunt-popup-join-closed = Join-up is closed for this hunt.
+tribal-hunt-popup-already-joined = You are already in the war party.
+tribal-hunt-popup-resting = The prey is scattered. The next hunt can be called in {$seconds}s.
+
+tribal-hunt-gui-title = Tribal Hunt Tracker
+tribal-hunt-gui-header = War Party Hunt Feed
+tribal-hunt-gui-subheader = Live war party coordination and scout marks.
+tribal-hunt-gui-banner = TRIBAL HUNT JOIN-UP ACTIVE
+tribal-hunt-gui-banner-hint = Use the tracker button to open or close this window.
+tribal-hunt-gui-status = Status
+tribal-hunt-gui-progress = Progress
+tribal-hunt-gui-party-size = War Party
+tribal-hunt-gui-coordinates = The Trail
+tribal-hunt-gui-coordinates-hint = Which way the prey is, from where you stand
+tribal-hunt-gui-progress-value = {$offered} / {$required}
+tribal-hunt-gui-progress-pending = Awaiting quarry...
+tribal-hunt-gui-party-size-value = {$count} hunters
+tribal-hunt-gui-remaining-value = {$seconds}s left
+tribal-hunt-gui-prey-value = Prey is {$prey}
+tribal-hunt-gui-reward-value = Reward is {$percent}% speed for {$seconds} seconds
+tribal-hunt-gui-beast-progress = {$count} of {$needed} hunters for the legendary beast
+tribal-hunt-gui-coordinate-pending = Awaiting fresh scout mark...
+tribal-hunt-gui-status-gathering = A hunt has been called. Join-up is open.
+tribal-hunt-gui-status-active = Hunt in progress. Track and kill the {$prey}.
+tribal-hunt-gui-status-idle = No active hunt.
+tribal-hunt-gui-join-button = Join War Party
+tribal-hunt-gui-joined-button = Joined
+
+tribal-hunt-trail = {$direction}, about {$paces} paces
+tribal-hunt-trail-close = The prey is right here!
+tribal-hunt-trail-lost = The trail is lost.
+tribal-hunt-dir-0 = North
+tribal-hunt-dir-1 = North east
+tribal-hunt-dir-2 = East
+tribal-hunt-dir-3 = South east
+tribal-hunt-dir-4 = South
+tribal-hunt-dir-5 = South west
+tribal-hunt-dir-6 = West
+tribal-hunt-dir-7 = North west

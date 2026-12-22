@@ -1,0 +1,10 @@
+<!-- #Cythisiax Added - Standalone window hosting the Raid Requests admin control, opened by the raidadmin console command. -->
+<controls:FancyWindow xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Content.Client._ft14.RaidRequest.UI.RaidRequestAdminWindow" xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc raid-request-admin-window-title}"
+                      SetSize="760 520"
+                      MinSize="600 400">
+
+    <BoxContainer Name="Body" Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True"/>
+
+</controls:FancyWindow>

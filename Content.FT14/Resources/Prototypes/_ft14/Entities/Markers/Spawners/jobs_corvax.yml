@@ -1,0 +1,93 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Markers/Spawners/jobs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: SpawnPointJobBase
+  id: N14SpawnPointCenturion
+  name: legion centurion
+  components:
+  - type: SpawnPoint
+    job_id: CaesarLegionCenturion
+  - type: Sprite
+    sprite: _ft14/Markers/jobs_corvax.rsi
+    layers:
+      - state: green
+      - state: centurion
+
+- type: entity
+  id: N14SpawnPointForgemaster
+  parent: N14SpawnPointCenturion
+  name: legion forgemaster
+  components:
+  - type: SpawnPoint
+    job_id: CaesarLegionForgemaster
+  - type: Sprite
+    layers:
+      - state: green
+      - state: dean
+
+- type: entity
+  id: N14SpawnPointTownsfolkTownShopkeeperHelper
+  parent: N14SpawnPointTownsfolkTownsperson
+  name: town shopkeeper helper
+  components:
+  - type: SpawnPoint
+    job_id: TownShopkeeperHelper
+  - type: Sprite
+    layers:
+      - state: green
+      - state: shopkeeper
+
+#Misfits Change /Comment-out/: Inquisitor spawn point removed — no Inquisitor role in Misfits.
+#- type: entity
+#  id: N14SpawnPointBoSMidInquisitor
+#  parent: N14SpawnPointBoSMidPaladin
+#  name: Brotherhood Senior Paladin
+#  components:
+#  - type: SpawnPoint
+#    job_id: BoSMidPaladin
+#  - type: Sprite
+#    sprite: _ft14/Markers/jobs_corvax.rsi
+#    layers:
+#      - state: green
+#      - state: inquisitor
+
+- type: entity
+  id: SpawnPointCaesarLegionCitizen
+  parent: SpawnPointJobBase
+  name: Legion civilian
+  components:
+  - type: SpawnPoint
+    job_id: CaesarLegionCitizen
+  - type: Sprite
+    sprite: _ft14/Markers/jobs_corvax.rsi
+    layers:
+      - state: green
+      - state: slave
+
+- type: entity
+  id: SpawnPointCaesarLegionTrader
+  parent: SpawnPointJobBase
+  name: Legion trader
+  components:
+  - type: SpawnPoint
+    job_id: CaesarLegionTrader
+  - type: Sprite
+    sprite: _ft14/Markers/jobs_corvax.rsi
+    layers:
+      - state: green
+      - state: slave
+
+#Misfits Change /Comment-out/: Washington BoS Corvax spawner removed — job no longer exists.
+#- type: entity
+#  id: SpawnPointBoSMidSerf
+#  parent: SpawnPointJobBase
+#  name: Brotherhood Initiate
+#  components:
+#  - type: SpawnPoint
+#    job_id: BoSWashingtonInitiate
+#  - type: Sprite
+#    sprite: _ft14/Markers/jobs_corvax.rsi
+#    layers:
+#      - state: green
+#      - state: serf

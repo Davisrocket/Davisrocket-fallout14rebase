@@ -1,0 +1,24 @@
+# #Cythisiax Edited - loadouts.py: EE characterItemGroup -> Wizden loadoutGroup
+- type: loadoutGroup
+  id: N14LoadoutSmokeables
+  name: f14-loadout-group-N14LoadoutSmokeables
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+    - N14LoadoutItemCigsSalem
+    - N14LoadoutItemCigsKool
+    - N14LoadoutItemCigsMarlboro
+    - N14LoadoutItemCigsWinston
+    - N14LoadoutItemCigsCustom
+    - N14LoadoutItemCigsRepublics
+    - N14LoadoutItemCigsLuckyStrike
+    - MisfitsLoadoutTownPipe
+- type: loadoutGroup
+  id: N14LoadoutLighters
+  name: f14-loadout-group-N14LoadoutLighters
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+    - N14LoadoutItemLighter
+    - N14LoadoutItemLighterCheap
+    - N14LoadoutItemMatches

@@ -1,0 +1,201 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Objects/Consumable/Food/Containers/lunchbox.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: LunchboxGeneric
+  parent: [BoxCardboard, BaseBagOpenClose]
+  name: lunchbox
+  description: For on-the-go meal carrying needs.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Storage/lunchbox_deltav.rsi
+    layers:
+    - state: generic
+    - state: generic-open
+      map: ["openLayer"]
+  - type: Item
+    size: Large
+    shape:
+    sprite: _ft14/Objects/Storage/lunchbox_deltav.rsi
+    heldPrefix: generic
+  - type: Storage
+    maxItemSize: Normal
+    grid:
+    - 0,0,1,2
+    - 1,0,3,2
+    - 4,0,4,2
+  - type: PhysicalComposition
+    materialComposition:
+      Plastic: 100
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 5.5
+    angle: 80.5
+    soundHit:
+      path: "/Audio/Weapons/click.ogg"
+  - type: DamageOtherOnHit
+    staminaCost: 6
+    damage:
+      types:
+        Blunt: 5.5
+  - type: StaticPrice # #Cythisiax Fixed - at least its materials' worth under Wizden parents/prices
+    price: 20
+
+- type: entity
+  parent: LunchboxGeneric
+  id: LunchboxGenericFilledRandom
+  suffix: Filled, Random
+  name: pre-packed lunchbox
+  description: Packed with love.
+  components:
+  - type: StaticPrice # #Cythisiax Fixed - at least its materials' worth under Wizden parents/prices
+    price: 20
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: PaperWrittenNoteFromMumGeneric
+          prob: 0.1
+        - !type:GroupSelector
+          children:
+          - id: FoodPizzaArnoldSlice
+            amount: 2
+            weight: 0.2
+          - id: FoodBurgerCheese
+            weight: 0.2
+          - id: FoodCarrot
+            weight: 0.2
+          - id: FoodMothCapreseSalad
+            weight: 0.2
+          - id: FoodEggBoiled
+            weight: 0.2
+        - !type:GroupSelector
+          children:
+          - id: DrinkJuiceOrangeJuicebox
+            weight: 0.15
+          - id: DrinkJuicePineappleJuicebox
+            weight: 0.15
+          - id: DrinkJuiceAppleJuicebox
+            weight: 0.15
+          - id: DrinkJuiceGrapeJuicebox
+            weight: 0.15
+          - id: DrinkChocolateJuicebox
+            weight: 0.15
+          - id: DrinkWaterBottleFull
+            weight: 0.15
+        - !type:GroupSelector
+          children:
+          - id: FoodSnackCheesie
+            weight: 0.15
+          - id: FoodSnackBoritos
+            weight: 0.15
+          - id: FoodSnackChips
+            weight: 0.15
+          - id: FoodSnackPistachios
+            weight: 0.15
+          - id: FoodSnackChocolate
+            weight: 0.15
+          - id: FoodSnackSus
+            weight: 0.15
+          - id: FoodMothMoffin
+            weight: 0.05
+          - id: FoodMothMothmallowSlice
+            weight: 0.05
+          - id: FoodApple
+            weight: 0.15
+          - id: FoodBanana
+            weight: 0.15
+
+- type: entity
+  parent: LunchboxGeneric
+  id: LunchboxGenericFilledHealthy
+  suffix: Filled, Healthy
+  name: pre-packed lunchbox
+  description: Packed with healthy love.
+  components:
+  - type: StaticPrice # #Cythisiax Fixed - at least its materials' worth under Wizden parents/prices
+    price: 20
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DrinkWaterBottleFull
+        - id: PaperWrittenNoteFromMumHealthy
+          prob: 0.1
+        - !type:GroupSelector
+          children:
+          - id: FoodCarrot
+            weight: 0.5
+          - id: FoodMothCapreseSalad
+            weight: 0.5
+          - id: FoodEggBoiled
+            weight: 0.25
+        - !type:GroupSelector
+          children:
+          - id: FoodApple
+            weight: 0.5
+          - id: FoodBanana
+            weight: 0.5
+
+- type: entity
+  parent: LunchboxGeneric
+  id: LunchboxMedical
+  suffix: Medical
+  components:
+  - type: StaticPrice # #Cythisiax Fixed - at least its materials' worth under Wizden parents/prices
+    price: 20
+  - type: Sprite
+    layers:
+    - state: medical
+    - state: medical-open
+      map: ["openLayer"]
+  - type: Item
+    heldPrefix: medical
+
+- type: entity
+  parent: LunchboxGenericFilledRandom
+  id: LunchboxMedicalFilledRandom
+  suffix: Medical, Filled, Random
+  components:
+  - type: StaticPrice # #Cythisiax Fixed - at least its materials' worth under Wizden parents/prices
+    price: 20
+  - type: Sprite
+    layers:
+    - state: medical
+    - state: medical-open
+      map: ["openLayer"]
+  - type: Item
+    heldPrefix: medical
+
+- type: entity
+  parent: LunchboxGeneric
+  id: LunchboxLogistics
+  suffix: Logistics
+  components:
+  - type: StaticPrice # #Cythisiax Fixed - at least its materials' worth under Wizden parents/prices
+    price: 20
+  - type: Sprite
+    layers:
+    - state: logistics
+    - state: logistics-open
+      map: ["openLayer"]
+  - type: Item
+    heldPrefix: logistics
+
+- type: entity
+  parent: LunchboxGeneric
+  id: LunchboxSyndicate
+  suffix: Syndicate
+  components:
+  - type: StaticPrice # #Cythisiax Fixed - at least its materials' worth under Wizden parents/prices
+    price: 20
+  - type: Sprite
+    layers:
+    - state: syndicate
+    - state: syndicate-open
+      map: ["openLayer"]
+  - type: Item
+    heldPrefix: syndicate

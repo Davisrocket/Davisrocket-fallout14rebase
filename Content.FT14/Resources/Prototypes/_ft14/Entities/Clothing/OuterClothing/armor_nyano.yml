@@ -1,0 +1,38 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/OuterClothing/armor.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterArmorGladiator
+  name: gladiator armor
+  description: A good old set of boiled leather armor fit with buckles, belts, and a decorated pauldron. Are you not entertained?
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/gladiator_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/gladiator_nyano.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.9
+        Slash: 0.9
+        Piercing: 0.8
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterArmorKendoBogu
+  name: bogu
+  description: A set of armor used in Kendo. It covers the waist, torso, and hands. 
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/bogu_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/bogu_nyano.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.75
+        Slash: 0.9
+  - type: ClothingSpeedModifier
+    walkModifier: 0.95
+    sprintModifier: 0.85

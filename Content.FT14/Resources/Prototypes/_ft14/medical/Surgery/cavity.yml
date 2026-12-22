@@ -1,0 +1,34 @@
+# #Cythisiax Added - hiding an item in the chest, stage 4.
+
+# Both steps in one surgery: it offers whichever the chest is ready for.
+- type: f14Surgery
+  id: F14SurgeryCavityImplant
+  name: f14-surgery-cavity-implant
+  requirement: F14SurgeryOpenRibcage
+  parts:
+  - Torso
+  steps:
+  - F14SurgeryStepInsertItem
+  - F14SurgeryStepRemoveItem
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertItem
+  name: f14-surgery-step-insert-item
+  popup: f14-surgery-step-insert-item-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  duration: 4
+  action: InsertCavityItem
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRemoveItem
+  name: f14-surgery-step-remove-item
+  popup: f14-surgery-step-remove-item-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  duration: 4
+  action: RemoveCavityItem
+  scream: true

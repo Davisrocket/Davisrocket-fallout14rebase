@@ -1,0 +1,95 @@
+- type: marking
+  id: tribalpaintstripe
+  bodyPart: Head
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintstripe
+
+- type: marking
+  id: tribalpaintprongs
+  bodyPart: Head
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintprongs
+
+- type: marking
+  id: tribalpainttears
+  bodyPart: Head
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpainttears
+
+- type: marking
+  id: tribalpaintwhitestripe
+  bodyPart: Head
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintwhitestripe
+
+- type: marking
+  id: tribalpaintclaw
+  bodyPart: Chest
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintclaw
+
+- type: marking
+  id: tribalpaintlizard
+  bodyPart: Chest
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintlizard
+
+- type: marking
+  id: tribalpaintspider
+  bodyPart: Chest
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintspider
+
+- type: marking
+  id: tribalpaintcazador
+  bodyPart: Chest
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintcazador
+
+- type: marking
+  id: tribalpaintarmwrap_l_arm
+  bodyPart: LArm
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintarmwrap_l_arm
+
+- type: marking
+  id: tribalpaintarmwrap_r_arm
+  bodyPart: RArm
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintarmwrap_r_arm
+
+- type: marking
+  id: tribalpaintlegwrap_l_leg
+  bodyPart: LLeg
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintlegwrap_l_leg
+
+- type: marking
+  id: tribalpaintlegwrap_r_leg
+  bodyPart: RLeg
+  groupWhitelist: [Human] # #Cythisiax Edited - EE speciesRestriction [Human, Ghoul]; ghouls use the Human markings group
+  sprites:
+  - sprite: _ft14/Mobs/Customization/tribal_warpaint.rsi
+    state: tribalpaintlegwrap_r_leg

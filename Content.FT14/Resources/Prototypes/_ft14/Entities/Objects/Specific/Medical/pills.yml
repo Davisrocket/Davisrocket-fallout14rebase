@@ -1,0 +1,44 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Specific/Medical/pills.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: mindbreaker toxin
+  parent: Pill
+  id: PillMindbreakerToxin
+  description: Removes psionics when ingested. Mildly poisonous.
+  components:
+  - type: Solution
+    solution:
+      maxVol: 20
+      reagents:
+      - ReagentId: MindbreakerToxin
+        Quantity: 20
+  # #Misfits Removed - GuideHelp: guide entries not present in Nuclear-14 (Mindbreaking)
+
+- type: entity
+  name: chloral-hydrate
+  parent: Pill
+  id: PillChloralHydrate
+  description: A powerful sedative.
+  components:
+  - type: Solution
+    solution:
+      maxVol: 20
+      reagents:
+      - ReagentId: ChloralHydrate
+        Quantity: 20
+
+- type: entity
+  parent: PillCanister
+  id: PillCanisterChloralHydrate
+  suffix: ChloralHydrate, 5
+  components:
+  - type: Label
+    localizedLabel: ft14-label-chloral-hydrate-20u # #Cythisiax Edited - was currentLabel: chloral-hydrate 20u
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: PillChloralHydrate
+          amount: 5

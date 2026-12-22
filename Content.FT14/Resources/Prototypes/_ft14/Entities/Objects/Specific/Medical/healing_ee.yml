@@ -1,0 +1,67 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Specific/Medical/healing.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: Bloodpack
+  id: Bloodpack10Lingering
+  suffix: 10, Lingering
+  components:
+  - type: Stack
+    lingering: true
+
+- type: entity
+  id: Ointment10Lingering
+  parent: Ointment
+  suffix: 10, Lingering
+  components:
+  - type: Stack
+    lingering: true
+    count: 10
+
+- type: entity
+  id: Brutepack10Lingering
+  parent: Brutepack
+  suffix: 10, Lingering
+  components:
+  - type: Stack
+    lingering: true
+    count: 10
+
+- type: entity
+  id: Gauze10Lingering
+  parent: Gauze
+  suffix: 10, Lingering
+  components:
+  - type: Stack
+    lingering: true
+    count: 1
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  suffix: Pax 10u
+  parent: Pill
+  id: PillPax
+  components:
+  - type: Label
+    localizedLabel: ft14-label-pax-10u # #Cythisiax Edited - was currentLabel: pax 10u
+  - type: Solution
+    solution:
+      maxVol: 20
+      reagents:
+      - ReagentId: Pax
+        Quantity: 10
+
+- type: entity
+  parent: PillCanister
+  id: PillCanisterPax
+  suffix: Pax, 5
+  components:
+  - type: Label
+    localizedLabel: ft14-label-pax-10u # #Cythisiax Edited - was currentLabel: Pax 10u
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: PillPax
+          amount: 5

@@ -1,0 +1,94 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Uniforms/base_clothinguniforms.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  abstract: true
+  parent: UnsensoredClothingUniformBase
+  id: UnsensoredClothingUniformEnvirosuitBase
+  components:
+  - type: Clothing
+    equipDelay: 0.4
+    unequipDelay: 0.6 # Slightly higher delay to protect against accidental unequips
+    femaleMask: NoMask
+  - type: SelfExtinguisher
+    cooldown: 100
+    requiresIgniteFromGasImmune: true
+    sound:
+      path: /Audio/Effects/extinguish.ogg
+  - type: LimitedCharges
+    maxCharges: 4
+    charges: 4
+  - type: Armor
+    modifiers:
+      coefficients:
+        Caustic: 0.85
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+    - PlasmamanSafe
+  - type: ClothingRequiredStepTriggerImmune
+    slots: WITHOUT_POCKET
+  # #Misfits Removed - GuideHelp: guide entry not present in Nuclear-14 (Plasmaman)
+
+- type: entity
+  abstract: true
+  parent: UnsensoredClothingUniformEnvirosuitBase
+  id: ClothingUniformEnvirosuitBase
+  components:
+  - type: SuitSensor
+  - type: DeviceNetwork
+    deviceNetId: Wireless
+    transmitFrequencyId: SuitSensor
+  - type: WirelessNetwork
+    range: 1200
+  - type: StationLimitedNetwork
+
+- type: entity
+  abstract: true
+  parent: UnsensoredClothingUniformEnvirosuitBase
+  id: UnsensoredClothingUniformEnvirosuitCustomBase
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Envirosuits/custom_ee.rsi
+    layers:
+    - state: icon
+      color: "#FFFFFF"
+    - state: accent-icon
+      color: "#FF0000"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#FFFFFF"
+      - state: accent-inhand-left
+        color: "#FF0000"
+      right:
+      - state: inhand-right
+        color: "#FFFFFF"
+      - state: accent-inhand-right
+        color: "#FF0000"
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Envirosuits/custom_ee.rsi
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#FFFFFF"
+      - state: accent-equipped-INNERCLOTHING
+        color: "#FF0000"
+      - state: loweraccent-equipped-INNERCLOTHING
+        color: "#FF0000"
+      - state: soles-equipped-INNERCLOTHING
+        color: "#bababa" # Recommended default soles color
+
+- type: entity
+  abstract: true
+  parent: UnsensoredClothingUniformEnvirosuitCustomBase
+  id: ClothingUniformEnvirosuitCustomBase
+  components:
+  - type: SuitSensor
+  - type: DeviceNetwork
+    deviceNetId: Wireless
+    transmitFrequencyId: SuitSensor
+  - type: WirelessNetwork
+    range: 1200
+  - type: StationLimitedNetwork

@@ -1,0 +1,41 @@
+# #Cythisiax Added - the robot bodies a faction robot can pick from after spawning
+# Every robot is here except the C-27s, the ZAX models and the Sentry Bot. #Cythisiax Edited - C-27s moved to the Brotherhood, NCR and Enclave slots, the Sentry Bot stays Enclave only.
+# The player picks from this list before they spawn, the first one is picked to start with. #Cythisiax Edited - the pick now happens before spawning
+# markOffset is where the faction badge sits on that body, in tiles from the middle of the sprite.
+
+- type: robotSlot
+  id: RobotSlotStandard
+  abstract: true
+  markRsi: /Textures/_ft14/Mobs/Silicon/robot_faction_marks.rsi
+  choices:
+  - species: RobotProtectron
+    markOffset: 0, 0.09375
+  - species: RobotProtectronPolice
+    markOffset: 0, 0.09375
+  - species: RobotProtectronBuilder
+    markOffset: 0, 0.09375
+  - species: RobotProtectronFire
+    markOffset: 0, 0.09375
+  - species: RobotMrHandy
+    markOffset: 0, 0.15625
+  - species: RobotMrGutsy
+    markOffset: 0, 0.15625
+  - species: RobotAssaultron
+    markOffset: 0, 0.09375
+  - species: RobotAssaultronTesla
+    markOffset: 0, 0.09375
+  - species: RobotRobobrain
+    markOffset: 0, 0.09375
+  - species: RobotRobobrainLaser
+    markOffset: 0, 0.09375
+  - species: RobotSecuritron
+    markOffset: 0, 0.1875
+  - species: RobotSecuritronBlue
+    markOffset: 0, 0.1875
+  - species: RobotSecuritronBrown
+    markOffset: 0, 0.1875
+  - species: RobotSecuritronRed
+    markOffset: 0, 0.1875
+  - species: RobotSecuritronYellow
+    markOffset: 0, 0.1875
+  # #Cythisiax Removed - C-27s are only offered to the Brotherhood, NCR and Enclave robot slots now

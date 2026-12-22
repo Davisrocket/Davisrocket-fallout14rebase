@@ -1,0 +1,103 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Catalog/Fills/Boxes/ammunition.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# pending-ref: - type: entity
+# pending-ref:   name: box of soulbreaker cartridges
+# pending-ref:   parent: BaseAmmoProvider
+# pending-ref:   id: BoxShellSoulbreaker
+# pending-ref:   description: A box full of anti-psionic soulbreaker cartridges, designed for riot shotguns.
+# pending-ref:   components:
+# pending-ref:     - type: BallisticAmmoProvider
+# pending-ref:       proto: ShellSoulbreaker
+# pending-ref:       capacity: 12
+# pending-ref:     - type: Sprite
+# pending-ref:       layers:
+# pending-ref:         - state: boxwide
+# pending-ref:         - state: shellslug
+# pending-ref:   # #Misfits Removed - GuideHelp: guide entries not present in Nuclear-14 (Mindbreaking)
+
+# pending-ref:       sprite: _ft14/Overlay/Objects/Storage/boxes.rsi
+
+- type: entity
+  name: box of .45 magnum Universal magazines
+  parent: BoxMagazine
+  id: BoxMagazineUniversalMagnum
+  description: A box full of .45 magnum magazines.
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: MagazineUniversalMagnum
+              amount: 6
+    - type: Storage
+      maxItemSize: Small
+      grid:
+        - 0,0,3,2
+      whitelist:
+        components:
+          - BallisticAmmoProvider
+
+- type: entity
+  name: box of .45 magnum Universal (practice) magazines
+  parent: BoxMagazine
+  id: BoxMagazineUniversalMagnumPractice
+  description: A box full of .45 magnum practice magazines.
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: MagazineUniversalMagnumPractice
+              amount: 6
+    - type: Storage
+      maxItemSize: Small
+      grid:
+        - 0,0,3,2
+      whitelist:
+        components:
+          - BallisticAmmoProvider
+
+- type: entity
+  name: box of .45 magnum Universal (rubber) magazines
+  parent: BoxMagazine
+  id: BoxMagazineUniversalMagnumRubber
+  description: A box full of .45 magnum rubber magazines.
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: MagazineUniversalMagnumRubber
+              amount: 6
+    - type: Storage
+      maxItemSize: Small
+      grid:
+        - 0,0,3,2
+      whitelist:
+        components:
+          - BallisticAmmoProvider
+
+- type: entity
+  name: box of .30 rifle speed loaders
+  parent: BoxMagazine
+  id: BoxSpeedLoaderLightRifle
+  description: A box full of .30 rifle speed loaders.
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: SpeedLoaderLightRifle
+              amount: 6
+    - type: Storage
+      maxItemSize: Small
+      grid:
+        - 0,0,3,2
+      whitelist:
+        tags:
+          - SpeedLoaderRifle

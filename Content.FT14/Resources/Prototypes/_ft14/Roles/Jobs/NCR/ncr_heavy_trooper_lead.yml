@@ -1,0 +1,74 @@
+# #Misfits Add - NCR Heavy Trooper Lead, the heavy-weapons leadership billet.
+
+- type: job
+  id: NCRHeavyTrooperLead
+  tier: NCRANCO # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false
+  jobWhitelistBypassesRoleTimers: true
+  weight: 46 # immediately above NCR Heavy Trooper, below the Squad Leader
+  showBorder: true
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-ncr-heavy-trooper-lead
+  overwatchCategory: OverwatchNcrNcos
+  description: job-description-ncr-heavy-trooper-lead
+  playTimeTracker: NCRHeavyTrooperLead
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement
+    department: NCR
+    time: 16h
+  - !type:CharacterLogicOrRequirement
+    requirements:
+    - !type:RoleTimeRequirement
+      role: NCRPlatoonLeader
+      time: 4h
+    - !type:RoleTimeRequirement
+      role: NCRHeavyTrooper
+      time: 4h
+  startingGear: NCRHeavyTrooperLeadGear
+  icon: "JobIconNcrSpec"
+  supervisors: job-supervisors-ncr-sergeant
+  alwaysUseSpawner: true
+  access:
+  - NCR
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - NCR
+    - type: PowerArmorProficiency   # #Misfits Add - Heavy Trooper Leads can operate their T-51 immediately.
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins: # #Cythisiax Edited - NCO ranks only, warrant ranks belong to the officer jobs
+    - {pin: ClothingNeckPinNCRStaffSergeant}
+    - {pin: ClothingNeckPinNCRSergeant1st, hours: 20}
+    - {pin: ClothingNeckPinNCRMasterSergeant, hours: 40}
+
+- type: playTimeTracker
+  id: NCRHeavyTrooperLead
+
+- type: startingGear
+  id: NCRHeavyTrooperLeadGear
+  equipment:
+    wallet: N14Wallet
+    ears: N14ClothingHeadsetNCR
+    back: N14ClothingBackpackNCR
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: MisfitsNCRHeavyTrooperLeadPowerArmorT51
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own boots and the old ones blocked that slot
+    belt: ClothingBeltNCR
+    pocket1: NCRHeavyTrooperLeadLoadoutKits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away
+    pocket2: RadioHandheld
+    id: N14IDNCRDogtagWS
+  innerClothingSkirt: N14ClothingOfficerUniformNCRDesert
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryNCR

@@ -1,0 +1,101 @@
+- type: entity
+  id: N14WallmountFireHydrant
+  name: fire hydrant
+  description: A wall mounted hydrant for putting out large fires.
+  placement:
+    mode: SnapgridCenter
+  components:
+    - type: WallMount
+      arc: 360
+    - type: Transform
+      anchored: true
+    - type: Clickable
+    - type: InteractionOutline
+    - type: Sprite
+      sprite: _ft14/Structures/Wallmounts/hydrant.rsi
+      snapCardinals: true
+      drawdepth: Overdoors
+      layers:
+        - state: frame
+        - state: closed
+          map: ["enum.OpenableVisuals.Layer"]
+        - state: closed # N14:TODO: Add this state
+          map: ["enum.ItemCabinetVisuals.Layer"]
+          visible: true
+    - type: Openable
+      sound:
+        path: /Audio/Machines/machine_switch.ogg
+      closeSound:
+        path: /Audio/Machines/machine_switch.ogg
+    - type: ItemCabinet
+    - type: Appearance
+    - type: ItemSlots
+      slots:
+        ItemCabinet:
+          ejectOnInteract: true
+    - type: ContainerContainer
+      containers:
+        ItemCabinet: !type:ContainerSlot
+    - type: Damageable
+      damageModifierSet: Metallic
+    - type: Injurable
+      damageContainer: Inorganic
+    - type: Destructible
+      f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+        - trigger: !type:DamageTrigger
+            damage: 80
+          behaviors:
+            - !type:DoActsBehavior
+              acts: ["Destruction"]
+        - trigger: !type:DamageTrigger
+            damage: 40
+          behaviors:
+            - !type:EmptyAllContainersBehaviour
+            - !type:DoActsBehavior
+              acts: ["Destruction"]
+            - !type:PlaySoundBehavior
+              sound:
+                collection: MetalBreak
+
+  parent: BaseItemCabinet
+
+- type: entity
+  id: N14WallmountFireHydrantOpen
+  parent: N14WallmountFireHydrant
+  suffix: Open
+  components:
+    - type: Openable
+      sound:
+        path: /Audio/Machines/machine_switch.ogg
+      closeSound:
+        path: /Audio/Machines/machine_switch.ogg
+      opened: true
+    - type: ItemCabinet
+
+- type: entity
+  parent: N14WallmountFireHydrant
+  id: N14WallmountFireHydrantOld
+  components:
+    - type: Sprite
+      sprite: _ft14/Structures/Wallmounts/hydrantold.rsi
+      snapCardinals: true
+      layers:
+        - state: frame
+        - state: closed
+          map: ["enum.OpenableVisuals.Layer"]
+        - state: closed # N14:TODO: Add this state
+          map: ["enum.ItemCabinetVisuals.Layer"]
+          visible: true
+
+- type: entity
+  parent: N14WallmountFireHydrantOld
+  id: N14WallmountFireHydrantOldOpen
+  suffix: Open
+  components:
+    - type: Openable
+      sound:
+        path: /Audio/Machines/machine_switch.ogg
+      closeSound:
+        path: /Audio/Machines/machine_switch.ogg
+      opened: true
+    - type: ItemCabinet

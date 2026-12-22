@@ -1,0 +1,293 @@
+- type: construction
+  hide: false
+  id: F14WeaponPlaque
+  graph: F14WeaponPlaque
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Wallmounts/signs.rsi
+    state: kiddieplaque
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: true
+
+- type: construction
+  hide: false
+  id: F14BunkerWallLight
+  graph: F14BunkerWallLight
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Wallmounts/Lighting/light_tube.rsi
+    state: base
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: true
+
+- type: construction
+  hide: false
+  id: F14CarpetRed
+  graph: F14CarpetRed
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-red
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14CarpetBlack
+  graph: F14CarpetBlack
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-black
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14CarpetBlue
+  graph: F14CarpetBlue
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-blue
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14CarpetGreen
+  graph: F14CarpetGreen
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-green
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14CarpetOrange
+  graph: F14CarpetOrange
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-orange
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14CarpetSkyBlue
+  graph: F14CarpetSkyBlue
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-skyblue
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14CarpetPurple
+  graph: F14CarpetPurple
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-purple
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14CarpetPink
+  graph: F14CarpetPink
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-pink
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14CarpetCyan
+  graph: F14CarpetCyan
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-cyan
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14CarpetWhite
+  graph: F14CarpetWhite
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-white
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeWhite
+  graph: F14LightTubeWhite
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeWarmWhite
+  graph: F14LightTubeWarmWhite
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeRed
+  graph: F14LightTubeRed
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeOrange
+  graph: F14LightTubeOrange
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeYellow
+  graph: F14LightTubeYellow
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeGreen
+  graph: F14LightTubeGreen
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeCyan
+  graph: F14LightTubeCyan
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeSkyBlue
+  graph: F14LightTubeSkyBlue
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeBlue
+  graph: F14LightTubeBlue
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubePurple
+  graph: F14LightTubePurple
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubePink
+  graph: F14LightTubePink
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item
+
+- type: construction
+  hide: false
+  id: F14LightTubeBlacklight
+  graph: F14LightTubeBlacklight
+  startNode: start
+  targetNode: finished
+  category: construction-category-utilities
+  icon:
+    sprite: Objects/Power/light_tube.rsi
+    state: normal
+  objectType: Item

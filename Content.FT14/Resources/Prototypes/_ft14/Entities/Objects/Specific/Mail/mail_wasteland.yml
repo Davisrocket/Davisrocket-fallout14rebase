@@ -1,0 +1,463 @@
+# #Cythisiax Edited - fork Mail component converted to Wizden Delivery (contents -> EntityTableContainerFill, orGroup -> GroupSelector)
+- type: entity
+  abstract: true
+  parent: BaseMail
+  id: BaseMailWasteland
+  components: []
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandSupplyBox
+  suffix: wasteland-supply-box
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteSupplyBox
+        - !type:GroupSelector
+          children:
+          - id: N14BoxPlasticFilledWastelander
+            weight: 1
+          - id: N14BoxPlasticFilledMilitary
+            weight: 1
+          - id: N14BoxCardboardMREBoxCFilled
+            weight: 1
+          - id: N14BoxCardboardMREBoxKFilled
+            weight: 1
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandAidOutreach
+  suffix: wasteland-aid-outreach
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandOutreachLetter
+        - id: N14Bandage
+          amount: !type:RangeNumberSelector
+            range: 1, 3
+        - id: DrinkWaterBottleFull
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+        - id: N14CurrencyPrewarMoney100
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandAidBulletin
+  suffix: wasteland-aid-bulletin
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandProsperityBulletin
+        - id: N14Bandage
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+        - id: DrinkWaterBottleFull
+          amount: !type:RangeNumberSelector
+            range: 1, 3
+        - id: N14CurrencyPrewarMoney100
+          amount: !type:RangeNumberSelector
+            range: 1, 1
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandPlushie
+  suffix: wasteland-plushie
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNotePlushie
+        - !type:GroupSelector
+          children:
+          - id: PlushieBee
+            weight: 0.1
+          - id: PlushieCorgi
+            weight: 0.1
+          - id: PlushieCatBlack
+            weight: 0.1
+          - id: PlushieCatOrange
+            weight: 0.1
+          - id: PlushieCatTabby
+            weight: 0.1
+          - id: PlushieCatTuxedo
+            weight: 0.08
+          - id: PlushieHampter
+            weight: 0.1
+          - id: PlushieGhost
+            weight: 0.08
+          - id: PlushieSharkBlue
+            weight: 0.08
+          - id: PlushieLizard
+            weight: 0.08
+          - !type:NoneSelector
+            weight: 0.08
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandScarf
+  suffix: wasteland-scarf
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteScarf
+        - !type:GroupSelector
+          children:
+          - id: ClothingNeckScarfStripedRed
+            weight: 0.14
+          - id: ClothingNeckScarfStripedBlue
+            weight: 0.14
+          - id: ClothingNeckScarfStripedGreen
+            weight: 0.14
+          - id: ClothingNeckScarfStripedOrange
+            weight: 0.14
+          - id: ClothingNeckScarfStripedPurple
+            weight: 0.14
+          - id: ClothingNeckScarfStripedLightBlue
+            weight: 0.14
+          - id: ClothingNeckScarfStripedBlack
+            weight: 0.14
+          - id: ClothingNeckScarfStripedBrown
+            weight: 0.14
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandVodka
+  suffix: wasteland-vodka
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteVodka
+        - id: DrinkVodkaBottleFull
+        - id: DrinkShotGlass
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandWine
+  suffix: wasteland-wine
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteWine
+        - id: DrinkWineBottleFull
+        - id: DrinkWineGlass
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandBirthdayCake
+  suffix: wasteland-birthday-cake
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteBirthdayCake
+        - id: FoodCakeBirthday
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandPreWarMoney
+  suffix: wasteland-prewar-money
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNotePreWarMoney
+        - id: N14CurrencyPrewarMoney100
+          amount: !type:RangeNumberSelector
+            range: 1, 3
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandCigars
+  suffix: wasteland-cigars
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteCigars
+        - !type:GroupSelector
+          children:
+          - id: CigarCase
+            weight: 0.7
+          - id: CigarGoldCase
+            weight: 0.3
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandFortuneCookies
+  suffix: wasteland-fortune-cookies
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteFortuneCookies
+        - id: FoodSnackCookieFortune
+          amount: !type:RangeNumberSelector
+            range: 1, 3
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandChems
+  suffix: wasteland-chems
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteChems
+        - !type:GroupSelector
+          children:
+          - id: N14Jet
+            weight: 0.4
+          - id: N14Psycho
+            weight: 0.35
+          - id: N14Turbo
+            weight: 0.25
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandPills
+  suffix: wasteland-pills
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNotePills
+        - !type:GroupSelector
+          children:
+          - id: N14BuffoutPill
+            weight: 0.4
+            amount: !type:RangeNumberSelector
+              range: 1, 4
+          - id: N14MentatsPill
+            weight: 0.35
+            amount: !type:RangeNumberSelector
+              range: 1, 4
+          - id: N14FixerPill
+            weight: 0.25
+            amount: !type:RangeNumberSelector
+              range: 1, 2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandRadTreatment
+  suffix: wasteland-rad-treatment
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteRadTreatment
+        - !type:GroupSelector
+          children:
+          - id: N14RadAwayInhaler
+            weight: 0.6
+          - id: N14RadAwayPhial
+            weight: 0.4
+        - id: DrinkWaterBottleFull
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandDogTreat #lmao
+  suffix: wasteland-dog-treat
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteDogTreat
+        - id: N14FoodDogfood
+          amount: !type:RangeNumberSelector
+            range: 1, 4
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandSeedAid
+  suffix: wasteland-seed-aid
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteSeedAid
+        - id: N14FloraWildCarrotClippingSeed
+        - id: N14FloraWildTatoClippingSeed
+        - id: N14FloraWildOnionClippingSeed
+        - id: N14FloraWildMutfruitClippingSeed
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandToolKit
+  suffix: wasteland-tool-kit
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteToolKit
+        - id: N14Multitool
+        - id: N14Flashlight
+        - id: N14Wrench
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandMedicalAid
+  suffix: wasteland-medical-aid
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteMedicalAid
+        - id: N14MedkitFilled
+        - id: N14Stimpak
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandSaltAid
+  suffix: wasteland-salt-aid
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteSaltAid
+        - id: N14FoodCondimentPacketSalt
+          amount: !type:RangeNumberSelector
+            range: 1, 8
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandHygieneKit
+  suffix: wasteland-hygiene-kit
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteHygieneKit
+        - id: Soap
+        - id: TowelColorWhite
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandCorrespondent
+  suffix: wasteland-correspondent
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteCorrespondent
+        - id: N14PenReporter
+        - id: Paper
+        - id: N14Pipboy
+        - id: ClothingUniformJumpsuitReporter
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandHeritage
+  suffix: wasteland-heritage
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteHeritage
+        - id: N14DecorationFlagpoleUSA
+        - id: N14CookedFoodBurgerBig
+        - id: N14CookedFoodMealFries
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandInvoice
+  suffix: wasteland-invoice
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteInvoice
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandTrickGrenades
+  suffix: wasteland-trick-grenades
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteTrickGrenades
+        - id: GrenadeDummy
+          amount: 2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailWasteland
+  id: MailWastelandHealthyFood
+  suffix: wasteland-healthy-food
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PaperMailWastelandNoteHealthyFood
+        - !type:GroupSelector
+          children:
+          - id: N14CookedFoodSaladCaesar
+            weight: 0.35
+          - id: N14CookedFoodSaladHerb
+            weight: 0.35
+          - id: N14CookedFoodSaladFruit
+            weight: 0.3
+        - id: N14FoodCarrot
+          amount: !type:RangeNumberSelector
+            range: 1, 2

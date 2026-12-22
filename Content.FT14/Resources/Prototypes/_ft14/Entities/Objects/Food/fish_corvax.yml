@@ -1,0 +1,328 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Objects/Food/fish.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: crab sticks
+  parent: FoodBakedBase
+  id: Crabstick
+  description: Imitation crab meat. Mostly starch and fish flavoring.
+  components:
+  - type: Stack
+    stackType: Crabsticks
+    count: 1
+    composite: true
+    layerStates:
+    - crab_sticks1
+    - crab_sticks2
+    - crab_sticks3
+    - crab_sticks4
+    - crab_sticks5
+    - crab_sticks6
+    - crab_sticks7
+    - crab_sticks8
+    - crab_sticks9
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/crab_sticks_corvax.rsi
+    layers:
+    - state: crab_sticks1
+      map: ["crab_sticks1"]
+      visible: true
+    - state: crab_sticks2
+      map: ["crab_sticks2"]
+      visible: false
+    - state: crab_sticks3
+      map: ["crab_sticks3"]
+      visible: false
+    - state: crab_sticks4
+      map: ["crab_sticks4"]
+      visible: false
+    - state: crab_sticks5
+      map: ["crab_sticks5"]
+      visible: false
+    - state: crab_sticks6
+      map: ["crab_sticks6"]
+      visible: false
+    - state: crab_sticks7
+      map: ["crab_sticks7"]
+      visible: false
+    - state: crab_sticks8
+      map: ["crab_sticks8"]
+      visible: false
+    - state: crab_sticks9
+      map: ["crab_sticks9"]
+      visible: false
+  - type: Appearance
+  - type: Tag
+    tags: [Crabsticks]
+  - type: Solution
+    solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 3
+        - ReagentId: Protein
+          Quantity: 1
+        - ReagentId: Sugar
+          Quantity: 1
+        - ReagentId: Omnizine
+          Quantity: 2
+
+- type: stack
+  id: Crabsticks
+  name: f14-stack-crabsticks-name
+  spawn: Crabstick
+  maxCount: 9
+  itemSize: 1
+
+- type: Tag
+  id: Crabsticks
+
+- type: entity
+  name: raw red fish
+  parent: N14FoodMeatRadRaw
+  id: FoodMeatRedfishRaw
+  description: A fatty piece of raw red fish.
+  components:
+  - type: Sprite
+    scale: 1, 1
+    sprite: _ft14/Objects/Consumable/Food/fish_corvax.rsi
+    state: redfish
+  - type: Solution
+    solution:
+        reagents:
+        - ReagentId: N14UncookedAnimalProteinsRad
+          Quantity: 5
+        - ReagentId: Vitamin
+          Quantity: 2 # Red fish has vitamins even when raw
+  - type: Construction
+    graph: FoodMeatRedfish
+    node: start
+    defaultTarget: MeatCooked
+  - type: StaticPrice
+    price: 5
+  - type: ToolRefinable
+    refineResult:
+    - id: N14RedfishCutletRaw
+      amount: 1
+
+- type: entity
+  name: raw white fish
+  parent: N14FoodMeatRadRaw
+  id: FoodMeatWhitefishRaw
+  description: A lean piece of raw white fish.
+  components:
+  - type: Sprite
+    scale: 1, 1
+    sprite: _ft14/Objects/Consumable/Food/fish_corvax.rsi
+    state: whitefish
+  - type: Solution
+    solution:
+        reagents:
+        - ReagentId: N14UncookedAnimalProteinsRad
+          Quantity: 6 # White fish is almost pure protein
+  - type: Construction
+    graph: FoodMeatWhitefish
+    node: start
+    defaultTarget: MeatCooked
+  - type: StaticPrice
+    price: 4
+
+- type: entity
+  name: redfish steak
+  parent: N14FoodMeatCooked
+  id: FoodMeatRedfishCooked
+  description: A perfectly cooked, fatty steak. Good for your health.
+  components:
+  - type: Sprite
+    scale: 1, 1
+    sprite: _ft14/Objects/Consumable/Food/fish_corvax.rsi
+    state: redfish-cooked
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 6
+        - ReagentId: Protein
+          Quantity: 6
+        - ReagentId: Vitamin
+          Quantity: 5
+        - ReagentId: Omnizine
+          Quantity: 5
+  - type: Construction
+    graph: FoodMeatRedfish
+    node: MeatCooked
+  - type: StaticPrice
+    price: 10
+
+- type: entity
+  name: whitefish steak
+  parent: N14FoodMeatCooked
+  id: FoodMeatWhitefishCooked
+  description: A tender, lean steak. An excellent source of pure protein.
+  components:
+  - type: Sprite
+    scale: 1, 1
+    sprite: _ft14/Objects/Consumable/Food/fish_corvax.rsi
+    state: whitefish-cooked
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 5
+        - ReagentId: Protein
+          Quantity: 9 # Protein focus (for wasteland lifters!)
+  - type: Construction
+    graph: FoodMeatWhitefish
+    node: MeatCooked
+  - type: StaticPrice
+    price: 8
+
+- type: constructionGraph
+  id: FoodMeatRedfish
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: MeatCooked
+      completed:
+      - !type:PlaySound
+        sound: /Audio/Effects/sizzle.ogg
+      steps:
+      - minTemperature: 305
+  - node: MeatCooked
+    entity: FoodMeatRedfishCooked
+
+- type: constructionGraph
+  id: FoodMeatWhitefish
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: MeatCooked
+      completed:
+      - !type:PlaySound
+        sound: /Audio/Effects/sizzle.ogg
+      steps:
+      - minTemperature: 305
+  - node: MeatCooked
+    entity: FoodMeatWhitefishCooked
+
+# --- COMPLEX DISHES ---
+
+- type: entity
+  name: red caviar
+  parent: N14CookedFoodTacoBase
+  id: FoodRedCaviar
+  description: A jar of fresh red caviar. Salty and nutritious.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/redcaviar_corvax.rsi
+    state: redcaviar
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 2
+        - ReagentId: Sodium
+          Quantity: 5 # Caviar is always salty!
+        - ReagentId: Vitamin
+          Quantity: 8 # Concentrated goodness
+        - ReagentId: Omnizine
+          Quantity: 5
+        - ReagentId: Saline
+          Quantity: 15
+
+- type: entity
+  parent: [FoodTinBase, FoodMeatBase]
+  id: N14FoodCannedFish
+  name: canned fish
+  description: A tin can of preserved fish. Plenty of oil inside.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canned_fish_corvax.rsi
+    state: icon
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 10
+        - ReagentId: Protein
+          Quantity: 5
+        - ReagentId: Sodium
+          Quantity: 3
+  - type: Construction
+    graph: FoodCannedFishHeat
+    node: start
+  - type: Edible
+    trash:
+    - N14FoodCannedFishTrash
+  - type: Tag
+    tags:
+    - Meat
+    - Soup
+  - type: Temperature
+    temperature: 290 # #Cythisiax Edited - Wizden field is temperature (was currentTemperature)
+    heatCapacity: 15000 # #Cythisiax Added - the value Wizden computes on spawn (mass x specific heat), stated as Wizden's egg does, so spawning changes nothing
+  - type: InternalTemperature
+- type: entity
+  parent: FoodTinBase
+  id: N14FoodCannedFishHot
+  name: heated canned fish
+  description: Hot fish in its own juices. Restores strength well.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canned_fish_hot_corvax.rsi
+    state: icon
+  - type: Openable
+    opened: true
+    openableByHand: true
+  - type: Construction
+    graph: FoodCannedFishHeat
+    node: start
+    defaultTarget: FoodCannedFishHot
+  - type: Edible
+    trash:
+    - N14FoodCannedFishTrash
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 12 # More filling than cold
+        - ReagentId: Protein
+          Quantity: 8
+        - ReagentId: Vitamin
+          Quantity: 3
+        - ReagentId: Omnizine
+          Quantity: 8 # Heals well
+  - type: FlavorProfile
+    flavors:
+    - fishy
+
+- type: entity
+  parent: FoodTinBaseTrash
+  id: N14FoodCannedFishTrash
+  name: empty fish can
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/canned_fish_corvax.rsi
+    state: trash
+
+- type: constructionGraph
+  id: FoodCannedFishHeat
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: FoodCannedFishHot
+      completed:
+      - !type:PlaySound
+        sound: /Audio/Effects/sizzle.ogg
+      steps:
+      - minTemperature: 292
+  - node: FoodCannedFishHot
+    entity: N14FoodCannedFishHot

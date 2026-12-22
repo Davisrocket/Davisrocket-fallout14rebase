@@ -1,0 +1,25 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Specific/Research/rped.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseStorageItem
+  id: RPED
+  name: RPED
+  description: A Rapid Part Exchange Device, perfect for quickly upgrading machines.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Research/rped_ee.rsi
+    state: icon
+  - type: Item
+    sprite: _ft14/Objects/Specific/Research/rped_ee.rsi
+    size: Normal
+  # #Misfits Removed - GuideHelp: guide entries not present in Nuclear-14 (MachineUpgrading)
+  - type: PartExchanger
+  - type: Storage
+    grid:
+    - 0,0,15,5
+    quickInsert: true
+    areaInsert: true
+    whitelist:
+      components:
+      - MachinePart

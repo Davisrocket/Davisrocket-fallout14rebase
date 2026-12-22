@@ -1,0 +1,10 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Lathes/misc.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: MailCapsule
+  result: MailCapsulePrimed
+  completetime: 1
+  materials:
+    Glass: 100
+    Plastic: 100

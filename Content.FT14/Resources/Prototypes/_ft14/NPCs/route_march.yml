@@ -1,0 +1,74 @@
+# #Cythisiax Added - the march step for AI mobs following a waypoint route
+# The NPCRouteSystem keeps RouteTarget pointed at the mob's next waypoint.
+# This step only walks there. Put it below the combat steps in a root compound so fighting always wins.
+# If the mob has no route, or is already standing at its waypoint, this step does nothing and the
+# root compound falls through to whatever comes after it, like idling.
+
+- type: htnCompound
+  id: NPCRouteMarchCompound
+  branches:
+    - tasks:
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: RouteTarget
+            - !type:CoordinatesNotInRangePrecondition
+              targetKey: RouteTarget
+              rangeKey: RouteArriveRange
+          operator: !type:MoveToOperator
+            pathfindInPlanning: false
+            targetKey: RouteTarget
+            rangeKey: RouteArriveRange
+            removeKeyOnFinish: false
+
+# #Cythisiax Added - an admin right clicked something for the mob to attack
+# The NPCRouteSystem keeps OrderAttackTarget and OrderAttackCoordinates filled while the order stands
+# and clears them once the target is down or gone. Put it at the top of a root compound so the order beats normal fighting.
+- type: htnCompound
+  id: NPCOrderedAttackCompound
+  branches:
+    # Has a loaded gun, so close in until it can see the target and shoot
+    - preconditions:
+        - !type:KeyExistsPrecondition
+          key: OrderAttackTarget
+        - !type:GunAmmoPrecondition
+          minPercent: 0.001
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            shutdownState: PlanFinished
+            pathfindInPlanning: false
+            removeKeyOnFinish: false
+            targetKey: OrderAttackCoordinates
+            stopOnLineOfSight: true
+            rangeKey: RangedPreferredRange
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: OrderAttackTarget
+          operator: !type:GunOperator
+            targetKey: OrderAttackTarget
+    # Otherwise walk up and hit it
+    - preconditions:
+        - !type:KeyExistsPrecondition
+          key: OrderAttackTarget
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            shutdownState: PlanFinished
+            pathfindInPlanning: false
+            removeKeyOnFinish: false
+            targetKey: OrderAttackCoordinates
+            rangeKey: MeleeRange
+        - !type:HTNPrimitiveTask
+          operator: !type:JukeOperator
+            jukeType: AdjacentTile
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: OrderAttackTarget
+            - !type:TargetInRangePrecondition
+              targetKey: OrderAttackTarget
+              rangeKey: MeleeRange
+          operator: !type:MeleeOperator
+            targetKey: OrderAttackTarget

@@ -1,0 +1,70 @@
+- type: job
+  id: BoSMidScribe
+  tier: BoSScribes # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  weight: 60
+  overrideConsoleVisibility: true
+  canBeAntag: false
+  name: job-name-bos-mid-scribe
+  overwatchCategory: OverwatchBosScribe
+  description: job-description-bos-mid-scribe
+  playTimeTracker: BoSMidScribe
+  requirements:
+  - !type:SpeciesRequirement # BoS does not accept Ghouls or Glowing Ghouls
+    species:
+    - Human
+  - !type:DepartmentTimeRequirement
+    department: BrotherhoodOfSteel
+    time: 16h
+  - !type:RoleTimeRequirement
+    role: BoSScribe
+    time: 8h
+  startingGear: BoSMidScribeGear
+  alwaysUseSpawner: true
+  icon: "JobIconBosMScriptor" # Corvax-Change
+  supervisors: job-supervisors-bos-mid
+  accessGroups:
+  - BOSSeniorScribe
+  special:
+  - !type:AddComponentSpecial
+    components:
+      # #Cythisiax Added - lets this job use the BoS research bench and steal research
+    - type: FactionResearcher
+      faction: BoS
+    - type: NpcFactionMember
+      factions:
+      - BrotherhoodOfSteel
+    - type: CPRTraining
+    - type: LanguageKnowledge   # #Misfits Add: Scribes speak and understand Brotherhood binary code by default.
+      speaks:
+      - English
+      - N14BrotherBeep
+      understands:
+      - English
+      - N14BrotherBeep
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Senior Scribe
+    prefix: Sr. Scr.
+    color: "#3B72BF"
+
+- type: startingGear
+  id: BoSMidScribeGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: M14ClothingUniformBrotherhoodScribe  #Misfits Change /Tweak/: New consolidated BoS gear
+    back: N14ClothingBackpackSatchelMilitary
+    shoes: N14ClothingBootsCombatFilled
+    # outerClothing: N14ClothingOuterBrotherhoodMidwestFieldScribeCoat # #Misfits Removed - Coat now comes from loadout kit selection
+    pocket1: BoSBrotherhoodSeniorScribeKits
+    id: N14IDBrotherhoodOfSteelHolotagSeniorScribe
+    ears: N14ClothingHeadsetBrotherhoodOfSteelScribe
+    # belt: ClothingBeltMilitary # #Misfits Removed - Belt now comes from loadout kit selection
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: BoSMidScribe

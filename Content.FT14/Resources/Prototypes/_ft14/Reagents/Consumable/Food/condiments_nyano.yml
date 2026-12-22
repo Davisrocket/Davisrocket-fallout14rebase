@@ -1,0 +1,37 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Reagents/Consumable/Food/condiments.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: reagent
+  id: TomatoSauce
+  name: reagent-name-tomatosauce
+  group: Foods
+  desc: reagent-desc-tomatosauce
+  physicalDesc: reagent-physical-desc-dark-red
+  flavor: tomato
+  color: "#a61600"
+  recognizable: true
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:AdjustReagent
+        reagent: Nutriment
+        amount: 0.15
+      - !type:AdjustReagent
+        reagent: JuiceTomato
+        amount: 0.60
+
+- type: reagent
+  id: OilGhee
+  name: reagent-name-oil-ghee
+  group: Foods
+  desc: reagent-desc-oil-ghee
+  physicalDesc: reagent-physical-desc-oily
+  flavor: butter
+  color: gold
+  recognizable: true
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:AdjustReagent
+        reagent: Nutriment
+        amount: 0.75

@@ -1,0 +1,18 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Doors/Windoors/windoor.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: WindoorSecure
+  parent: BaseSecureWindoor
+  name: Secure Windoor
+  description: It's a sturdy window and a sliding door. Wow!
+
+- type: entity
+  parent: WindoorSecure
+  id: WindoorSecureHeadOfPersonnelLocked
+  suffix: HeadOfPersonnel, Locked
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsHeadOfPersonnel ]

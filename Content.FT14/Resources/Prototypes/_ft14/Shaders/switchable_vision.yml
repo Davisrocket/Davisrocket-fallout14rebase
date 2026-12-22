@@ -1,0 +1,6 @@
+# #Cythisiax Added - the fork's night vision shader (tint / luminance_threshold / noise_amount uniforms) for
+# SwitchableNightVision; Wizden's NightVision shader has different uniforms and stays as it is.
+- type: shader
+  id: SwitchableNightVision
+  kind: source
+  path: "/Textures/_ft14/Shaders/switchable_nightvision.swsl"

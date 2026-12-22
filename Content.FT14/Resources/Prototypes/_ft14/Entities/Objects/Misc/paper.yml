@@ -1,0 +1,617 @@
+- type: entity
+  name: reporters pen
+  parent: Pen
+  id: N14PenReporter
+  description: A one of a kind pen that uses a ballpoint for versatility. Reads Wasteland News.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/clutter.rsi       # Forge-Change Updated stationery
+    state: pen
+  - type: Item
+    sprite: _ft14/Objects/Misc/clutter.rsi       # Forge-Change Updated stationery
+    heldPrefix: pen
+    size: Tiny
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 25
+
+- type: entity
+  name: magazine
+  parent: BaseItem
+  id: N14Magazine
+  description: 'a magazine found in the wasteland'
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_base
+  - type: Paper
+  - type: PaperLabelType
+  - type: Item
+    size: Tiny
+  - type: Tag
+    tags:
+    - Magazine
+    - Sheet
+  - type: Material
+  - type: PhysicalComposition
+    materialComposition:
+      N14Paper: 100
+  - type: Appearance
+  - type: PaperVisuals
+  - type: Flammable
+    fireSpread: true
+    canResistFire: false
+    alwaysCombustible: true
+    canExtinguish: false # Mwahaha! Let the world burn because of one piece of paper!
+    damage:
+      types:
+        Heat: 1
+  - type: FireVisuals
+    sprite: Effects/fire.rsi
+    normalState: fire
+  - type: Damageable
+    damageModifierSet: Wood
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger:
+        !type:DamageTrigger
+        damage: 15
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+            Ash:
+              min: 1
+              max: 1
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: EmitSoundOnPickup
+    sound: /Audio/_ft14/Items/Handling/paper_pickup.ogg
+  - type: EmitSoundOnDrop
+    sound: /Audio/_ft14/Items/Handling/paper_drop.ogg
+  - type: EmitSoundOnLand
+    sound: /Audio/_ft14/Items/Handling/paper_drop.ogg
+
+- type: entity
+  name: astoundingly awesome tales
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineAwesome
+  description: "a collection of astoundingly awesome tales"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_awesome
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_astoundinglyawesometales
+    - falloutmagazine_astoundinglyawesometalesrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: astoundingly awesome tales
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineAwesomeDirty
+  description: "a collection of astoundingly awesome tales, though it's a bit dirty"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_awesome_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_astoundinglyawesometalesdirty
+    - falloutmagazine_astoundinglyawesometalesrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: U.S. covert operations manual
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineCovert
+  description: "Authorized Eyes Only"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_covert
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_covertoperationsmanual
+    - falloutmagazine_covertoperationsmanualrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: U.S. covert operations manual
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineCovertDirty
+  description: "Authorized Eyes Only"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_covert_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_covertoperationsmanualdirty
+    - falloutmagazine_covertoperationsmanualrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: grognak the barbarian
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineGrognak
+  description: "follow the prehistoric man on his adventures"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_grognak
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_grognakthebarbarian
+    - falloutmagazine_grognakthebarbarianrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: grognak the barbarian
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineGrognakDirty
+  description: "follow the prehistoric man on his adventures, though it's a bit dirty"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_grognak_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_grognakthebarbariandirty
+    - falloutmagazine_grognakthebarbarianrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: guns and bullets
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineGuns
+  description: "a magazine devoted to the practical use of firearms, and the occasional biased review"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_guns
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_gunsandbullets
+    - falloutmagazine_gunsandbulletsrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: guns and bullets
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineGunsDirty
+  description: "a magazine devoted to the practical use of firearms, and the occasional biased review, though it's a bit dirty"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_guns_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_gunsandbulletsdirty
+    - falloutmagazine_gunsandbulletsrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: tales of a junktown jerky vendor
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineJunktown
+  description: "A series of books/magazines about trading and barter written by an unknown jerky vendor from Junktown, California"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_junktown
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_talesofajunktownjerkyvendor
+    - falloutmagazine_talesofajunktownjerkyvendorrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: tales of a junktown jerky vendor
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineJunktownDirty
+  description: "A series of books/magazines about trading and barter written by an unknown jerky vendor from Junktown, California, though it's a bit dirty"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_junktown_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_talesofajunktownjerkyvendordirty
+    - falloutmagazine_talesofajunktownjerkyvendorrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Massachusetts Surgical Journal
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineMass
+  description: "Despite all appearances, these were always more sensation than actual medical science."
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_massachusetts
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_massachusettssurgicaljournal
+    - falloutmagazine_massachusettssurgicaljournalrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Worn Out Massachusetts Surgical Journal
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineMassDirty
+  description: "A tabloid disguised as an actual esteemed medical journal, its pages are dity and tattered, but its still good to pass the time with."
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_massachusetts_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_massachusettssurgicaljournaldirty
+    - falloutmagazine_massachusettssurgicaljournalrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: scav!
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineScav
+  description: "SCAV!"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_scav
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_scav
+    - falloutmagazine_scavrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: scav!
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineScavDirty
+  description: "SCAV!, though it's a bit dirty"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_scav_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_scavdirty
+    - falloutmagazine_scavrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: tesla science
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineTesla
+  description: "An issue of Tesla Science"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_tesla
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_tesla
+    - falloutmagazine_teslarandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: tesla science
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineTeslaDirty
+  description: "An issue of Tesla Science, though it's a bit dirty"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_tesla_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_tesladirty
+    - falloutmagazine_teslarandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: tumblers today
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineTumblers
+  description: "An issue of Tumblers Today"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_tumblers
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_tumblerstoday
+    - falloutmagazine_tumblerstodayrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: tumblers today
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineTumblersDirty
+  description: "An issue of Tumblers Today, though it's a bit dirty"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_tumblers_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_tumblerstodaydirty
+    - falloutmagazine_tumblerstodayrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: unstoppables
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineUnstoppables
+  description: "An issue of Unstoppables"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_unstoppable
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_unstoppables
+    - falloutmagazine_unstoppablesrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: unstoppables
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineUnstoppablesDirty
+  description: "An issue of Unstoppables, though it's a bit dirty"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_unstoppable_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_unstoppablesdirty
+    - falloutmagazine_unstoppablesrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Wasteland Survival Guide
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineWasteland
+  description: "An issue of the Wasteland Survival Guide, a post-war magazine that gives common sense tips for survival outside the safety of major settlements."
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_wasteland
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_wastelandsurvivalguide
+    - falloutmagazine_wastelandsurvivalguiderandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: live and love
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineLive
+  description: "An issue of Live and Love"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_live
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_liveandlove
+    - falloutmagazine_liveandloverandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: live and love
+  suffix: random, dirty
+  parent: N14Magazine
+  id: N14MagazineLiveDirty
+  description: "An issue of Live and Love, though it's a bit dirty"
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/magazines.rsi
+    layers:
+    - state: magazine_live_dirty
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_liveandlovedirty
+    - falloutmagazine_liveandloverandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Tales from the Great Salt Lake Desert
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineAstonishingTales
+  description: "A magazine about folklore in the local area"
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/magazines.rsi
+    layers:
+    - state: magazine_astonishingtales
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_astonishingtales
+    - falloutmagazine_astonishingtalesrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Chinese Army Special Ops
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineChineseArmySpecOps
+  description: "A training manual for the Chinese Army"
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/magazines.rsi
+    layers:
+    - state: magazine_chinesearmyspecops
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_chinesearmyspecops
+    - falloutmagazine_chinesearmyspecopsrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Enclave Entrenchment Manual
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineEnclaveEntrenchmentManual
+  description: "A training manual for the Enclave"
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/magazines.rsi
+    layers:
+    - state: magazine_enclaveentrenchmentmanual
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_enclaveentrenchmentmanual
+    - falloutmagazine_enclaveentrenchmentmanualrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Hot Rodder
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineHotRodder
+  description: "A Pre-War magazine for automotive enthusiasts"
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/magazines.rsi
+    layers:
+    - state: magazine_hotrodder
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_hotrodder
+    - falloutmagazine_hotrodderrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Picket Fences
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazinePicketFences
+  description: "A magazine edition of Picket Fences, focusing on home design"
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/magazines.rsi
+    layers:
+    - state: magazine_picketfences
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_picketfences
+    - falloutmagazine_picketfencesrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: RobCo Fun
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineRobCoFun
+  description: "An issue of RobCo Fun, covering common pipboy games"
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/magazines.rsi
+    layers:
+    - state: magazine_robcofun
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_robcofun
+    - falloutmagazine_robcofunrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Scouts' Life
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineScoutsLife
+  description: "An issue of Scouts' Life, covering outdoor survival"
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/magazines.rsi
+    layers:
+    - state: magazine_scoutslife
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_scoutslife
+    - falloutmagazine_scoutsliferandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Taboo Tattoos
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineTabooTattoos
+  description: "An issue of TabooTattoos, with some unique designs"
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/magazines.rsi
+    layers:
+    - state: magazine_tabootattoos
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_tabootattoos
+    - falloutmagazine_tabootattoosrandom
+    nameFormat: name-format-ft14-magazine
+
+- type: entity
+  name: Total Hack
+  suffix: random
+  parent: N14Magazine
+  id: N14MagazineTotalHack
+  description: "An issue of Total Hack, focusing on controlling electronics"
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/magazines.rsi
+    layers:
+    - state: magazine_totalhack
+  - type: RandomMetadata
+    nameSegments:
+    - falloutmagazine_totalhack
+    - falloutmagazine_totalhackrandom
+    nameFormat: name-format-ft14-magazine

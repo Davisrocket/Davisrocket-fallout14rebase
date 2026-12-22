@@ -1,0 +1,42 @@
+<controls:FancyWindow x:Class="Content.Client._ft14.TreeOfLife.TreeOfLifeRitesWindow" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc tree-of-life-rites-title}"
+                      Resizable="True"
+                      SetSize="540 640"
+                      MinSize="400 320">
+  <ScrollContainer HorizontalExpand="True" VerticalExpand="True" HScrollEnabled="False">
+    <BoxContainer Orientation="Vertical" Margin="10" SeparationOverride="6" HorizontalExpand="True">
+      <Label Name="CurrentRite" HorizontalAlignment="Center" StyleClasses="LabelBig" />
+      <Label Name="Cooldown" HorizontalAlignment="Center" />
+      <!-- #Cythisiax Added - how pleased the tree is with recent hunts -->
+      <Label Name="HuntFavourLabel" HorizontalAlignment="Center" />
+      <PanelContainer StyleClasses="LowDivider" MinHeight="1" />
+      <Label Text="{Loc tree-of-life-rite-returning}" StyleClasses="LabelBig" />
+      <Label Text="{Loc tree-of-life-rite-returning-desc}" />
+      <Button Name="ReturningButton" Text="{Loc tree-of-life-rite-returning}" />
+      <Label Text="{Loc tree-of-life-rite-hearth}" StyleClasses="LabelBig" />
+      <Label Text="{Loc tree-of-life-rite-hearth-desc}" />
+      <Button Name="HearthButton" Text="{Loc tree-of-life-rite-hearth}" />
+      <!-- #Cythisiax Added - the Green Hand farming rite -->
+      <Label Text="{Loc tree-of-life-rite-green-hand}" StyleClasses="LabelBig" />
+      <Label Text="{Loc tree-of-life-rite-green-hand-desc}" />
+      <Button Name="GreenHandButton" Text="{Loc tree-of-life-rite-green-hand}" />
+      <!-- #Cythisiax Added - offerings -->
+      <PanelContainer StyleClasses="LowDivider" MinHeight="1" />
+      <Label Text="{Loc tree-of-life-offering-title}" StyleClasses="LabelBig" />
+      <Label Text="{Loc tree-of-life-offering-desc}" />
+      <Label Name="OfferingLabel" />
+      <Label Name="OfferingProgress" />
+      <Button Name="AskOfferingButton" Text="{Loc tree-of-life-offering-ask}" />
+      <!-- #Cythisiax Added - tribe laws -->
+      <PanelContainer StyleClasses="LowDivider" MinHeight="1" />
+      <Label Text="{Loc tree-of-life-laws-title}" StyleClasses="LabelBig" />
+      <Label Text="{Loc tree-of-life-laws-desc}" />
+      <BoxContainer Name="LawsList" Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True" />
+      <BoxContainer Name="LawEditor" Orientation="Horizontal" SeparationOverride="4" HorizontalExpand="True">
+        <LineEdit Name="LawInput" HorizontalExpand="True" PlaceHolder="{Loc tree-of-life-laws-placeholder}" />
+        <Button Name="AddLawButton" Text="{Loc tree-of-life-laws-add}" />
+      </BoxContainer>
+    </BoxContainer>
+  </ScrollContainer>
+</controls:FancyWindow>

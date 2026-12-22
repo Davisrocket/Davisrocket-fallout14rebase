@@ -1,0 +1,5 @@
+# the sky you see when you look up, drawn by SkyViewOverlay
+- type: shader
+  id: FT14SkyView
+  kind: source
+  path: "/Textures/_ft14/Shaders/sky_view.swsl"

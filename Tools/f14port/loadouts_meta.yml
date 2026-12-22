@@ -1,0 +1,2842 @@
+MisfitsRoleLoadoutMarker:
+  category: Uncategorized
+  groups: []
+N14LoadoutUniversalHeadHatCaravan:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatCaravanSuit:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatCaravanUniform:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatChinese:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatHoodBlackRobe:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatHoodGhillieCloak:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatHoodLeatherCloak:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatHoodLeatherRobe:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatHoodScribeTabard:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatMountie:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatTownGuard:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadHatVancouver:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadTribalCloakHood:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalHeadTribalCloakHoodBr:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutUniversalMaskBlackBalaclava:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+N14LoadoutUniversalMaskBlueMask:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+N14LoadoutUniversalMaskBrownMask:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+N14LoadoutUniversalMaskGreenMask:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+N14LoadoutUniversalMaskOrangeMask:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+N14LoadoutUniversalMaskPatriotMask:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+N14LoadoutUniversalMaskRedMask:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+N14LoadoutUniversalMaskBrotherhoodGorget:
+  category: Mask
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckCloakBrotherhoodWashington:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckCloakBrotherhood509th:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckMantleBrotherhood509th:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckTabardBrotherhoodPurple:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckTabardBrotherhoodWhite:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckCloakDarkCloak:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckCloakLeather:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckCloakYaoguai:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckMantleBrotherhoodWashington:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckMantleLeather:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckShawl:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckTownGuardCloak:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckTribalCloak:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalNeckTribalCloakBr:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutUniversalOuterBlackRobes:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutUniversalOuterGhostEchoes:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutUniversalOuterLeatherRobes:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutUniversalOuterNCRCorrectional:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutUniversalOuterNCRDressJacket:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutUniversalOuterNCRDressJacketCO:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutUniversalOuterNCRQuartermaster:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutUniversalOuterRobeHubologist:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutUniversalBootsCombatMK2:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+N14LoadoutUniversalBootsFire:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+N14LoadoutUniversalBootsMountie:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+ClothingBeltMountie:
+  category: Roles
+  groups: []
+N14LoadoutUniversalMPUniformNCRDesert:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalMPUniformNCRSnow:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalOfficerUniformNCRDesert:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalOfficerUniformNCRSnow:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformBosRecon:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpskirtBOSBlack:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpskirtBOSGold:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpskirtBOSSilver:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpskirtRDFormal:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSBlack:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSGreen:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSRed:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSScribe:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSSilver:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSWashingtonFieldScribe:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSParade:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSCasual:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSFieldScribe:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSMedicalScribe:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSScienceScribe:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSBlackPantsUndersuit:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSBlackUndersuit:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitBOSElderScribe:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitCaravanOveralls:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitCaravanShirt:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitCaravanSuit:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitEnclave:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitFudd:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitMilUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitRCMP:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitRDFormal:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitTownGuard:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitTownGuardLight:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitVancouver:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformJumpsuitVault:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformNCRDesert:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformNCRSnow:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniversalUniformRangerPatrol:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14ClothingEyesGlassesWelding:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+N14ClothingEyesSunGlasses:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+N14ClothingEyesGlasses:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+N14ClothingEyesJamjars:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+N14LoadoutEyesEyepatch:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+ClothingEyesGlassesChemist:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+N14LoadoutHandsGlovesCloth:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+N14LoadoutHandsGlovesLeather:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+N14LoadoutHandsGlovesFur:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+N14LoadoutHandsGlovesBlackLeather:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+N14LoadoutHandsGlovesNitrile:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+N14LoadoutHandsGlovesNitrilePurple:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+N14GoliathFistLeader:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+N14LoadoutHeadHatBaseball:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutHeadHatTrucker:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutHeadHatBeanie:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutHeadHatHeadscarf:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutHeadHatBandit:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutHeadHatTribalOutcastHood:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutHeadHatArmyCap:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatCowboyGrey:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatCowboyGreyBanded:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatCowboyBrown:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingTribalMuffaloskull:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingTribalRadstagSkull:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatCombatHelmet:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatPressHelmet:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatLightBaseballHelmet:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatChineseHelmet:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatPrewarMilitaryHelmet:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatChineseHelmetMk2:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatBrotherhoodSidecapPurple:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatBrotherhoodSidecapBlack:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatBrotherhoodSidecapTan:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14InstrumentBanjo:
+  category: Items
+  groups: []
+N14InstrumentClarinet:
+  category: Items
+  groups: []
+N14InstrumentFlute:
+  category: Items
+  groups: []
+N14InstrumentGuitar:
+  category: Items
+  groups: []
+N14InstrumentHarmonica:
+  category: Items
+  groups: []
+N14InstrumentPanflute:
+  category: Items
+  groups: []
+N14InstrumentSaxaphone:
+  category: Items
+  groups: []
+N14InstrumentTrombone:
+  category: Items
+  groups: []
+N14InstrumentTrumpet:
+  category: Items
+  groups: []
+N14InstrumentViolin:
+  category: Items
+  groups: []
+N14LoadoutItemCigsSalem:
+  category: Items
+  groups:
+    - N14LoadoutSmokeables
+N14LoadoutItemCigsKool:
+  category: Items
+  groups:
+    - N14LoadoutSmokeables
+N14LoadoutItemCigsMarlboro:
+  category: Items
+  groups:
+    - N14LoadoutSmokeables
+N14LoadoutItemCigsWinston:
+  category: Items
+  groups:
+    - N14LoadoutSmokeables
+N14LoadoutItemCigsCustom:
+  category: Items
+  groups:
+    - N14LoadoutSmokeables
+N14LoadoutItemCigsRepublics:
+  category: Items
+  groups:
+    - N14LoadoutSmokeables
+N14LoadoutItemCigsLuckyStrike:
+  category: Items
+  groups:
+    - N14LoadoutSmokeables
+N14LoadoutItemLighter:
+  category: Items
+  groups:
+    - N14LoadoutLighters
+N14LoadoutItemLighterCheap:
+  category: Items
+  groups:
+    - N14LoadoutLighters
+N14LoadoutItemMatches:
+  category: Items
+  groups:
+    - N14LoadoutLighters
+N14LoadoutItemWallet:
+  category: Items
+  groups: []
+d6Dice:
+  category: Items
+  groups: []
+N14LoadoutItemCanteen:
+  category: Items
+  groups: []
+N14LoadoutItemFlask:
+  category: Items
+  groups: []
+N14LoadoutItemCig:
+  category: Items
+  groups: []
+N14LoadoutBeltUtility:
+  category: Items
+  groups: []
+LoadoutItemBarberScissors:
+  category: Items
+  groups: []
+N14LoadoutFoodPorkBeans:
+  category: Items
+  groups: []
+N14InstrumentElectricGuitar:
+  category: Items
+  groups: []
+N14InstrumentBassGuitar:
+  category: Items
+  groups: []
+N14InstrumentRockGuitar:
+  category: Items
+  groups: []
+N14ReagentContainerOliveoil:
+  category: Items
+  groups: []
+FlippoLighter:
+  category: Items
+  groups: []
+FlippoEngravedLighter:
+  category: Items
+  groups: []
+LoadoutJet:
+  category: Items
+  groups: []
+LoadoutTurbo:
+  category: Items
+  groups: []
+LoadoutPsycho:
+  category: Items
+  groups: []
+LoadoutHealingPowder:
+  category: Items
+  groups: []
+LoadoutHealingPoutltice:
+  category: Items
+  groups: []
+LoadoutStimpakDirty:
+  category: Items
+  groups: []
+LoadoutStimpak:
+  category: Items
+  groups: []
+LoadoutSprayPaint:
+  category: Items
+  groups: []
+LoadoutSprayPaintBlue:
+  category: Items
+  groups: []
+LoadoutSprayPaintRed:
+  category: Items
+  groups: []
+LoadoutSprayPaintBlack:
+  category: Items
+  groups: []
+LoadoutSprayPaintOrange:
+  category: Items
+  groups: []
+LoadoutSprayPaintPurple:
+  category: Items
+  groups: []
+LoadoutSprayPaintWhite:
+  category: Items
+  groups: []
+LoadoutSprayPaintGreen:
+  category: Items
+  groups: []
+LoadoutSprayPaintDesertTan:
+  category: Items
+  groups: []
+LoadoutLuxuryPen:
+  category: Items
+  groups: []
+ClothingMaskBat:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+ClothingMaskBear:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+ClothingMaskFox:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+ClothingMaskBee:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+ClothingMaskJackal:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+ClothingMaskRat:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+ClothingMaskRaven:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+ClothingMaskWhiteBalaclava:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+ClothingMaskBreather:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+ClothingMaskPlague:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+N14LoadoutClothingMaskGasZealotGasMask:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+N14LoadoutNeckCloakLeather:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14LoadoutNeckMantleLeather:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsNeckTownNewCanaanShemagh:
+  category: Neck
+  groups:
+    - N14LoadoutNeck
+N14LoadoutNeckCloakDarkCloak:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckScarfStripedBlack:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckTribalCloak:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckTribalCloakBr:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckShawl:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckScarfStripedRed:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckScarfStripedBlue:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckScarfStripedGreen:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckScarfStripedBrown:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckScarfStripedLightBlue:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+ClothingNeckBellCollar:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+LoadoutN14ClothingNeckRangerRedwoodJacket:
+  category: Roles
+  groups: []
+N14ClothingHeadHatTribalPowerhelm:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14MeleeHandsSpikedBrassKnuckleSpecial:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+N14GoliathFistLeaderChief:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+N14ClothingOuterElderwintercoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterTribalCoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterdrylandelder:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOutershaman:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingDrylanderGoggles:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadTakerwraps:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingTribalHeadWraps:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingTribalHood:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingTribalShamanHat:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingTribalShemagh:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingTribalHunterHood:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatEdlerSkullhelm:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14ClothingHeadHatEldersDamagedSkullHelm:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14TribalHatchet:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14TribalMachete:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14TribalClub:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14ClothingTribalShamanHeadband:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutTribeOutcastHood:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutTribeMuffaloSkull:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutTribeRadstagSkull:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutShoesBlack:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+N14LoadoutShoesBrown:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+N14LoadoutShoesRags:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+N14LoadoutBootsCowboy:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+N14LoadoutBootsBlack:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+N14ClothingBootsCombat:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+N14LoadoutUniformJumpsuitVault14:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitAsylumDress:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitDetectiveAlt:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitBartenderAlt:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitRags:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitSettlerRags:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitCheckered:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitWastelandDoc:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitMerc:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitMerchant:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitTrader:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitCaravan:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitMechanic:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitPreWarRelaxed:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitPreWarCasual:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitManagerSuit:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitPreWarManager:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitBlueSuit:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitPreWarLumberjack:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitCombat:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitBrahminFarmer:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitFollowers:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitCowboyBrown:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitCowboyGrey:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitTribal:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitWarriorTribal:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14ClothingUniformJumpsuittribalpantsm:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14ClothingUniformJumpsuittribalpantsf:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14ClothingUniformJumpsuittribalpantsnecklace:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14ClothingUniformJumpsuitdrylanderTribal:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtFalloutBlack:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtFalloutBlue:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtDressBlack:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtDressBlue:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtSundress:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtWastelandDoc:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtMerc:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtTribal:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformDressAsymmetric:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitChinese:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtDressLongSleeve:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtDressVictorianRed:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtDressBlackTango:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtDressBlackTangoAlt:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpskirtDressFormalRed:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+ClothingHeadHatFlatBlack:
+  category: Head
+  groups:
+    - N14LoadoutHead
+ClothingHeadHatFlatBrown:
+  category: Head
+  groups:
+    - N14LoadoutHead
+ClothingHeadHatFedoraBlack:
+  category: Head
+  groups:
+    - N14LoadoutHead
+ClothingHeadHatFedoraChoc:
+  category: Head
+  groups:
+    - N14LoadoutHead
+M14ClothingHeadHatVaultCap:
+  category: Head
+  groups:
+    - N14LoadoutHead
+LoadoutBoS509ElderT51BC:
+  category: Roles
+  groups: []
+LoadoutBoS509HeadPaladinT51BC:
+  category: Roles
+  groups: []
+MisfitsLoadoutNeckDesertScarf:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckRedScarf:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckBlueScarf:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckGreenScarf:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckOrangeScarf:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckBrownScarf:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckPatriotScarf:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckTownGuardMantle:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutEyesPilotGoggles:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+MisfitsLoadoutHandsGlovesDriver:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+MisfitsLoadoutHandsBlackBiker:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+MisfitsLoadoutHandsBrownBiker:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+MisfitsLoadoutHandsMountie:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+MisfitsLoadoutHandsCombat:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+MisfitsLoadoutHandsPatrol:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+MisfitsLoadoutHandsNCR:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+MisfitsLoadoutHandsTribal:
+  category: Accessories
+  groups:
+    - N14LoadoutHands
+MisfitsLoadoutEyesGoggles:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+MisfitsLoadoutHeadWoodBoonie:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadWinterBoonie:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadDesertBoonie:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadArmyBeret:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadArmyBeretAirborne:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadArmyBeretSpecial:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadAntlerSkull:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutHeadRedBandana:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadNCRSidecap:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadNCRBeretOfficer:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadNCRBeretMedic:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadNCRBeretQM:
+  category: Head
+  groups: []
+MisfitsLoadoutNeckNCRmantleQM:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadNCRSlouch:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadArmyBeretRanger:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadNCRBeretRecon:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadRanger:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadRangerB:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadBrotherhoodCap:
+  category: Accessories
+  groups: []
+MisfitsLoadoutHeadBrotherhoodBeret:
+  category: Accessories
+  groups: []
+MisfitsLoadoutHeadBrotherhoodFieldCap:
+  category: Accessories
+  groups: []
+MisfitsLoadoutMaskBrotherhoodHeadCover:
+  category: Mask
+  groups: []
+MisfitsLoadoutSquireWebbingBlack:
+  category: Roles
+  groups: []
+MisfitsLoadoutSquireWebbingBrown:
+  category: Roles
+  groups: []
+MisfitsLoadoutHeadEnclaveIntel:
+  category: Accessories
+  groups: []
+MisfitsLoadoutHeadEnclavePeacekeeperCap:
+  category: Accessories
+  groups: []
+MisfitsLoadoutHeadEnclaveOfficer:
+  category: Accessories
+  groups: []
+MisfitsLoadoutHeadEnclaveScientist:
+  category: Accessories
+  groups: []
+MisfitsLoadoutHeadDeputy:
+  category: Accessories
+  groups: []
+MisfitsLoadoutHeadSheriff:
+  category: Accessories
+  groups: []
+MisfitsLoadoutShoesJamrock:
+  category: Shoes
+  groups: []
+MisfitsLoadoutShoesLeatherBoots:
+  category: Shoes
+  groups: []
+MisfitsLoadoutMilitaryCowboyBoots:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+MisfitsLoadoutMilitarySteelTippedBoots:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+MisfitsLoadoutShoesTribal:
+  category: Accessories
+  groups: []
+MisfitsLoadoutShoesRaider:
+  category: Accessories
+  groups: []
+MisfitsLoadoutHeadEightiesHelmetBlue:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutHeadEightiesHelmetWhite:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutHeadEightiesHelmetRed:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutHeadEightiesHelmetBlack:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutHeadEightiesHelmetYellow:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutHeadEightiesHelmetOlive:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutHeadEightiesHelmetBeige:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutUniform80sPants:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutOuterCoatJacketBiker:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterArmorKit:
+  category: Outer
+  groups: []
+MisfitsLoadoutOuterArmorKitPunk:
+  category: Outer
+  groups: []
+MisfitsLoadoutOuterArmorKitShoulder:
+  category: Outer
+  groups: []
+MisfitsLoadoutUniformEnclaveUniformBlue:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformEnclaveUniformGrey:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutNeckCloakNCR:
+  category: Neck
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckCloakNCRSnow:
+  category: Neck
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckMantleNCR:
+  category: Neck
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckCloakNCRWoods:
+  category: Neck
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutNeckCloakTribal:
+  category: Neck
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutOuterCloakWesternPoncho:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutOuterEightiesBlockRaiderPowerArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutEnclaveReformerHellfirePowerArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutHeadKhanHelmet:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadKhanFurHelmet:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadKhanFullHelmet:
+  category: Head
+  groups: []
+MisfitsLoadoutOuterKhansJacket:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterKhansVest:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterKhansBattlecoatBlack:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterKhansArmoredJacket:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterKhansArmoredVest:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterKhansBattlecoatRed:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterKhanbatCombatArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutUniformKhansUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformKhansUniformShorts:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutShoesPeltBoots:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+MisfitsLoadoutOuterKhanTribalCombatArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterKhanTribalPoncho:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutHandsKhanTribalGloves:
+  category: Accessories
+  groups:
+    - N14LoadoutHands
+MisfitsLoadoutKhanTribalKnife:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+MisfitsLoadoutKhanTribalSpear:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+MisfitsLoadoutKhanTribalMachete:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+MisfitsLoadoutKhanTribalClub:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+MisfitsLoadoutKhanTribalRifle:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+MisfitsLoadoutKhanTribalAssaultRifle:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+MisfitsLoadoutKhanTribalHuntstick:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+MisfitsLoadoutSuperMutantGladiatorLoincloth:
+  category: Uniform
+  groups: []
+ClothingSuperMutantSkullHelmetTribal:
+  category: Head
+  groups: []
+ClothingSuperMutantTribalGloves:
+  category: Hands
+  groups: []
+ClothingSuperMutantZootSuit:
+  category: Uniform
+  groups: []
+ClothingSuperMutantZootHat:
+  category: Head
+  groups: []
+ClothingSuperMutantZootBoot:
+  category: Shoes
+  groups: []
+MisfitsLoadoutSuperMutantLeatherBoots:
+  category: Shoes
+  groups: []
+MisfitsLoadoutSuperMutantVaultSuit:
+  category: Uniform
+  groups: []
+MisfitsLoadoutSuperMutantTribalLoincloth:
+  category: Uniform
+  groups: []
+MisfitsLoadoutSuperMutantGladiatorArmor:
+  category: Outer
+  groups: []
+MisfitsLoadoutSuperMutantRangerArmor:
+  category: Outer
+  groups: []
+MisfitsLoadoutSuperMutantCustomizedCombatArmor:
+  category: Outer
+  groups: []
+MisfitsLoadoutSuperMutantCustomDuster:
+  category: Accessories
+  groups: []
+MisfitsLoadoutSuperMutantRangerGasmaskAlt:
+  category: Mask
+  groups: []
+MisfitsLoadoutSuperMutantRangerHatAlt:
+  category: Head
+  groups: []
+MisfitsLoadoutSuperMutantTrooperArmor:
+  category: Outer
+  groups: []
+MisfitsLoadoutSuperMutantOutfitC:
+  category: Uniform
+  groups: []
+MisfitsLoadoutSuperMutantGladiatorBoots:
+  category: Shoes
+  groups: []
+MisfitsLoadoutSuperMutantGladiatorHelmet:
+  category: Head
+  groups: []
+MisfitsLoadoutSuperMutantNeckGuard:
+  category: Accessories
+  groups: []
+MisfitsLoadoutSuperMutantNeckTrinket:
+  category: Accessories
+  groups: []
+MisfitsLoadoutSuperMutantNeckCapeTribal:
+  category: Accessories
+  groups: []
+MisfitsLoadoutSuperMutantScavengedGloves:
+  category: Hands
+  groups: []
+MisfitsLoadoutSuperMutantBlackGloves:
+  category: Hands
+  groups: []
+MisfitsLoadoutSuperMutantScavengedArmor:
+  category: Outer
+  groups: []
+MisfitsLoadoutSuperMutantScavengedHelmet:
+  category: Head
+  groups: []
+MisfitsLoadoutSuperMutantScavengedBoots:
+  category: Shoes
+  groups: []
+MisfitsLoadoutSuperMutantJumpsuit:
+  category: Uniform
+  groups: []
+MisfitsLoadoutSuperMutantOuterClothing:
+  category: Outer
+  groups: []
+MisfitsLoadoutSuperMutantGloves:
+  category: Hands
+  groups: []
+MisfitsLoadoutSuperMutantShoes:
+  category: Shoes
+  groups: []
+MisfitsLoadoutSuperMutantHead:
+  category: Head
+  groups: []
+MisfitsLoadoutSuperMutantMask:
+  category: Mask
+  groups: []
+MisfitsLoadoutSuperMutantRangerShirt:
+  category: Uniform
+  groups: []
+MisfitsLoadoutSuperMutantRangerHat:
+  category: Head
+  groups: []
+MisfitsLoadoutSuperMutantRangerHelmet:
+  category: Head
+  groups: []
+MisfitsLoadoutSuperMutantRangerGasmask:
+  category: Mask
+  groups: []
+MisfitsLoadoutSuperMutantTrooperHelmet:
+  category: Head
+  groups: []
+MisfitsLoadoutSuperMutantLabcoat:
+  category: Uniform
+  groups: []
+MisfitsLoadoutSuperMutantArmoredLabcoat:
+  category: Outer
+  groups: []
+MisfitsLoadoutSuperMutantSterileMask:
+  category: Mask
+  groups: []
+MisfitsLoadoutSuperMutantDoctorBeret:
+  category: Head
+  groups: []
+MisfitsLoadoutSuperMutantFollowerGloves:
+  category: Hands
+  groups: []
+MisfitsLoadoutTownMonocle:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+MisfitsLoadoutTownPipe:
+  category: Items
+  groups:
+    - N14LoadoutSmokeables
+MisfitsLoadoutTownTophat:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutTownBowlerHat:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutTownFedoraBrown:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutTownFedoraGrey:
+  category: Head
+  groups:
+    - N14LoadoutHead
+MisfitsLoadoutTownSuitAristocratic:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSuitAristocraticTuxedo:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSuitRegal:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSuitRegalTuxedo:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSuitStriped:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSuitVictorianVest:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSuitVictorianRedVest:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSuitBlueBlazer:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSuitRolledSleeves:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSkirtSuitBlueBlazer:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSkirtDressEvening:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSkirtDressVictorianBlack:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSkirtDressVictorianRed:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSkirtDressLacyGown:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSkirtDressFormalRed:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSkirtDressBlackAndGold:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSkirtDressTea:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSkirtDressLong:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutTownSuitJacket:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutTownCoatVictorian:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutTownCoatVictorianRed:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutTownVest:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutTownRobesJudge:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutChaplainNunRobe:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutChaplainHoodieChaplain:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutChaplainChaplain:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutChaplainSkirtChaplain:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutChaplainMonasticRobeDark:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutChaplainMonasticRobeLight:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutChaplainStoleChaplain:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+MisfitsLoadoutChaplainChaplainHood:
+  category: Head
+  groups:
+    - N14LoadoutHead
+N14LoadoutOuterGhostSheet:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterJacketLettermanRed:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterJacketLettermanBrown:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterFlannelRed:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterFlannelAqua:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterFlannelBrown:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterCoatFollowerLab:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatWinterArmored:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatBattlecoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatBattlecoatTan:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatDuster:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatLeatherDuster:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatLeatherJacket:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatLeatherCoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterTownCoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterTownMediumCoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterLeatherArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterTownNewCanaanLeatherVest:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterTownNewCanaanPoliceVest:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterMetalArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterTribalArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterRaiderBadlands:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterRaiderBlastmaster:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterHarperCoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterScavengerHeavyArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterZealotDuster:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatCombatDuster:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatFollowersArmoredCheap:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCoatFollowersArmored:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCombatArmorRaider:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterPoliceCombat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterPressArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCombatArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterCombatArmorPainspike:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterRaiderCombat1:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterCombatArmorChinese:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterVestChinese:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterSoldierCoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterJacketBomber:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterDuster:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterBrotherhoodBomberJacket:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutOuterBrotherhoodElderBomberJacket:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+LoadoutBoSMidwestFieldScribe:
+  category: Uniform
+  groups: []
+MisfitsLoadoutBoSMidwestCommanderPowerArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+LoadoutBoSMidwest:
+  category: Outer
+  groups: []
+LoadoutBoSMidwestSilver:
+  category: Outer
+  groups: []
+LoadoutClothingEyesGlassesGoggles:
+  category: Roles
+  groups: []
+LoadoutClothingHandsGlovesNCR:
+  category: Hands
+  groups: []
+LoadoutNCRWhiteBoonie:
+  category: Head
+  groups: []
+LoadoutNCRGreenBoonie:
+  category: Head
+  groups: []
+LoadoutNCRBrownBoonie:
+  category: Head
+  groups: []
+LoadoutNCRCloakNCR:
+  category: Neck
+  groups: []
+LoadoutNCRCloakNCRSnow:
+  category: Neck
+  groups: []
+LoadoutNCRCloakNCRWoods:
+  category: Neck
+  groups: []
+LoadoutNCRMaskBalaclava:
+  category: Mask
+  groups: []
+LoadoutNCRuniformPants:
+  category: Uniform
+  groups: []
+LoadoutNCRuniformDesertPantsFull:
+  category: Uniform
+  groups: []
+LoadoutNCRUniformNCRRecon:
+  category: Uniform
+  groups: []
+LoadoutNCRUniformNCRReconLongSleeve:
+  category: Uniform
+  groups: []
+LoadoutNCRUniformNCRShorts:
+  category: Uniform
+  groups: []
+LoadoutNCRUniformNCRUtilityShirt:
+  category: Uniform
+  groups: []
+LoadoutNCRUniformNCRFatigueShirt:
+  category: Uniform
+  groups: []
+LoadoutNCRUniformNCRFatiguePants:
+  category: Uniform
+  groups: []
+LoadoutNCRUniformNCRMedic:
+  category: Roles
+  groups: []
+LoadoutNCRUniformNCRMedicSkirt:
+  category: Roles
+  groups: []
+LoadoutNCRBeltNCRHarness:
+  category: Roles
+  groups: []
+LoadoutNCRStetson:
+  category: Head
+  groups: []
+LoadoutNCRGoggles:
+  category: Roles
+  groups: []
+LoadoutNCRRangerEliteArmor:
+  category: Roles
+  groups: []
+LoadoutNCRRangerRedwood:
+  category: Roles
+  groups: []
+LoadoutNCRRangerCombat:
+  category: Roles
+  groups: []
+LoadoutNCRN14ClothingHeadHatRangerHelmetFox2:
+  category: Roles
+  groups: []
+LoadoutNCRN14ClothingHeadHatRangerHelmetPrice2:
+  category: Roles
+  groups: []
+LoadoutN14ClothingNeckRangerDuster:
+  category: Roles
+  groups: []
+LoadoutN14ClothingNeckSaltRunnerDuster:
+  category: Roles
+  groups: []
+LoadoutN14ClothingHatSaltRunnerHelmet:
+  category: Roles
+  groups: []
+LoadoutN14ClothingHeadFourLeafRangerHelmet:
+  category: Roles
+  groups: []
+LoadoutN14ClothingHeadHighlandRangerHelmet:
+  category: Roles
+  groups: []
+LoadoutN14ClothingHeadCanOpenerRangerHelmet:
+  category: Roles
+  groups: []
+LoadoutN14ClothingHeadTheDevoutRangerHelmet:
+  category: Roles
+  groups: []
+LoadoutN14ClothingHeadDemoExpertRangerHelmet:
+  category: Roles
+  groups: []
+LoadoutN14ClothingHeadHardCaseRangerHelmet:
+  category: Roles
+  groups: []
+LoadoutN14ClothingHatTheDevoutMask:
+  category: Roles
+  groups: []
+LoadoutN14ClothingOuterCaliforniaGirlVetRangerRiotArmor:
+  category: Roles
+  groups: []
+LoadoutN14ClothingOuterCanOpenerVetRangerRiotArmor:
+  category: Roles
+  groups: []
+LoadoutN14ClothingOuterDemoExpertVetRangerRiotArmor:
+  category: Roles
+  groups: []
+LoadoutN14ClothingOuterTheDevoutVetRangerRiotArmor:
+  category: Roles
+  groups: []
+LoadoutN14ClothingNeckHighlandRangerDuster:
+  category: Roles
+  groups: []
+LoadoutN14ClothingNeckFourLeafDuster:
+  category: Roles
+  groups: []
+LoadoutN14ClothingNeckCaliforniaGirlDuster:
+  category: Roles
+  groups: []
+LoadoutN14ClothingMaskWeatheredGasMask:
+  category: Roles
+  groups: []
+LoadoutN14ClothingMaskGasRangerBroken:
+  category: Roles
+  groups: []
+ClothingBeltNCRPouches:
+  category: Roles
+  groups: []
+ClothingBeltNCRBandolier:
+  category: Roles
+  groups: []
+ClothingBeltMilitary:
+  category: Roles
+  groups: []
+ClothingBeltRevolver:
+  category: Roles
+  groups: []
+LoadoutNCRN14ClothingNeckCloakRanger:
+  category: Roles
+  groups: []
+LoadoutNCRhatB:
+  category: Roles
+  groups: []
+LoadoutNCRhatBeret:
+  category: Roles
+  groups: []
+LoadoutNCRuniformV1:
+  category: Roles
+  groups: []
+LoadoutNCRuniformV2:
+  category: Roles
+  groups: []
+LoadoutNCRuniformV3:
+  category: Roles
+  groups: []
+LoadoutNCRgloves:
+  category: Roles
+  groups: []
+LoadoutNCRRangerMedkit:
+  category: Roles
+  groups: []
+LoadoutNCRRangerSequoia:
+  category: Roles
+  groups: []
+LoadoutNCRRangerSequoiaWithBelt:
+  category: Roles
+  groups: []
+LoadoutNCRN14ClothingUniformRangerVeteranRed:
+  category: Roles
+  groups: []
+LoadoutNCRN14ClothingUniformRangerVeteran:
+  category: Roles
+  groups: []
+LoadoutNCRN14ClothingUniformRangerVeteranBlack:
+  category: Roles
+  groups: []
+LoadoutNCRN14ClothingUniformRangerBlue:
+  category: Roles
+  groups: []
+LoadoutNCRN14ClothingUniformRangerModif:
+  category: Roles
+  groups: []
+LoadoutNCRClothingNeckOldMantle:
+  category: Roles
+  groups: []
+LoadoutNCRuniformMaskDesert:
+  category: Roles
+  groups: []
+LoadoutNCRClothingMaskGasRangerPrice2:
+  category: Roles
+  groups: []
+LoadoutNCRNeckCloakRangerPoncho:
+  category: Roles
+  groups: []
+LoadoutNCRClothingMaskGasRanger2:
+  category: Roles
+  groups: []
+LoadoutNCRClothingMaskGasRiot2:
+  category: Roles
+  groups: []
+LoadoutNCRRangerRoman:
+  category: Roles
+  groups: []
+N14LoadoutHandsGlovesDriver:
+  category: Hands
+  groups:
+    - N14LoadoutHands
+ClothingEyesGlassesHipsterVault:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+CaneVault:
+  category: Items
+  groups: []
+SmokingPipeFilledTobaccoVault:
+  category: Items
+  groups: []
+WhistleVault:
+  category: Items
+  groups: []
+ClothingShoesBootsLaceupVault:
+  category: Shoes
+  groups:
+    - N14LoadoutShoes
+ClothingMaskGasMinerVault:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+N14LoadoutOuterCoatLeatherJacketVault:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterJacketBomberVault:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+ClothingOuterCoatInspector:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+ClothingOuterCoatGentleVault:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+ClothingOuterDenimJacketVault:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+ClothingOuterCoatTrenchVault:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+ClothingOuterCoatJensenVault:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterBosScribeVault:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14ClothingOuterPoliceVestVault:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+N14LoadoutUniformJumpsuitDetectiveAltVault:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitCheckeredVault:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitPreWarRelaxedVault:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitPreWarCasualVault:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitPreWarManagerVault:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitBlueSuitVault:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14LoadoutUniformJumpsuitPreWarLumberjackVault:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+ClothingUniformJumpsuitOliveSweaterVault:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+N14WeaponPistol22lr:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponRevolver9mm:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponPistol10mmPipe:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponPistol9mm:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponPistol45Colt:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponPistol10mm:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponPistol12mm:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponPistol9mmChinese:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponPistolWebley:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponRevolver44Magnum:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponShotgunDoubleBarrel:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponShotgunCaravan:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponShotgunLever:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponShotgun:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponShotgunRiot:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponShotgunAuto:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponShotgunBlowback:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponShotgunChinese:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponShotgunCanadian:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSMG9mm:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSMG9mmCanadian:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSMG10mm:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSMG10mmSuppressed:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSMG10mmChinese:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSMG45:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSMG12mm:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle556R91:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle556Service:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle556CarbineOld:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle762M14:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle762SKS:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle762Fal:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle762Canadian:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle762Chinese:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle762Marksman:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle556Carbine:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle556EM2:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSniper556VarmintRifle:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSniperHunting:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSniper44LeverCarbine:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle308Battle:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponRifle556Pipe:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSMG10mmPipe:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponSMG12mmPipe:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14WeaponLaserPistol:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponLaserRevolver:
+  category: Weapons
+  groups:
+    - N14LoadoutGuns
+N14WeaponLaserRifleMakeshift:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+N14SpeedLoader9:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmo
+N14SpeedLoader44:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmo
+N14MagazinePistol9mm:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmo
+N14MagazinePistol22lr:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmo
+N14MagazinePistol10mm:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmo
+N14MagazinePistol45:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmo
+N14MagazinePistol12mm:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmo
+N14PowerCellSmall:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmo
+N14MagazineShotgun12:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+N14MagazineShotgun20:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+N14MagazineSMG9mm:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+N14MagazineSMG10mm:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+N14MagazineSMG12mm:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+Magazine45SubMachineGun:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+Magazine762AmmoShort:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+Magazine762Rifle:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+Magazine556Rifle:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+LongMagazine556Rifle:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+ClipMagazine308Rifle:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBig
+MagazineBox12gauge:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox20gauge:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox9mm:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox10mm:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox22:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox45:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox556:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox12:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox44:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox762:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+MagazineBox308:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmoBox
+N14KitchenKnife:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14BrassKnife:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14WastelandTribalSpear:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14Hatchet:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14PoliceBaton:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14TrenchClub:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14Machete:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14TribalSword:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14GladiusLegion:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+M14Gorehew:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14LongSword:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14Gladius:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14ChineseSword:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+N14CeremonialSwordCent:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+F14Cane:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+CaneBlade:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+ThrowingKnife:
+  category: Weapons
+  groups:
+    - N14LoadoutAmmo
+ThrowingKnivesKit:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee
+ThrowingBrick:
+  category: Weapons
+  groups: []
+MisfitsLoadoutHeadHeadMarlowHat:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadHeadSchlimmHat:
+  category: Head
+  groups: []
+MisfitsLoadoutHeadHeadAHPhelmet:
+  category: Head
+  groups: []
+MisfitsLoadoutOuterMarkedMenCombatTribalArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterMarkedMenCombatPatrolArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterHighwayPatrolJacket:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterMarlowGangOvercoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterGunfightersOvercoat:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterVegabondsVest:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterCombatTalon:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterCombatTalonDuster:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterDeadHorsesArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterDeadHorsesLightArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterSorrowsArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterRustwalkersArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterRustwalkersLightArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutOuterWhiteLegsArmor:
+  category: Outer
+  groups:
+    - N14LoadoutOuter
+MisfitsLoadoutUniformADPUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformMarlowdudsUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformIkedudsUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformHelendudsUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformMasondudsUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformSchlimmUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformDeadHorsesUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformSorrowsUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformRustwalkersUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformWhiteLegsUniform:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsLoadoutUniformHospitaller:
+  category: Uniform
+  groups:
+    - N14LoadoutUniform
+MisfitsNeckHospitallerShemagh:
+  category: Neck
+  groups:
+    - N14LoadoutNeck
+N14ClothingBackpackTrekker:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackHiking:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackExplorer:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackMilitary:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackTribal:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackVaultBlueDark:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackVaultOrange:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackVaultGreen:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackVaultGreenDark:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackVaultPurple:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackVaultRed:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackRadioNCR:
+  category: Backpacks
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackDuffel:
+  category: Duffel
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackDuffelSalvage:
+  category: Duffel
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackDuffelMilitary:
+  category: Duffel
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackDuffelMilitaryMedical:
+  category: Duffel
+  groups:
+    - N14LodaoutBags
+LoadoutMaskSterile:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+LoadoutMaskMuzzle:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+LoadoutMaskGas:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+LoadoutMaskBandWhite:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+LoadoutMaskBandSkull:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+LoadoutMaskNeckGaiterWhite:
+  category: Mask
+  groups:
+    - N14LoadoutMask
+GeigerCounter:
+  category: Items
+  groups: []
+ClothingNeckCrucifixColor:
+  category: Accessories
+  groups:
+    - N14LoadoutNeck
+N14ClothingBackpackSatchelTrekker:
+  category: Satchel
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackSatchelExplorer:
+  category: Satchel
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackSatchelTribal:
+  category: Satchel
+  groups:
+    - N14LodaoutBags
+N14ClothingBackpackSatchelMilitary:
+  category: Satchel
+  groups:
+    - N14LodaoutBags
+F14LoadoutVaultManagementNVGs:
+  category: Accessories
+  groups:
+    - N14LoadoutEyes
+F14LoadoutVaultSecShotgunRiot:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+F14LoadoutVaultSecSMG9mm:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+F14LoadoutVaultSecSMG10mm:
+  category: Weapons
+  groups:
+    - N14LoadoutGunsBig
+MisfitsLoadoutDogTreatPouchFollowers:
+  category: Items
+  groups: []
+MisfitsLoadoutDogTreatPouchVault:
+  category: Items
+  groups: []
+MisfitsLoadoutDogTreatPouchNCR:
+  category: Items
+  groups: []
+MisfitsLoadoutDogTreatPouchLegion:
+  category: Items
+  groups: []
+MisfitsLoadoutDogTreatPouchBrotherhood:
+  category: Items
+  groups: []
+MisfitsLoadoutDogTreatPouchRanger:
+  category: Items
+  groups: []
+MisfitsLoadoutDogTreatPouchEnclave:
+  category: Items
+  groups: []
+F14LoadoutFusionGauntlet:
+  category: Weapons
+  groups:
+    - N14LoadoutMelee

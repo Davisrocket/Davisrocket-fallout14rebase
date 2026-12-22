@@ -1,0 +1,5 @@
+- type: entity
+  parent: ClothingOuterRobesJudge
+  id: MisfitsClothingOuterNewCanaanPriestRobes
+  name: priest's robes
+  description: Plain black robes worn by the priests of New Canaan.

@@ -1,0 +1,33 @@
+# tools
+
+- type: entity
+  id: MisfitsClosetGenericMechanic
+  suffix: Filled, Mechanical
+  parent: N14ClosetGeneric
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: ClothingHeadHatHardhatYellowDark
+        - id: ToolboxMechanicalFilled
+        - id: ToolboxElectricalFilled
+        - id: ClothingOuterVestHazard
+        - id: ClothingShoesBootsWork
+        - id: ClothingHandsGlovesColorYellow
+        - id: N14FuelTankHandyRusty
+- type: entity
+  id: MisfitsN14ClosetDoubleJanitorial
+  suffix: Filled, Janitorial
+  parent: N14ClosetDouble
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: WetFloorSign
+          amount: 4
+        - id: TrashBag
+        - id: MopItem
+        - id: FlashlightLantern
+        - id: ClothingHandsGlovesJanitor

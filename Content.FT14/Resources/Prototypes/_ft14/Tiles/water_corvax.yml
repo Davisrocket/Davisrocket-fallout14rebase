@@ -1,0 +1,19 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Tiles/water.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: N14FishingSpot
+  parent: BaseFishingSpot
+  name: bubble
+  description: A real thirst quencher.
+  components:
+  - type: Sprite
+    sprite: _ft14/Decals/bubble_corvax.rsi
+    drawdepth: BelowFloor
+    layers:
+      - state: bubble
+# pending-ref:   - type: FishingSpot
+# pending-ref:     fishList: !type:NestedSelector
+# pending-ref:       tableId: WaterFishTable
+# pending-ref:     fishDefaultTimer: 25.0
+# pending-ref:     fishTimerVariety: 15.0

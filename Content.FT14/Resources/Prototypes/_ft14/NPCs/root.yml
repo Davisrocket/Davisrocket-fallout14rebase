@@ -1,0 +1,159 @@
+- type: htnCompound
+  id: N14TurretCompound
+  branches:
+    - tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:UtilityOperator
+            proto: NearbyGunTargets
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+            - !type:TargetInRangePrecondition
+              targetKey: Target
+              rangeKey: RangedRange
+            - !type:TargetInLOSPrecondition
+              targetKey: Target
+              opaqueKey: false # #Cythisiax Fixed - as live, windows and fences block this check
+              rangeKey: RangedRange
+          operator: !type:GunOperator
+            targetKey: Target
+            requireLOS: true
+          services:
+            - !type:UtilityService
+              id: RangedService
+              proto: NearbyGunTargets
+              key: Target
+# No unnecessary turret spin all the time.
+
+- type: htnCompound
+  id: N14RangedHostileCompound
+  followerFollow: N14RangedFollowHostileCompound
+  followerPassive: N14PassiveRangedHostileCompound
+  followerNeutral: N14NeutralRangedHostileCompound
+  branches:
+    # #Cythisiax Added - an admin's attack order beats everything else
+    - tasks:
+        - !type:HTNCompoundTask
+          task: NPCOrderedAttackCompound
+    # #Cythisiax Added - hurt mobs that opted in run away from the threat. Mobs with no FleeHealthFraction on their blackboard never do.
+    # If there is nowhere to run this branch is skipped and the mob fights on.
+    - preconditions:
+        - !type:SelfHealthBelowPrecondition
+          thresholdKey: FleeHealthFraction
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:UtilityOperator
+            proto: NearbyMeleeTargets
+        - !type:HTNPrimitiveTask
+          operator: !type:PickRetreatPointOperator
+            targetKey: Target
+            retreatKey: FleeCoordinates
+            distanceKey: FleeDistance
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            pathfindInPlanning: false
+            removeKeyOnFinish: true
+            targetKey: FleeCoordinates
+            rangeKey: MovementRangeClose
+    # #Cythisiax Added - humanoids that carry a healing item use it on themselves when hurt and no enemy is close. Opt in with HealHealthFraction.
+    - preconditions:
+        - !type:SelfHealthBelowPrecondition
+          thresholdKey: HealHealthFraction
+        - !type:NoHostileNearbyPrecondition
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:HealSelfOperator
+    - tasks:
+        - !type:HTNCompoundTask
+          task: N14RangedCombatCompound
+    # #Cythisiax Added - empty gun so reload it if the enemy is not right on top of us, otherwise fall through to melee
+    - preconditions:
+        - !type:GunAmmoPrecondition
+          maxPercent: 0.001
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:UtilityOperator
+            proto: N14NearbyGunTargets
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:TargetNotInRangePrecondition
+              targetKey: Target
+              rangeKey: HealSafeRange
+          operator: !type:ReloadGunOperator
+    - tasks:
+        - !type:HTNCompoundTask
+          task: N14MeleeCombatCompound
+    # #Cythisiax Added - march along a waypoint route when there's nobody to fight
+    - tasks:
+        - !type:HTNCompoundTask
+          task: NPCRouteMarchCompound
+    #- tasks:
+    #    - !type:HTNCompoundTask
+    #      task: IdleCompound
+    
+# Whole point of making this was to ensure mobs don't roam around freely across the map when they have no targets. Don't change that.
+# re-added that above incase someone wanna use, right now they will break wall if they stuck or cant go past it.
+- type: htnCompound
+  id: N14RangedFollowHostileCompound
+  branches:
+    - tasks:
+        - !type:HTNCompoundTask
+          task: N14RangedCombatCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: N14MeleeCombatCompound
+    - tasks:
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:CoordinatesNotInRangePrecondition
+              targetKey: FollowTarget
+              rangeKey: FollowRange
+          operator: !type:MoveToOperator
+            pathfindInPlanning: false
+            targetKey: FollowTarget
+            rangeKey: FollowCloseRange
+            removeKeyOnFinish: false
+    - tasks:
+        - !type:HTNCompoundTask
+          task: FollowerWanderCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: HoldPositionCompound
+
+- type: htnCompound
+  id: N14PassiveRangedHostileCompound
+  branches:
+    - tasks:
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:CoordinatesNotInRangePrecondition
+              targetKey: FollowTarget
+              rangeKey: FollowRange
+          operator: !type:MoveToOperator
+            pathfindInPlanning: false
+            targetKey: FollowTarget
+            rangeKey: FollowCloseRange
+            removeKeyOnFinish: false
+    - tasks:
+        - !type:HTNCompoundTask
+          task: FollowerWanderCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: HoldPositionCompound
+
+- type: htnCompound
+  id: N14NeutralRangedHostileCompound
+  branches:
+    - tasks:
+        - !type:HTNCompoundTask
+          task: N14OrderedRangedCombatCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: N14OrderedMeleeCombatCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: OrderedFollowCompound
+    - tasks:
+        - !type:HTNCompoundTask
+          task: IdleCompound

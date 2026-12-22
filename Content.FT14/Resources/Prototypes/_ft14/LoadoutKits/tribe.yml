@@ -1,0 +1,63 @@
+# #Cythisiax Added - Tribe loadout list, the gear they spawn with picked on the lobby Loadout sheet. It
+# swaps out the old Undecided pocket kit. Every tribal role that had that kit got the same six sets, so
+# everything here is tier 1 and any of them can pick it. The belts from the old sets stay as Belt picks.
+- type: loadoutKit
+  id: Tribe
+  jobTiers:
+    Tribal: 1
+    TribalFarmer: 1
+    SuperMutantTribal: 1
+    TribalElder: 2
+    SuperElder: 2
+    TribalShaman: 1 # #Cythisiax Added - shamans, their choices come from the old shaman kit
+    TribalGreatShaman: 1 # #Cythisiax Added
+  parent: Default
+  sections:
+  - name: Tribal weapons
+    jobs: [Tribal, TribalFarmer, SuperMutantTribal, TribalElder, SuperElder] # #Cythisiax Added - warriors only, the shamans have their own sections
+    entries:
+    # Stalker set, bow and spear
+    - { id: BowImprovised, slot: Primary, tier: 1 }
+    - { id: N14WastelandTribalSpear, slot: Primary, tier: 1 }
+    - { id: N14WastelandTribalSpear, slot: Secondary, tier: 1 }
+    # Champion set, big club and javelins
+    - { id: N14TribalBigClub, slot: Primary, tier: 1 }
+    # Fire Hand set, two upgraded tribal revolvers
+    - { id: N14WeaponRevolver44TribalUpgraded, slot: Primary, tier: 1 }
+    - { id: N14WeaponRevolver44TribalUpgraded, slot: Secondary, tier: 1 }
+    # Hunter, Bone-Breaker and Pain-Bringer sets
+    - { id: N14WeaponSniper308Tribal, slot: Primary, tier: 1 }
+    - { id: N14WeaponSniper556Tribal, slot: Primary, tier: 1 }
+    - { id: N14WeaponShotgunBoomstick, slot: Primary, tier: 1 }
+    - { id: N14TribalMachete, slot: Secondary, tier: 1 }
+  - name: Tribal gear
+    jobs: [Tribal, TribalFarmer, SuperMutantTribal, TribalElder, SuperElder] # #Cythisiax Added - warriors only, the shamans have their own sections
+    entries:
+    # the belts each old set came with, pick the one that goes with your weapon
+    - { id: ClothingBeltQuiver, slot: Belt, tier: 1 }
+    - { id: ClothingBeltQuiverSpear, slot: Belt, tier: 1 }
+    - { id: ClothingBeltRevolver, slot: Belt, tier: 1 }
+    - { id: N14ClothingBeltLeatherPouches, slot: Belt, tier: 1 }
+    - { id: ClothingBeltBandolier, slot: Belt, tier: 1 }
+    # #Cythisiax Added - the Nuclear 14 bandolier that takes any ammo, the one above only takes shotgun shells
+    - { id: ClothingBeltNCRBandolier, slot: Belt, tier: 1 }
+    - { id: N14ClothingNeckCloakYaoguai, slot: Neck, tier: 1 }
+    - { id: N14ClothingMaskHockey, slot: Mask, tier: 1 }
+    - { id: N14WastelandTribalJavelin, slot: Misc, tier: 1 }
+    - { id: ArrowRegular, slot: Misc, tier: 1 }
+  # #Cythisiax Added - shaman choices, from the three sets in the Undecided Shaman Loadout Kit
+  # one kit weapon each, so all three are in Primary only. Picking one takes the kit away and hands out
+  # that set's supplies with it
+  - name: Shaman weapons
+    jobs: [TribalShaman, TribalGreatShaman]
+    entries:
+    - { id: N14WastelandTribalSpear, slot: Primary, tier: 1 } # stinger set
+    - { id: N14TribalMachete, slot: Primary, tier: 1 } # root set
+    - { id: N14TribalClub, slot: Primary, tier: 1 } # shroom set
+  - name: Shaman gear
+    jobs: [TribalShaman, TribalGreatShaman]
+    entries:
+    # all three sets came with it
+    - { id: ClothingBeltMedical, slot: Belt, tier: 1 }
+    # the brew from the root and shroom sets. The rest of each set comes along with its weapon
+    - { id: N14Bitterdrink, slot: Misc, tier: 1 }

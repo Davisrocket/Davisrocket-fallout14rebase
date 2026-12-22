@@ -1,0 +1,32 @@
+# #Cythisiax Added - Title Cases PR titles. Only for branches in this repo: a PR from a fork gets a read only token.
+# No PR code is checked out or run.
+name: PR Title Case
+
+on:
+  pull_request:
+    types: [ opened, edited, reopened ]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  prtitlecase:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+    - name: Change Title
+      env:
+        GH_TOKEN: ${{ github.token }}
+        PR_TITLE: ${{ github.event.pull_request.title }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      run: |
+        cd "$RUNNER_TEMP"
+        npm install --no-save --ignore-scripts title-case@4.3.1
+        new=$(node --input-type=module -e "import { titleCase } from 'title-case'; process.stdout.write(titleCase(process.env.PR_TITLE));")
+        if [ "$new" != "$PR_TITLE" ]; then
+          gh api --method PATCH "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" -f title="$new" >/dev/null
+          echo "New PR title: $new"
+        fi

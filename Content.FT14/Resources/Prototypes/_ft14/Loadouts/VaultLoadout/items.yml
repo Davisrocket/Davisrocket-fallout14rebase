@@ -1,0 +1,104 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingEyesGlassesHipsterVault
+  dummyEntity: ClothingEyesGlassesHipster
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: VaultDweller
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+        - Overseer
+        - VaultEngineer
+        - VaultDoctor
+- type: f14LoadoutGear
+  id: ClothingEyesGlassesHipsterVault
+  items:
+    - ClothingEyesGlassesHipster
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: CaneVault
+  dummyEntity: Cane
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+- type: f14LoadoutGear
+  id: CaneVault
+  items:
+    - Cane
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: SmokingPipeFilledTobaccoVault
+  dummyEntity: SmokingPipeFilledTobacco
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: Overseer
+        time: 1200
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Overseer
+- type: f14LoadoutGear
+  id: SmokingPipeFilledTobaccoVault
+  items:
+    - SmokingPipeFilledTobacco
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: WhistleVault
+  dummyEntity: Whistle
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Overseer
+- type: f14LoadoutGear
+  id: WhistleVault
+  items:
+    - Whistle
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingShoesBootsLaceupVault
+  dummyEntity: ClothingShoesBootsLaceup
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: Vault
+        time: 1500
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+        - Overseer
+        - VaultDoctor
+- type: f14LoadoutGear
+  id: ClothingShoesBootsLaceupVault
+  items:
+    - ClothingShoesBootsLaceup
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingMaskGasMinerVault
+  dummyEntity: ClothingMaskGasMiner
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultEngineer
+- type: f14LoadoutGear
+  id: ClothingMaskGasMinerVault
+  items:
+    - ClothingMaskGasMiner
+  customColorTint: true

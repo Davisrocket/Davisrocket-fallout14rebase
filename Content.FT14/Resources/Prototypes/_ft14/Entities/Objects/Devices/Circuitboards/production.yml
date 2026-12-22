@@ -1,0 +1,41 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Devices/CircuitBoards/production.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# pending-ref: - type: entity
+# pending-ref:   id: ReverseEngineeringMachineCircuitboard
+# pending-ref:   parent: BaseMachineCircuitboard
+# pending-ref:   name: reverse engineering machine machine board
+# pending-ref:   description: A machine printed circuit board for a reverse engineering machine
+# pending-ref:   components:
+# pending-ref:     - type: Sprite
+# pending-ref:       state: engineering
+# pending-ref:     - type: MachineBoard
+# pending-ref:       prototype: ReverseEngineeringMachine
+# pending-ref:       requirements:
+# pending-ref:         MatterBin: 1
+# pending-ref:         Manipulator: 1
+# pending-ref:       materialRequirements:
+# pending-ref:         Cable: 1
+# pending-ref:         PlasmaGlass: 5
+# pending-ref:       tagRequirements:
+# pending-ref:         BorgArm:
+# pending-ref:           amount: 3
+# pending-ref:           defaultPrototype: LeftArmBorg
+# pending-ref:           examineName: f14-machine-part-borg-arm
+
+# pending-ref: - type: entity
+# pending-ref:   id: DeepFryerMachineCircuitboard
+# pending-ref:   parent: BaseMachineCircuitboard
+# pending-ref:   name: deep fryer machine board
+# pending-ref:   components:
+# pending-ref:     - type: Sprite
+# pending-ref:       state: service
+# pending-ref:     - type: MachineBoard
+# pending-ref:       prototype: KitchenDeepFryer
+# pending-ref:       requirements:
+# pending-ref:         Capacitor: 1
+# pending-ref:         MatterBin: 1
+# pending-ref:       materialRequirements:
+# pending-ref:         Steel: 4
+# pending-ref:         Glass: 2
+# pending-ref:         Cable: 4

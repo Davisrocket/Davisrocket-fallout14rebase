@@ -1,0 +1,79 @@
+# #Misfits Add - Chief Ranger: admin-only Rangers leadership role above Veteran Ranger.
+
+- type: job
+  id: NCRChiefRanger
+  requiredJobWhitelist: NCRRangerRecruit # #Cythisiax Added - every Ranger rank needs the Ranger Recruit whitelist first, then the hours unlock the rank
+  # #Cythisiax Added - faction leader, needs a linked Discord
+  requiresDiscordLink: true
+  setPreference: true
+  hideWithoutJobWhitelist: true
+  jobWhitelistBypassesRoleTimers: true # bypass faction timelocks — admin-only
+  alwaysUseSpawner: true
+  weight: 15
+  showBorder: true
+  canBeAntag: false
+  name: job-name-chief-ranger
+  overwatchCategory: OverwatchNcrRangers
+  description: job-description-chief-ranger
+  playTimeTracker: NCRChiefRanger
+  startingGear: NCRChiefRangerGear
+  icon: "JobIconHeadOfSecurity"
+  supervisors: job-supervisors-chief-ranger
+  requireAdminNotify: true
+  hideIfPlaytimeRequirementsNotMet: false
+  accessGroups:
+  - NCRRanger # same access as Veteran Ranger
+  requirements:
+  - !type:DepartmentTimeRequirement # #Misfits Add - admin-only timelock (70h Rangers)
+    department: Rangers
+    time: 70h
+  - !type:SpeciesRequirement # #Misfits Change - robots, super mutants, and glowing ghouls cannot be Rangers
+    species:
+    - Human
+    - Ghoul
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Rangers
+      # #Misfits Add - command voice: bigger chat text
+    - type: SpeechFontOverride
+      fontSizeBonus: 4
+    - type: FactionRoster   # #Cythisiax Added - roster GUI: the Chief Ranger can manage every Ranger up to Ranger Lead
+      roster: Rangers
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Chief Ranger
+    prefix: Chf.
+    color: "#6B8E23"
+
+- type: startingGear
+  id: NCRChiefRangerGear
+  # The admin-only Chief Ranger is the sole round-start Ranger issued the PA suit.
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatRangerHelmetFox      # fox ranger helmet
+    back: N14ClothingBackpackMilitary
+    jumpsuit: N14ClothingUniformRangerV3
+    ears: MisfitsClothingHeadsetNCRRangerCommand
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own and the old ones blocked that slot
+    # #Cythisiax Fixed - no starting gloves since the power armor puts on its own and the old ones blocked that slot
+    belt: ClothingBeltRevolvervetfilled
+    mask: ClothingMaskGasRangerElite
+    pocket1: MagazineBox45-70
+    pocket2: NCRveteranrangerloadoutkits # #Cythisiax Changed - kept as the default for anyone who picks nothing, the loadout screen deletes it once they pick weapons
+    eyes: ClothingEyesGlassesSunglasses
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: MisfitsClothingOuterPowerArmorRanger
+    id: N14NCRVeteranRangerPipboy # #Cythisiax Changed - reps asked for a Pip-Boy, it holds the same elite badge as before
+  innerClothingSkirt: N14ClothingUniformRangerV3
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+    - FlashlightSeclite
+    - N14Binoculars
+
+- type: playTimeTracker
+  id: NCRChiefRanger

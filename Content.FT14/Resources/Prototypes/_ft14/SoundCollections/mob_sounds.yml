@@ -1,0 +1,414 @@
+# Misfits Change - Creature-specific sound collections from Big-Iron (f13npc/creatures)
+# Replaces generic bite.ogg / AlienClaw with unique creature attack sounds
+
+# Bloatfly attack sound
+- type: soundCollection
+  id: N14BloatflyAttack
+  files:
+    - /Audio/_ft14/Mobs/Bloatfly/bloatfly_attack.ogg
+
+# Deathclaw attack sounds (roars/aggro)
+- type: soundCollection
+  id: N14DeathclawAttack
+  files:
+    - /Audio/_ft14/Mobs/Deathclaw/aggro1.ogg
+    - /Audio/_ft14/Mobs/Deathclaw/aggro2.ogg
+    - /Audio/_ft14/Mobs/Deathclaw/taunt.ogg
+
+# Deathclaw ambient idle
+- type: soundCollection
+  id: N14DeathclawIdle
+  files:
+    - /Audio/_ft14/Mobs/Deathclaw/idle.ogg
+
+# Gecko attack sounds (charge/hiss)
+- type: soundCollection
+  id: N14GeckoAttack
+  files:
+    - /Audio/_ft14/Mobs/Gecko/gecko_charge1.ogg
+    - /Audio/_ft14/Mobs/Gecko/gecko_charge2.ogg
+    - /Audio/_ft14/Mobs/Gecko/gecko_charge3.ogg
+
+# Gecko ambient idle
+- type: soundCollection
+  id: N14GeckoIdle
+  files:
+    - /Audio/_ft14/Mobs/Gecko/gecko_alert.ogg
+
+# Nightstalker attack sounds (bite/attack)
+- type: soundCollection
+  id: N14NightstalkerAttack
+  files:
+    - /Audio/_ft14/Mobs/Nightstalker/attack1.ogg
+    - /Audio/_ft14/Mobs/Nightstalker/nightstalker_bite.ogg
+
+# Nightstalker ambient idle
+- type: soundCollection
+  id: N14NightstalkerIdle
+  files:
+    - /Audio/_ft14/Mobs/Nightstalker/idle1.ogg
+    - /Audio/_ft14/Mobs/Nightstalker/taunt1.ogg
+    - /Audio/_ft14/Mobs/Nightstalker/taunt2.ogg
+
+# Molerat attack sounds
+- type: soundCollection
+  id: N14MoleratAttack
+  files:
+    - /Audio/_ft14/Mobs/Molerat/aggro1.ogg
+    - /Audio/_ft14/Mobs/Molerat/aggro2.ogg
+    - /Audio/_ft14/Mobs/Molerat/molerat_attack.ogg
+
+# Molerat ambient idle
+- type: soundCollection
+  id: N14MoleratIdle
+  files:
+    - /Audio/_ft14/Mobs/Molerat/idle.ogg
+    - /Audio/_ft14/Mobs/Molerat/taunt.ogg
+
+# Radscorpion attack sounds
+- type: soundCollection
+  id: N14RadscorpionAttack
+  files:
+    - /Audio/_ft14/Mobs/Radscorpion/radscorpion_attack.ogg
+    - /Audio/_ft14/Mobs/Radscorpion/radscorpion_snip.ogg
+    - /Audio/_ft14/Mobs/Scorpion/aggro.ogg
+
+# Radscorpion ambient idle
+- type: soundCollection
+  id: N14RadscorpionIdle
+  files:
+    - /Audio/_ft14/Mobs/Scorpion/taunt1.ogg
+    - /Audio/_ft14/Mobs/Scorpion/taunt2.ogg
+    - /Audio/_ft14/Mobs/Scorpion/taunt3.ogg
+
+# Cazador attack sounds (charge/sting)
+- type: soundCollection
+  id: N14CazadorAttack
+  files:
+    - /Audio/_ft14/Mobs/Cazador/cazador_charge1.ogg
+    - /Audio/_ft14/Mobs/Cazador/cazador_charge2.ogg
+    - /Audio/_ft14/Mobs/Cazador/cazador_charge3.ogg
+    - /Audio/_ft14/Mobs/Cazador/cazador_attack.ogg
+
+# Cazador ambient idle (buzz)
+- type: soundCollection
+  id: N14CazadorIdle
+  files:
+    - /Audio/_ft14/Mobs/Cazador/cazador_alert.ogg
+    - /Audio/_ft14/Mobs/Cazador/cazador_buzz.ogg
+
+# Dog attack sounds (charge/bark)
+- type: soundCollection
+  id: N14DogAttack
+  files:
+    - /Audio/_ft14/Mobs/Dog/dog_charge1.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_charge2.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_charge3.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_charge4.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_charge5.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_charge6.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_charge7.ogg
+
+# Dog alert/bark sounds
+- type: soundCollection
+  id: N14DogBark
+  files:
+    - /Audio/_ft14/Mobs/Dog/dog_bark1.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_bark2.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_bark3.ogg
+
+# Dog ambient idle (alert)
+- type: soundCollection
+  id: N14DogIdle
+  files:
+    - /Audio/_ft14/Mobs/Dog/dog_alert1.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_alert2.ogg
+    - /Audio/_ft14/Mobs/Dog/dog_alert3.ogg
+
+# Radroach attack sounds
+- type: soundCollection
+  id: N14RadroachAttack
+  files:
+    - /Audio/_ft14/Mobs/Roach/radroach_attack.ogg
+    - /Audio/_ft14/Mobs/Roach/radroach_chitter.ogg
+
+# Radroach ambient idle
+- type: soundCollection
+  id: N14RadroachIdle
+  files:
+    - /Audio/_ft14/Mobs/Roach/idle1.ogg
+    - /Audio/_ft14/Mobs/Roach/idle2.ogg
+    - /Audio/_ft14/Mobs/Roach/idle3.ogg
+
+# Supermutant attack sounds (roar/aggro)
+- type: soundCollection
+  id: N14SupermutantAttack
+  files:
+    - /Audio/_ft14/Mobs/Supermutant/attack1.ogg
+    - /Audio/_ft14/Mobs/Supermutant/attack2.ogg
+    - /Audio/_ft14/Mobs/Supermutant/attack3.ogg
+
+# Supermutant alert/aggro
+- type: soundCollection
+  id: N14SupermutantAlert
+  files:
+    - /Audio/_ft14/Mobs/Supermutant/alert1.ogg
+    - /Audio/_ft14/Mobs/Supermutant/alert2.ogg
+    - /Audio/_ft14/Mobs/Supermutant/alert3.ogg
+    - /Audio/_ft14/Mobs/Supermutant/alert4.ogg
+
+# Supermutant ambient idle
+- type: soundCollection
+  id: N14SupermutantIdle
+  files:
+    - /Audio/_ft14/Mobs/Supermutant/idle1.ogg
+    - /Audio/_ft14/Mobs/Supermutant/idle2.ogg
+    - /Audio/_ft14/Mobs/Supermutant/idle3.ogg
+    - /Audio/_ft14/Mobs/Supermutant/idle4.ogg
+
+# Ghoul melee hit sounds — plays on every swing impact
+- type: soundCollection
+  id: N14GhoulAttack
+  files:
+    - /Audio/_ft14/Mobs/Ghoul/aggro1.ogg
+    - /Audio/_ft14/Mobs/Ghoul/aggro2.ogg
+
+# Ghoul combat-entry alert — distinct from hit sounds, used by AggroSound component
+- type: soundCollection
+  id: N14GhoulAggro
+  files:
+    - /Audio/_ft14/Mobs/Ghoul/taunt.ogg
+
+# Ghoul ambient idle
+- type: soundCollection
+  id: N14GhoulIdle
+  files:
+    - /Audio/_ft14/Mobs/Ghoul/idle.ogg
+    - /Audio/_ft14/Mobs/Ghoul/taunt.ogg
+
+# Protectron aggro/attack sounds
+- type: soundCollection
+  id: N14ProtectronAttack
+  files:
+    - /Audio/_ft14/Mobs/Protectron/aggro1.ogg
+    - /Audio/_ft14/Mobs/Protectron/aggro2.ogg
+    - /Audio/_ft14/Mobs/Protectron/aggro3.ogg
+    - /Audio/_ft14/Mobs/Protectron/aggro4.ogg
+
+# Protectron ambient idle
+- type: soundCollection
+  id: N14ProtectronIdle
+  files:
+    - /Audio/_ft14/Mobs/Protectron/idle1.ogg
+    - /Audio/_ft14/Mobs/Protectron/idle2.ogg
+    - /Audio/_ft14/Mobs/Protectron/idle3.ogg
+    - /Audio/_ft14/Mobs/Protectron/idle4.ogg
+    - /Audio/_ft14/Mobs/Protectron/taunt1.ogg
+    - /Audio/_ft14/Mobs/Protectron/taunt2.ogg
+    - /Audio/_ft14/Mobs/Protectron/taunt3.ogg
+
+- type: soundCollection
+  id: N14SecuritronAttack
+  files:
+    - /Audio/_ft14/Mobs/Securitron/aggro1.ogg
+    - /Audio/_ft14/Mobs/Securitron/aggro2.ogg
+    - /Audio/_ft14/Mobs/Securitron/aggro3.ogg
+
+- type: soundCollection
+  id: N14SecuritronIdle
+  files:
+    - /Audio/_ft14/Mobs/Securitron/idle1.ogg
+    - /Audio/_ft14/Mobs/Securitron/idle2.ogg
+    - /Audio/_ft14/Mobs/Securitron/idle3.ogg
+    - /Audio/_ft14/Mobs/Securitron/idle4.ogg
+    - /Audio/_ft14/Mobs/Securitron/taunt1.ogg
+    - /Audio/_ft14/Mobs/Securitron/taunt2.ogg
+    - /Audio/_ft14/Mobs/Securitron/taunt3.ogg
+
+# Mr. Gutsy aggro/attack sounds
+- type: soundCollection
+  id: N14GutsyAttack
+  files:
+    - /Audio/_ft14/Mobs/Gutsy/aggro1.ogg
+    - /Audio/_ft14/Mobs/Gutsy/aggro2.ogg
+    - /Audio/_ft14/Mobs/Gutsy/aggro3.ogg
+    - /Audio/_ft14/Mobs/Gutsy/aggro4.ogg
+    - /Audio/_ft14/Mobs/Gutsy/aggro5.ogg
+    - /Audio/_ft14/Mobs/Gutsy/aggro6.ogg
+
+# Mr. Gutsy ambient idle
+- type: soundCollection
+  id: N14GutsyIdle
+  files:
+    - /Audio/_ft14/Mobs/Gutsy/idle1.ogg
+    - /Audio/_ft14/Mobs/Gutsy/idle2.ogg
+    - /Audio/_ft14/Mobs/Gutsy/idle3.ogg
+    - /Audio/_ft14/Mobs/Gutsy/taunt1.ogg
+    - /Audio/_ft14/Mobs/Gutsy/taunt2.ogg
+    - /Audio/_ft14/Mobs/Gutsy/taunt3.ogg
+    - /Audio/_ft14/Mobs/Gutsy/taunt4.ogg
+
+# Mr. Handy aggro/attack sounds
+- type: soundCollection
+  id: N14HandyAttack
+  files:
+    - /Audio/_ft14/Mobs/Handy/aggro1.ogg
+    - /Audio/_ft14/Mobs/Handy/aggro2.ogg
+
+# Mr. Handy ambient idle
+- type: soundCollection
+  id: N14HandyIdle
+  files:
+    - /Audio/_ft14/Mobs/Handy/idle2.ogg
+    - /Audio/_ft14/Mobs/Handy/idle3.ogg
+    - /Audio/_ft14/Mobs/Handy/taunt1.ogg
+    - /Audio/_ft14/Mobs/Handy/taunt2.ogg
+
+# Eyebot aggro/attack sounds
+- type: soundCollection
+  id: N14EyebotAttack
+  files:
+    - /Audio/_ft14/Mobs/Eyebot/aggro.ogg
+
+# Eyebot ambient idle (robot beeps)
+- type: soundCollection
+  id: N14EyebotIdle
+  files:
+    - /Audio/_ft14/Mobs/Eyebot/idle1.ogg
+    - /Audio/_ft14/Mobs/Eyebot/idle2.ogg
+
+# Sentry Bot aggro/attack sounds
+- type: soundCollection
+  id: N14SentryAttack
+  files:
+    - /Audio/_ft14/Mobs/Sentry/aggro1.ogg
+    - /Audio/_ft14/Mobs/Sentry/aggro2.ogg
+    - /Audio/_ft14/Mobs/Sentry/aggro3.ogg
+    - /Audio/_ft14/Mobs/Sentry/aggro4.ogg
+    - /Audio/_ft14/Mobs/Sentry/aggro5.ogg
+
+# Sentry Bot ambient idle
+- type: soundCollection
+  id: N14SentryIdle
+  files:
+    - /Audio/_ft14/Mobs/Sentry/idle1.ogg
+    - /Audio/_ft14/Mobs/Sentry/idle2.ogg
+    - /Audio/_ft14/Mobs/Sentry/idle3.ogg
+    - /Audio/_ft14/Mobs/Sentry/idle4.ogg
+    - /Audio/_ft14/Mobs/Sentry/taunt1.ogg
+    - /Audio/_ft14/Mobs/Sentry/taunt2.ogg
+    - /Audio/_ft14/Mobs/Sentry/taunt3.ogg
+    - /Audio/_ft14/Mobs/Sentry/taunt4.ogg
+    - /Audio/_ft14/Mobs/Sentry/taunt5.ogg
+    - /Audio/_ft14/Mobs/Sentry/taunt6.ogg
+
+# Assaultron aggro/attack sounds (from DesertRose f13npc/assaultron)
+- type: soundCollection
+  id: N14AssaultronAttack
+  files:
+    - /Audio/_ft14/Mobs/Assaultron/aggro1.ogg
+    - /Audio/_ft14/Mobs/Assaultron/aggro2.ogg
+    - /Audio/_ft14/Mobs/Assaultron/aggro3.ogg
+    - /Audio/_ft14/Mobs/Assaultron/aggro4.ogg
+    - /Audio/_ft14/Mobs/Assaultron/aggro5.ogg
+
+# Assaultron taunt/alert sounds
+- type: soundCollection
+  id: N14AssaultronAlert
+  files:
+    - /Audio/_ft14/Mobs/Assaultron/taunt1.ogg
+    - /Audio/_ft14/Mobs/Assaultron/taunt2.ogg
+    - /Audio/_ft14/Mobs/Assaultron/taunt3.ogg
+    - /Audio/_ft14/Mobs/Assaultron/taunt4.ogg
+    - /Audio/_ft14/Mobs/Assaultron/taunt5.ogg
+
+# Assaultron ambient idle
+- type: soundCollection
+  id: N14AssaultronIdle
+  files:
+    - /Audio/_ft14/Mobs/Assaultron/idle1.ogg
+    - /Audio/_ft14/Mobs/Assaultron/idle2.ogg
+    - /Audio/_ft14/Mobs/Assaultron/idle3.ogg
+
+# Centaur attack sounds
+- type: soundCollection
+  id: N14CentaurAttack
+  files:
+    - /Audio/_ft14/Mobs/Centaur/aggro1.ogg
+    - /Audio/_ft14/Mobs/Centaur/lash.ogg
+    - /Audio/_ft14/Mobs/Centaur/spit.ogg
+
+# Centaur ambient idle
+- type: soundCollection
+  id: N14CentaurIdle
+  files:
+    - /Audio/_ft14/Mobs/Centaur/idle1.ogg
+    - /Audio/_ft14/Mobs/Centaur/idle2.ogg
+    - /Audio/_ft14/Mobs/Centaur/taunt.ogg
+
+# Centaur death sound
+- type: soundCollection
+  id: N14CentaurDeath
+  files:
+    - /Audio/_ft14/Mobs/Centaur/centaur_death.ogg
+
+# Misfits Change - Super Mutant sounds (DesertRose2/desertrose port)
+# Super Mutant attack sounds
+- type: soundCollection
+  id: N14SuperMutantAttack
+  files:
+    - /Audio/_ft14/Mobs/Supermutant/attack1.ogg
+    - /Audio/_ft14/Mobs/Supermutant/attack2.ogg
+    - /Audio/_ft14/Mobs/Supermutant/attack3.ogg
+
+# Super Mutant ambient idle
+- type: soundCollection
+  id: N14SuperMutantIdle
+  files:
+    - /Audio/_ft14/Mobs/Supermutant/idle1.ogg
+    - /Audio/_ft14/Mobs/Supermutant/idle2.ogg
+    - /Audio/_ft14/Mobs/Supermutant/idle3.ogg
+    - /Audio/_ft14/Mobs/Supermutant/idle4.ogg
+
+# Super Mutant alert/aggro sounds
+- type: soundCollection
+  id: N14SuperMutantAlert
+  files:
+    - /Audio/_ft14/Mobs/Supermutant/alert1.ogg
+    - /Audio/_ft14/Mobs/Supermutant/alert2.ogg
+    - /Audio/_ft14/Mobs/Supermutant/alert3.ogg
+    - /Audio/_ft14/Mobs/Supermutant/alert4.ogg
+
+# Super Mutant death sounds
+- type: soundCollection
+  id: N14SuperMutantDeath
+  files:
+    - /Audio/_ft14/Mobs/Supermutant/death1.ogg
+    - /Audio/_ft14/Mobs/Supermutant/death2.ogg
+
+#Raiders sounds voiced by plainwhiterice(Discord) #Wassuy adds
+
+# Raider ambient idle
+- type: soundCollection
+  id: M14RaiderIdle
+  files:
+    - /Audio/_ft14/Mobs/Raider/raider_newidle1.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_newidle2.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_newidle3.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_newidle4.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_newidle5.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_newidle6.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_newidle7.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_newidle8.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_newidle10.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_idle2.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_idle3.ogg
+# Raider alert/aggro sounds
+- type: soundCollection
+  id: M14RaiderAlert
+  files:
+    - /Audio/_ft14/Mobs/Raider/raider_alert26.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_alert27.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_alert29.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_alert38.ogg
+    - /Audio/_ft14/Mobs/Raider/raider_newalert1.ogg

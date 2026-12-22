@@ -1,0 +1,28 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Structures/Windows/tinted_windows.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: WindowTintedDirectional
+  parent: WindowDirectional
+  name: directional tinted window
+  description: Don't smudge up the glass down there.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Window
+  components:
+  - type: Sprite
+    sprite: Structures/Windows/directional.rsi
+    state: tinted_window
+  - type: Tag
+    tags:
+      - ForceNoFixRotations
+  - type: Icon
+    sprite: Structures/Windows/directional.rsi
+    state: tinted_window
+  - type: Occluder
+    polygon:
+    - -0.5,-0.5
+    - 0.5,-0.5
+    - 0.5,-0.3
+    - -0.5,-0.3

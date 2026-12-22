@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Lathes/tools.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: Crowbar
+  result: Crowbar
+  category: Tools
+  completetime: 2
+  materials:
+    Steel: 200
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: RPED
+# pending-ref:   result: RPED
+# pending-ref:   category: Tools
+# pending-ref:   completetime: 10
+# pending-ref:   materials:
+# pending-ref:     Steel: 650
+# pending-ref:     Plastic: 150
+# pending-ref:     Gold: 50

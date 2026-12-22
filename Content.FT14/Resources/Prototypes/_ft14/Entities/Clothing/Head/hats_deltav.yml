@@ -1,0 +1,124 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/Head/hats.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatBeretLogi
+  name: logistics beret
+  description: For the intellectual and studious accountant. Definitely not a revolutionary symbol.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/beret_lo.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/beret_lo.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFlatBlack
+  name: black flat cap
+  description: A black flat cap, for driving cabs and delivering the papers.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/flatblack.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/flatblack.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFlatBrown
+  name: brown flat cap
+  description: A brown flat cap, for driving cabs and delivering the papers.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/flatbrown.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/flatbrown.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFedoraBlack
+  name: black fedora
+  description: A black fedora. Lookin' classy.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/blackfedora.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/blackfedora.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFedoraChoc
+  name: brown fedora
+  description: A brown fedora. Lookin' snazzy.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/brownfedora.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/brownfedora.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatCJToque
+  name: chief justice's toque
+  description: A standard-issue judicial hat. Wigs are old-fashioned anyway.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/cj_toque.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/cj_toque.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatSurgcapCyan
+  name: surgical cap
+  description: A cyan cap surgeons wear during operations. Keeps their hair from tickling your internal organs.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/surgcap_cyan.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/surgcap_cyan.rsi
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFedoraWhite
+  name: white fedora
+  description: A white fedora. Lookin' ritzy.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/whitefedora_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/whitefedora_deltav.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatSurgcapWhite
+  name: surgical cap
+  description: A black cap surgeons wear during operations. Keeps their hair from tickling your internal organs.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/surgcap_white_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/surgcap_white_deltav.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadCourier
+  name: courier's cap
+  description: Special delivery.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Soft/couriersoft_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Soft/couriersoft_deltav.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatBeretCorpsman
+  name: corpsman beret
+  description: For style-conscious combat lifesavers and medical specialists alike.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/beret_corpsman_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/beret_corpsman_deltav.rsi

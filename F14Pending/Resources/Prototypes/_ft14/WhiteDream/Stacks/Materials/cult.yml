@@ -1,0 +1,9 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/WhiteDream/Stacks/Materials/cult.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: stack
+  id: RunedMetalSheets
+  name: materials-runed-metal
+  icon: { sprite: /Textures/_ft14/WhiteDream/BloodCult/Entities/runic_metal_ee.rsi, state: runic}
+  spawn: RunedMetal1
+  maxCount: 30

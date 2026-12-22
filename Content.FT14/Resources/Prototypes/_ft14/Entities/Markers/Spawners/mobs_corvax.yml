@@ -1,0 +1,35 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Markers/Spawners/mobs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# Mirelurks
+- type: entity
+  name: Mirelurk Spawner
+  id: N14SpawnMobMirelurk
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/Animals/mirelurk_corvax.rsi
+        state: mirelurk
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobMirelurk
+
+- type: entity
+  name: Radioactive Mirelurk Spawner
+  id: N14SpawnMobRadMirelurk
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/Animals/radmirelurk_corvax.rsi
+        state: radmirelurk
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobRadMirelurk
+
+# Jackal

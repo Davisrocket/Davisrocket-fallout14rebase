@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Recipes/Lathes/electronics.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: ReverseEngineeringMachineCircuitboard
+# pending-ref:   result: ReverseEngineeringMachineCircuitboard
+# pending-ref:   completetime: 4
+# pending-ref:   materials:
+# pending-ref:      Steel: 100
+# pending-ref:      Glass: 700
+# pending-ref:      Gold: 100
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: DeepFryerMachineCircuitboard
+# pending-ref:   icon: { sprite: Objects/Misc/module.rsi, state: id_mod }
+# pending-ref:   result: DeepFryerMachineCircuitboard
+# pending-ref:   completetime: 4
+# pending-ref:   materials:
+# pending-ref:      Steel: 100
+# pending-ref:      Glass: 700

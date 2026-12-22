@@ -1,0 +1,16 @@
+# #Misfits Add - Z.A.X binary encryption key for future Z.A.X equipment and comms devices.
+- type: entity
+  parent: EncryptionKey
+  id: EncryptionKeyZAX
+  name: Z.A.X binary encryption key
+  description: An encryption key used by silicon units linked to a Z.A.X. network, either produced pre-war or post-war by the Z.A.X. itself. It has proven impossible for humans to replicate this chip, only salvage it from networked units themselves.
+  components:
+  - type: EncryptionKey
+    channels:
+    - ZAXBinary
+    defaultChannel: ZAXBinary
+  - type: Sprite
+    layers:
+    - state: crypt_silver
+    - state: rd_label
+    sprite: _ft14/Overlay/Objects/Devices/encryption_keys.rsi

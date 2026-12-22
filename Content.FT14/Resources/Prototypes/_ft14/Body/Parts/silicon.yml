@@ -1,0 +1,44 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Body/Parts/silicon.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: BaseBorgArmRight
+  parent: PartSilicon
+  name: right cyborg arm
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - Trash
+    - BorgArm
+
+- type: entity
+  id: BaseBorgLegLeft
+  parent: PartSilicon
+  name: left cyborg leg
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - Trash
+    - BorgLeg
+- type: entity
+  id: BaseBorgHead
+  parent: PartSilicon
+  name: cyborg head
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - Trash
+    - BorgHead
+
+- type: entity
+  id: BaseBorgTorso
+  parent: PartSilicon
+  name: cyborg torso
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - Trash

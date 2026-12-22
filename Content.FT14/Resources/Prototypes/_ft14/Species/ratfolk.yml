@@ -1,0 +1,14 @@
+- type: species
+  id: RatFolk
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - Mouse
+  - Mouse
+  - Mouse
+  voices:
+  - Mouse
+  name: species-name-ratfolk
+  roundStart: false
+  prototype: N14MobRatFolk
+  dollPrototype: F14AppearanceRatFolk
+  skinColoration: HumanToned

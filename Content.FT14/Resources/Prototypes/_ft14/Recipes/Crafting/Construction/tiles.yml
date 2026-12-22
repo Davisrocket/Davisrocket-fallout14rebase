@@ -1,0 +1,42 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Recipes/Crafting/Construction/tiles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: construction
+  id: FloorTilesItemMS13WoodFancy
+  graph: N14TilesWood
+  startNode: start
+  targetNode: WoodFancy
+  icon: /Textures/_ft14/Tiles/ms13/Wood/wood_fancy.png
+  category: construction-category-tiles
+  objectType: Item
+  hide: false
+
+- type: construction
+  id: FloorTilesItemMS13WoodWide
+  graph: N14TilesWood
+  startNode: start
+  targetNode: WoodWide
+  icon: /Textures/_ft14/Tiles/ms13/Wood/wood_wide.png
+  category: construction-category-tiles
+  objectType: Item
+  hide: false
+
+- type: construction
+  id: FloorTilesItemMS13WoodMosaic
+  graph: N14TilesWood
+  startNode: start
+  targetNode: WoodMosaic
+  icon: /Textures/_ft14/Tiles/ms13/Wood/wood_mosaic.png
+  category: construction-category-tiles
+  objectType: Item
+  hide: false
+
+- type: construction
+  id: FloorTilesItemMS13WoodCommon
+  graph: N14TilesWood
+  startNode: start
+  targetNode: WoodCommon
+  icon: /Textures/_ft14/Tiles/ms13/Wood/wood_common.png
+  category: construction-category-tiles
+  objectType: Item
+  hide: false

@@ -1,0 +1,17 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Catalog/Fills/Backpacks/StarterGear/backpack.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  categories: [HideSpawnMenu]
+  parent: ClothingBackpackScience
+  id: ClothingBackpackMantisFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: HandLabeler
+            - id: PillMindbreakerToxin
+            - id: BoxFolderGrey
+            - id: RubberStampMantis

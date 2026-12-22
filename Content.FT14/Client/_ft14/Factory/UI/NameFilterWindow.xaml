@@ -1,0 +1,15 @@
+<!-- #Cythisiax Added - ported from fork Content.Client/_Misfits/Factory/UI/NameFilterWindow.xaml -->
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Adapted from Goob Station / Trauma Station -->
+
+<controls:FancyWindow xmlns="https://spacestation14.io"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Content.Client._ft14.Factory.UI.NameFilterWindow"
+        xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+        Title="{Loc 'name-filter-window-title'}"
+        MinSize="350 100">
+    <BoxContainer Orientation="Horizontal">
+        <OptionButton Name="ModeButton" MaxHeight="50"/>
+        <LineEdit Name="NameEdit" HorizontalExpand="True"/>
+    </BoxContainer>
+</controls:FancyWindow>

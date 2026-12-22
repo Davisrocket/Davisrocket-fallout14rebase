@@ -1,0 +1,174 @@
+# #Misfits Change - Super Mutant inventory template.
+# #Cythisiax Changed - every slot takes normal clothing now, the mob stretches it to fit.
+# Gear tagged SuperMutantWearable was drawn for mutants and skips the stretch.
+# Utility slots (eyes, ears, belt, back, pockets, id, etc.) remain unrestricted.
+- type: inventoryTemplate
+  id: supermutant
+  slots:
+    - name: shoes
+      slotTexture: shoes
+      slotFlags: FEET
+      stripTime: 3
+      uiWindowPos: 1,0
+      strippingWindowPos: 1,3
+      displayName: Shoes
+      # #Cythisiax Removed - mutant only whitelist, normal clothing now stretches to fit through the displacement maps on the mob
+    - name: jumpsuit
+      slotTexture: uniform
+      slotFlags: INNERCLOTHING
+      stripTime: 6
+      uiWindowPos: 0,1
+      strippingWindowPos: 0,2
+      displayName: Jumpsuit
+      # #Cythisiax Removed - mutant only whitelist, normal clothing now stretches to fit through the displacement maps on the mob
+    - name: outerClothing
+      slotTexture: suit
+      slotFlags: OUTERCLOTHING
+      stripTime: 6
+      uiWindowPos: 1,1
+      strippingWindowPos: 1,2
+      displayName: Suit
+      # #Cythisiax Removed - mutant only whitelist, normal clothing now stretches to fit through the displacement maps on the mob
+    - name: gloves
+      slotTexture: gloves
+      slotFlags: GLOVES
+      uiWindowPos: 2,1
+      strippingWindowPos: 2,2
+      displayName: Gloves
+      # #Cythisiax Removed - mutant only whitelist, normal clothing now stretches to fit through the displacement maps on the mob
+    - name: neck
+      slotTexture: neck
+      slotFlags: NECK
+      uiWindowPos: 0,2
+      strippingWindowPos: 0,1
+      displayName: Neck
+      # #Cythisiax Removed - mutant only whitelist, normal clothing now stretches to fit through the displacement maps on the mob
+    - name: mask
+      slotTexture: mask
+      slotFlags: MASK
+      uiWindowPos: 1,2
+      strippingWindowPos: 1,1
+      displayName: Mask
+      # #Cythisiax Removed - mutant only whitelist, normal clothing now stretches to fit through the displacement maps on the mob
+    - name: eyes
+      slotTexture: glasses
+      slotFlags: EYES
+      stripTime: 3
+      uiWindowPos: 0,3
+      strippingWindowPos: 0,0
+      displayName: Eyes
+    - name: ears
+      slotTexture: ears
+      slotFlags: EARS
+      stripTime: 3
+      uiWindowPos: 2,2
+      strippingWindowPos: 2,1
+      displayName: Ears
+    - name: head
+      slotTexture: head
+      slotFlags: HEAD
+      uiWindowPos: 1,3
+      strippingWindowPos: 1,0
+      displayName: Head
+      # #Cythisiax Removed - mutant only whitelist, normal clothing now stretches to fit through the displacement maps on the mob
+    - name: pocket1
+      slotTexture: pocket
+      fullTextureName: template_small
+      slotFlags: POCKET
+      slotGroup: MainHotbar
+      stripTime: 3
+      uiWindowPos: 0,3
+      strippingWindowPos: 0,4
+      dependsOn: jumpsuit
+      displayName: Pocket 1
+      stripHidden: true
+    - name: pocket2
+      slotTexture: pocket
+      fullTextureName: template_small
+      slotFlags: POCKET
+      slotGroup: MainHotbar
+      stripTime: 3
+      uiWindowPos: 2,3
+      strippingWindowPos: 1,4
+      dependsOn: jumpsuit
+      displayName: Pocket 2
+      stripHidden: true
+    - name: suitstorage
+      slotTexture: suit_storage
+      slotFlags: SUITSTORAGE
+      slotGroup: MainHotbar
+      stripTime: 3
+      uiWindowPos: 2,0
+      strippingWindowPos: 2,5
+      dependsOn: outerClothing
+      dependsOnComponents:
+      - type: AllowSuitStorage
+      displayName: Suit Storage
+    - name: id
+      slotTexture: id
+      fullTextureName: template_small
+      slotFlags: IDCARD
+      slotGroup: SecondHotbar
+      stripTime: 6
+      uiWindowPos: 2,1
+      strippingWindowPos: 2,4
+      dependsOn: jumpsuit
+      displayName: ID
+    - name: belt
+      slotTexture: belt
+      fullTextureName: template_small
+      slotFlags: BELT
+      slotGroup: SecondHotbar
+      stripTime: 6
+      uiWindowPos: 3,1
+      strippingWindowPos: 1,5
+      displayName: Belt
+    - name: back
+      slotTexture: back
+      fullTextureName: template_small
+      slotFlags: BACK
+      slotGroup: SecondHotbar
+      stripTime: 6
+      uiWindowPos: 3,0
+      strippingWindowPos: 0,5
+      displayName: Back
+    - name: back2 # Misfits Change - power armor extra backpack slot
+      slotTexture: back
+      fullTextureName: template_small
+      slotFlags: BACK
+      slotGroup: SecondHotbar
+      stripTime: 6
+      uiWindowPos: 4,0
+      strippingWindowPos: 2,6
+      # #Cythisiax Edited - the extra back slot comes from the Pack Mule perk now, not power armor
+      hideOnDepsMissing: true
+      wearerComponents:
+      - type: N14BosBackpackSlot
+      displayName: Extra Back
+    # #Cythisiax Added - hidden slot the power armor's power systems ride in, so turning them on from the
+    # suit's wheel never takes the back slot
+    - name: powersystems
+      slotTexture: back
+      slotFlags: BACK
+      showInWindow: false
+      stripHidden: true
+      stripTime: 6
+      uiWindowPos: 5,0
+      strippingWindowPos: 3,6
+      dependsOn: outerClothing
+      hideOnDepsMissing: true
+      dependsOnComponents:
+      - type: N14PowerArmor
+      whitelist:
+        tags:
+        - PowerArmorPowerSystems
+      displayName: Power Systems
+    # #Cythisiax Fixed - the wallet slot the fork's template has; without it the job's wallet was never put on
+    - name: wallet
+      slotTexture: wallet
+      slotFlags: WALLET
+      stripTime: 6
+      uiWindowPos: 2,0
+      strippingWindowPos: 2,3
+      dependsOn: jumpsuit
+      displayName: Wallet

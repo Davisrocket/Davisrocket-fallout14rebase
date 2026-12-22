@@ -1,0 +1,23 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Tiles/floors.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: tile
+  id: FloorBedrock
+  name: tiles-bedrock-floor
+  sprite: /Textures/_ft14/Tiles/bedrock_nyano.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Space
+  isSubfloor: true
+  #canCrowbar: true # Come back
+  # Maybe if there's ever some way to combine grids or prevent overly simple spacing.
+  # canShovel: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  itemDrop: FloorTileItemBedrock # Delta V
+  heatCapacity: 10000
+  weather: true

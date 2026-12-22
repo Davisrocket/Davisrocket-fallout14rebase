@@ -1,0 +1,11 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Reagents/Consumable/Drink/juice.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: reagent
+  id: JuicePotato
+  name: reagent-name-juice-potato
+  parent: BaseJuice
+  desc: reagent-desc-juice-potato
+  physicalDesc: reagent-physical-desc-starchy
+  flavor: potatoes
+  color: "#302000"

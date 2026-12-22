@@ -1,0 +1,72 @@
+# #Misfits Add - Enclave Senior Officer role (Major / Captain).
+
+- type: job
+  id: EnclaveSeniorOfficer
+  tier: EnclaveOfficer # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  jobWhitelistBypassesRoleTimers: false # #Cythisiax Changed - Enclave ranks past Enlisted unlock on Enclave hours only, no skipping
+  whitelisted: true # #Cythisiax Added - every Enclave job needs a whitelist, recruiting and roster promotions hand it out
+  weight: 115
+  displayWeight: 128
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-enclave-senior-officer
+  description: job-description-enclave-senior-officer
+  playTimeTracker: EnclaveSeniorOfficer
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # #Misfits Tweak - senior officer faction timelock
+    department: Enclave
+    time: 20h
+  startingGear: EnclaveSeniorOfficerGear
+  icon: "JobIconEnclaveSeniorOfficer"
+  supervisors: job-supervisors-enclave-senior-officer
+  alwaysUseSpawner: true
+  accessGroups:
+  - EnclaveSeniorOfficer
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Enclave
+    - type: ReplacementAccent
+      accent: n14Enclave
+    - type: FactionRoster   # #Cythisiax Added - replaces the Recruit verb: roster GUI to recruit, promote and demote Enclave personnel
+      roster: Enclave
+      action: ActionOpenFactionRosterEnclave
+      # - type: PowerArmorProficiency # #Cythisiax Removed - Enclave rework draft takes power armor training off pilots, officers and the CO
+  - !type:AddTraitSpecial # #Cythisiax Added - senior officers get an eyebot scout too, suggestion 70
+    traits: [MisfitsPetEyebotEnclave]
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinEnclaveCaptain}
+    - {pin: ClothingNeckPinEnclaveMajor, hours: 20}
+
+- type: startingGear
+  id: EnclaveSeniorOfficerGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatEnclaveOfficer
+    back: N14ClothingBackpackMilitary
+    jumpsuit: N14ClothingUniformJumpsuitEnclave
+    outerClothing: N14ClothingOuterEnclaverOfficerCoat # #Cythisiax Added - officers wear the officer coat
+    shoes: N14ClothingBootsCombatFilled
+    gloves: N14ClothingHandsGlovesCombat
+    belt: ClothingBeltMilitary
+    ears: N14ClothingHeadsetEnclave
+    pocket1: EnclaveOfficerloadoutkits
+    pocket2: RadioHandheld
+    id: N14EnclaveOfficerPipboy
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: EnclaveSeniorOfficer

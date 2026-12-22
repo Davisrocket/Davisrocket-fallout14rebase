@@ -1,0 +1,36 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/OuterClothing/coats.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatInspector
+  name: slim trench coat
+  description: A slim minimalist trench coat best worn unbuttoned.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Coats/insp_coat.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Coats/insp_coat.rsi
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterCoatVictorian
+  name: black victorian coat
+  description: A fancy Victorian-style coat.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Coats/victorian_coat_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Coats/victorian_coat_ee.rsi
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterCoatVictorianRed
+  name: red victorian coat
+  description: A fancy Victorian-style coat in a red hue.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Coats/victorian_coat_red_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Coats/victorian_coat_red_ee.rsi

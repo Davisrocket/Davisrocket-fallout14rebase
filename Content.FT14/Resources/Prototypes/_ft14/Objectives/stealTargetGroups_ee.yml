@@ -1,0 +1,26 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Objectives/stealTargetGroups.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: stealTargetGroup
+  id: HoSAntiqueWeapon
+  name: f14-stealtargetgroup-hosantiqueweapon-name
+  sprite:
+    sprite: Objects/Weapons/Guns/Battery/pulse_pistol.rsi
+    state: base
+
+# Thief Collection
+
+- type: stealTargetGroup
+  id: WeaponCaptain
+  name: f14-stealtargetgroup-weaponcaptain-name
+  sprite:
+    sprite: Objects/Weapons/Guns/Battery/antiquelasergun.rsi
+    state: base
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: stealTargetGroup
+  id: ClothingEyesHudBeer
+  name: f14-stealtargetgroup-clothingeyeshudbeer-name
+  sprite:
+    sprite: Clothing/Eyes/Hud/beergoggles.rsi
+    state: icon

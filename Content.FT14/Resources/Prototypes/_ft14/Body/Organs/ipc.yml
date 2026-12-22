@@ -1,0 +1,18 @@
+# #Cythisiax Added - nubody port of the fork IPC organs (EE Body/Organs/ipc.yml). Like the C-27, the chassis only
+# carries a brain (to hold the mind) and eyes; the fork's micro pump had no metabolizer and the IPC organ sprites were
+# not carried over, so the human organ sprites stand in.
+- type: entity
+  parent: OrganHumanBrain
+  id: F14OrganIPCBrain
+  name: positronic brain
+  suffix: ipc
+
+- type: entity
+  parent: OrganHumanEyes
+  id: F14OrganIPCEyes
+  name: robotic eyes
+  suffix: ipc
+  components:
+  - type: VisualOrganMarkings
+    markingData:
+      group: IPC

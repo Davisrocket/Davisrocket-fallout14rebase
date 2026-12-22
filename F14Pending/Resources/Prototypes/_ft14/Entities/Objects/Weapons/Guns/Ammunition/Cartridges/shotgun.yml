@@ -1,0 +1,26 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Weapons/Guns/Ammunition/Cartridges/shotgun.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: ShellSoulbreaker
+  name: shell (.50 soulbreaker)
+  parent: BaseShellShotgun
+  components:
+  - type: Sprite
+    layers:
+      - state: practice
+        map: [ "enum.AmmoVisualLayers.Base" ]
+  - type: CartridgeAmmo
+    proto: PelletShotgunSoulbreaker
+  - type: ChemicalAmmo
+  - type: Solution
+    id: ammo
+    solution:
+        reagents:
+        - ReagentId: SoulbreakerToxin
+          Quantity: 15
+  - type: SolutionTransfer
+    maxTransferAmount: 15
+  - type: SpentAmmoVisuals
+    state: "practice"
+  # #Misfits Removed - GuideHelp: guide entries not present in Nuclear-14 (Mindbreaking)

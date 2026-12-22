@@ -1,0 +1,317 @@
+- type: localizedDataset
+  id: falloutmagazine_astoundinglyawesometales
+  values:
+    prefix: falloutmagazine-astoundinglyawesometales
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_astoundinglyawesometalesrandom
+  values:
+    prefix: falloutmagazine-astoundinglyawesometalesrandom
+    count: 13
+
+- type: localizedDataset
+  id: falloutmagazine_astoundinglyawesometalesdirty
+  values:
+    prefix: falloutmagazine-astoundinglyawesometalesdirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_covertoperationsmanual
+  values:
+    prefix: falloutmagazine-covertoperationsmanual
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_covertoperationsmanualrandom
+  values:
+    prefix: falloutmagazine-covertoperationsmanualrandom
+    count: 10
+
+- type: localizedDataset
+  id: falloutmagazine_covertoperationsmanualdirty
+  values:
+    prefix: falloutmagazine-covertoperationsmanualdirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_grognakthebarbarian
+  values:
+    prefix: falloutmagazine-grognakthebarbarian
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_grognakthebarbarianrandom
+  values:
+    prefix: falloutmagazine-grognakthebarbarianrandom
+    count: 10
+
+- type: localizedDataset
+  id: falloutmagazine_grognakthebarbariandirty
+  values:
+    prefix: falloutmagazine-grognakthebarbariandirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_gunsandbullets
+  values:
+    prefix: falloutmagazine-gunsandbullets
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_gunsandbulletsrandom
+  values:
+    prefix: falloutmagazine-gunsandbulletsrandom
+    count: 10
+
+- type: localizedDataset
+  id: falloutmagazine_gunsandbulletsdirty
+  values:
+    prefix: falloutmagazine-gunsandbulletsdirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_talesofajunktownjerkyvendor
+  values:
+    prefix: falloutmagazine-talesofajunktownjerkyvendor
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_talesofajunktownjerkyvendorrandom
+  values:
+    prefix: falloutmagazine-talesofajunktownjerkyvendorrandom
+    count: 8
+
+- type: localizedDataset
+  id: falloutmagazine_talesofajunktownjerkyvendordirty
+  values:
+    prefix: falloutmagazine-talesofajunktownjerkyvendordirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_massachusettssurgicaljournal
+  values:
+    prefix: falloutmagazine-massachusettssurgicaljournal
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_massachusettssurgicaljournalrandom
+  values:
+    prefix: falloutmagazine-massachusettssurgicaljournalrandom
+    count: 9
+
+- type: localizedDataset
+  id: falloutmagazine_massachusettssurgicaljournaldirty
+  values:
+    prefix: falloutmagazine-massachusettssurgicaljournaldirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_scav
+  values:
+    prefix: falloutmagazine-scav
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_scavrandom
+  values:
+    prefix: falloutmagazine-scavrandom
+    count: 5
+
+- type: localizedDataset
+  id: falloutmagazine_scavdirty
+  values:
+    prefix: falloutmagazine-scavdirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_tesla
+  values:
+    prefix: falloutmagazine-tesla
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_teslarandom
+  values:
+    prefix: falloutmagazine-teslarandom
+    count: 9
+
+- type: localizedDataset
+  id: falloutmagazine_tesladirty
+  values:
+    prefix: falloutmagazine-tesladirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_tumblerstoday
+  values:
+    prefix: falloutmagazine-tumblerstoday
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_tumblerstodayrandom
+  values:
+    prefix: falloutmagazine-tumblerstodayrandom
+    count: 5
+
+- type: localizedDataset
+  id: falloutmagazine_tumblerstodaydirty
+  values:
+    prefix: falloutmagazine-tumblerstodaydirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_unstoppables
+  values:
+    prefix: falloutmagazine-unstoppables
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_unstoppablesrandom
+  values:
+    prefix: falloutmagazine-unstoppablesrandom
+    count: 5
+
+- type: localizedDataset
+  id: falloutmagazine_unstoppablesdirty
+  values:
+    prefix: falloutmagazine-unstoppablesdirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_wastelandsurvivalguide
+  values:
+    prefix: falloutmagazine-wastelandsurvivalguide
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_wastelandsurvivalguiderandom
+  values:
+    prefix: falloutmagazine-wastelandsurvivalguiderandom
+    count: 9
+
+- type: localizedDataset
+  id: falloutmagazine_liveandlove
+  values:
+    prefix: falloutmagazine-liveandlove
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_liveandloverandom
+  values:
+    prefix: falloutmagazine-liveandloverandom
+    count: 9
+
+- type: localizedDataset
+  id: falloutmagazine_liveandlovedirty
+  values:
+    prefix: falloutmagazine-liveandlovedirty
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_astonishingtales
+  values:
+    prefix: falloutmagazine-astonishingtales
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_astonishingtalesrandom
+  values:
+    prefix: falloutmagazine-astonishingtalesrandom
+    count: 6
+
+- type: localizedDataset
+  id: falloutmagazine_chinesearmyspecops
+  values:
+    prefix: falloutmagazine-chinesearmyspecops
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_chinesearmyspecopsrandom
+  values:
+    prefix: falloutmagazine-chinesearmyspecopsrandom
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_enclaveentrenchmentmanual
+  values:
+    prefix: falloutmagazine-enclaveentrenchmentmanual
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_enclaveentrenchmentmanualrandom
+  values:
+    prefix: falloutmagazine-enclaveentrenchmentmanualrandom
+    count: 3
+
+- type: localizedDataset
+  id: falloutmagazine_hotrodder
+  values:
+    prefix: falloutmagazine-hotrodder
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_hotrodderrandom
+  values:
+    prefix: falloutmagazine-hotrodderrandom
+    count: 4
+
+- type: localizedDataset
+  id: falloutmagazine_picketfences
+  values:
+    prefix: falloutmagazine-picketfences
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_picketfencesrandom
+  values:
+    prefix: falloutmagazine-picketfencesrandom
+    count: 7
+
+- type: localizedDataset
+  id: falloutmagazine_robcofun
+  values:
+    prefix: falloutmagazine-robcofun
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_robcofunrandom
+  values:
+    prefix: falloutmagazine-robcofunrandom
+    count: 5
+
+- type: localizedDataset
+  id: falloutmagazine_scoutslife
+  values:
+    prefix: falloutmagazine-scoutslife
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_scoutsliferandom
+  values:
+    prefix: falloutmagazine-scoutsliferandom
+    count: 10
+
+- type: localizedDataset
+  id: falloutmagazine_tabootattoos
+  values:
+    prefix: falloutmagazine-tabootattoos
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_tabootattoosrandom
+  values:
+    prefix: falloutmagazine-tabootattoosrandom
+    count: 5
+
+- type: localizedDataset
+  id: falloutmagazine_totalhack
+  values:
+    prefix: falloutmagazine-totalhack
+    count: 1
+
+- type: localizedDataset
+  id: falloutmagazine_totalhackrandom
+  values:
+    prefix: falloutmagazine-totalhackrandom
+    count: 3

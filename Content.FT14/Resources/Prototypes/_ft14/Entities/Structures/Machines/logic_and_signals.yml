@@ -1,0 +1,152 @@
+- type: entity
+  id: N14SignalButton # because indestructible, use the SS14 one for destructible
+  name: signal button
+  description: It's a button for activating something.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wallmount
+  components:
+  - type: WallMount
+    arc: 360
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    canCollide: false
+  - type: Sprite
+    drawdepth: SmallObjects
+    sprite: _ft14/Overlay/Structures/Wallmounts/switch.rsi
+    state: dead
+  - type: UseDelay
+    delay: 0.5 # prevent light-toggling auto-clickers.
+  - type: SignalSwitch
+    onPort: Pressed
+    offPort: Pressed
+    statusPort: Pressed
+  - type: Rotatable
+  - type: Fixtures
+  - type: DeviceNetwork
+    deviceNetId: Wireless
+  - type: WirelessNetwork
+    range: 25
+  - type: DeviceLinkSource
+    ports:
+      - Pressed
+
+- type: entity
+  # #Cythisiax Fixed - no longer a child of N14SignalButton: its SignalSwitch fired the signal the moment you used the terminal, before the
+  # terminal menu (whose buttons send the signal, HolotapeSystem.OnInvokeLinkPort) could open. Link source and network are copied over instead.
+  parent: N14ComputerTerminalWallControls # See Terminals.yml
+  id: N14ControlTerminalButton
+  suffix: button
+  components:
+  - type: UseDelay
+    delay: 0.5
+  - type: DeviceNetwork
+    deviceNetId: Wireless
+  - type: DeviceLinkSource
+    ports:
+      - Pressed
+  - type: Sprite
+    sprite: _ft14/Structures/Machines/Terminals/terminal_classic.rsi
+    state: computer
+    drawdepth: Overdoors
+  - type: WirelessNetwork
+    range: 15
+
+- type: entity
+  parent: N14ControlTerminalButton
+  id: N14ControlTerminalVault
+  suffix: vault door
+  components:
+  - type: AutoLinkTransmitter
+    channel: Vaultdoor
+
+# Vault Door Controller
+- type: entity
+  parent: N14SignalButton
+  id: N14DoorVaultControls
+  name: Vault Door Controls
+  description: A handy control panel for opening the vault door.
+  components:
+  - type: AutoLinkTransmitter
+    channel: Vaultdoor
+  - type: Sprite
+    sprite: _ft14/Structures/Machines/vaultdoor_controls.rsi
+    layers:
+    - state: on
+    - state: overlay_off
+      map: ["enum.LockVisualLayers.Lock"]
+      shader: unshaded
+    offset: 0, 0
+
+- type: entity
+  parent: N14DoorVaultControls
+  id: N14DoorVaultControlsLocked
+  suffix: overseer locked
+  components:
+  - type: AutoLinkTransmitter
+    channel: Vaultdoor
+  - type: Appearance
+  - type: Lock
+  - type: LockVisuals
+  - type: AccessReader
+    access: [["VaultControlsPanel"]] # Misfits Change - restricted to N14IDCardVaultOverseer only (not in AllAccess)
+
+# #Cythisiax Added - outside button so dwellers can open and close the vault door from outside.
+# It checks your ID on every press, so raiders can't use it after a dweller walks off
+- type: entity
+  parent: N14DoorVaultControls
+  id: MisfitsDoorVaultExteriorButton
+  name: exterior vault door controls
+  description: The outside control panel for the vault door, meant for vault dwellers coming home. Only opens or closes the door for someone with a vault ID.
+  suffix: exterior, dweller only
+  components:
+  - type: SignalSwitch
+    requireAccess: true
+  - type: AccessReader
+    access: [["VaultDweller"]]
+
+- type: entity
+  id: MisfitsDoorVaultExteriorControls
+  parent: BaseStructure
+  name: vault security terminal
+  description: A weathered RobCo security terminal wired into the vault door's control network.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wallmount
+  components:
+  - type: WallMount
+    arc: 360
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    canCollide: false
+  - type: Sprite
+    drawdepth: SmallObjects
+    sprite: _ft14/Structures/Machines/vaultdoor_controls.rsi
+    layers:
+    - state: on
+    - state: overlay_off
+      map: ["enum.LockVisualLayers.Lock"]
+      shader: unshaded
+  - type: Rotatable
+  - type: Fixtures
+  - type: DeviceNetwork
+    deviceNetId: Wireless
+  - type: WirelessNetwork
+    range: 25
+  - type: DeviceLinkSource
+    ports:
+    - Pressed
+  - type: AutoLinkTransmitter
+    channel: Vaultdoor
+  - type: VaultDoorConsole
+  - type: VaultDoorConsoleGate
+  - type: ActivatableUI
+    key: enum.VaultDoorConsoleUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.VaultDoorConsoleUiKey.Key:
+        type: VaultDoorConsoleBoundUserInterface

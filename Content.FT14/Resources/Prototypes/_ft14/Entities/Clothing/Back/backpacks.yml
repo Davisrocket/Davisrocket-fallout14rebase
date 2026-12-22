@@ -1,0 +1,281 @@
+# General
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackTrekker
+  name: trekker backpack
+  description: A hard-wearing backpack for travelling the wastes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/trekkerpack.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackHiking
+  name: hiking backpack
+  description: A hard-wearing backpack for hiking the wastes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/hikingbackpack.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackExplorer
+  name: explorer backpack
+  description: A hard-wearing backpack for exploring the wastes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/explorerpack.rsi
+
+# Military
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackMilitary
+  name: military backpack
+  description: A hard-wearing backpack worn by soldiers.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/military.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackNCR
+  name: NCR backpack
+  description: A hard-wearing backpack worn by the NCR.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/backpackncr.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackRadioNCR
+  name: NCR radio backpack
+  description: A hard-wearing radio backpack worn by the NCR.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/backpackncrradio.rsi
+  - type: Headset
+    requiredSlot: BACK
+    # #Misfits Add - passively receive PBS (Broadcast) without a key; transmit requires EncryptionKeyPBS
+    passiveChannels:
+    - PBS
+  - type: ContainerContainer
+    containers:
+      key_slots: !type:Container
+      storagebase: !type:Container # #Cythisiax Fixed - this list replaces the parent's, which had the storage container
+        ents: []
+  # #Cythisiax Fixed - ContainerFill converted to EntityTableContainerFill so the Filled variant has one fill component (same EncryptionKeyNCR key)
+  - type: EntityTableContainerFill
+    containers:
+      key_slots: !type:AllSelector
+        children:
+          - id: EncryptionKeyNCR
+  - type: EncryptionKeyHolder
+    keySlots: 4
+  - type: ClothingSpeedModifier
+    walkModifier: 0.975
+    sprintModifier: 0.975
+  - type: HeldSpeedModifier
+
+- type: entity
+  parent: N14ClothingBackpackNCR
+  id: N14ClothingBackpackRucksackNCR
+  name: NCR rucksack
+  description: A heavier NCR field rucksack for longer patrols.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/ncrrucksack.rsi
+
+# BELTFED SUPER-HEAVY WEAPON AMMO PACKS
+
+# #Misfits Add - abstract base for belt-fed super-heavy weapon ammo packs.
+# To add a new weapon+pack, ONLY do YAML, IF YOU TOUCH MY SYSTEM AND BREAK IT I WILL SKIN YOU ALIVE -Enki :
+#   - give the weapon its own tag, add - type: N14BackpackFedWeapon, and a ClothingSlotAmmoProvider whose whitelist targets the pack tag;
+#   - give the belt - type: N14LinkedBelt;
+#   - inherit this pack, set a unique pack tag, a ballistic proto/capacity/whitelist, and override the gun_holder slot with the weapon tag + startingItem.
+- type: entity
+  abstract: true
+  parent: ClothingBackpack
+  id: N14AmmoBackpackBase
+  components:
+  - type: BallisticAmmoProvider
+    cycleable: false
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+      ballistic-ammo: !type:Container
+      gun_holder: !type:ContainerSlot # #Cythisiax Fixed - the ItemSlots slot, declared so spawning does not add it
+  - type: ItemSlots
+    slots:
+      gun_holder:
+        name: ammo-backpack-gun-slot-name
+        insertVerbText: ammo-backpack-gun-insert-verb
+        ejectVerbText: ammo-backpack-gun-eject-verb
+        insertSound: /Audio/_ft14/Weapons/Guns/Heavy/N14WeaponHMG/whirs.ogg
+        ejectSound: /Audio/_ft14/Weapons/Guns/Heavy/N14WeaponHMG/whirs.ogg
+  - type: ClothingSpeedModifier
+    walkModifier: 0.75
+    sprintModifier: 0.75
+  - type: Storage
+    grid:
+    - 0,0,2,2
+    maxItemSize: Normal
+    blacklist:
+      components:
+        - BallisticAmmoProvider
+  - type: N14AmmoBackpack
+
+- type: entity
+  parent: N14AmmoBackpackBase
+  id: N14ClothingBackpackHMG
+  name: .50 HMG companion rack
+  description: A heavy pack with a linked feed belt that feeds ammunition directly into the .50 machine gun. The gun rides in its own dedicated cradle on the outside, leaving only a small compartment for odds and ends. The wearer cannot load it, another pair of hands has to.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/SuperHeavy/HMG.rsi
+    layers:
+      - state: empt2
+  - type: Tag
+    tags:
+      - N14HMGBackpack
+  - type: BallisticAmmoProvider
+    proto: N14Cartridge50HMG
+    capacity: 250
+    whitelist:
+      tags:
+        - N14Cartridge50HMG
+  - type: ItemSlots
+    slots:
+      gun_holder:
+        whitelist:
+          tags:
+            - N14HMG50
+        startingItem: N14WeaponHMG50
+
+- type: entity
+  parent: N14AmmoBackpackBase
+  id: N14ClothingBackpackAGL
+  name: 30mm grenade companion rack
+  description: A heavy pack with a linked feed belt that feeds 30mm grenades directly into the automatic grenade launcher. The launcher rides in its own dedicated cradle on the outside, leaving only a small compartment for odds and ends. The wearer cannot load it, another pair of hands has to.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/SuperHeavy/AGL.rsi
+    layers:
+      - state: empty
+  - type: Tag
+    tags:
+      - N14AGLBackpack
+  - type: BallisticAmmoProvider
+    proto: 30mmGrenadeFrag
+    capacity: 35
+    whitelist:
+      tags:
+        - N14Grenade30mm
+  - type: ItemSlots
+    slots:
+      gun_holder:
+        whitelist:
+          tags:
+            - N14AGL
+        startingItem: N14WeaponLauncherGrenadeAuto
+
+- type: entity
+  parent: N14AmmoBackpackBase
+  id: N14ClothingBackpackHAS
+  name: 20 gauge shotgun companion rack
+  description: A heavy pack with a linked feed belt that feeds 20 gauge shells directly into the heavy automatic shotgun. The shotgun rides in its own dedicated cradle on the outside, leaving only a small compartment for odds and ends. The wearer cannot load it, another pair of hands has to.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/SuperHeavy/HMG.rsi
+    layers:
+      - state: empt2
+  - type: Tag
+    tags:
+      - N14HASBackpack
+  - type: BallisticAmmoProvider
+    proto: N14ShellShotgun20
+    capacity: 75
+    whitelist:
+      tags:
+        - N14ShellShotgun20
+  - type: ItemSlots
+    slots:
+      gun_holder:
+        whitelist:
+          tags:
+            - N14HAS
+        startingItem: N14WeaponHAS
+
+# Tribals
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackTribal
+  name: trekker backpack
+  description: A hard-wearing backpack for travelling the wastes. # placeholder
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/trekkerpack.rsi # placeholder
+
+# Vault
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackVaultBlue
+  name: vault 14 backpack
+  description: It's a very robust backpack.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/packgenetics.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackVaultOrange
+  name: vault 14 backpack
+  description: It's a very robust backpack. This one is orange.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/packchem.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackVaultGreen
+  name: vault 14 backpack
+  description: It's a very robust backpack. This one is green.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/packbotany.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackVaultGreenDark
+  name: vault 14 backpack
+  description: It's a very robust backpack. This one is dark green.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/packviro.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackVaultPurple
+  name: vault 14 backpack
+  description: It's a very robust backpack. This one is purple.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/packtoxins.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackVaultRed
+  name: vault 14 backpack
+  description: It's a very robust backpack. This one is red.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/packsecurity.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: N14ClothingBackpackVaultBlueDark
+  name: vault 14 backpack
+  description: It's a very robust backpack. This one is dark blue.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Backpacks/packoverseer.rsi

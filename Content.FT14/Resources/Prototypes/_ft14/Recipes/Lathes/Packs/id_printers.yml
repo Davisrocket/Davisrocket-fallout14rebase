@@ -1,0 +1,44 @@
+# Recipe packs restoring the fork's existing ID printer recipe lists (Wizden lathes use staticPacks, not staticRecipes).
+
+- type: latheRecipePack
+  id: IDPrinterTownspeople
+  recipes:
+  - PassportTownsfolk
+  - PassportTownsfolkShopkeeper
+  - PassportTownsfolkMechanic
+  - PassportTownsfolkDoctor
+  - PassportTownsfolkDeputy
+  - PassportTownsfolkSheriff
+  - PassportTownsfolkMayor
+
+- type: latheRecipePack
+  id: IDPrinterBrotherhoodMidwest
+  recipes:
+  - HolotagMidwestScribe
+  - HolotagMidwestSquire
+  - HolotagMidwestKnight
+  - HolotagMidwestPaladin
+
+- type: latheRecipePack
+  id: IDPrinterNCR
+  recipes:
+  - DogtagNCR
+  - DogtagNCRNCO
+  - NCClothingBandageNCR
+
+- type: latheRecipePack
+  id: IDPrinterVault
+  recipes:
+  - IDVault
+  - IDVaultEngineer
+  - IDVaultSecurity
+  - IDVaultDoctor
+
+- type: latheRecipePack
+  id: IDPrinterLegion
+  recipes:
+  - IDLegionaryBadge
+  - IDLegionaryMedalSilver
+  - IDLegionaryMedalSilver2
+  - IDLegionaryMedalSilver3
+  - NCClothingBandageLegion

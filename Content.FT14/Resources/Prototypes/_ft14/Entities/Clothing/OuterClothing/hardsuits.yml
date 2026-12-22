@@ -1,0 +1,34 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Clothing/OuterClothing/hardsuits.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingOuterHardsuitSecurity
+  id: ClothingOuterHardsuitBlueshield
+  name: blueshield's hardsuit
+  description: A special hardsuit made for the Blueshield, contains extra armor.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Hardsuits/Combat/blueshield.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Hardsuits/Combat/blueshield.rsi
+  - type: PressureProtection
+    highPressureMultiplier: 0.45
+    lowPressureMultiplier: 1000
+  - type: ExplosionResistance
+    damageCoefficient: 0.6
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.6
+        Slash: 0.5
+        Piercing: 0.5
+        Radiation: 0.5
+        Caustic: 0.6
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
+  - type: HeldSpeedModifier
+  - type: ToggleableClothing
+    clothingPrototype: ClothingHeadHelmetHardsuitBlueshield
+  - type: StaminaResistance
+    damageCoefficient: 0.5

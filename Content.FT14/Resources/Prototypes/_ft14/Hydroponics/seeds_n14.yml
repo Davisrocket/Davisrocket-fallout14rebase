@@ -1,0 +1,814 @@
+# Seeds
+
+# Plant Clippings
+- type: entity
+  parent: BasePlant
+  id: N14WildAgavePlants
+  categories: [HideSpawnMenu]
+  name: wild agave
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/agave.rsi
+    - type: PlantData
+      name: clipping-wild-agave-name
+      noun: clipping-wild-agave-noun
+      packetPrototype: N14FloraWildAgaveClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildAgave
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractAgaveNectar:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildBananaYuccaPlants
+  categories: [HideSpawnMenu]
+  name: wild banana yucca
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/yucca.rsi
+    - type: PlantData
+      name: clipping-wild-banana-yucca-name
+      noun: clipping-wild-banana-yucca-noun
+      packetPrototype: N14FloraWildBananaYuccaClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildBananaYucca
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 4
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractBananaYucca:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildBarrelCactusPlants
+  categories: [HideSpawnMenu]
+  name: wild barrel cactus
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/barrelcactus.rsi
+    - type: PlantData
+      name: clipping-wild-barrel-cactus-name
+      noun: clipping-wild-barrel-cactus-noun
+      packetPrototype: N14FloraWildBarrelCactusClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildBarrelCactusFruit
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 4
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractCactusWater:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildBlackberryPlants
+  categories: [HideSpawnMenu]
+  name: wild blackberry
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/blackberry.rsi
+    - type: PlantData
+      name: clipping-wild-blackberry-name
+      noun: clipping-wild-blackberry-noun
+      packetPrototype: N14FloraWildBlackberryClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildBlackberries
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 4
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractBlackberries:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildBrocPlants
+  categories: [HideSpawnMenu]
+  name: wild broc
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/broc.rsi
+    - type: PlantData
+      name: clipping-wild-broc-name
+      noun: clipping-wild-broc-noun
+      packetPrototype: N14FloraWildBrocFlowerClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildBrocFlower
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractBroc:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildBuffaloGourdPlants
+  categories: [HideSpawnMenu]
+  name: wild buffalo gourd
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/buffalogourd.rsi
+    - type: PlantData
+      name: clipping-wild-buffalo-gourd-name
+      noun: clipping-wild-buffalo-gourd-noun
+      packetPrototype: N14FloraWildBuffaloGourdClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildBuffaloGourd
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractBuffaloGourd:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildCabbagePlants
+  categories: [HideSpawnMenu]
+  name: wild cabbage
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/cabbage.rsi
+    - type: PlantData
+      name: clipping-wild-cabbage-name
+      noun: clipping-wild-cabbage-noun
+      packetPrototype: N14FloraWildCabbageClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildCabbage
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractCabbage:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildCarrotPlants
+  categories: [HideSpawnMenu]
+  name: wild carrot
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/carrot.rsi
+    - type: PlantData
+      name: clipping-wild-carrot-name
+      noun: clipping-wild-carrot-noun
+      packetPrototype: N14FloraWildCarrotClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildCarrot
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractCarrot:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14CoyoteTobaccoPlants
+  categories: [HideSpawnMenu]
+  name: coyote tobacco
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/coyotetobacco.rsi
+    - type: PlantData
+      name: clipping-coyote-tobacco-name
+      noun: clipping-coyote-tobacco-noun
+      packetPrototype: N14FloraWildCoyoteTobaccoClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildCoyoteTobacco
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 4
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractCoyoteTobacco:
+          min: 1
+          max: 10
+          potencyDivisor: 20
+- type: entity
+  parent: BasePlant
+  id: N14WildCannabisPlants
+  categories: [HideSpawnMenu]
+  name: cannabis
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/cannabis.rsi
+    - type: PlantData
+      name: clipping-cannabis-name
+      noun: clipping-cannabis-noun
+      packetPrototype: N14FloraWildCannabisClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildCannabis
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 4
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractCannabis:
+          min: 1
+          max: 10
+          potencyDivisor: 20
+- type: entity
+  parent: BasePlant
+  id: N14DaturaPlants
+  categories: [HideSpawnMenu]
+  name: datura
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/datura.rsi
+    - type: PlantData
+      name: clipping-datura-name
+      noun: clipping-datura-noun
+      packetPrototype: N14FloraDaturaClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildDaturaFlower
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractDatura:
+          min: 1
+          max: 10
+          potencyDivisor: 20
+- type: entity
+  parent: BasePlant
+  id: N14WildGlowpepperPlants
+  categories: [HideSpawnMenu]
+  name: glowpepper
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/jalapeno.rsi
+    - type: PlantData
+      name: clipping-glowpepper-name
+      noun: clipping-glowpepper-noun
+      packetPrototype: N14FloraWildGlowpepperClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildGlowpepper
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 5
+      potency: 10
+      growthStages: 4
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractGlowpepper:
+          min: 1
+          max: 10
+          potencyDivisor: 20
+- type: entity
+  parent: BasePlant
+  id: N14WildMaizePlants
+  categories: [HideSpawnMenu]
+  name: maize
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/maize.rsi
+    - type: PlantData
+      name: clipping-maize-name
+      noun: clipping-maize-noun
+      packetPrototype: N14FloraWildMaizeClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildMaize
+    - type: Plant
+      lifespan: 25
+      maturation: 15
+      production: 1
+      yield: 3
+      potency: 20
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        # #Cythisiax Fixed - grown maize only held nutriment, so grinding it never gave maize flour (issue 198)
+        ExtractMaize:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+        Nutriment:
+          min: 1
+          max: 10
+          potencyDivisor: 10
+        Vitamin:
+          min: 1
+          max: 4
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildMesquitePlants
+  categories: [HideSpawnMenu]
+  name: mesquite
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/mesquite.rsi
+    - type: PlantData
+      name: clipping-mesquite-name
+      noun: clipping-mesquite-noun
+      packetPrototype: N14FloraWildHoneyMesquiteClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildMesquitePods
+    - type: Plant
+      lifespan: 25
+      maturation: 15
+      production: 1
+      yield: 9
+      potency: 20
+      growthStages: 5
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractHoneyMesquitePod:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildMutfruitPlants
+  categories: [HideSpawnMenu]
+  name: mutfruit
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/mutfruit.rsi
+    - type: PlantData
+      name: clipping-mutfruit-name
+      noun: clipping-mutfruit-noun
+      packetPrototype: N14FloraWildMutfruitClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildMutfruit
+    - type: Plant
+      lifespan: 25
+      maturation: 15
+      production: 1
+      yield: 3
+      potency: 20
+      growthStages: 4
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractMutfruit:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildNettlePlants
+  categories: [HideSpawnMenu]
+  name: nettles
+  components:
+    - type: Sprite
+      sprite: Objects/Specific/Hydroponics/nettle.rsi
+    - type: PlantData
+      name: seeds-nettle-name
+      noun: seeds-noun-seeds
+      packetPrototype: N14FloraWildNettleClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildNettle
+    - type: Plant
+      lifespan: 25
+      maturation: 8
+      production: 1
+      yield: 2
+      potency: 20
+      growthStages: 5
+    - type: PlantGrowth
+      waterConsumption: 0.60
+    - type: PlantChemicals
+      chemicals:
+        Histamine:
+          min: 1
+          max: 25
+          potencyDivisor: 4
+- type: entity
+  parent: BasePlant
+  id: N14WildOnionPlants
+  categories: [HideSpawnMenu]
+  name: wild onion
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/onion.rsi
+    - type: PlantData
+      name: clipping-wild-onion-name
+      noun: clipping-wild-onion-noun
+      packetPrototype: N14FloraWildOnionClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildOnion
+    - type: Plant
+      lifespan: 30
+      maturation: 15
+      production: 1
+      yield: 4
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        Nutriment:
+          min: 1
+          max: 10
+          potencyDivisor: 10
+        Vitamin:
+          min: 1
+          max: 4
+          potencyDivisor: 25
+        Allicin:
+          min: 1
+          max: 4
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildPinyonPlants
+  categories: [HideSpawnMenu]
+  name: pinyon
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/pinyon.rsi
+    - type: PlantData
+      name: clipping-pinyon-name
+      noun: clipping-pinyon-noun
+      packetPrototype: N14FloraWildPinyonClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildPinyonNuts
+    - type: Plant
+      lifespan: 25
+      maturation: 15
+      production: 1
+      yield: 3
+      potency: 20
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        Nutriment:
+          min: 1
+          max: 6
+          potencyDivisor: 10
+        Vitamin:
+          min: 1
+          max: 4
+          potencyDivisor: 10
+- type: entity
+  parent: BasePlant
+  id: N14WildPricklyPearPlants
+  categories: [HideSpawnMenu]
+  name: prickly pear
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/pricklypear.rsi
+    - type: PlantData
+      name: clipping-prickly-pear-name
+      noun: clipping-prickly-pear-noun
+      packetPrototype: N14FloraWildPricklyPearClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildPricklyPearFruit
+    - type: Plant
+      lifespan: 25
+      maturation: 15
+      production: 6
+      yield: 3
+      potency: 20
+      growthStages: 4
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractPricklyPearFruit:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildRazorgrainPlants
+  categories: [HideSpawnMenu]
+  name: wild razorgrain
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/razorgrain.rsi
+    - type: PlantData
+      name: clipping-wild-razorgrain-name
+      noun: clipping-wild-razorgrain-noun
+      packetPrototype: N14FloraWildRazorgrainClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildRazorgrain
+    - type: Plant
+      lifespan: 25
+      maturation: 6
+      production: 1
+      yield: 4
+      potency: 5
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+      nutrientConsumption: 0.15
+    - type: PlantChemicals
+      chemicals:
+        ExtractRazorgrainFlour:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14StarlightPlants
+  categories: [HideSpawnMenu]
+  name: starlight berries
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/starlight.rsi
+    - type: PlantData
+      name: seeds-starlight-name
+      noun: seeds-starlight-seeds
+      packetPrototype: N14FloraWildStarlightBerryClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildStarlightBerries
+    - type: Plant
+      lifespan: 30
+      maturation: 20
+      production: 1
+      yield: 4
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        Nutriment:
+          min: 1
+          max: 10
+          potencyDivisor: 10
+        Vitamin:
+          min: 1
+          max: 4
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14TarberryPlants
+  categories: [HideSpawnMenu]
+  name: tarberries
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/tarberry.rsi
+    - type: PlantData
+      name: seeds-tarberry-name
+      noun: seeds-tarberry-seeds
+      packetPrototype: N14FloraWildTarberryClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildTarberries
+    - type: Plant
+      lifespan: 30
+      maturation: 20
+      production: 1
+      yield: 4
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractTarberries:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildTatoPlants
+  categories: [HideSpawnMenu]
+  name: wild tato
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/tato.rsi
+    - type: PlantData
+      name: clipping-wild-tato-name
+      noun: clipping-wild-tato-noun
+      packetPrototype: N14FloraWildTatoClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildTato
+    - type: Plant
+      lifespan: 30
+      maturation: 20
+      production: 1
+      yield: 4
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractTato:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildWhiteHorsenettlePlants
+  categories: [HideSpawnMenu]
+  name: wild white horsenettle
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/whitehorsenettle.rsi
+    - type: PlantData
+      name: clipping-wild-white-horsenettle-name
+      noun: clipping-wild-white-horsenettle-noun
+      packetPrototype: N14FloraWildWhiteHorsenettleClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildWhiteHorsenettle
+    - type: Plant
+      lifespan: 30
+      maturation: 20
+      production: 1
+      yield: 4
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractWhiteHorsenettle:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildXanderPlants
+  categories: [HideSpawnMenu]
+  name: wild xander
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/xander.rsi
+    - type: PlantData
+      name: clipping-wild-xander-name
+      noun: clipping-wild-xander-noun
+      packetPrototype: N14FloraWildXanderRootClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildXander
+    - type: Plant
+      lifespan: 30
+      maturation: 20
+      production: 1
+      yield: 4
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractXander:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildCaveFungusPlants
+  categories: [HideSpawnMenu]
+  name: n14wild cave fungus
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/cavefungus.rsi
+    - type: PlantData
+      name: seeds-n14-cave-fungus-name # #Cythisiax Fixed - PlantData.name is a loc key; the fork had a literal
+      noun: Spores
+      packetPrototype: N14FloraWildCaveFungusClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildCaveFungus
+      mutationPrototypes:
+        - N14WildCaveFungusRadPlants
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 3
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractFungus:
+          min: 1
+          max: 10
+          potencyDivisor: 25
+- type: entity
+  parent: BasePlant
+  id: N14WildCaveFungusRadPlants
+  categories: [HideSpawnMenu]
+  name: n14wild cave fungus rad
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Specific/Hydroponics/cavefungusrad.rsi
+    - type: PlantData
+      name: seeds-n14-cave-fungus-rad-name # #Cythisiax Fixed - PlantData.name is a loc key; the fork had a literal
+      noun: Spores
+      packetPrototype: N14FloraWildCaveFungusRadClippingSeed
+      productPrototypes:
+        - N14FloraProduceWildCaveFungusRad
+    - type: Plant
+      lifespan: 25
+      maturation: 20
+      production: 1
+      yield: 3
+      potency: 10
+      growthStages: 3
+    - type: PlantGrowth
+      waterConsumption: 2
+    - type: PlantChemicals
+      chemicals:
+        ExtractFungusRad:
+          min: 1
+          max: 10
+          potencyDivisor: 25

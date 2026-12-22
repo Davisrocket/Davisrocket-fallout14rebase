@@ -1,0 +1,12 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Weapons/Guns/Shotguns/shotguns.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: antique Bulldog
+  parent: WeaponShotgunBulldog
+  id: WeaponShotgunBulldogHoS
+  description: This is a seemingly ordinary shotgun, no different from those issued as standard in the Republic of Biesel Navy. A close inspection reveals that this weapon's serial number is 000000013.
+  components:
+    - type: StealTarget
+      stealGroup:
+        - HoSAntiqueWeapon

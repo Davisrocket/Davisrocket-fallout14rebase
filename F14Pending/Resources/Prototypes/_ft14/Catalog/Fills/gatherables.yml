@@ -1,0 +1,25 @@
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildKokoaAll
+  table: !type:EntSelector
+    id: MisfitsWastelandFloraWildKokoa
+    prob: 0.75
+    amount: !type:RangeNumberSelector
+      range: 1, 3
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildKokoaClippers
+  table: !type:EntSelector
+    id: MisfitsKokoaSeeds
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildZoyAll
+  table: !type:EntSelector
+    id: MisfitsFloraProduceWildZoybeans
+    prob: 0.75
+    amount: !type:RangeNumberSelector
+      range: 1, 3
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildZoyClippers
+  table: !type:EntSelector
+    id: ZoybeanSeeds

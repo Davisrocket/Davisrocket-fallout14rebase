@@ -1,0 +1,33 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Objects/Storage/bso_box.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: BlueshieldAmmunitionBox
+  name: blueshield ammunition box
+  description: A box containing various ammunition and magazines for magnum type weapons.
+  parent: BaseStorageItem
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Storage/bso_box.rsi
+    layers:
+    - map: [ base ]
+      state: icon
+  - type: EmitSoundOnLand
+  - type: Storage
+    maxItemSize: Small
+    grid:
+    - 0,0,5,1
+    whitelist:
+      components:
+      - BallisticAmmoProvider
+  - type: Item
+    size: Normal
+    shape:
+    - 0,0,2,1
+  - type: GenericVisualizer
+    visuals:
+      enum.StorageVisuals.Open:
+        base:
+          True: { state: icon-open }
+          False: { state: icon }
+  - type: Appearance

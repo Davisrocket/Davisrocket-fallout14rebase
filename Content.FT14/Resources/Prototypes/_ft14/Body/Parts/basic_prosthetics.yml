@@ -1,0 +1,218 @@
+# Misfits - Cheap, human-compatible prosthetic hands and feet.
+# #Cythisiax Edited - nubody port: these are organs now (OrganBaseHandLeft...), not Shitmed body parts. They are not
+# edible meat (OrganBase, not OrganBaseOrganic) and the Construction components are gone: the prosthetic crafting recipes
+# stay pending with the rest of crafting. Players take them at character creation as traits (Traits/prosthetics.yml),
+# which swap them in for the natural hand or foot when the character spawns.
+
+- type: entity
+  id: MisfitsProstheticPart
+  parent: OrganBase
+  name: prosthetic body part
+  description: A mechanical replacement for a missing human extremity.
+  abstract: true
+  components:
+  - type: StaticPrice
+    price: 2
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+
+# Simple hands: cheapest construction and the largest melee penalty.
+
+- type: entity
+  id: MisfitsProstheticSimpleLeftHand
+  parent: [ MisfitsProstheticPart, OrganBaseHandLeft ]
+  name: simple prosthetic left hand
+  description: A crude replacement hand. Its stiff grip reduces melee damage by 20 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: simpleLeftHand
+  - type: ProstheticLimb
+    meleeDamageModifier: 0.8
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: left_hand_simple
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: left_hand_simple
+
+- type: entity
+  id: MisfitsProstheticSimpleRightHand
+  parent: [ MisfitsProstheticPart, OrganBaseHandRight ]
+  name: simple prosthetic right hand
+  description: A crude replacement hand. Its stiff grip reduces melee damage by 20 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: simpleRightHand
+  - type: ProstheticLimb
+    meleeDamageModifier: 0.8
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: right_hand_simple
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: right_hand_simple
+
+# Vault-Tec hands: better fitted, but still inferior to an organic hand.
+
+- type: entity
+  id: MisfitsProstheticVaultTecLeftHand
+  parent: [ MisfitsProstheticPart, OrganBaseHandLeft ]
+  name: Vault-Tec prosthetic left hand
+  description: A mass-produced replacement hand. Its grip reduces melee damage by 10 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: vaultTecLeftHand
+  - type: ProstheticLimb
+    meleeDamageModifier: 0.9
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: left_hand_vaulttec
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: left_hand_vaulttec
+
+- type: entity
+  id: MisfitsProstheticVaultTecRightHand
+  parent: [ MisfitsProstheticPart, OrganBaseHandRight ]
+  name: Vault-Tec prosthetic right hand
+  description: A mass-produced replacement hand. Its grip reduces melee damage by 10 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: vaultTecRightHand
+  - type: ProstheticLimb
+    meleeDamageModifier: 0.9
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: right_hand_vaulttec
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: right_hand_vaulttec
+
+# NCR hands: sturdy field prosthetics with a smaller grip penalty.
+
+- type: entity
+  id: MisfitsProstheticNCRLeftHand
+  parent: [ MisfitsProstheticPart, OrganBaseHandLeft ]
+  name: NCR prosthetic left hand
+  description: A sturdy field replacement. Its grip reduces melee damage by 10 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: ncrLeftHand
+  - type: ProstheticLimb
+    meleeDamageModifier: 0.9
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: left_hand_ncr
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: left_hand_ncr
+
+- type: entity
+  id: MisfitsProstheticNCRRightHand
+  parent: [ MisfitsProstheticPart, OrganBaseHandRight ]
+  name: NCR prosthetic right hand
+  description: A sturdy field replacement. Its grip reduces melee damage by 10 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: ncrRightHand
+  - type: ProstheticLimb
+    meleeDamageModifier: 0.9
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: right_hand_ncr
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: right_hand_ncr
+
+# Simple feet reduce movement by 10 percent each.
+
+- type: entity
+  id: MisfitsProstheticSimpleLeftFoot
+  parent: [ MisfitsProstheticPart, OrganBaseFootLeft ]
+  name: simple prosthetic left foot
+  description: A crude replacement foot. Poor balance reduces movement speed by 10 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: simpleLeftFoot
+  - type: ProstheticLimb
+    movementSpeedModifier: 0.9
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: left_foot_simple
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: left_foot_simple
+
+- type: entity
+  id: MisfitsProstheticSimpleRightFoot
+  parent: [ MisfitsProstheticPart, OrganBaseFootRight ]
+  name: simple prosthetic right foot
+  description: A crude replacement foot. Poor balance reduces movement speed by 10 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: simpleRightFoot
+  - type: ProstheticLimb
+    movementSpeedModifier: 0.9
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: right_foot_simple
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: right_foot_simple
+
+# Vault-Tec feet reduce movement by 5 percent each.
+
+- type: entity
+  id: MisfitsProstheticVaultTecLeftFoot
+  parent: [ MisfitsProstheticPart, OrganBaseFootLeft ]
+  name: Vault-Tec prosthetic left foot
+  description: A fitted replacement foot. Imperfect balance reduces movement speed by 5 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: vaultTecLeftFoot
+  - type: ProstheticLimb
+    movementSpeedModifier: 0.95
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: left_foot_vaulttec
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: left_foot_vaulttec
+
+- type: entity
+  id: MisfitsProstheticVaultTecRightFoot
+  parent: [ MisfitsProstheticPart, OrganBaseFootRight ]
+  name: Vault-Tec prosthetic right foot
+  description: A fitted replacement foot. Imperfect balance reduces movement speed by 5 percent.
+  components:
+  - type: Construction # #Cythisiax Added - without it the hand recipe eats the materials and gives nothing
+    graph: MisfitsProstheticGraph
+    node: vaultTecRightFoot
+  - type: ProstheticLimb
+    movementSpeedModifier: 0.95
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+    state: right_foot_vaulttec
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Human/Prosthetics/prosthetics.rsi
+      state: right_foot_vaulttec

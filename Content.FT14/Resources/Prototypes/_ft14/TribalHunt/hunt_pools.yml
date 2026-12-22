@@ -1,0 +1,86 @@
+# #Cythisiax Added - hunt prey tiers, the bigger the war party the tougher the prey
+# Fire geckos are gone, nobody wanted their ashed limbs
+
+- type: huntPool
+  id: HuntPoolWeak
+  minHunterWeight: 0
+  rest: 300
+  duration: 480
+  rewardSpeedBonus: 0.1
+  rewardDuration: 120
+  members:
+  - entity: N14MobDogFeral
+    name: hunt-prey-feral-dog
+    minCount: 3
+    maxCount: 5
+    trophy: TribalHuntTrophyFeralDog
+  - entity: N14MobMolerat
+    name: hunt-prey-molerat
+    minCount: 3
+    maxCount: 5
+    trophy: TribalHuntTrophyMolerat
+  - entity: N14MobGecko
+    name: hunt-prey-gecko
+    minCount: 3
+    maxCount: 4
+    trophy: TribalHuntTrophyGecko
+
+- type: huntPool
+  id: HuntPoolMedium
+  minHunterWeight: 3
+  rest: 300
+  duration: 480
+  rewardSpeedBonus: 0.1
+  rewardDuration: 120
+  members:
+  - entity: N14MobRadscorpion
+    name: hunt-prey-radscorpion
+    minCount: 2
+    maxCount: 3
+    trophy: TribalHuntTrophyRadscorpion
+  - entity: N14MobGeckoGolden
+    name: hunt-prey-golden-gecko
+    minCount: 2
+    maxCount: 3
+    trophy: TribalHuntTrophyGoldenGecko
+  - entity: N14MobMirelurk
+    name: hunt-prey-mirelurk
+    minCount: 2
+    maxCount: 3
+    trophy: TribalHuntTrophyMirelurk
+
+- type: huntPool
+  id: HuntPoolStrong
+  minHunterWeight: 5
+  rest: 300
+  duration: 480
+  rewardSpeedBonus: 0.1
+  rewardDuration: 120
+  members:
+  - entity: N14MobYaoguai
+    name: hunt-prey-yaoguai
+    minCount: 2
+    maxCount: 2
+    trophy: TribalHuntTrophyYaoguai
+  - entity: N14MobNightstalker
+    name: hunt-prey-nightstalker
+    minCount: 2
+    maxCount: 3
+    trophy: TribalHuntTrophyNightstalker
+
+- type: huntPool
+  id: HuntPoolLegendary
+  minHunterWeight: 7
+  legendary: true
+  rest: 900
+  duration: 900
+  rewardSpeedBonus: 0.2
+  rewardDuration: 180
+  members:
+  - entity: N14MobDeathclaw
+    name: hunt-prey-deathclaw
+    minCount: 1
+    maxCount: 1
+    healthMultiplier: 3
+    trophy: TribalHuntTrophyDeathclaw
+    trophyCount: 3

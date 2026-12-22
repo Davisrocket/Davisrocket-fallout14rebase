@@ -1,0 +1,105 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingEyesGlassesWelding
+  dummyEntity: N14ClothingEyesGlassesWelding
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingEyesGlassesWelding
+  items:
+    - N14ClothingEyesGlassesWelding
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingEyesSunGlasses
+  dummyEntity: N14ClothingEyesSunGlasses
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingEyesSunGlasses
+  items:
+    - N14ClothingEyesSunGlasses
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingEyesGlasses
+  dummyEntity: N14ClothingEyesGlasses
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingEyesGlasses
+  items:
+    - N14ClothingEyesGlasses
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingEyesJamjars
+  dummyEntity: N14ClothingEyesJamjars
+  effects:
+    - !type:F14TraitLoadoutEffect
+      traits:
+        - N14Nearsighted
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingEyesJamjars
+  items:
+    - N14ClothingEyesJamjars
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutEyesEyepatch
+  dummyEntity: ClothingEyesEyepatch
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14LoadoutEyesEyepatch
+  items:
+    - ClothingEyesEyepatch
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingEyesGlassesChemist
+  dummyEntity: ClothingEyesGlassesChemist
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: ClothingEyesGlassesChemist
+  items:
+    - ClothingEyesGlassesChemist
+  customColorTint: true

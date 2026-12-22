@@ -1,0 +1,43 @@
+# #Cythisiax Added - Vault Security only had a trench club to pick, so they get the same guns other security jobs can take
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: F14LoadoutVaultSecShotgunRiot
+  dummyEntity: N14WeaponShotgunRiot
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 15
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultSecurity
+- type: f14LoadoutGear
+  id: F14LoadoutVaultSecShotgunRiot
+  items:
+    - N14WeaponShotgunRiot
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: F14LoadoutVaultSecSMG9mm
+  dummyEntity: N14WeaponSMG9mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 7
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultSecurity
+- type: f14LoadoutGear
+  id: F14LoadoutVaultSecSMG9mm
+  items:
+    - N14WeaponSMG9mm
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: F14LoadoutVaultSecSMG10mm
+  dummyEntity: N14WeaponSMG10mm
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 9
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultSecurity
+- type: f14LoadoutGear
+  id: F14LoadoutVaultSecSMG10mm
+  items:
+    - N14WeaponSMG10mm

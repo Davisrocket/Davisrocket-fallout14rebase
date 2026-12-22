@@ -1,0 +1,5 @@
+# #Cythisiax Added - ported from ColonialMarines14 (CMU) Content.CMU/Resources/Prototypes/CMU14/ZLevels/Shaders/shaders.yml @ 6b9050983c; see ATTRIBUTION.md
+- type: shader
+  id: CMUZBlur
+  kind: source
+  path: "/Textures/_ft14/ZLevels/Shaders/zblur.swsl"

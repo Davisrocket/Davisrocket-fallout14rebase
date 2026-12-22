@@ -1,0 +1,14 @@
+- type: stack
+  id: KokoaBeans
+  name: f14-stack-kokoabeans-name
+  icon: { sprite: _ft14/Objects/Specific/Hydroponics/kokoa.rsi, state: produce-beans }
+  spawn: MisfitsFloraProduceWildKokoaBean
+  maxCount: 5
+  
+
+- type: stack
+  id: ZoyBeans
+  name: f14-stack-zoybeans-name
+  icon: { sprite: _ft14/Objects/Specific/Hydroponics/zoybeans.rsi, state: produce }
+  spawn: MisfitsFloraProduceWildZoybeans
+  maxCount: 4

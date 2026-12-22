@@ -1,0 +1,57 @@
+# #Misfits Add - Admin testing crate holding one of every medieval armor item.
+# Nothing in the game spawns this: no loot table, no map, no recipe. Admins spawn it by hand.
+# Category is never inherited (EntityPrototype.cs NeverPushInheritance), so it shows in the spawn menu
+# even though the crate bases hide themselves.
+
+- type: entity
+  parent: CrateGenericSteel
+  id: MisfitsCrateMedievalTest
+  name: medieval armor test crate
+  suffix: DEBUG
+  description: A crate holding one of every piece of the medieval set. For testing.
+  components:
+  - type: EntityStorage
+    capacity: 60
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: MisfitsClothingOuterMedievalJackOfPlatesCrimson
+        - id: MisfitsClothingOuterMedievalCorseletSteel
+        - id: MisfitsClothingOuterMedievalHalfPlateCrimson
+        - id: MisfitsClothingOuterMedievalPlateCuirassCrimson
+        - id: MisfitsClothingOuterMedievalJackOfPlatesAzure
+        - id: MisfitsClothingOuterMedievalHalfPlateAzure
+        - id: MisfitsClothingOuterMedievalCorseletBrass
+        - id: MisfitsClothingOuterMedievalKnightHarness
+        - id: MisfitsClothingHeadMedievalKettleHatCrimson
+        - id: MisfitsClothingHeadMedievalKettleHatVisoredCrimson
+        - id: MisfitsClothingHeadMedievalCloseHelmBarred
+        - id: MisfitsClothingHeadMedievalBarbuteCrimson
+        - id: MisfitsClothingHeadMedievalSalletCrimson
+        - id: MisfitsClothingHeadMedievalSugarloafHelm
+        - id: MisfitsClothingHeadMedievalKettleHatAzure
+        - id: MisfitsClothingHeadMedievalKettleHatVisoredAzure
+        - id: MisfitsClothingHeadMedievalCloseHelmBarredAzure
+        - id: MisfitsClothingHeadMedievalBarbuteAzure
+        - id: MisfitsClothingHeadMedievalArmetGilded
+        - id: MisfitsClothingHeadMedievalKnightSallet
+        - id: MisfitsClothingHandsMedievalLeatherGloves
+        - id: MisfitsClothingHandsMedievalGauntletsCrimson
+        - id: MisfitsClothingHandsMedievalBlackLeatherGloves
+        - id: MisfitsClothingHandsMedievalPlateGauntletsAzure
+        - id: MisfitsClothingShoesMedievalRidingBoots
+        - id: MisfitsClothingShoesMedievalPlatedBootsCrimson
+        - id: MisfitsClothingShoesMedievalBlackLeatherBoots
+        - id: MisfitsClothingShoesMedievalSabatonsAzure
+        - id: MisfitsClothingBeltMedievalBaldricPouched
+        - id: MisfitsClothingBeltMedievalLeatherBandolier
+        - id: MisfitsClothingBeltMedievalCraftsmanBelt
+        - id: MisfitsClothingBeltMedievalPouchHarnessAzure
+        - id: MisfitsClothingBeltMedievalShoulderHarness
+        - id: MisfitsClothingBeltMedievalSmithBelt
+        - id: MisfitsClothingBeltMedievalCrossedBaldricCrimson
+        - id: MisfitsBlueprintMedievalCrimson
+        - id: MisfitsBlueprintMedievalAzure
+        - id: MisfitsBlueprintMedievalKnight
+        - id: MisfitsBlueprintMedievalBelts

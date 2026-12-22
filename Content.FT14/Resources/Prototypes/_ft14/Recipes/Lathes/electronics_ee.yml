@@ -1,0 +1,21 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Lathes/electronics.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: MedicalScannerMachineCircuitboard
+  result: MedicalScannerMachineCircuitboard
+  category: Circuitry
+  completetime: 4
+  materials:
+     Steel: 100
+     Glass: 500
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: MaterialReclaimerMachineCircuitboard
+# pending-ref:   result: MaterialReclaimerMachineCircuitboard
+# pending-ref:   category: Circuitry
+# pending-ref:   completetime: 4
+# pending-ref:   materials:
+# pending-ref:     Steel: 100
+# pending-ref:     Glass: 500

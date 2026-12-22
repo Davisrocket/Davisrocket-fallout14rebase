@@ -1,0 +1,19 @@
+# #Cythisiax Added - Sentry Bot heat vent action
+# Granted by SentryBotHeatServerSystem when the chassis starts.
+- type: entity
+  id: ActionSentryBotVent
+  name: Vent Heat
+  description: Dump all weapon heat in about a second and puff out a steam cloud around you. Your gun cannot fire while venting.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 20
+    itemIconStyle: BigAction
+  - type: Sprite
+    layers:
+    - sprite: Interface/Alerts/temperature.rsi
+      state: hot3
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:SentryBotVentEvent
+  parent: BaseAction

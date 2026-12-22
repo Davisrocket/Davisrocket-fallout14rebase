@@ -1,0 +1,118 @@
+# #Cythisiax Added - ladders, manholes and stairs that move you between levels on a stacked map
+# #Cythisiax Edited - ported onto the CMU z-levels (CMUZLevelLadder / CMUZLevelStairs) instead of the fork's _MultiZ MZLadder / MZStairs,
+# which were never ported. The ids stay the fork's so the saved maps keep working.
+# Stairs: the CMU stairs trigger when a mob walks off the tile in `direction` (up) or against it (down) and land it one tile
+# further on, the same spot the fork's exit offset gave. The fork turned the exit with the stairs' rotation; the maps carry
+# the rotation, so Tools/f14port/mapfix.py writes the matching `direction` onto every placed MZStairs* entity.
+
+- type: entity
+  id: MZBaseLadder
+  name: ladder
+  abstract: true
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/laddersms13.rsi
+    noRot: true
+  - type: Transform
+    anchored: true
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    canCollide: false
+    bodyType: Static
+  - type: Tag
+    tags:
+    - Structure
+  - type: CMUZLevelLadder
+
+- type: entity
+  parent: MZBaseLadder
+  id: MZManholeDown
+  name: manhole
+  description: An open manhole with rungs going down into the sewers.
+  components:
+  - type: Sprite
+    drawdepth: FloorTiles
+    state: manhole_open
+  - type: CMUZLevelLadder
+    offset: -1
+    canMoveUp: false
+
+- type: entity
+  parent: MZBaseLadder
+  id: MZBunkerHatchDown
+  name: bunker hatch
+  description: A heavy hatch over a ladder shaft going down.
+  components:
+  - type: Sprite
+    drawdepth: FloorTiles
+    state: bunker_open
+  - type: CMUZLevelLadder
+    offset: -1
+    canMoveUp: false
+
+- type: entity
+  parent: MZBaseLadder
+  id: MZLadderDown
+  name: ladder
+  description: The top of a ladder. Use it to climb down.
+  components:
+  - type: Sprite
+    state: ladder01
+  - type: CMUZLevelLadder
+    offset: -1
+    canMoveUp: false
+
+- type: entity
+  parent: MZBaseLadder
+  id: MZLadderUp
+  name: ladder
+  description: The foot of a ladder. Use it to climb up.
+  components:
+  - type: Sprite
+    state: ladder10
+  - type: CMUZLevelLadder
+    offset: 1
+    canMoveDown: false
+
+- type: entity
+  parent: StairWood
+  id: MZStairsUpWood
+  name: stairs
+  suffix: up a level
+  description: Stairs up to the next floor.
+  components:
+  - type: CMUZLevelStairs
+    offset: 1
+
+- type: entity
+  parent: StairWood
+  id: MZStairsDownWood
+  name: stairs
+  suffix: down a level
+  description: Stairs down to the floor below.
+  components:
+  - type: CMUZLevelStairs
+    offset: -1
+
+- type: entity
+  parent: Stairs
+  id: MZStairsUpConcrete
+  name: stairs
+  suffix: up a level
+  description: Concrete stairs up to the next floor.
+  components:
+  - type: CMUZLevelStairs
+    offset: 1
+
+- type: entity
+  parent: Stairs
+  id: MZStairsDownConcrete
+  name: stairs
+  suffix: down a level
+  description: Concrete stairs down to the floor below.
+  components:
+  - type: CMUZLevelStairs
+    offset: -1

@@ -1,0 +1,33 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/Masks/masks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingMaskPullableBase
+  id: ClothingMaskOniBase
+  description: A mask depicting a ferocious creature from Japanese myth.
+  abstract: true
+  components:
+  - type: IngestionBlocker
+#  - type: DiseaseProtection
+#    protection: 0.05
+  - type: IdentityBlocker
+
+- type: entity
+  parent: ClothingMaskOniBase
+  id: ClothingMaskOniBlue
+  name: blue oni mask
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Mask/mask_oni_blue_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Mask/mask_oni_blue_nyano.rsi
+
+- type: entity
+  parent: ClothingMaskOniBase
+  id: ClothingMaskOniRed
+  name: red oni mask
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Mask/mask_oni_red_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Mask/mask_oni_red_nyano.rsi

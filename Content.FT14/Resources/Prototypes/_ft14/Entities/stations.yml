@@ -1,0 +1,15 @@
+﻿- type: entity
+  id: FalloutStation
+  parent:
+    - BaseStation
+    - BaseStationNews
+    - BaseStationCargo
+    - BaseStationJobsSpawning
+    - BaseStationRecords
+    - BaseStationDeliveries # #Cythisiax Fixed - Wizden's mail runs from the station's CargoDeliveryData; without it the mail teleporters (DeliverySpawner) never got any parcels
+    # - BaseStationEvacuation
+    # - BaseStationExpeditions
+    # - BaseStationAllEventsEligible
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: Transform

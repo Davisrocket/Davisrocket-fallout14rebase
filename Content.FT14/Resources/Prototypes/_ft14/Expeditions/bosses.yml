@@ -1,0 +1,167 @@
+# #Cythisiax Added - fight profile for the glowing one, the ghoul boss
+- type: expeditionBoss
+  id: M14BossGlowingOne
+  family: Ghoul
+  mob: M14MobGhoulGlowingOneBoss
+  vulnerableMultiplier: 1.5
+  enrageCooldownScale: 0.6
+  strongboxTable: M14ExpeditionStrongboxGhoul
+  trophy: M14TrophyGlowingOneJaw
+  attacks:
+  - id: RadBurst
+    kind: RadBurst
+    cooldown: 18
+    windup: 2
+    popup: expedition-boss-glowing-radburst
+    spawn: M14BossRadBurst
+    count: 1
+    vulnerableSeconds: 3
+    heal: 0
+    healRadius: 0
+  - id: CallTheDead
+    kind: Summon
+    cooldown: 30
+    windup: 1.5
+    popup: expedition-boss-glowing-calldead
+    spawn: N14MobGhoulFeral
+    count: 3
+    vulnerableSeconds: 0
+    heal: 60
+    healRadius: 6
+  - id: RadPools
+    kind: GroundHazard
+    cooldown: 25
+    windup: 1.5
+    popup: expedition-boss-glowing-radpools
+    spawn: M14BossRadPool
+    count: 3
+    vulnerableSeconds: 0
+    heal: 0
+    healRadius: 0
+  phases:
+  - healthAbove: 0.6
+    attacks: [ RadBurst, CallTheDead ]
+    cooldownScale: 1
+    speedScale: 1
+  - healthAbove: 0.25
+    attacks: [ RadBurst, CallTheDead, RadPools ]
+    cooldownScale: 0.75
+    speedScale: 1
+    popup: expedition-boss-glowing-phase2
+  - healthAbove: 0
+    attacks: [ RadBurst, RadPools ]
+    cooldownScale: 0.6
+    speedScale: 1.25
+    popup: expedition-boss-glowing-phase3
+
+# #Cythisiax Added - fight profile for the lockdown sentry, the robot boss
+- type: expeditionBoss
+  id: M14BossLockdownSentry
+  family: Robot
+  mob: M14MobRobotSentryBoss
+  vulnerableMultiplier: 1.6
+  enrageCooldownScale: 0.6
+  strongboxTable: M14ExpeditionStrongboxRobot
+  trophy: M14TrophySentryCore
+  attacks:
+  - id: LockdownBarrage
+    kind: GroundHazard
+    cooldown: 14
+    windup: 2
+    popup: expedition-boss-sentry-barrage
+    spawn: M14BossFirePatch
+    count: 3
+    vulnerableSeconds: 0
+    heal: 0
+    healRadius: 0
+  - id: DeployUnits
+    kind: Summon
+    cooldown: 30
+    windup: 1.5
+    popup: expedition-boss-sentry-deploy
+    spawn: N14MobRobotEyebot
+    count: 2
+    vulnerableSeconds: 0
+    heal: 0
+    healRadius: 0
+  - id: VentHeat
+    kind: RadBurst
+    cooldown: 22
+    windup: 2
+    popup: expedition-boss-sentry-vent
+    spawn: SentryBotSteam
+    count: 1
+    vulnerableSeconds: 5
+    heal: 0
+    healRadius: 0
+  phases:
+  - healthAbove: 0.6
+    attacks: [ LockdownBarrage, VentHeat ]
+    cooldownScale: 1
+    speedScale: 1
+  - healthAbove: 0.25
+    attacks: [ LockdownBarrage, DeployUnits, VentHeat ]
+    cooldownScale: 0.8
+    speedScale: 1
+    popup: expedition-boss-sentry-phase2
+  - healthAbove: 0
+    attacks: [ LockdownBarrage, DeployUnits, VentHeat ]
+    cooldownScale: 0.6
+    speedScale: 1.3
+    popup: expedition-boss-sentry-phase3
+
+# #Cythisiax Added - fight profile for the matriarch, the deathclaw boss
+- type: expeditionBoss
+  id: M14BossMatriarch
+  family: Deathclaw
+  mob: M14MobDeathclawMatriarchBoss
+  vulnerableMultiplier: 1.5
+  enrageCooldownScale: 0.6
+  strongboxTable: M14ExpeditionStrongboxDeathclaw
+  trophy: M14TrophyMatriarchClaw
+  attacks:
+  - id: BroodCall
+    kind: Summon
+    cooldown: 28
+    windup: 1.5
+    popup: expedition-boss-matriarch-brood
+    spawn: N14MobGecko
+    count: 2
+    vulnerableSeconds: 0
+    heal: 0
+    healRadius: 0
+  - id: BurrowStrike
+    kind: GroundHazard
+    cooldown: 16
+    windup: 1.75
+    popup: expedition-boss-matriarch-burrow
+    spawn: M14BossRubbleBurst
+    count: 3
+    vulnerableSeconds: 0
+    heal: 0
+    healRadius: 0
+  - id: Roar
+    kind: RadBurst
+    cooldown: 20
+    windup: 1.5
+    popup: expedition-boss-matriarch-roar
+    spawn: M14BossRoarDust
+    count: 1
+    vulnerableSeconds: 3
+    heal: 0
+    healRadius: 0
+  phases:
+  - healthAbove: 0.6
+    attacks: [ BroodCall, Roar ]
+    cooldownScale: 1
+    speedScale: 1
+  - healthAbove: 0.3
+    attacks: [ BroodCall, BurrowStrike, Roar ]
+    cooldownScale: 0.85
+    speedScale: 1
+    popup: expedition-boss-matriarch-phase2
+  - healthAbove: 0
+    attacks: [ BurrowStrike, Roar ]
+    cooldownScale: 0.6
+    speedScale: 1.3
+    popup: expedition-boss-matriarch-phase3

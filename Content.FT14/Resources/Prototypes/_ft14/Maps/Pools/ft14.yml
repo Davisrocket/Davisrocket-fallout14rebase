@@ -1,0 +1,6 @@
+# #Cythisiax Added - the live Fallout14 rotation (fallout14-private Maps/Pools/default.yml: Wendover only).
+# Select it with game.map_pool = "FT14MapPool"; Wizden's DefaultMapPool is left as it is.
+- type: gameMapPool
+  id: FT14MapPool
+  maps:
+  - Wendover

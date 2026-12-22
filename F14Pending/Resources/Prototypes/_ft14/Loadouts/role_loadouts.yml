@@ -1,0 +1,27 @@
+- type: roleLoadout
+  id: JobC27ZAX
+  groups:
+    - N14LoadoutUniform
+    - N14LoadoutOuter
+    - F14LoadoutHead
+    - N14LoadoutHead
+    - N14LoadoutMask
+    - N14LoadoutHands
+    - N14LoadoutShoes
+    - N14LoadoutEyes
+    - N14LoadoutNeck
+    - F14LoadoutItems
+    - N14LoadoutLighters
+    - N14LoadoutSmokeables
+    - F14LoadoutWeapons
+    - N14LoadoutAmmo
+    - N14LoadoutAmmoBig
+    - N14LoadoutAmmoBox
+    - N14LoadoutGuns
+    - N14LoadoutGunsBig
+    - N14LoadoutMelee
+    - F14LoadoutUncategorized
+    - F14LoadoutBackpacks
+    - F14LoadoutDuffel
+    - F14LoadoutSatchel
+  points: 14

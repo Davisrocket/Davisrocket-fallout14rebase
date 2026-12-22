@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "license": "CC-BY-NC-SA-3.0",
+  "copyright": "enchantedcrocolisk; split into frame parts",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "torso",
+      "directions": 4
+    },
+    {
+      "name": "arm-left",
+      "directions": 4
+    },
+    {
+      "name": "arm-right",
+      "directions": 4
+    },
+    {
+      "name": "leg-left",
+      "directions": 4
+    },
+    {
+      "name": "leg-right",
+      "directions": 4
+    },
+    {
+      "name": "icon-torso"
+    },
+    {
+      "name": "icon-arm"
+    },
+    {
+      "name": "icon-leg"
+    }
+  ]
+}

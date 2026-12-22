@@ -1,0 +1,10 @@
+<!-- #Cythisiax Edited - explicit x:Class: the XAML compiler derives Content.FT14.* from the folder otherwise -->
+<controls:GuideTagContainer xmlns="https://spacestation14.io" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Content.Client._ft14.Guidebook.Controls.GuideSection"
+              xmlns:controls="clr-namespace:Content.Client._ft14.Guidebook.Controls"
+              Orientation="Vertical"
+              HorizontalExpand="True"
+              Margin="0 0 0 18"
+              SeparationOverride="0">
+    <Label Name="TitleLabel" Visible="False"/>
+    <BoxContainer Name="ContentBody" Orientation="Vertical" HorizontalExpand="True" SeparationOverride="0"/>
+</controls:GuideTagContainer>

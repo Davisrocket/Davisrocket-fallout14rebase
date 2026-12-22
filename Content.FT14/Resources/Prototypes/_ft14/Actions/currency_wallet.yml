@@ -1,0 +1,16 @@
+# #Misfits Change - Currency wallet action
+- type: entity
+  id: ActionOpenCurrencyWallet
+  name: Currency Wallet
+  description: Open your currency wallet to view and withdraw stored currency.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Misc/currency.rsi
+      state: caps3
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:OpenCurrencyWalletEvent
+  parent: BaseAction

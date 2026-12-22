@@ -1,0 +1,82 @@
+# #Cythisiax Added - NCR Rangers loadout list, picked on the lobby Loadout sheet instead of the old pocket kit
+# Each Ranger role gets exactly the guns and extras its old Undecided kit offered, nothing more
+# Patrol, Ranger, Field and Standard Rangers all shared one kit list so they share one section here
+# The Ranger Recruit and the admin Ranger Chief never had a kit so they are left off
+- type: loadoutKit
+  id: NCRRangers
+  jobTiers:
+    NCRPatrolRanger: 1
+    NCRRanger: 1
+    NCRFieldRanger: 1
+    NCRRangerStandard: 1
+    NCRRangerMedic: 1
+    NCRDagger: 2
+    NCRVeteranRanger: 3
+    NCRChiefRanger: 3
+  defaultFrames: # #Cythisiax Added - the frame these jobs spawn in when the player picks no armour, they used to spawn wearing the suit
+    NCRChiefRanger: PowerArmorFrameRangerCore
+  parent: Default # #Cythisiax Added - slots come from the Default kit
+  sections:
+  # the old merged patrol and field ranger kit
+  - name: Ranger kit
+    jobs: [NCRPatrolRanger, NCRRanger, NCRFieldRanger, NCRRangerStandard]
+    entries:
+    - { id: N14WeaponRifle556Carbine, slot: Primary, tier: 1 }
+    - { id: N14WeaponShotgunAuto, slot: Primary, tier: 1 }
+    - { id: N14WeaponSniper44LeverCarbine, slot: Primary, tier: 1 }
+    - { id: N14WeaponRifle762Marksman, slot: Primary, tier: 1 }
+    - { id: N14WeaponRifle308SniperRifle, slot: Primary, tier: 1 }
+    - { id: N14WeaponRifleOperative, slot: Primary, tier: 1 }
+    - { id: N14CombatKnife, slot: Secondary, tier: 1 }
+    - { id: ClothingBeltNCR, slot: Belt, tier: 1 }
+    - { id: ClothingBeltNCRPouches, slot: Belt, tier: 1 }
+    - { id: N14Stimpak, slot: Misc, tier: 1 }
+    - { id: N14BoxCardboardMREBoxKFilled, slot: Misc, tier: 1 }
+  # the old ranger medic kit
+  - name: Ranger medic kit
+    jobs: [NCRRangerMedic]
+    entries:
+    - { id: N14WeaponRifle762Marksman, slot: Primary, tier: 1 }
+    - { id: N14WeaponShotgunAuto, slot: Primary, tier: 1 }
+    - { id: N14CombatKnife, slot: Secondary, tier: 1 }
+    - { id: ClothingBeltNCR, slot: Belt, tier: 1 }
+    - { id: N14ClothingBeltMedicalFilled, slot: Belt, tier: 1 }
+    - { id: N14HandheldHealthAnalyzer, slot: Misc, tier: 1 }
+    - { id: DefibrillatorCompact, slot: Misc, tier: 1 }
+    - { id: N14Stimpak, slot: Misc, tier: 1 }
+    - { id: N14MedkitCombatFilled, slot: Misc, tier: 1 }
+    - { id: N14Bandage, slot: Misc, tier: 1 }
+    - { id: N14BoxCardboardMREBoxKFilled, slot: Misc, tier: 1 }
+  # the old DAGGER kit, long rifles plus field meds and grenades
+  - name: DAGGER kit
+    jobs: [NCRDagger]
+    entries:
+    - { id: N14WeaponSniper50AntiMateriel, slot: Primary, tier: 2 }
+    - { id: N14WeaponSniper50NCRRifle, slot: Primary, tier: 2 }
+    - { id: N14WeaponRifleBozarGRA, slot: Primary, tier: 2 }
+    - { id: N14WeaponSniper308Canadian, slot: Primary, tier: 2 }
+    - { id: N14CombatKnife, slot: Secondary, tier: 1 }
+    - { id: ClothingBeltNCRPouches, slot: Belt, tier: 1 }
+    - { id: N14Stimpak, slot: Misc, tier: 1 }
+    - { id: MedicatedSuture, slot: Misc, tier: 1 }
+    - { id: N14Bandage, slot: Misc, tier: 1 }
+    - { id: MisfitsGrenadeImpact, slot: Misc, tier: 2 }
+    - { id: GrenadeShrapnel, slot: Misc, tier: 2 }
+    - { id: SmokeGrenade, slot: Misc, tier: 2 }
+    - { id: MisfitsGrenadeWhitePhosphorus, slot: Misc, tier: 2 }
+    - { id: N14BoxCardboardMREBoxKFilled, slot: Misc, tier: 1 }
+  # the old veteran ranger kit, the Chief Ranger got this one too
+  - name: Veteran Ranger kit
+    jobs: [NCRVeteranRanger, NCRChiefRanger]
+    entries:
+    - { id: N14WeaponRifle556Scout, slot: Primary, tier: 3 }
+    - { id: N14WeaponSniper45-70BrushGun, slot: Primary, tier: 3 }
+    - { id: N14WeaponSniper50AntiMateriel, slot: Primary, tier: 3 }
+    - { id: N14WeaponRifleOperative, slot: Primary, tier: 3 }
+    - { id: N14WeaponRifleM7Spear, slot: Primary, tier: 3 }
+    - { id: N14CombatKnife, slot: Secondary, tier: 1 }
+    - { id: ClothingBeltNCR, slot: Belt, tier: 1 }
+    - { id: ClothingBeltNCRPouches, slot: Belt, tier: 1 }
+    - { id: N14Stimpak, slot: Misc, tier: 1 }
+    - { id: N14BoxCardboardMREBoxKFilled, slot: Misc, tier: 1 }
+    - { id: PowerArmorFrameRangerCore, slot: Armor, tier: 3, jobs: [NCRChiefRanger] } # #Cythisiax Added - the ranger PA frame the chief used to spawn wearing as a suit

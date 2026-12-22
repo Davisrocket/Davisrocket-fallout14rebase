@@ -1,0 +1,355 @@
+- type: tileAlias
+  id: FloorBasaslt
+  target: FloorBasalt
+
+- type: tileAlias
+  id: FloorAsteroidCoarseSand1
+  target: FloorAsteroidCoarseSand0
+
+- type: tileAlias
+  id: FloorAsteroidCoarseSand2
+  target: FloorAsteroidCoarseSand0
+
+# 2023-08-21
+# Asteroid coarse sand has been nuked since it was made to fit in with the old CEV-Eris style rocks. This tile alias is inevitably not enough to fix every instance of it appearing since the tile is so common, but it's the only reasonable way forward since it's not the default anymore.
+
+- type: tileAlias
+  id: FloorAsteroidSandRocks
+  target: FloorAsteroidSand
+
+- type: tileAlias
+  id: FloorAsteroidSandRocksRed
+  target: FloorAsteroidSandRed
+
+- type: tileAlias
+  id: FloorAsteroidSandPebbles
+  target: FloorAsteroidSand
+
+- type: tileAlias
+  id: FloorAsteroidIronsand1
+  target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: FloorAsteroidIronsand2
+  target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: FloorAsteroidIronsand3
+  target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: FloorAsteroidIronsand4
+  target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: FloorAsteroidCoarseSand0
+  target: FloorAsteroidSand
+
+- type: tileAlias
+  id: FloorAsteroidCoarseSandDug
+  target: FloorAsteroidSandDug
+
+# 2023-09-09
+
+- type: tileAlias
+  id: FloorGlassAlt
+  target: FloorGlass
+
+- type: tileAlias
+  id: FloorRGlassAlt
+  target: FloorRGlass
+
+# 2024-11-15
+# Burnt tiles now exist, but they don't use the tiles system. They're decals.
+# There's presently no way to add decals over existing tiles, so this will have to suffice for now.
+
+- type: tileAlias
+  id: PlatingBurnt
+  target: PlatingDamaged
+
+# #Cythisiax Commented - the port keeps FloorSteelBurnt as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorSteelBurnt
+#   target: FloorSteelDamaged
+
+# 2026/07/22
+# The respritening! With this one simple trick, i give 200 mappers a collective aneurysm.
+
+- type: tileAlias
+  id: FloorBrassReebe
+  target: FloorSteelDamaged
+
+- type: tileAlias
+  id: FloorBrassFilled
+  target: FloorSteelDamaged
+
+- type: tileAlias
+  id: PlatingBrass
+  target: Plating
+
+# #Cythisiax Commented - the port keeps FloorDarkDiagonal as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorDarkDiagonal
+#   target: FloorDark
+
+- type: tileAlias
+  id: FloorDarkDiagonalMini
+  target: FloorDark
+
+# #Cythisiax Commented - the port keeps FloorDarkOffset as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorDarkOffset
+#   target: FloorDark
+
+# #Cythisiax Commented - the port keeps FloorSteelDiagonal as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorSteelDiagonal
+#   target: FloorSteel
+
+- type: tileAlias
+  id: FloorSteelDiagonalMini
+  target: FloorSteel
+
+# #Cythisiax Commented - the port keeps FloorSteelOffset as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorSteelOffset
+#   target: FloorSteel
+
+# #Cythisiax Commented - the port keeps FloorSteelDirty as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorSteelDirty
+#   target: FloorSteel
+
+# #Cythisiax Commented - the port keeps FloorWhiteDiagonal as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorWhiteDiagonal
+#   target: FloorWhite
+
+- type: tileAlias
+  id: FloorWhiteDiagonalMini
+  target: FloorWhite
+
+# #Cythisiax Commented - the port keeps FloorWhiteOffset as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorWhiteOffset
+#   target: FloorWhite
+
+- type: tileAlias
+  id: FloorUraniumMarble
+  target: FloorDarkMarble
+
+- type: tileAlias
+  id: FloorPlasmaMarble
+  target: FloorMarble
+
+# #Cythisiax Commented - the port keeps FloorEighties as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorEighties
+#   target: FloorArcadeBlue
+
+# #Cythisiax Commented - the port keeps FloorArcadeBlue2 as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorArcadeBlue2
+#   target: FloorArcadeBlue
+
+- type: tileAlias
+  id: FloorHydro
+  target: FloorSteel
+
+# #Cythisiax Commented - the port keeps FloorElevatorShaft as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorElevatorShaft
+#   target: FloorDark
+
+- type: tileAlias
+  id: FloorMining
+  target: FloorDarkPlastic
+
+- type: tileAlias
+  id: FloorMiningLight
+  target: FloorDarkPlastic
+
+# #Cythisiax Commented - the port keeps FloorMiningDark as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorMiningDark
+#   target: FloorDarkPlastic
+
+# #Cythisiax Commented - the port keeps FloorRockVault as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorRockVault
+#   target: FloorSteel
+
+- type: tileAlias
+  id: FloorShowroom
+  target: FloorSteel
+
+- type: tileAlias
+  id: FloorSteelSlatsContinuous
+  target: FloorSteelVerticalSlatsBordered
+
+- type: tileAlias
+  id: FloorDarkSlatsContinuous
+  target: FloorDarkVerticalSlatsBordered
+
+- type: tileAlias
+  id: FloorWhiteSlatsContinuous
+  target: FloorWhiteVerticalSlatsBordered
+
+- type: tileAlias
+  id: FloorMono
+  target: FloorSteel
+
+- type: tileAlias
+  id: TrainLattice
+  target: Lattice
+
+# 2026/07/28
+# More respritening
+- type: tileAlias
+  id: FloorGrassLight
+  target: FloorGrass
+
+- type: tileAlias
+  id: FloorLightAstroGrass
+  target: FloorAstroGrass
+
+- type: tileAlias
+  id: FloorIronsandTile
+  target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: FloorIronsandConcrete
+  target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: FloorIronsandConcreteMono
+  target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: FloorIronsandConcreteSmooth
+  target: FloorAsteroidIronsand
+
+# #Cythisiax Commented - the port keeps FloorGrayConcrete as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorGrayConcrete
+#   target: FloorConcrete
+
+# #Cythisiax Commented - the port keeps FloorGrayConcreteMono as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorGrayConcreteMono
+#   target: FloorConcreteMono
+
+# #Cythisiax Commented - the port keeps FloorGrayConcreteSmooth as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorGrayConcreteSmooth
+#   target: FloorConcreteSmooth
+
+# #Cythisiax Commented - the port keeps FloorOldConcrete as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorOldConcrete
+#   target: FloorConcrete
+
+# #Cythisiax Commented - the port keeps FloorOldConcreteMono as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorOldConcreteMono
+#   target: FloorConcreteMono
+
+# #Cythisiax Commented - the port keeps FloorOldConcreteSmooth as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorOldConcreteSmooth
+#   target: FloorConcreteSmooth
+
+- type: tileAlias
+  id: IronsandPacked
+  target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: IronsandPaved
+  target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: PlatingIronsand
+  target: Plating
+
+# #Cythisiax Commented - the port keeps FloorCaveDrought as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorCaveDrought
+#   target: FloorCave
+
+- type: tileAlias
+  id: FloorAsteroidSandRedBorderless
+  target: FloorAsteroidSandBorderless
+
+- type: tileAlias
+  id: FloorAsteroidSandRed
+  target: FloorAsteroidSand
+
+- type: tileAlias
+  id: FloorAsteroidSandDug
+  target: FloorAsteroidSand
+
+- type: tileAlias
+  id: FloorAsteroidSandDugBorderless
+  target: FloorAsteroidSandBorderless
+
+# #Cythisiax Commented - the port keeps FloorLowDesert as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorLowDesert
+#   target: FloorDesert
+
+- type: tileAlias
+  id: FloorAsteroidSandUnvariantizedBorderless
+  target: FloorAsteroidSand
+
+# #Cythisiax Commented - the port keeps FloorAsteroidSandUnvariantized as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorAsteroidSandUnvariantized
+#   target: FloorAsteroidSand
+
+# #Cythisiax Commented - the port keeps FloorAsteroidIronsandUnvariantized as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorAsteroidIronsandUnvariantized
+#   target: FloorAsteroidIronsand
+
+- type: tileAlias
+  id: FloorAsteroidIronsandUnvariantizedBorderless
+  target: FloorAsteroidIronsand
+
+# #Cythisiax Commented - the port keeps FloorSnowDug as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorSnowDug
+#   target: FloorSnow
+
+# #Cythisiax Commented - the port keeps FloorTechMaint as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorTechMaint
+#   target: FloorTechMaint2
+
+- type: tileAlias
+  id: FloorXenoborg
+  target: FloorExoBorg
+
+- type: tileAlias
+  id: FloorXeno
+  target: FloorExoViscera
+
+- type: tileAlias
+  id: FloorXenoSteel
+  target: FloorExoHull
+
+- type: tileAlias
+  id: FloorXenoSteelCorner
+  target: FloorExoCornerSW
+
+- type: tileAlias
+  id: FloorXenoMaint
+  target: FloorExoTechmaint
+
+- type: tileAlias
+  id: FloorDarkSquiggly
+  target: FloorExoHorizontal
+
+# #Cythisiax Commented - the port keeps FloorAsphalt as a real tile with fork textures (Content.FT14 Tiles); an alias would override it at map load
+# - type: tileAlias
+#   id: FloorAsphalt
+#   target: FloorConcrete

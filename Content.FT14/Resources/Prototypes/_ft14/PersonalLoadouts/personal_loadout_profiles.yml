@@ -1,0 +1,123 @@
+# One appearance profile per recipient. Each entry names jobs, not armor parents:
+# the system spawns the normal outer armor from that job's starting gear and changes
+# only the outer/helmet RSIs while preserving the armor's native mechanics.
+
+- type: personalLoadoutProfile
+  id: MisfitsPersonalLoadoutTombstone
+  accountNames:
+  - NekoMarbles
+  characterNames:
+  - Robb Wilkins
+  powerArmorSkins:
+  - jobs:
+    - BoSPaladin
+    - BoSMidPaladin
+    - BoSMidPaladinCommander
+    - BoSHonorGuard
+    - EnclaveEnlisted
+    - EnclaveNCO
+    - EnclaveJuniorOfficer
+    - EnclaveSeniorOfficer
+    - EnclaveCommander
+    - EnclaveReformer
+    outerSprite: _ft14/Clothing/OuterClothing/PowerArmor/tombstone_pa.rsi
+    helmetSprite: _ft14/Clothing/Head/PowerArmorHelmets/tombstone_helmet.rsi
+
+- type: personalLoadoutProfile
+  id: MisfitsPersonalLoadoutPenance
+  accountNames:
+  - southernsaint
+  characterNames:
+  - Jackson Townley
+  powerArmorSkins:
+  - jobs:
+    - NCRHeavyTrooper
+    - NCRHeavyTrooperLead
+    - NCRCommander
+    - BoSPaladin
+    - BoSMidPaladin
+    - BoSMidPaladinCommander
+    - BoSHonorGuard
+    - EnclaveEnlisted
+    - EnclaveNCO
+    - EnclaveJuniorOfficer
+    - EnclaveSeniorOfficer
+    - EnclaveCommander
+    - EnclaveReformer
+    outerSprite: _ft14/Clothing/OuterClothing/PowerArmor/jacksontownley_pa.rsi
+    helmetSprite: _ft14/Clothing/Head/PowerArmorHelmets/jacksontownley_helmet.rsi
+    # NCR Heavy helmets normally request equipped-HELMET. The Townley RSI uses
+    # the hardsuit-light naming contract, so explicitly select its unlit base.
+    helmetClothingVisuals:
+      head:
+      - state: off-equipped-HELMET
+
+#- type: personalLoadoutProfile
+#  id: MisfitsPersonalLoadoutEmissarius
+#  accountNames:
+#  - Barkuaad
+#  characterNames:
+#  - Valere Fallax
+#  equipment:
+#  - jobs:
+#    - CaesarLegionFrumentarii
+#    replacements:
+#      head: MisfitsEmissariushood
+#      jumpsuit: MisfitsEmissariusCloth
+#      gloves: MisfitsEmissariusGloves
+#      outerClothing: MisfitsEmissariusOuter
+#      mask: MisfitsEmissariusMask
+#      shoes: MisfitsEmissariusBoots
+
+# #Cythisiax Commented - MisfitsCruorisMandex* clothing still lives in F14Pending/.../Patreon/CruorisMendax_Clothing.yml, restore with it
+#- type: personalLoadoutProfile
+#  id: MisfitsPersonalLoadoutCruorisMandex
+#  accountNames:
+#  - Barkuaad
+#  characterNames:
+#  - Cruoris Mendax
+#  equipment:
+#  - jobs:
+#    - CaesarLegionFrumentarii
+#    replacements:
+#      head: MisfitsCruorisMandexHood
+#      jumpsuit: MisfitsCruorisMandexCloth
+#      gloves: MisfitsCruorisMandexGloves
+#      outerClothing: MisfitsCruorisMandexOuter
+#      mask: MisfitsCruorisMandexMask
+#      shoes: MisfitsCruorisMandexBoots
+#      neck: MisfitsCruorisMandexNeck
+
+- type: personalLoadoutProfile
+  id: MisfitsPersonalLoadoutRedFoxArmorCenturion
+  accountNames:
+  - Artivus
+  characterNames:
+  - Decimus Vexus
+  equipment:
+  - jobs:
+    - CaesarLegionCenturion
+    replacements:
+      head: MisfitsRedFoxHeadCenturion
+      gloves: MisfitsRedFoxHands
+      outerClothing: MisfitsRedFoxOuterCenturion
+      mask: MisfitsRedFoxMask
+      shoes: MisfitsRedFoxBootsCenturion
+
+- type: personalLoadoutProfile
+  id: MisfitsPersonalLoadoutRedFoxArmorOther
+  accountNames:
+  - Artivus
+  characterNames:
+  - Decimus Vexus
+  equipment:
+  - jobs:
+    - CaesarLegionFrumentarii
+    - CaesarLegionExplorer
+    - CaesarLegionCitizen
+    replacements:
+      head: MisfitsRedFoxHeadOther
+      gloves: MisfitsRedFoxHands
+      outerClothing: MisfitsRedFoxOuterOther
+      mask: MisfitsRedFoxMask
+      shoes: MisfitsRedFoxBootsOther

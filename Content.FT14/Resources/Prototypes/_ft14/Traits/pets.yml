@@ -1,0 +1,261 @@
+# #Misfits Add - Pet companion traits for the Pets perk tree (globally available, no role restrictions)
+# Each pet spawns a separate invisible ghost-role spawner entity via TraitSpawnEntity,
+# allowing multiple pets to each register their own ghost role independently.
+
+# OSI personnel receive this through their job special rather than purchasing it.
+# The job requirement also prevents the companion from appearing in other roles'
+# character setup.
+- type: trait
+  id: MisfitsPetEyebotOSI  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-MisfitsPetEyebotOSI
+  description: trait-description-MisfitsPetEyebotOSI
+  category: PetsMedium
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - OSIChiefScientist
+        - OSIScientist
+        - OSIAssistant
+  cost: -6
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerEyebotOSI
+- type: trait
+  id: N14PetDogCompanion  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetDogCompanion
+  description: trait-description-N14PetDogCompanion
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -8
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerDog
+- type: trait
+  id: N14PetBrahmin  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetBrahmin
+  description: trait-description-N14PetBrahmin
+  category: PetsLarge # #Cythisiax Edited - pet size subcategory; costs 5 points from the separate pet pool
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerBrahmin
+- type: trait
+  id: N14PetMirelurk  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetMirelurk
+  description: trait-description-N14PetMirelurk
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -8
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerMirelurk
+- type: trait
+  id: N14PetRadChicken  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetRadChicken
+  description: trait-description-N14PetRadChicken
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerRadChicken
+- type: trait
+  id: N14PetCat  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCat
+  description: trait-description-N14PetCat
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCat
+
+- type: trait
+  id: N14PetCatBlack  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatBlack
+  description: trait-description-N14PetCatBlack
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatBlack
+
+- type: trait
+  id: N14PetCatBrownTabby  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatBrownTabby
+  description: trait-description-N14PetCatBrownTabby
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatBrownTabby
+
+- type: trait
+  id: N14PetCatCalico  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatCalico
+  description: trait-description-N14PetCatCalico
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatCalico
+
+- type: trait
+  id: N14PetCatGingerTabby  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatGingerTabby
+  description: trait-description-N14PetCatGingerTabby
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatGingerTabby
+
+- type: trait
+  id: N14PetCatGrayTabby  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatGrayTabby
+  description: trait-description-N14PetCatGrayTabby
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatGrayTabby
+
+- type: trait
+  id: N14PetCatMela  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatMela
+  description: trait-description-N14PetCatMela
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatMela
+
+- type: trait
+  id: N14PetCatOcicat  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatOcicat
+  description: trait-description-N14PetCatOcicat
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatOcicat
+
+- type: trait
+  id: N14PetCatSiamese  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatSiamese
+  description: trait-description-N14PetCatSiamese
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatSiamese
+
+- type: trait
+  id: N14PetCatSphinx  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatSphinx
+  description: trait-description-N14PetCatSphinx
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatSphinx
+
+- type: trait
+  id: N14PetCatTortoiseshell  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatTortoiseshell
+  description: trait-description-N14PetCatTortoiseshell
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatTortoiseshell
+
+- type: trait
+  id: N14PetCatWhite  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCatWhite
+  description: trait-description-N14PetCatWhite
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  cost: -5
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCatWhite
+- type: trait
+  id: N14PetCentaur  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetCentaur
+  description: trait-description-N14PetCentaur
+  category: PetsLarge # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  cost: -8
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerCentaur
+- type: trait
+  id: MisfitsPetEyebotTribe  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-MisfitsPetEyebotTribe
+  description: trait-description-MisfitsPetEyebotTribe
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory for the separate Pets points system
+  requirements:
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Tribe
+  cost: -6
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerEyebotTribe
+- type: trait
+  id: MisfitsPetEyebotEnclave  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-MisfitsPetEyebotEnclave
+  description: trait-description-MisfitsPetEyebotEnclave
+  category: PetsMedium
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveJuniorScientist
+        - EnclaveScientist
+        - EnclaveHeadScientist
+        - EnclaveSeniorOfficer # #Cythisiax Added - senior officers get the eyebot too
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveJuniorScientist
+        - EnclaveScientist
+        - EnclaveHeadScientist
+  cost: -6
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerEyebotEnclave
+- type: trait
+  id: MisfitsPetDogEnclave  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-MisfitsPetDogEnclave
+  description: trait-description-MisfitsPetDogEnclave
+  category: PetsMedium
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - EnclaveJuniorScientist
+        - EnclaveScientist
+        - EnclaveHeadScientist
+  cost: -6
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerDogEnclave

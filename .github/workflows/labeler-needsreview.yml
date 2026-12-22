@@ -1,0 +1,23 @@
+name: "Labels: Review"
+
+# #Cythisiax Edited - pull_request instead of pull_request_target (blocked on public repos), so only PRs from
+# branches in this repo get labelled
+on:
+  pull_request:
+    types: [ review_requested, opened ]
+
+jobs:
+  label:
+    if: github.event.pull_request.head.repo.full_name == github.repository # #Cythisiax Added - fork PRs get a read only token
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+      issues: write # #Cythisiax Added - creates the label the first time
+    steps:
+      - uses: actions-ecosystem/action-add-labels@v1
+        with:
+          labels: "S: Needs Review"
+
+      - uses: actions-ecosystem/action-remove-labels@v1
+        with:
+          labels: "S: Awaiting Changes"

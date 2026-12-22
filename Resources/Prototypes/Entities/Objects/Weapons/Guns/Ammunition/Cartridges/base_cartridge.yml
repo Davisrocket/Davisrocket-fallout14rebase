@@ -1,0 +1,32 @@
+- type: entity
+  abstract: true
+  parent: [ BaseItem, BaseItemDestructible ]
+  id: BaseCartridge
+  components:
+  - type: Sprite
+    drawdepth: Items
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.10,-0.05,0.10,0.05"
+        density: 20
+        mask:
+          - ItemMask
+        restitution: 0.1 # #Cythisiax Edited - fork: low bounce so casings settle fast
+        friction: 0.7 # #Cythisiax Edited - fork: high friction so casings stop sliding fast
+  - type: Tag
+    tags:
+    - Cartridge
+  - type: Item
+    size: Tiny
+  # #Cythisiax Commented - fork removed: SpaceGarbage (not in space anymore)
+  # - type: SpaceGarbage
+  - type: EmitSoundOnLand # #Cythisiax Edited - fork: casing_fall_1 sound
+    sound:
+      path: /Audio/Weapons/Guns/Casings/casing_fall_1.ogg
+      params:
+        volume: -1
+  - type: StaticPrice # #Cythisiax Edited - fork: casing price
+    price: 0.2

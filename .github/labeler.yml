@@ -1,0 +1,33 @@
+"Changes: Sprites":
+- changed-files:
+  - any-glob-to-any-file: '**/*.rsi/*.png'
+
+"Changes: Map":
+- changed-files:
+  - any-glob-to-any-file:
+    - 'Resources/Maps/**/*.yml'
+    - 'Resources/Prototypes/Maps/**/*.yml'
+    - 'Content.FT14/Resources/Maps/**/*.yml' # #Cythisiax Added - fork maps
+    - 'Content.FT14/Resources/Prototypes/**/Maps/**/*.yml' # #Cythisiax Added - fork map prototypes
+
+"Changes: UI":
+- changed-files:
+  - any-glob-to-any-file: '**/*.xaml*'
+
+"Changes: Shaders":
+- changed-files:
+  - any-glob-to-any-file: '**/*.swsl'
+
+"Changes: Audio":
+- changed-files:
+  - any-glob-to-any-file: '**/*.ogg'
+
+"Changes: No C#":
+- changed-files:
+  # Equiv to any-glob-to-all as long as this has one matcher. If ALL changed files are not C# files, then apply label.
+  - all-globs-to-all-files: "!**/*.cs"
+
+# #Cythisiax Added - fork work
+"Changes: FT14":
+- changed-files:
+  - any-glob-to-any-file: 'Content.FT14/**'

@@ -1,0 +1,76 @@
+# #Cythisiax Commented - whole file: old PA suit retired for the PA frame (user, 2026-12-21). Old ids migrate to frames in Resources/migration.yml.
+# - type: entity
+#   parent: ClothingShoesBase
+#   id: N14ClothingPABoots
+#   name: power armor boots
+#   description: A pair of mechanical boots made from durable materials.
+#   categories: [ HideSpawnMenu ]
+#   components:
+#   - type: Appearance
+#   - type: Sprite
+#     sprite: _ft14/Clothing/Shoes/PowerBoots/basic.rsi
+#   - type: Clothing
+#     equipSound: /Audio/Mecha/mechmove03.ogg
+#     unequipSound: /Audio/Mecha/mechmove03.ogg
+#     slots: [ feet ]
+#   - type: NoSlip # Power armour users shouldn't slip.
+#   - type: Armor
+#     modifiers:
+#       coefficients:
+#         Blunt: 0.925
+#         Slash: 0.925
+#         Piercing: 0.95
+#         Heat: 0.95
+#   - type: FootstepModifier
+#     footstepSoundCollection:
+#       collection: N14FootstepPowerArmor
+#   - type: Matchbox
+#   - type: ItemSlots
+#     slots:
+#       item:
+#         name: clothing-boots-sidearm
+#         whitelist:
+#           tags:
+#           - Knife
+#           - Sidearm
+#   # #Cythisiax Fixed - removed super mutant tag so humans in power armor can wear these
+#   - type: ContainerContainer # #Cythisiax Fixed - Wizden's UninitializedSaveTest: declare what spawning sets
+#     containers:
+#       item: !type:ContainerSlot
+#
+# - type: entity
+#   parent: N14ClothingPABoots
+#   id: N14ClothingPABootsDark
+#   name: power armor boots
+#   description: A pair of mechanical boots made from durable materials.
+#   categories: [ HideSpawnMenu ]
+#   components:
+#   - type: Sprite
+#     sprite: _ft14/Clothing/Shoes/PowerBoots/dark.rsi
+#   # #Cythisiax Fixed - removed super mutant tag so humans in power armor can wear these
+#   - type: ContainerContainer # #Cythisiax Fixed - Wizden's UninitializedSaveTest: declare what spawning sets
+#     containers:
+#       item: !type:ContainerSlot
+#
+#
+# - type: entity
+#   parent: N14ClothingPABoots
+#   id: N14ClothingPABootsMBoS
+#   name: power armor boots
+#   description: A pair of mechanical boots made from durable materials.
+#   categories: [ HideSpawnMenu ]
+#   components:
+#   - type: Sprite
+#     sprite: _ft14/Clothing/Shoes/PowerBoots/midwest.rsi
+#   - type: Armor
+#     modifiers:
+#       coefficients:
+#         Blunt: 0.92
+#         Slash: 0.92
+#         Piercing: 0.945
+#         Heat: 0.945
+#   # #Cythisiax Fixed - removed super mutant tag so humans in power armor can wear these
+#   - type: ContainerContainer # #Cythisiax Fixed - Wizden's UninitializedSaveTest: declare what spawning sets
+#     containers:
+#       item: !type:ContainerSlot
+#

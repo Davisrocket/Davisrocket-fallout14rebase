@@ -1,0 +1,17 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Devices/Circuitboards/Machine/production.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# pending-ref: - type: entity
+# pending-ref:   id: MaterialReclaimerMachineCircuitboard
+# pending-ref:   parent: BaseMachineCircuitboard
+# pending-ref:   name: material reclaimer machine board
+# pending-ref:   components:
+# pending-ref:     - type: Sprite
+# pending-ref:       state: supply
+# pending-ref:     - type: MachineBoard
+# pending-ref:       prototype: MaterialReclaimer
+# pending-ref:       requirements:
+# pending-ref:         Manipulator: 2
+# pending-ref:       materialRequirements:
+# pending-ref:         Steel: 5
+# pending-ref:         Plastic: 5

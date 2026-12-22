@@ -1,0 +1,371 @@
+- type: entity
+  abstract: true
+  parent: BaseStructureHealth
+  id: BaseMech
+  save: false
+  components:
+  - type: MobMover
+  - type: Mech
+    brokenSound: !type:SoundPathSpecifier
+      path: /Audio/Mecha/critdestr.ogg
+    baseState: base
+    openState: open
+    brokenState: broken
+  - type: Sprite
+    drawdepth: Mobs
+    noRot: true
+    layers:
+    - map: [ "enum.MechVisualLayers.Base" ]
+      state: base
+  - type: Vehicle
+    canAttack: true
+    entrySuccessSound: !type:SoundPathSpecifier
+      path: /Audio/Mecha/nominal.ogg
+  - type: ContainerVehicle
+    containerId: "mech-pilot-slot"
+  - type: ContainerVehicleEntry
+  - type: ContainerAir
+    airVolume: 70
+    air:
+      volume: 70
+    airtight: false
+  - type: AirFilter
+    # everything except oxygen and nitrogen
+    gases:
+    - CarbonDioxide
+    - Plasma
+    - Tritium
+    - WaterVapor
+    - Ammonia
+    - NitrousOxide
+    - Frezon
+    #- Helium3 TODO: fusion
+    # remove everything except oxygen to maintain oxygen ratio
+    overflowGases:
+    - Nitrogen
+    - CarbonDioxide
+    - Plasma
+    - Tritium
+    - WaterVapor
+    - Ammonia
+    - NitrousOxide
+    - Frezon
+    #- Helium3 TODO: fusion
+  - type: AirIntake
+  # for intake and filter to work
+  - type: AtmosDevice
+    requireAnchored: false
+    joinSystem: true
+  - type: DoAfter
+  - type: Repairable
+    fuelCost: 25
+    doAfterDelay: 10
+  - type: UserInterface
+    interfaces:
+      enum.MechUiKey.Key:
+        type: MechBoundUserInterface
+      enum.MechUiKey.EquipmentRadial:
+        type: MechEquipmentRadialBoundUserInterface
+  - type: MeleeWeapon
+    hidden: true
+    attackRate: 0.75
+    damage:
+      types:
+        Blunt: 25 #thwack
+        Structural: 9
+    soundHit:
+      collection: MetalThud
+  - type: Puller
+    needsHands: false
+  - type: InputMover
+  - type: InteractionOutline
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1
+    baseSprintSpeed: 2
+  - type: Tag
+    tags:
+    - DoorBumpOpener
+    - FootstepSound
+  - type: Pullable
+  - type: Physics
+    bodyType: KinematicController
+  - type: GravityAffected
+  - type: Clickable
+  - type: WiresPanel
+  - type: ActionGrant
+    actions:
+    - ActionMechCycleEquipment
+    - ActionMechOpenUI
+    - ActionMechEject
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.45
+        density: 1000
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: Appearance
+  - type: HandheldLight
+    wattage: 0.2
+    toggleOnInteract: false
+    toggleAction: ActionMechToggleLight
+    turnOnSound: /Audio/Mecha/brass_skewer.ogg
+    turnOffSound: /Audio/Mecha/brass_skewer.ogg
+  - type: ItemTogglePointLight
+  - type: ToggleableVisuals # TODO: Add ligth overlay sprites
+    spriteLayer: light
+  - type: PointLight
+    lightMask: ConeSingle
+    autoRot: true
+    enabled: false
+    radius: 6
+    netsync: false
+  - type: ContainerContainer
+    containers:
+      mech-pilot-slot: !type:ContainerSlot
+      mech-equipment-container: !type:Container
+  - type: PowerCellSlot
+    cellSlotId: mech-battery-slot
+    fitsInCharger: true
+  - type: ItemSlots
+    slots:
+      mech-battery-slot:
+        name: power-cell-slot-component-slot-name-default
+        disableEject: true
+        swap: false
+  - type: Damageable
+    damageModifierSet: SteelMod
+  - type: FootstepModifier
+    footstepSoundCollection:
+      path: /Audio/Mecha/mechmove03.ogg
+  # #Cythisiax Commented - fork removed: GuideHelp (guide entries not present in Nuclear-14)
+  # - type: GuideHelp
+  #   guides:
+  #   - Robotics
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 400
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+    - trigger: !type:DamageTrigger
+        damage: 275
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [ Breakage ]
+
+- type: entity
+  parent: BaseMech
+  id: MechRipley
+  name: Ripley APLU
+  description: Versatile and lightly armored, the Ripley is useful for almost any heavy work scenario. The "APLU" stands for Autonomous Power Loading Unit.
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Mech/Mechs/ripley.rsi
+  - type: FootstepModifier
+    footstepSoundCollection:
+      path: /Audio/Mecha/sound_mecha_powerloader_step.ogg
+  - type: Vehicle
+    transferDamageModifier:
+      coefficients:
+        Blunt: 0.75
+        Slash: 0.75
+        Piercing: 0.75
+        Cold: 0.75
+        Heat: 0.75
+        Shock: 0.75
+    operatorWhitelist:
+      components:
+      - HumanoidProfile
+  - type: VehicleHandBlocker
+    blockedHands: 2
+  - type: MeleeWeapon
+    hidden: true
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 14 #intentionally shit so people realize that going into combat with the ripley is usually a bad idea.
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.25
+    baseSprintSpeed: 3.6
+
+- type: entity
+  id: MechRipleyBattery
+  parent: MechRipley
+  suffix: Battery
+  components:
+  - type: ContainerFill
+    containers:
+      mech-battery-slot:
+      - PowerCellHigh
+
+# TODO: have a whitelist for honker equipment
+- type: entity
+  parent: BaseMech
+  id: MechHonker
+  name: H.O.N.K.
+  description: Produced by "Tyranny of Honk, INC", this exosuit is designed as heavy clown-support. Used to spread the fun and joy of life. HONK!
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Mech/Mechs/honker.rsi
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: FootstepClown
+      params:
+        variation: 0.17
+  - type: Mech
+    brokenSound: !type:SoundPathSpecifier
+      path: /Audio/Effects/sadtrombone.ogg
+  - type: Vehicle
+    transferDamageModifier:
+      coefficients:
+        Blunt: 0.5
+        Slash: 0.5
+        Piercing: 0.5
+        Cold: 0.5
+        Heat: 0.5
+        Shock: 0.5
+    operatorWhitelist:
+      components:
+      - HumanoidProfile
+  - type: VehicleHandBlocker
+    blockedHands: 2
+
+- type: entity
+  parent: MechHonker
+  id: MechHonkerBattery
+  suffix: Battery
+  components:
+  - type: ContainerFill
+    containers:
+      mech-battery-slot:
+      - PowerCellHigh
+
+- type: entity
+  parent: BaseMech
+  id: MechHamtr
+  name: HAMTR
+  description: An experimental mech which uses a brain–computer interface to connect directly to a hamsters brain.
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Mech/Mechs/hamtr.rsi
+  - type: FootstepModifier
+    footstepSoundCollection:
+      path: /Audio/Mecha/sound_mecha_powerloader_step.ogg
+  - type: Mech
+    maxEquipmentAmount: 2
+    equipmentWhitelist:
+      tags:
+      - SmallMech
+  - type: Vehicle
+    requiresHands: false
+    transferDamageModifier:
+      coefficients:
+        Blunt: 0.2
+        Slash: 0.2
+        Piercing: 0.2
+        Cold: 0.2
+        Heat: 0.2
+        Shock: 0.2
+    operatorWhitelist:
+      tags:
+      - Hamster
+  - type: MeleeWeapon
+    hidden: true
+    attackRate: 0.8
+    damage:
+      types:
+        Blunt: 10 #thwack
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.4
+    baseSprintSpeed: 3.7
+  - type: ContainerAir
+    airtight: true
+
+- type: entity
+  parent: MechHamtr
+  id: MechHamtrBattery
+  suffix: Battery
+  components:
+  - type: ContainerFill
+    containers:
+      mech-battery-slot:
+      - PowerCellHigh
+
+# Vim!!!!!!!
+
+- type: entity
+  parent: BaseMech
+  id: MechVim
+  name: Vim
+  description: A miniature exosuit from Nanotrasen, developed to let the irreplaceable station pets live a little longer.
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Mech/Mechs/vim.rsi
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.15
+        density: 80
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: FootstepModifier
+    footstepSoundCollection:
+      path: /Audio/Mecha/mechmove03.ogg
+      params:
+        volume: -10
+  - type: Mech
+    maxEquipmentAmount: 0
+  - type: Vehicle
+    requiresHands: false
+    transferDamageModifier:
+      coefficients:
+        Blunt: 0.1
+        Slash: 0.1
+        Piercing: 0.1
+        Cold: 0.1
+        Heat: 0.1
+        Shock: 0.1
+    operatorWhitelist:
+      tags:
+      - VimPilot
+  - type: MeleeWeapon
+    hidden: true
+    attackRate: 0.8
+    damage:
+      types:
+        Blunt: 10 #thwack
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.25
+    baseSprintSpeed: 3.6
+  - type: Access
+    tags:
+    - Maintenance
+  - type: ContainerAir
+    airtight: true
+  - type: PointLight
+    radius: 2
+  # TOOD: buzz / chime actions
+
+- type: entity
+  parent: MechVim
+  id: MechVimBattery
+  suffix: Battery
+  components:
+  - type: ContainerFill
+    containers:
+      mech-battery-slot:
+      - PowerCellHigh

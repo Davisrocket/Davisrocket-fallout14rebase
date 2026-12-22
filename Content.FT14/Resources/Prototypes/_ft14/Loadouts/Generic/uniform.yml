@@ -1,0 +1,956 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformAncientJumpsuit
+  dummyEntity: ClothingUniformJumpsuitAncient
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Passenger
+- type: f14LoadoutGear
+  id: LoadoutUniformAncientJumpsuit
+  items:
+    - ClothingUniformJumpsuitAncient
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitColorWhite
+  dummyEntity: ClothingUniformJumpsuitColorWhite
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Civilian
+        - Medical
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitColorWhite
+  items:
+    - ClothingUniformJumpsuitColorWhite
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpskirtColorWhite
+  dummyEntity: ClothingUniformJumpskirtColorWhite
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Civilian
+        - Medical
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpskirtColorWhite
+  items:
+    - ClothingUniformJumpskirtColorWhite
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitFlannel
+  dummyEntity: ClothingUniformJumpsuitFlannel
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitFlannel
+  items:
+    - ClothingUniformJumpsuitFlannel
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitCasualBlue
+  dummyEntity: ClothingUniformJumpsuitCasualBlue
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitCasualBlue
+  items:
+    - ClothingUniformJumpsuitCasualBlue
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpskirtCasualBlue
+  dummyEntity: ClothingUniformJumpskirtCasualBlue
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpskirtCasualBlue
+  items:
+    - ClothingUniformJumpskirtCasualBlue
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitCasualPurple
+  dummyEntity: ClothingUniformJumpsuitCasualPurple
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitCasualPurple
+  items:
+    - ClothingUniformJumpsuitCasualPurple
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpskirtCasualPurple
+  dummyEntity: ClothingUniformJumpskirtCasualPurple
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpskirtCasualPurple
+  items:
+    - ClothingUniformJumpskirtCasualPurple
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitCasualRed
+  dummyEntity: ClothingUniformJumpsuitCasualRed
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitCasualRed
+  items:
+    - ClothingUniformJumpsuitCasualRed
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpskirtCasualRed
+  dummyEntity: ClothingUniformJumpskirtCasualRed
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpskirtCasualRed
+  items:
+    - ClothingUniformJumpskirtCasualRed
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitTshirtJeans
+  dummyEntity: ClothingUniformJumpsuitTshirtJeans
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitTshirtJeans
+  items:
+    - ClothingUniformJumpsuitTshirtJeans
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitTShirtKhakiPants
+  dummyEntity: ClothingUniformTShirtKhakiPants
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+        - Security
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitTShirtKhakiPants
+  items:
+    - ClothingUniformTShirtKhakiPants
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitJeansBrown
+  dummyEntity: ClothingUniformJumpsuitJeansBrown
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitJeansBrown
+  items:
+    - ClothingUniformJumpsuitJeansBrown
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitHawaiBlack
+  dummyEntity: ClothingUniformJumpsuitHawaiBlack
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitHawaiBlack
+  items:
+    - ClothingUniformJumpsuitHawaiBlack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitHawaiBlue
+  dummyEntity: ClothingUniformJumpsuitHawaiBlue
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitHawaiBlue
+  items:
+    - ClothingUniformJumpsuitHawaiBlue
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitHawaiRed
+  dummyEntity: ClothingUniformJumpsuitHawaiRed
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitHawaiRed
+  items:
+    - ClothingUniformJumpsuitHawaiRed
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitHawaiYellow
+  dummyEntity: ClothingUniformJumpsuitHawaiYellow
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitHawaiYellow
+  items:
+    - ClothingUniformJumpsuitHawaiYellow
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformDressRed
+  dummyEntity: ClothingUniformDressRed
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformDressRed
+  items:
+    - ClothingUniformDressRed
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitSober
+  dummyEntity: ClothingUniformJumpsuitSober
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitSober
+  items:
+    - ClothingUniformJumpsuitSober
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformCostumeNaota
+  dummyEntity: ClothingCostumeNaota
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformCostumeNaota
+  items:
+    - ClothingCostumeNaota
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitLoungewear
+  dummyEntity: ClothingUniformJumpsuitLoungewear
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitLoungewear
+  items:
+    - ClothingUniformJumpsuitLoungewear
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitBartender
+  dummyEntity: ClothingUniformJumpsuitBartender
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitBartender
+  items:
+    - ClothingUniformJumpsuitBartender
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpskirtBartender
+  dummyEntity: ClothingUniformJumpskirtBartender
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpskirtBartender
+  items:
+    - ClothingUniformJumpskirtBartender
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformKendoHakama
+  dummyEntity: ClothingUniformKendoHakama
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformKendoHakama
+  items:
+    - ClothingUniformKendoHakama
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformMartialGi
+  dummyEntity: ClothingUniformMartialGi
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformMartialGi
+  items:
+    - ClothingUniformMartialGi
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutClothingJumpsuitKimono
+  dummyEntity: ClothingUniformJumpsuitKimono
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutClothingJumpsuitKimono
+  items:
+    - ClothingUniformJumpsuitKimono
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformSchoolGakuranBlack
+  dummyEntity: ClothingUniformSchoolGakuranBlack
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformSchoolGakuranBlack
+  items:
+    - ClothingUniformSchoolGakuranBlack
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutClothingMNKUnderGarment
+  dummyEntity: ClothingUniformMNKUnderGarment
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutClothingMNKUnderGarment
+  items:
+    - ClothingUniformMNKUnderGarment
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutClothingMNKBlackOveralls
+  dummyEntity: ClothingUniformMNKBlackOveralls
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutClothingMNKBlackOveralls
+  items:
+    - ClothingUniformMNKBlackOveralls
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutClothingMNKTracksuitBlack
+  dummyEntity: ClothingUniformMNKTracksuitBlack
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutClothingMNKTracksuitBlack
+  items:
+    - ClothingUniformMNKTracksuitBlack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutClothingJumpsuitSuitBlack
+  dummyEntity: ClothingUniformJumpsuitSuitBlack
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutClothingJumpsuitSuitBlack
+  items:
+    - ClothingUniformJumpsuitSuitBlack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutClothingJumpsuitSuitBrown
+  dummyEntity: ClothingUniformJumpsuitSuitBrown
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+        - Security
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutClothingJumpsuitSuitBrown
+  items:
+    - ClothingUniformJumpsuitSuitBrown
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutClothingJumpsuitSuitBrownMob
+  dummyEntity: ClothingUniformJumpsuitSuitBrownMob
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutClothingJumpsuitSuitBrownMob
+  items:
+    - ClothingUniformJumpsuitSuitBrownMob
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpskirtKimonoColor
+  dummyEntity: ClothingUniformJumpskirtKimonoColor
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpskirtKimonoColor
+  items:
+    - ClothingUniformJumpskirtKimonoColor
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpskirtDressSundress
+  dummyEntity: ClothingUniformJumpskirtDressSundress
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+        - Security
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpskirtDressSundress
+  items:
+    - ClothingUniformJumpskirtDressSundress
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitBarber
+  dummyEntity: ClothingUniformJumpsuitBarber
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitBarber
+  items:
+    - ClothingUniformJumpsuitBarber
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitRippedPunk
+  dummyEntity: ClothingUniformJumpsuitRippedPunk
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitRippedPunk
+  items:
+    - ClothingUniformJumpsuitRippedPunk
+  exclusive: true
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitCowboyBrown
+  dummyEntity: ClothingUniformJumpsuitCowboyBrown
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitCowboyBrown
+  items:
+    - ClothingUniformJumpsuitCowboyBrown
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitCowboyGrey
+  dummyEntity: ClothingUniformJumpsuitCowboyGrey
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitCowboyGrey
+  items:
+    - ClothingUniformJumpsuitCowboyGrey
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitCamouflageShirt
+  dummyEntity: ClothingUniformJumpsuitCamouflageShirt
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitCamouflageShirt
+  items:
+    - ClothingUniformJumpsuitCamouflageShirt
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitDesertUniform
+  dummyEntity: ClothingUniformJumpsuitDesertUniform
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitDesertUniform
+  items:
+    - ClothingUniformJumpsuitDesertUniform
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitFlannelBlackJeans
+  dummyEntity: ClothingUniformJumpsuitFlannelBlackJeans
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitFlannelBlackJeans
+  items:
+    - ClothingUniformJumpsuitFlannelBlackJeans
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitFlannelKhakis
+  dummyEntity: ClothingUniformJumpsuitFlannelKhakis
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitFlannelKhakis
+  items:
+    - ClothingUniformJumpsuitFlannelKhakis
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitFlannelBlackKhakis
+  dummyEntity: ClothingUniformJumpsuitFlannelBlackKhakis
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Command
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitFlannelBlackKhakis
+  items:
+    - ClothingUniformJumpsuitFlannelBlackKhakis
+  exclusive: true
+  customColorTint: true

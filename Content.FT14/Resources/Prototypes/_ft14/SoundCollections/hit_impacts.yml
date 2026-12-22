@@ -1,0 +1,8 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/SoundCollections/hit_impacts.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: soundCollection
+  id: WhipSound
+  files:
+  - /Audio/_ft14/Effects/whip.ogg
+  - /Audio/_ft14/Effects/whipgrab.ogg

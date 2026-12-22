@@ -1,0 +1,29 @@
+<!-- #Cythisiax Added - ported from fork Content.Client/_Misfits/GraffitiSprayCan/UI/GraffitiSprayCanWindow.xaml -->
+<DefaultWindow xmlns="https://spacestation14.io"
+               x:Class="Content.Client._ft14.GraffitiSprayCan.UI.GraffitiSprayCanWindow"
+               xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+               MinSize="320 420"
+               SetSize="320 480"
+               Title="{Loc 'graffiti-spray-can-window-title'}">
+    <BoxContainer Orientation="Vertical"
+                  HorizontalExpand="True"
+                  VerticalExpand="True"
+                  SeparationOverride="4">
+        <Label Name="ChargesLabel"
+               Margin="6 6 6 0"/>
+        <Label Text="{Loc 'graffiti-spray-can-select-label'}"
+               Margin="6 0 6 0"/>
+        <ItemList Name="DecalList"
+                  VerticalExpand="True"
+                  Margin="4"/>
+        <BoxContainer Name="ColorRow"
+                      Orientation="Vertical"
+                      SeparationOverride="2">
+            <Label Text="{Loc 'graffiti-spray-can-color-label'}"
+                   Margin="6 0 6 0"/>
+            <ColorSelectorSliders Name="ColorSelector"
+                                  IsAlphaVisible="False"
+                                  Margin="4"/>
+        </BoxContainer>
+    </BoxContainer>
+</DefaultWindow>

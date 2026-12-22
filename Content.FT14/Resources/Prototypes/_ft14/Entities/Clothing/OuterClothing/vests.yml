@@ -1,0 +1,22 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/OuterClothing/vests.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterVestFlak
+  name: flak jacket
+  description: A dusty and weathered flak jacket.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Vests/flak.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Vests/flak.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.9
+        Slash: 0.9
+        Piercing: 0.75
+        Heat: 0.9
+  - type: ExplosionResistance
+    damageCoefficient: 0.9

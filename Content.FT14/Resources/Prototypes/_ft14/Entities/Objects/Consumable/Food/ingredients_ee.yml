@@ -1,0 +1,21 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Consumable/Food/ingredients.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BaseFoodCondimentPacket
+  id: FoodCondimentPacketProtein
+  name: protein powder packet
+  description: Contains 10u of powdered protein. Mix with 20u of water
+  components:
+  - type: Solution
+    solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Protein
+          Quantity: 10
+  - type: Icon
+    state: packet-greygoo
+  - type: Appearance
+  - type: SolutionContainerVisuals
+    maxFillLevels: 2
+    fillBaseName: packet-solid-

@@ -1,0 +1,6 @@
+# #Cythisiax Added - GetThatAntag! (renamed: `!` broke the port's path tools), copied by hand from the fork's
+# Resources/Audio/_Goobstation/RadioStation/music; the other tracks here keep their attributions in the fork
+- files: ["GetThatAntag_goob.ogg"]
+  license: "CC-BY-3.0"
+  copyright: "made by mrjajkes"
+  source: "https://www.youtube.com/@mrjajkes"

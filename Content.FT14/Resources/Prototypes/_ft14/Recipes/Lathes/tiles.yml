@@ -1,0 +1,34 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Recipes/Lathes/tiles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: FloorTileItemMetalSolid
+  result: FloorTileItemMetalSolid
+  category: N14Misc
+  completetime: 2
+  materials:
+    N14Iron: 50
+
+- type: latheRecipe
+  id: FloorTileItemMetalMS13
+  result: FloorTileItemMetalMS13
+  category: N14Misc
+  completetime: 2
+  materials:
+    N14Iron: 50
+
+- type: latheRecipe
+  id: FloorTileItemMetalGrate
+  result: FloorTileItemMetalGrate
+  category: N14Misc
+  completetime: 2
+  materials:
+    N14Iron: 50
+
+- type: latheRecipe
+  id: FloorTileItemMetalIndustrial
+  result: FloorTileItemMetalIndustrial
+  category: N14Misc
+  completetime: 2
+  materials:
+    N14Iron: 50

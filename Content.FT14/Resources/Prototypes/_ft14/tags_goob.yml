@@ -1,0 +1,14 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/tags.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: Tag
+  id: VinylSleeveFit
+
+- type: Tag
+  id: MagazineMagnumLeverRifle
+
+# Mechs
+
+- type: Tag
+  id: CombatMech
+# TODO: Make medical mech, I will.

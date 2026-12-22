@@ -1,0 +1,8 @@
+- type: roundAnnouncement
+  id: N14Welcome
+  # sound: /Audio/Announcements/war.ogg # removed - the nuke war announcement; the fork played no such sound at round start
+
+- type: soundCollection
+  id: N14RoundEnd
+  files:
+  - /Audio/_ft14/war_never_changes.ogg

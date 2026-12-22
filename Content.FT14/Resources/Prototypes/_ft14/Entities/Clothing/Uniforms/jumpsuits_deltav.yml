@@ -1,0 +1,104 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/Uniforms/jumpsuits.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitChiefJustice
+  name: chief justice's jumpsuit
+  description: A fancy black jumpsuit with a lace cravat to make it even more fancy. Proper judicial attire.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/cj.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/cj.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitClerk
+  name: clerk's suit
+  description: A modest suit for the person with the power to notarize anything.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/clerk.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/clerk.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitProsecutor
+  name: prosecutor's suit
+  description: A red suit with a fancy cravat. Perfect for a prosecutor.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/prosecutorred.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/prosecutorred.rsi
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitBlack
+  name: black suit
+  description: A crisp white shirt and charcoal slacks. Reminds you of the old times.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/suitblack_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/suitblack_deltav.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitBrown
+  name: brown suit
+  description: A crisp white shirt and chocolate slacks. Reminds you of dusty offices.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/suitbrown_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/suitbrown_deltav.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSuitBrownMob
+  name: mafioso suit
+  description: A crisp red shirt and chocolate slacks. Reminds you of family.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/suitbrownmob_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/suitbrownmob_deltav.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitSober
+  name: sober sweater
+  description: For the more lucid moments.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/sober_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/sober_deltav.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitJeansBrown
+  name: brown sweater with jeans
+  description: A brown sweater with blue jeans.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/jeans_brown_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/jeans_brown_deltav.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformCourier
+  name: courier's uniform
+  description:
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/courier_deltav.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/courier_deltav.rsi
+
+# Warden alt uniforms

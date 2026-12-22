@@ -1,0 +1,64 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: SeedBase
+  id: LemonadeSeeds
+  name: packet of lemonade seeds
+  description: Not to be confused with the drink.
+  components:
+  - type: Seed
+    plantId: LemonadePlants
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Hydroponics/lemonade.rsi
+
+- type: entity
+  parent: SeedBase
+  id: CocaSeeds
+  name: packet of coca seeds
+  components:
+  - type: Seed
+    plantId: CocaPlants
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Hydroponics/coca_plant.rsi
+
+- type: entity
+  parent: SeedBase
+  id: CoconutSeeds
+  name: packet of coconut seeds
+  components:
+  - type: Seed
+    plantId: CoconutPlants
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Hydroponics/coconut.rsi
+
+- type: entity
+  parent: SeedBase
+  id: MisfitsKokoaSeeds
+  name: wild kokoa clipping
+  components:
+  - type: Seed
+    plantId: KokoaPlants
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Hydroponics/kokoa.rsi
+
+- type: entity
+  parent: SeedBase
+  name: packet of cherry seeds
+  description: Except they're actually bombs because you're evil.
+  suffix: bomb
+  id: CherryBombSeeds
+  components:
+  - type: Seed
+    plantId: CherryBombPlants
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Hydroponics/cherry.rsi   # doesnt need to look special
+
+- type: entity
+  parent: SeedBase
+  name: wild zoybean clipping
+  id: ZoybeanSeeds
+  components:
+  - type: Seed
+    plantId: ZoybeanPlants
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Hydroponics/zoybeans.rsi

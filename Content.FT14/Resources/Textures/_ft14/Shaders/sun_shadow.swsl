@@ -1,0 +1,165 @@
+light_mode unshaded;
+blend_mode multiply;
+// #Cythisiax Added - sun shadows and sun tint on the outdoor floor
+// the two lines above have to live here, the yml light and blend settings only count for canvas shaders
+// marches from each pixel toward the sun through the caster mask, anything tall enough on the way throws a soft shadow
+// mask R marks tall casters (walls), G marks roofed, indoor or missing floor that gets nothing, B marks fences seen end on
+// the mask only holds 0 or 1 per channel so the engine srgb conversion can not mess with it
+// the silhouette buffer holds every standing sprite (mobs, trees and so on), R is the pixel height above its feet over 4 tiles, G = 1 marks a sprite pixel
+// each floor pixel climbs up through that buffer, if a sprite pixel sits at the height we climbed to then that sprite shades this floor pixel
+uniform sampler2D MASK_TEXTURE;
+uniform sampler2D SIL_TEXTURE;
+uniform highp float silEnabled;   // 1 when the silhouette buffer has anything, 0 skips the sprite march
+
+uniform highp vec2 eyePos;
+uniform highp vec2 eyePixel;
+uniform highp float pixelsPerTile;
+uniform highp vec2 axisX;         // where world east points on screen
+uniform highp vec2 axisY;         // where world north points on screen
+uniform highp vec2 bufPad;        // border round the two pictures in pixels
+uniform highp vec2 bufPixelSize;  // one over the size of the two pictures
+uniform highp float silMaxHeight; // tallest sprite in the picture in tiles, 3 at most
+uniform highp float debugView;    // 0 off, 1 floor colours, 2 solid black shadows
+uniform highp vec2 sunDir;        // already turned to match the screen
+uniform highp float lenPerHeight;
+uniform highp float maxReach;
+uniform highp float shadowStrength;
+uniform highp vec3 shadowTint;
+uniform highp vec3 sunTint;
+uniform highp float softness;
+
+const highp float ART = 32.0;
+const highp float TALL = 1.0;   // wall height in tiles
+const highp float FENCE = 0.75; // fence height in tiles
+const highp float FENCE_STRENGTH = 0.8;
+const highp float LEVELS = 6.0;
+const highp float SIL_STRENGTH = 0.9; // sprite shadows are a touch lighter than walls
+
+// spot in the two pictures for a point given in tiles from the eye, right and up on screen
+highp vec2 bufUv(highp vec2 v) {
+    return (eyePixel + bufPad + v * pixelsPerTile) * bufPixelSize;
+}
+
+// how much one point blocks the sun at distance t along the ray
+highp float blockAt(highp vec2 v, highp float t, highp float pen) {
+    highp vec2 uv = bufUv(v);
+    if (uv.x < 0.0 || uv.y < 0.0 || uv.x > 1.0 || uv.y > 1.0) {
+        return 0.0;
+    }
+
+    highp vec4 m = texture2D(MASK_TEXTURE, uv);
+    if (m.r < 0.5 && m.b < 0.5) {
+        return 0.0;
+    }
+
+    highp float wall = step(0.5, m.r);
+    highp float reach = mix(FENCE, TALL, wall) * lenPerHeight;
+    return (1.0 - smoothstep(reach - pen, reach + pen, t)) * mix(FENCE_STRENGTH, 1.0, wall);
+}
+
+void fragment() {
+    // snap to the art pixels in the world, then go back to tiles from the eye
+    highp vec2 raw = (FRAGCOORD.xy - eyePixel) / pixelsPerTile;
+    highp vec2 world = eyePos + vec2(dot(raw, axisX), dot(raw, axisY));
+    highp vec2 rel = (floor(world * ART) + 0.5) / ART - eyePos;
+    highp vec2 p = rel.x * axisX + rel.y * axisY;
+
+    highp vec4 home = texture2D(MASK_TEXTURE, bufUv(p));
+
+    // test view, any floor that keeps its normal colour here never got drawn on at all
+    if (debugView > 0.5 && debugView < 1.5) {
+        highp vec3 paint = home.r > 0.5 ? vec3(0.1, 0.1, 1.0) : (home.g > 0.5 ? vec3(1.0, 0.1, 0.1) : vec3(1.0, 1.0, 0.1));
+        COLOR = vec4(paint, 1.0);
+    } else {
+
+    // indoors, roofed and wall tiles get nothing
+    if (home.g > 0.5) {
+        discard;
+    }
+
+    highp float occ = 0.0;
+    highp vec2 perp = vec2(-sunDir.y, sunDir.x);
+    highp float stepLen = max(1.0 / 6.0, maxReach / 28.0);
+
+    // constant bound for the compiler, leaves early once past the longest shadow
+    for (int i = 1; i <= 28; i++) {
+        highp float t = stepLen * float(i);
+        if (t > maxReach) {
+            break;
+        }
+
+        highp float pen = 1.0 / 32.0 + t * softness;
+        highp vec2 w = p + sunDir * t;
+
+        // middle sample plus one either side so the long edges are soft too
+        highp float o = blockAt(w, t, pen) * 0.5
+                      + blockAt(w + perp * pen, t, pen) * 0.25
+                      + blockAt(w - perp * pen, t, pen) * 0.25;
+        occ = max(occ, o);
+    }
+
+    // sprite shadows, climb the sprite up from this floor pixel
+    // a sprite pixel at height hh over feet point f shades the floor at f + shadowDir * hh * lenPerHeight, and shadowDir is minus sunDir
+    // so the matching screen spot is p + hh * (up + sunDir * lenPerHeight)
+    if (silEnabled > 0.5 && shadowStrength > 0.01 && occ < SIL_STRENGTH) {
+        // sprites always stand straight up on screen
+        highp vec2 climb = vec2(0.0, 1.0) + sunDir * lenPerHeight;
+        // #Cythisiax Fixed - steps of two art pixels, bigger ones jump over thin poles and leave a dotted line
+        highp float climbLen = max(length(climb), 1.0);
+        highp float silStep = min(silMaxHeight / 48.0, 0.0625 / climbLen);
+        // tolerance grows with the climb and the slant, that is what gives the soft edge
+        highp float slant = abs(sunDir.y) * lenPerHeight;
+        highp float tolBase = max(silStep * max(0.9, 0.65 + 0.55 * slant), 0.03) + 0.015;
+        highp float silOcc = 0.0;
+
+        // constant bound for the compiler, leaves early on a full hit or past the top
+        // #Cythisiax Fixed - was 48, tall things lost the top half of their shadow at low sun
+        for (int j = 1; j <= 140; j++) {
+            highp float hh = silStep * float(j);
+            if (hh > silMaxHeight) {
+                break;
+            }
+
+            highp vec2 q = p + climb * hh;
+            highp vec2 quv = bufUv(q);
+            if (quv.x < 0.0 || quv.y < 0.0 || quv.x > 1.0 || quv.y > 1.0) {
+                break;
+            }
+
+            highp vec4 s = texture2D(SIL_TEXTURE, quv);
+            if (s.g > 0.5) {
+                highp float tol = tolBase + hh * 0.03;
+                highp float d = abs(s.r * 4.0 - hh);
+                // full inside most of the tolerance, fades at the very edge
+                silOcc = max(silOcc, 1.0 - smoothstep(tol * 0.6, tol, d));
+                if (silOcc > 0.99) {
+                    break;
+                }
+            }
+        }
+
+        occ = max(occ, silOcc * SIL_STRENGTH);
+    }
+
+    // a few steps only so it reads as pixel art
+    occ = floor(occ * LEVELS + 0.5) / LEVELS;
+
+    // #Cythisiax Edited - match peak SunStrength 0.56 and let strength scaling above 1 deepen shade cleanly
+    highp float sun = clamp(shadowStrength / 0.56, 0.0, 1.0);
+    highp float shadeAmt = clamp(shadowStrength / 0.56, 0.0, 1.35);
+    highp vec3 lit = mix(vec3(1.0), sunTint, sun);
+    highp vec3 shade = clamp(vec3(1.0) - (vec3(1.0) - shadowTint) * shadeAmt, vec3(0.0), vec3(1.0));
+    highp vec3 f = mix(lit, shade, occ);
+
+    if (debugView > 1.5) {
+        f = vec3(1.0 - occ);
+    }
+
+    highp vec3 d = abs(f - vec3(1.0));
+    if (max(d.x, max(d.y, d.z)) < 1.0 / 255.0) {
+        discard;
+    }
+
+    COLOR = vec4(f, 1.0);
+    }
+}

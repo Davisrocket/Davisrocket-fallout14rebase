@@ -1,0 +1,6 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_NF/Entities/dungeon_compat.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: NFDungeonCompatMarker
+  id: SpawnDungeonLootArmoryClutter

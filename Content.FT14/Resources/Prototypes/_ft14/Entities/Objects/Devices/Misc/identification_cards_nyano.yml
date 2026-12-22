@@ -1,0 +1,36 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Devices/Misc/identification_cards.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: IDCardStandard
+  id: GladiatorIDCard
+  name: gladiator ID card
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - state: department
+      color: "#878787"
+    - state: subdepartment
+      color: "#878787"
+    - state: gladiator
+    sprite: _ft14/Overlay/Objects/Misc/id_cards.rsi
+# pending-ref:   - type: PresetIdCard
+# pending-ref:     job: Gladiator
+
+- type: entity
+  parent: IDCardStandard
+  id: ForensicMantisIDCard
+  name: mantis ID card
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - state: department
+      color: "#C96DBF"
+    - state: subdepartment
+      color: "#C96DBF"
+    - state: detective
+    sprite: _ft14/Overlay/Objects/Misc/id_cards.rsi
+# pending-ref:   - type: PresetIdCard
+# pending-ref:     job: ForensicMantis

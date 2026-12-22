@@ -1,0 +1,7 @@
+#default species weights used for randomly selected species
+# #Cythisiax Edited - F14: random characters only roll Fallout species, weights from the fork (was the Wizden species list)
+- type: weightedRandomSpecies
+  id: SpeciesWeights
+  weights:
+    Human: 5
+    Ghoul: 4

@@ -1,0 +1,82 @@
+# #Cythisiax Added - Legion rep proposal. The Servus Master looks after the slaves and trains them toward
+# Legion ranks, the way scribes train Brotherhood initiates. Sits under the Priestess so she can focus on her own stories
+
+- type: job
+  id: CaesarLegionServusMaster
+  tier: LegionCamp
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false
+  jobWhitelistBypassesRoleTimers: true
+  weight: 115
+  name: job-name-caesar-legion-servus-master
+  description: job-description-caesar-legion-servus-master
+  playTimeTracker: CaesarLegionServusMaster
+  requirements:
+  - !type:DepartmentTimeRequirement # knows the slave rules from time spent in the Legion
+    department: CaesarLegion
+    time: 10h
+  - !type:SpeciesRequirement
+    species:
+    - Human
+  startingGear: CaesarLegionServusMasterGear
+  alwaysUseSpawner: true
+  icon: "JobIconlegionerRecruit"
+  supervisors: job-name-caesar-legion-female
+  canBeAntag: false
+  accessGroups:
+  - CaesarLegionRecruit
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - CaesarLegion
+    - type: ReplacementAccent
+      accent: latin
+  - !type:AddTraitSpecial
+    traits: [LanguageLatin]
+  rank:
+    name: Servus Master
+    prefix: Srv.
+    color: "#8b0000"
+
+- type: startingGear
+  id: CaesarLegionServusMasterGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    ears: N14ClothingHeadsetLegion
+    back: N14ClothingBackpackMilitary
+    shoes: N14ClothingShoesKaligi
+    gloves: N14ClothingHandsGlovesTribal
+    belt: N14Whip
+    id: N14IDLegionaryMedalServusMaster
+  innerClothingSkirt: N14ClothingUniformJumpsuitLegionnaireOther
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryLegion
+    - N14HealingPowder
+    - BoxHandcuff
+
+- type: playTimeTracker
+  id: CaesarLegionServusMaster
+
+- type: entity
+  parent: N14IDPassportBlank
+  id: N14IDLegionaryMedalServusMaster
+  name: legion servus master medallion
+  description: "This worn medallion marks you as the one who keeps the Legion's slaves in line and teaches the worthy among them to serve."
+  components:
+  # #Cythisiax Fixed - identification.rsi has no medal-silver state; use identification_corvax.rsi (fork used Corvax medal RSI)
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/identification_corvax.rsi
+    state: medal-silver
+  - type: PipBoyNetwork
+  - type: IdCard
+    nameLocId: n14-id-medallion-name
+    fullNameLocId: n14-id-medallion-full-name
+  - type: PresetIdCard
+    job: CaesarLegionServusMaster
+  - type: Tag
+    tags:
+    - IdCardLegion

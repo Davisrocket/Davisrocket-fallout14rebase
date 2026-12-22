@@ -1,0 +1,21 @@
+# #Cythisiax Added - Modular power armour frame part tags.
+- type: Tag
+  id: PowerArmorPart
+
+- type: Tag
+  id: PowerArmorPartHelmet
+
+- type: Tag
+  id: PowerArmorPartTorso
+
+- type: Tag
+  id: PowerArmorPartArmLeft
+
+- type: Tag
+  id: PowerArmorPartArmRight
+
+- type: Tag
+  id: PowerArmorPartLegLeft
+
+- type: Tag
+  id: PowerArmorPartLegRight

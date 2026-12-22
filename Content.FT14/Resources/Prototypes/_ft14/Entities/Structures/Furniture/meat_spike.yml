@@ -1,0 +1,30 @@
+# #Cythisiax Added - the hand built meat spike. Wizden's own spike deconstructs into 15 steel, this one costs 5
+- type: entity
+  parent: KitchenSpike
+  id: N14KitchenSpike
+  components:
+  - type: Construction
+    graph: N14MeatSpike
+    node: MeatSpikeEnd
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Added - same toughness and steel drop as the fork's spike
+    - trigger: !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger: !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+          params:
+            volume: -4
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 1
+            max: 1

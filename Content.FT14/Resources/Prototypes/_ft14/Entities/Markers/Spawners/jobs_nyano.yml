@@ -1,0 +1,15 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Markers/Spawners/jobs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: SpawnPointGladiator
+  parent: SpawnPointJobBase
+  name: gladiator
+  components:
+# pending-ref:   - type: SpawnPoint
+# pending-ref:     job_id: Gladiator
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Markers/jobs_deltav.rsi
+        state: nyanogladiator

@@ -1,0 +1,6 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Chemistry/metabolizer_types.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: metabolizerType
+  id: Plasmaman
+  name: metabolizer-type-plasmaman

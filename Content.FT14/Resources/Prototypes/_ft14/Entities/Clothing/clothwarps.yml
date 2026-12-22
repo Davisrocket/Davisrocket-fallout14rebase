@@ -1,0 +1,40 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/clothwarps.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: [Clothing, BaseSlicingRefinableButchering]
+  id: ClothingClothWrap
+  name: cloth wraps
+  description: A roll of treated canvas used for wrapping claws or paws.
+  components:
+  - type: Item
+    size: Small
+    storedRotation: -90
+  - type: Sprite
+    state: icon
+    sprite: _ft14/Clothing/Shoes/Misc/clothWrap.rsi
+  - type: Clothing
+    slots:
+    - gloves
+    - FEET
+    sprite: _ft14/Clothing/Shoes/Misc/clothWrap.rsi
+  - type: Construction
+    graph: ClothingClothWrap
+    node: shoes
+  - type: ToolRefinable
+    refineResult:
+    - id: MaterialCloth1
+      amount: 1
+  - type: Edible
+    requiresSpecialDigestion: true
+  - type: Solution
+    id: food
+    solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Fiber
+          Quantity: 10
+  - type: Tag
+    tags:
+    - ClothMade
+    - WhitelistChameleon

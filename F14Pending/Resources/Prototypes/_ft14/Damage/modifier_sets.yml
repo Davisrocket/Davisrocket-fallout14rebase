@@ -1,0 +1,5 @@
+- type: damageModifierSet
+  id: MisfitsC27ZAXSilicon
+  coefficients:
+    Shock: 1.45
+    Radiation: 0.0

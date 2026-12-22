@@ -1,0 +1,18 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/radio_channels.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: radioChannel
+  id: Prison
+  name: chat-radio-prison
+  # keycode: 'p'  # Misfits — disabled
+  frequency: 1601
+  color: "#FFA500"
+
+# #Misfits Change — DeltaV non-Fallout channels: keycodes stripped,
+# prototypes kept to avoid broken references.
+- type: radioChannel
+  id: Justice
+  name: chat-radio-justice
+  # keycode: "j"  # Misfits — disabled
+  frequency: 1420
+  color: "#701442"

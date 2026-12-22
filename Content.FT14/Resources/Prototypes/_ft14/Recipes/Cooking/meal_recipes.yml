@@ -1,0 +1,544 @@
+﻿# Wasteland recipes, sorted alphabetically.
+# Enclave uses vanilla ingredients/recipes; other factions use N14/Misfits.
+# All recipes here have been fixed and manually tested.
+
+# Categories:
+# - Breads & Sandwiches
+# - Cutlets
+# - Deserts
+# - Dumplings
+# - Italian
+# - Kebabs & Skewers
+# - Meat
+# - Rice
+# - Sushi
+
+# Breads & Sandwiches
+- type: microwaveMealRecipe
+  id: MisfitsRecipeCabbageMeatBread
+  name: Cabbage n' Meat Bread
+  result: MisfitsFoodCabbageMeatBread
+  time: 10
+  reagents:
+    N14UncookedAnimalProteinsRad: 5
+  solids:
+    N14FoodDough: 1
+    N14FloraProduceWildCabbage : 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeKebabWrap
+# pending-ref:   name: Kebab Wrap
+# pending-ref:   result: MisfitsFoodKebabWrap
+# pending-ref:   time: 5
+# pending-ref:   solids:
+# pending-ref:     MisfitsFoodKebabSlice: 3
+# pending-ref:     N14FloraProduceWildCabbage: 1
+# pending-ref:     N14FloraProduceWildOnion: 1
+# pending-ref:     N14FoodDoughSlice: 1
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeMilkBread
+  name: Milk Bread
+  result: MisfitsFoodMilkBread
+  time: 10
+  reagents:
+    ExtractRazorgrainFlour: 10
+    N14MilkBrahmin: 10
+    Raiser: 5
+  solids:
+    N14FoodButterSlice: 1
+
+# Cutlets
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeRedfishCutletCooked
+# pending-ref:   name: redfish cutlet recipe
+# pending-ref:   result: N14RedfishCutletCooked
+# pending-ref:   time: 5
+# pending-ref:   solids:
+# pending-ref:     N14RedfishCutletRaw: 1
+
+# Deserts
+- type: microwaveMealRecipe
+  id: MisfitsRecipeBeaverTail
+  name: beaver tail recipe
+  result: MisfitsFoodBeaverTail
+  time: 5
+  solids:
+    N14FoodDoughSlice: 1
+  reagents:
+    Cornoil: 5
+    Sugar: 5
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeButterTarts
+  name: butter tarts recipe
+  result: MisfitsFoodButterTarts
+  time: 15
+  solids:
+    N14FoodDoughPie: 1
+    FoodPlateTin: 1
+    N14FoodButter: 1
+    N14FoodEggChicken: 1
+  reagents:
+    Sugar: 10
+    MapleSyrup: 5
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeCarrotGummy
+  name: Carrot Vitamin Gummy
+  result: MisfitsFoodCarrotGummy
+  time: 5
+  reagents:
+    JuiceCarrot: 5
+    Sugar: 5
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeCinnamonBun
+  name: cinnamon bun recipe
+  result: MisfitsFoodCinnamonBun
+  time: 10
+  solids:
+    N14FoodDoughSlice: 1
+    N14FoodButter: 1
+    N14FloraProduceWildMesquitePods: 1
+  reagents:
+    Sugar: 10
+    N14MilkBrahmin: 5
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeMugCake
+  name: Mug Cake
+  result: MisfitsFoodMugCake
+  time: 5
+  reagents:
+    Sugar: 5
+  solids:
+    DrinkMug: 1
+    N14FoodDoughSlice: 1
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeNanaimoBars
+  name: Nanaimo bars recipe
+  result: MisfitsFoodNanaimoBarTray
+  time: 10
+  solids:
+    MisfitsFoodChocolateBar: 2
+    N14FoodButter: 1
+  reagents:
+    ExtractRazorgrainFlour: 5
+    Sugar: 5
+    CreamOfCoconut: 10
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeShortcakeCookie
+  name: Shortcake Cookie
+  result: MisfitsFoodShortcakeCookie
+  time: 5
+  reagents:
+    ExtractRazorgrainFlour: 5
+    N14MilkBrahmin: 5
+  solids:
+    N14FoodButterSlice: 1
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeThickPancake
+  name: Thick Pancake
+  result: MisfitsFoodThickPancake
+  time: 10
+  reagents:
+    ExtractRazorgrainFlour: 10
+    N14MilkBrahmin: 5
+    Egg: 6
+    Raiser: 5
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeToffeeSheet
+  name: Toffee Sheet
+  result: MisfitsFoodToffeeSheet
+  time: 30
+  reagents:
+    Sugar: 40
+  solids:
+    N14FloraProduceWildPinyonNuts: 2
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeZoyMothMothmallow
+  name: mothmallow recipe
+  result: FoodMothMothmallow
+  time: 10
+  reagents:
+    Sugar: 10
+    Rum: 5
+    MisfitsMilkZoy: 5
+  solids:
+    MisfitsFloraProduceWildZoybeans: 1
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeZoyWaffleFlour # alternate recipes that use zoybeans/zoy milk
+  name: soy waffle recipe
+  result: N14CookedFoodBakedWaffleSoy
+  time: 10
+  reagents:
+    Flour: 5
+    MisfitsMilkZoy: 5
+    Egg: 6
+    SodaWater: 5
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeZoyWaffleRazorgrain
+  name: soy waffle recipe
+  result: N14CookedFoodBakedWaffleSoy
+  time: 10
+  reagents:
+    ExtractRazorgrainFlour: 5
+    MisfitsMilkZoy: 5
+    Egg: 6
+    SodaWater: 5
+
+- type: microwaveMealRecipe
+  id: N14RecipeBrownies
+  name: brownie recipe
+  result: N14CookedFoodBakedBrownieBatch # tmp, changing ID means replacing prototype in all map files!
+  time: 25
+  reagents:
+    ExtractRazorgrainFlour: 15
+    Sugar: 30
+  solids:
+    N14FoodButter: 2
+    MisfitsFoodChocolateBar: 2
+    N14FoodEggChicken: 3
+
+- type: microwaveMealRecipe
+  id: N14RecipeCannabisBrownies
+  name: cannabis brownie recipe
+  result: N14CookedFoodBakedCannabisBrownieBatch # tmp, changing ID means replacing prototype in all map files!
+  time: 25
+  reagents:
+    ExtractRazorgrainFlour: 15
+    Sugar: 30
+  solids:
+    N14FoodCannabisButter: 2
+    MisfitsFoodChocolateBar: 2
+    N14FoodEggChicken: 3
+
+- type: microwaveMealRecipe
+  id: N14RecipeCannabisButter
+  name: cannabis butter recipe
+  result: N14FoodCannabisButter # tmp, changing ID means replacing prototype in all map files!
+  time: 15
+  solids:
+    N14FoodButter: 1
+    N14FloraProduceWildCannabis: 6 # tmp before cannabis plant & produce get moved to _Misfits
+
+- type: microwaveMealRecipe
+  id: N14RecipeChocolateCake
+  name: chocolate cake recipe
+  result: N14CookedFoodCakeChocolate # tmp, changing ID means replacing prototype in all map files!
+  time: 5
+  solids:
+    N14CookedFoodCakePlain: 1
+    MisfitsFoodChocolateBar: 2
+
+- type: microwaveMealRecipe
+  id: N14RecipeChocolateChipPancake
+  name: chocolate chip pancake recipe
+  result: N14CookedFoodBakedPancakeCc # tmp, changing ID means replacing prototype in all map files!
+  time: 5
+  reagents:
+    ExtractRazorgrainFlour: 5
+    N14MilkBrahmin: 5
+    Egg: 6
+  solids:
+    MisfitsFoodChocolateBar: 1
+
+- type: microwaveMealRecipe
+  id: N14RecipeChocolateTart
+  name: chocolate lava tart recipe
+  result: N14CookedFoodTartCoco # tmp, changing ID means replacing prototype in all map files!
+  time: 15
+  reagents:
+    Sugar: 5
+    N14MilkBrahmin: 5
+  solids:
+    N14FoodDoughPie: 1
+    MisfitsFoodChocolateBar: 3
+    FoodPlateTin: 1
+
+- type: microwaveMealRecipe
+  id: N14RecipeCookie
+  name: cookie recipe
+  result: N14CookedFoodBakedCookie # tmp, changing ID means replacing prototype in all map files!
+  time: 5
+  reagents:
+    ExtractRazorgrainFlour: 5
+    Sugar: 5
+  solids:
+    N14FoodButter: 1
+    MisfitsFoodChocolateBar: 1
+
+# Dumplings
+- type: microwaveMealRecipe
+  id: MisfitsRecipeCoxinha
+  name: Coxinha
+  result: MisfitsFoodCoxinha
+  time: 5
+  reagents:
+    N14UncookedAnimalProteinsRad: 5
+    TableSalt: 5
+  solids:
+    N14FoodDoughSlice: 1
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeMeatDumpling
+  name: meat Dumpling
+  result: MisfitsFoodMeatDumpling
+  time: 5
+  reagents:
+    N14UncookedAnimalProteinsRad: 5
+  solids:
+    N14FoodDoughSlice: 1
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeMeatDumpling_Jet
+  name: Khan Meat Dumping
+  result: MisfitsFoodMeatDumpling_Jet
+  time: 5
+  reagents:
+    Jet: 5
+  solids:
+    MisfitsFoodMeatDumpling: 1
+    MaterialWoodPlank1: 1
+    N14MaterialLeather1: 1
+
+# Italian
+- type: microwaveMealRecipe
+  id: MisfitsRecipePizzaWindsor
+  name: Windsor pizza recipe
+  result: MisfitsFoodPizzaWindsor
+  time: 30
+  solids:
+    FoodDoughFlat: 1
+    N14FoodCheeseSlice: 1
+    N14FloraProduceWildCaveFungus: 1
+    N14FoodMeatRadhogCutlet: 1
+  reagents:
+    TomatoSauce: 5
+    ExtractMaize: 5
+
+
+# Kebabs & Skewers
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeKebabPilar
+# pending-ref:   name: Kebab Pilar
+# pending-ref:   result: MisfitsFoodKebabPilar
+# pending-ref:   time: 30
+# pending-ref:   solids:
+# pending-ref:     MaterialWoodPlank1: 1
+# pending-ref:     N14FoodMeatBrahmin: 5
+
+# Meat
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeGingerBeef
+# pending-ref:   name: ginger beef recipe
+# pending-ref:   result: MisfitsFoodGingerBeef
+# pending-ref:   time: 10
+# pending-ref:   solids:
+# pending-ref:     N14CookedFoodRiceBoiled: 1
+# pending-ref:     N14FoodMeatBrahminCutlet: 2
+# pending-ref:     N14FloraProduceWildXander: 1
+# pending-ref:   reagents:
+# pending-ref:     ExtractRazorgrainFlour: 5
+# pending-ref:     Sugar: 5
+# pending-ref:     Vinegar: 5
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeMeatJerky1 # this one uses vanilla ingredients (technically irrelevant recipe)
+# pending-ref:   name: Meat Jerky
+# pending-ref:   result: MisfitsFoodMeatJerky
+# pending-ref:   time: 15
+# pending-ref:   reagents:
+# pending-ref:     TableSalt: 5
+# pending-ref:   solids:
+# pending-ref:     FoodMeatCutletCooked: 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeMeatJerky2
+# pending-ref:   name: Meat Jerky
+# pending-ref:   result: MisfitsFoodMeatJerky
+# pending-ref:   time: 15
+# pending-ref:   reagents:
+# pending-ref:     TableSalt: 5
+# pending-ref:   solids:
+# pending-ref:     N14FoodMeatHumanCutletCooked: 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeMeatJerky3
+# pending-ref:   name: Meat Jerky
+# pending-ref:   result: MisfitsFoodMeatJerky
+# pending-ref:   time: 15
+# pending-ref:   reagents:
+# pending-ref:     TableSalt: 5
+# pending-ref:   solids:
+# pending-ref:     N14FoodMeatRadCutletCooked: 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipePeamealBacon
+# pending-ref:   name: peameal bacon recipe
+# pending-ref:   result: MisfitsFoodPeamealBacon
+# pending-ref:   time: 15
+# pending-ref:   solids:
+# pending-ref:     N14FoodMeatRadhog: 1
+# pending-ref:   reagents:
+# pending-ref:     ExtractMaize: 10
+# pending-ref:     TableSalt: 5
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipePemmison
+  name: Pemmison
+  result: MisfitsFoodPemmison
+  time: 10
+  solids:
+    N14FoodMeatRadstagCutlet: 1
+    N14FloraProduceWildPinyonNuts: 2
+    N14FloraProduceWildBlackberries: 2
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipePoutine
+# pending-ref:   name: poutine recipe
+# pending-ref:   result: MisfitsFoodPoutine
+# pending-ref:   time: 5
+# pending-ref:   solids:
+# pending-ref:     N14CookedFoodMealFries: 1
+# pending-ref:     N14FoodCheeseSlice: 2
+# pending-ref:   reagents:
+# pending-ref:     MisfitsGravy: 10
+
+- type: microwaveMealRecipe
+  id: MisfitsRecipeTourtiere
+  name: tourtiere recipe
+  result: MisfitsFoodTourtiere
+  time: 15
+  solids:
+    N14FoodDoughPie: 1
+    FoodPlateTin: 1
+    N14FloraProduceWildTato: 1
+    N14FoodOnionRedSlice: 1
+  reagents:
+    N14UncookedAnimalProteinsRad: 10
+    Blackpepper: 5
+
+# Rice
+- type: microwaveMealRecipe
+  id: MisfitsRecipeRiceCake
+  name: Rice Cake
+  result: MisfitsFoodRiceCake
+  time: 5
+  reagents:
+    TableSalt: 5
+  solids:
+    N14CookedFoodRiceBoiled: 1
+
+# Sushi
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeCaliforniaRoll
+# pending-ref:   name: California roll recipe
+# pending-ref:   result: MisfitsFoodCaliforniaRoll
+# pending-ref:   time: 5
+# pending-ref:   solids:
+# pending-ref:     Crabstick: 1
+# pending-ref:     N14FloraProduceWildCabbage: 1
+# pending-ref:   reagents:
+# pending-ref:     Rice: 10
+# pending-ref:     Mayo: 5
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeLegionSuperRaw
+# pending-ref:   name: Fried Legion Patriotic Roll
+# pending-ref:   result: MisfitsFoodSushiLegionSuperRaw
+# pending-ref:   time: 5
+# pending-ref:   reagents:
+# pending-ref:     Rice: 10
+# pending-ref:   solids:
+# pending-ref:     MaterialCloth1: 1
+# pending-ref:     MaterialWoodPlank1: 1
+# pending-ref:     MisfitsFoodSushiSpicyRaw: 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeSushiCheeseRaw
+# pending-ref:   name: Fried Cream Cheese Sushi
+# pending-ref:   result: MisfitsFoodSushiCheeseRaw
+# pending-ref:   time: 5
+# pending-ref:   reagents:
+# pending-ref:     Rice: 10
+# pending-ref:     N14MilkBrahmin: 5
+# pending-ref:   solids:
+# pending-ref:     N14FoodCheeseSlice: 1
+# pending-ref:     N14RedfishCutletRaw: 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeSushiCooked
+# pending-ref:   name: Fried Simple Sushi
+# pending-ref:   result: MisfitsFoodSushiCooked
+# pending-ref:   time: 5
+# pending-ref:   reagents:
+# pending-ref:     Rice: 10
+# pending-ref:   solids:
+# pending-ref:     N14RedfishCutletCooked: 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeSushiFishRaw
+# pending-ref:   name: Fried Fish Sushi
+# pending-ref:   result: MisfitsFoodSushiFishRaw
+# pending-ref:   time: 5
+# pending-ref:   reagents:
+# pending-ref:     Rice: 10
+# pending-ref:   solids:
+# pending-ref:     N14RedfishCutletRaw: 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeSushiMeatLargeRaw
+# pending-ref:   name: Fried Large Sushi
+# pending-ref:   result: MisfitsFoodSushiMeatLargeRaw
+# pending-ref:   time: 10
+# pending-ref:   reagents:
+# pending-ref:     Rice: 20
+# pending-ref:   solids:
+# pending-ref:     N14FloraProduceWildCarrot: 2
+# pending-ref:     N14RedfishCutletRaw: 2
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeSushiNCRRaw #- New California Roll
+# pending-ref:   name: Fried New California Roll
+# pending-ref:   result: MisfitsFoodSushiNCRRaw
+# pending-ref:   time: 5
+# pending-ref:   reagents:
+# pending-ref:     Rice: 10
+# pending-ref:   solids:
+# pending-ref:     N14FloraProduceWildCarrot: 2
+# pending-ref:     N14RedfishCutletRaw: 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeSushiNCRSuperRaw #- NCR Patriotic Roll
+# pending-ref:   name: NCR Patriotic Roll
+# pending-ref:   result: MisfitsFoodSushiNCRSuperRaw
+# pending-ref:   time: 5
+# pending-ref:   reagents:
+# pending-ref:     Rice: 10
+# pending-ref:   solids:
+# pending-ref:     MaterialCloth1: 1
+# pending-ref:     MaterialWoodPlank1: 1
+# pending-ref:     MisfitsFoodSushiNCRRaw: 1
+
+# pending-ref: - type: microwaveMealRecipe
+# pending-ref:   id: MisfitsRecipeSushiRaw
+# pending-ref:   name: Simple Sushi
+# pending-ref:   result: MisfitsFoodSushiRaw
+# pending-ref:   time: 5
+# pending-ref:   reagents:
+# pending-ref:     Rice: 10
+# pending-ref:   solids:
+# pending-ref:     N14RedfishCutletRaw: 1
+
+
+
+

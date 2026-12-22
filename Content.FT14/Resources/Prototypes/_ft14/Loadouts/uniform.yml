@@ -1,0 +1,718 @@
+#vault jumpsuits
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitVault14
+  dummyEntity: N14ClothingUniformJumpsuitVault14
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitVault14
+  items:
+    - N14ClothingUniformJumpsuitVault14
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitAsylumDress
+  dummyEntity: N14ClothingUniformJumpskirtAsylumDress
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitAsylumDress
+  items:
+    - N14ClothingUniformJumpskirtAsylumDress
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitDetectiveAlt
+  dummyEntity: N14ClothingUniformJumpsuitDetectiveAlt
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitDetectiveAlt
+  items:
+    - N14ClothingUniformJumpsuitDetectiveAlt
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitBartenderAlt
+  dummyEntity: N14ClothingUniformJumpsuitBartenderAlt
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitBartenderAlt
+  items:
+    - N14ClothingUniformJumpsuitBartenderAlt
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitRags
+  dummyEntity: N14ClothingUniformJumpsuitRags
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitRags
+  items:
+    - N14ClothingUniformJumpsuitRags
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitSettlerRags
+  dummyEntity: N14ClothingUniformJumpsuitSettlerRags
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitSettlerRags
+  items:
+    - N14ClothingUniformJumpsuitSettlerRags
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitCheckered
+  dummyEntity: N14ClothingUniformJumpsuitCheckered
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitCheckered
+  items:
+    - N14ClothingUniformJumpsuitCheckered
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitWastelandDoc
+  dummyEntity: N14ClothingUniformJumpsuitWastelandDoc
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitWastelandDoc
+  items:
+    - N14ClothingUniformJumpsuitWastelandDoc
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitMerc
+  dummyEntity: N14ClothingUniformJumpsuitMerc
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitMerc
+  items:
+    - N14ClothingUniformJumpsuitMerc
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitMerchant
+  dummyEntity: N14ClothingUniformJumpsuitMerchant
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitMerchant
+  items:
+    - N14ClothingUniformJumpsuitMerchant
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitTrader
+  dummyEntity: N14ClothingUniformJumpsuitTrader
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitTrader
+  items:
+    - N14ClothingUniformJumpsuitTrader
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitCaravan
+  dummyEntity: N14ClothingUniformJumpsuitCaravan
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitCaravan
+  items:
+    - N14ClothingUniformJumpsuitCaravan
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitMechanic
+  dummyEntity: N14ClothingUniformJumpsuitMechanic
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitMechanic
+  items:
+    - N14ClothingUniformJumpsuitMechanic
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitPreWarRelaxed
+  dummyEntity: N14ClothingUniformJumpsuitPreWarRelaxed
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitPreWarRelaxed
+  items:
+    - N14ClothingUniformJumpsuitPreWarRelaxed
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitPreWarCasual
+  dummyEntity: N14ClothingUniformJumpsuitPreWarCasual
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitPreWarCasual
+  items:
+    - N14ClothingUniformJumpsuitPreWarCasual
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitManagerSuit
+  dummyEntity: N14ClothingUniformJumpsuitManagerSuit
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitManagerSuit
+  items:
+    - N14ClothingUniformJumpsuitManagerSuit
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitPreWarManager
+  dummyEntity: N14ClothingUniformJumpsuitPreWarManager
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitPreWarManager
+  items:
+    - N14ClothingUniformJumpsuitPreWarManager
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitBlueSuit
+  dummyEntity: N14ClothingUniformJumpsuitBlueSuit
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitBlueSuit
+  items:
+    - N14ClothingUniformJumpsuitBlueSuit
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitPreWarLumberjack
+  dummyEntity: N14ClothingUniformJumpsuitPreWarLumberjack
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitPreWarLumberjack
+  items:
+    - N14ClothingUniformJumpsuitPreWarLumberjack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitCombat
+  dummyEntity: N14ClothingUniformJumpsuitCombat
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitCombat
+  items:
+    - N14ClothingUniformJumpsuitCombat
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitBrahminFarmer
+  dummyEntity: N14ClothingUniformJumpsuitBrahminFarmer
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitBrahminFarmer
+  items:
+    - N14ClothingUniformJumpsuitBrahminFarmer
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitFollowers
+  dummyEntity: N14ClothingUniformJumpsuitFollowers
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitFollowers
+  items:
+    - N14ClothingUniformJumpsuitFollowers
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitCowboyBrown
+  dummyEntity: N14ClothingUniformJumpsuitCowboyBrown
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitCowboyBrown
+  items:
+    - N14ClothingUniformJumpsuitCowboyBrown
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitCowboyGrey
+  dummyEntity: N14ClothingUniformJumpsuitCowboyGrey
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitCowboyGrey
+  items:
+    - N14ClothingUniformJumpsuitCowboyGrey
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitTribal
+  dummyEntity: N14ClothingUniformJumpsuitTribal
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+        - Wastelander
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitTribal
+  items:
+    - N14ClothingUniformJumpsuitTribal
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitWarriorTribal
+  dummyEntity: N14ClothingUniformJumpsuitWarriorTribal
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+        - Wastelander
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitWarriorTribal
+  items:
+    - N14ClothingUniformJumpsuitWarriorTribal
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingUniformJumpsuittribalpantsm
+  dummyEntity: N14ClothingUniformJumpsuittribalpantsm
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+        - Wastelander
+- type: f14LoadoutGear
+  id: N14ClothingUniformJumpsuittribalpantsm
+  items:
+    - N14ClothingUniformJumpsuittribalpantsm
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingUniformJumpsuittribalpantsf
+  dummyEntity: N14ClothingUniformJumpsuittribalpantsf
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+        - Wastelander
+- type: f14LoadoutGear
+  id: N14ClothingUniformJumpsuittribalpantsf
+  items:
+    - N14ClothingUniformJumpsuittribalpantsf
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingUniformJumpsuittribalpantsnecklace
+  dummyEntity: N14ClothingUniformJumpsuittribalpantsnecklace
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+        - Wastelander
+- type: f14LoadoutGear
+  id: N14ClothingUniformJumpsuittribalpantsnecklace
+  items:
+    - N14ClothingUniformJumpsuittribalpantsnecklace
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingUniformJumpsuitdrylanderTribal
+  dummyEntity: N14ClothingUniformJumpsuitdrylanderTribal
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Tribe
+        - Wastelander
+- type: f14LoadoutGear
+  id: N14ClothingUniformJumpsuitdrylanderTribal
+  items:
+    - N14ClothingUniformJumpsuitdrylanderTribal
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtFalloutBlack
+  dummyEntity: N14ClothingUniformJumpskirtFalloutBlack
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtFalloutBlack
+  items:
+    - N14ClothingUniformJumpskirtFalloutBlack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtFalloutBlue
+  dummyEntity: N14ClothingUniformJumpskirtFalloutBlue
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtFalloutBlue
+  items:
+    - N14ClothingUniformJumpskirtFalloutBlue
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtDressBlack
+  dummyEntity: N14ClothingUniformJumpskirtDressBlack
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtDressBlack
+  items:
+    - N14ClothingUniformJumpskirtDressBlack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtDressBlue
+  dummyEntity: N14ClothingUniformJumpskirtDressBlue
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtDressBlue
+  items:
+    - N14ClothingUniformJumpskirtDressBlue
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtSundress
+  dummyEntity: N14ClothingUniformJumpskirtSundress
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtSundress
+  items:
+    - N14ClothingUniformJumpskirtSundress
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtWastelandDoc
+  dummyEntity: N14ClothingUniformJumpskirtWastelandDoc
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtWastelandDoc
+  items:
+    - N14ClothingUniformJumpskirtWastelandDoc
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtMerc
+  dummyEntity: N14ClothingUniformJumpskirtMerc
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtMerc
+  items:
+    - N14ClothingUniformJumpskirtMerc
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtTribal
+  dummyEntity: N14ClothingUniformJumpskirtTribal
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Tribe
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtTribal
+  items:
+    - N14ClothingUniformJumpskirtTribal
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformDressAsymmetric
+  dummyEntity: ClothingUniformJumpskirtDressAsymmetric
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformDressAsymmetric
+  items:
+    - ClothingUniformJumpskirtDressAsymmetric
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpsuitChinese
+  dummyEntity: N14ClothingUniformJumpsuitChinese
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpsuitChinese
+  items:
+    - N14ClothingUniformJumpsuitChinese
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtDressLongSleeve
+  dummyEntity: ClothingUniformJumpskirtDressLongSleeve
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtDressLongSleeve
+  items:
+    - ClothingUniformJumpskirtDressLongSleeve
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtDressVictorianRed
+  dummyEntity: ClothingUniformJumpskirtDressVictorianRed
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtDressVictorianRed
+  items:
+    - ClothingUniformJumpskirtDressVictorianRed
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtDressBlackTango
+  dummyEntity: ClothingUniformJumpskirtDressBlackTango
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtDressBlackTango
+  items:
+    - ClothingUniformJumpskirtDressBlackTango
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtDressBlackTangoAlt
+  dummyEntity: ClothingUniformJumpskirtDressBlackTangoAlt
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtDressBlackTangoAlt
+  items:
+    - ClothingUniformJumpskirtDressBlackTangoAlt
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutUniformJumpskirtDressFormalRed
+  dummyEntity: ClothingUniformJumpskirtDressFormalRed
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Wastelander
+        - Townsfolk
+- type: f14LoadoutGear
+  id: N14LoadoutUniformJumpskirtDressFormalRed
+  items:
+    - ClothingUniformJumpskirtDressFormalRed
+  exclusive: true
+  customColorTint: true

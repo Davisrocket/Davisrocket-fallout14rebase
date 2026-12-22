@@ -1,0 +1,45 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Structures/Walls/mountain.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: AsteroidAltRock #It's 1994
+  parent: BaseStructure
+  name: ore rock # Misfits Change - renamed from "asteroid rock"
+  suffix: Low Ore Yield
+  description: A rocky asteroid.
+  components:
+  - type: Sprite #! Corvax-Change-DelComp
+    sprite: _ft14/Structures/Walls/asteroid_rock.rsi
+    state: full
+  - type: Damageable
+    damageModifierSet: Rock # Misfits Change - was Metallic (blocked pickaxe structural damage, ~16 hits to break); Rock amplifies Structural so mining tools work like vanilla AsteroidRock
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 120 # Misfits Change - was 150; matches vanilla AsteroidRock / N14RockGrey
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Occluder
+  - type: Airtight
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.5,-0.5,0.5,0.5"
+        density: 100
+        mask:
+        - FullTileMask
+        layer:
+        - WallLayer
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [walls]
+      base: rock_
+  - type: OreVein
+    oreChance: 0.2
+    oreRarityPrototypeId: N14RandomOreDistributionStandard

@@ -1,0 +1,210 @@
+# #Cythisiax Added - roundstart prosthetics (fork: a panel in the character editor that wrote custom base layers into the
+# profile). Wizden's profile has no such field, so each prosthetic is a trait: ReplaceOrganSpecial swaps the natural hand or
+# foot for the prosthetic organ when the character spawns. One per limb (the requirements exclude each other); the fork
+# offered them to Human and Ghoul only and charged nothing.
+
+- type: trait
+  id: N14ProstheticSimpleLeftHand
+  name: trait-name-N14ProstheticSimpleLeftHand
+  description: trait-description-N14ProstheticSimpleLeftHand
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticVaultTecLeftHand
+    - N14ProstheticNCRLeftHand
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: HandLeft
+    organ: MisfitsProstheticSimpleLeftHand
+
+- type: trait
+  id: N14ProstheticVaultTecLeftHand
+  name: trait-name-N14ProstheticVaultTecLeftHand
+  description: trait-description-N14ProstheticVaultTecLeftHand
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticSimpleLeftHand
+    - N14ProstheticNCRLeftHand
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: HandLeft
+    organ: MisfitsProstheticVaultTecLeftHand
+
+- type: trait
+  id: N14ProstheticNCRLeftHand
+  name: trait-name-N14ProstheticNCRLeftHand
+  description: trait-description-N14ProstheticNCRLeftHand
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticSimpleLeftHand
+    - N14ProstheticVaultTecLeftHand
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: HandLeft
+    organ: MisfitsProstheticNCRLeftHand
+
+- type: trait
+  id: N14ProstheticSimpleRightHand
+  name: trait-name-N14ProstheticSimpleRightHand
+  description: trait-description-N14ProstheticSimpleRightHand
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticVaultTecRightHand
+    - N14ProstheticNCRRightHand
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: HandRight
+    organ: MisfitsProstheticSimpleRightHand
+
+- type: trait
+  id: N14ProstheticVaultTecRightHand
+  name: trait-name-N14ProstheticVaultTecRightHand
+  description: trait-description-N14ProstheticVaultTecRightHand
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticSimpleRightHand
+    - N14ProstheticNCRRightHand
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: HandRight
+    organ: MisfitsProstheticVaultTecRightHand
+
+- type: trait
+  id: N14ProstheticNCRRightHand
+  name: trait-name-N14ProstheticNCRRightHand
+  description: trait-description-N14ProstheticNCRRightHand
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticSimpleRightHand
+    - N14ProstheticVaultTecRightHand
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: HandRight
+    organ: MisfitsProstheticNCRRightHand
+
+- type: trait
+  id: N14ProstheticSimpleLeftFoot
+  name: trait-name-N14ProstheticSimpleLeftFoot
+  description: trait-description-N14ProstheticSimpleLeftFoot
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticVaultTecLeftFoot
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: FootLeft
+    organ: MisfitsProstheticSimpleLeftFoot
+
+- type: trait
+  id: N14ProstheticVaultTecLeftFoot
+  name: trait-name-N14ProstheticVaultTecLeftFoot
+  description: trait-description-N14ProstheticVaultTecLeftFoot
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticSimpleLeftFoot
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: FootLeft
+    organ: MisfitsProstheticVaultTecLeftFoot
+
+- type: trait
+  id: N14ProstheticSimpleRightFoot
+  name: trait-name-N14ProstheticSimpleRightFoot
+  description: trait-description-N14ProstheticSimpleRightFoot
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticVaultTecRightFoot
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: FootRight
+    organ: MisfitsProstheticSimpleRightFoot
+
+- type: trait
+  id: N14ProstheticVaultTecRightFoot
+  name: trait-name-N14ProstheticVaultTecRightFoot
+  description: trait-description-N14ProstheticVaultTecRightFoot
+  category: Prosthetics
+  cost: 0
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - N14ProstheticSimpleRightFoot
+  specials:
+  - !type:ReplaceOrganSpecial
+    category: FootRight
+    organ: MisfitsProstheticVaultTecRightFoot

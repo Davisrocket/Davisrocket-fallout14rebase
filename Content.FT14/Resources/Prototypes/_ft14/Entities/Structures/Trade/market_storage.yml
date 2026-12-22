@@ -1,0 +1,22 @@
+# #Cythisiax Add - Hidden per-player market deposit storage entity
+# Spawned by MarketSystem, parented to the terminal. Invisible, provides storage grid UI.
+
+- type: entity
+  id: MarketDepositStorage
+  name: Market Deposit Storage
+  components:
+  - type: Transform
+    noRot: true
+  - type: Storage
+    grid:
+    - 0,0,9,9   # 10x10 grid # #Cythisiax Changed - was 20x10, too big on screen
+    maxItemSize: Ginormous # #Cythisiax Fixed - no limit set meant only normal sized items fit, so weapons bounced out
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  # No sprite — invisible, parented to terminal
+  - type: ContainerContainer # #Cythisiax Fixed - Wizden's UninitializedSaveTest: declare what spawning sets
+    containers:
+      storagebase: !type:Container
+

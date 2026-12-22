@@ -1,0 +1,8 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Stacks/floor_tile_stacks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: stack
+  id: FloorTileBedrock
+  name: f14-stack-floortilebedrock-name
+  spawn: FloorTileItemBedrock
+  maxCount: 30

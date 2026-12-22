@@ -1,0 +1,64 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/Head/hats.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadMailCarrier
+  name: mail carrier's hat
+  description: Smells like a good pension.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/mailman.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/mailman.rsi
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadAreopagite
+  name: areopagite hat
+  description: Intimidating.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/areopagite_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/areopagite_nyano.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatFezMantis
+  name: mantis' fez
+  description: A fine red fez with a gold tassel.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/mantis_fez_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/mantis_fez_nyano.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHelmetKendoMen
+  name: men
+  description: The quintessential head armor of the kendo practitioner.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Helmets/men_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Helmets/men_nyano.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.80
+        Slash: 0.95
+        Piercing: 0.95
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatBeretCap
+  name: captain's beret
+  description: A blue beret with a captain's rank emblem. For captains that are more inclined towards style than safety.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/beret_cap_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/beret_cap_nyano.rsi

@@ -1,0 +1,16 @@
+# #Cythisiax Added - Wizden's BaseStockPart became a Stack needing a stackType; the fork's stock parts
+# (capacitors, matter bins, ...) are single items matched by tag, so they inherit from this instead.
+- type: entity
+  id: N14BaseStockPart
+  name: stock part
+  parent: BaseItem
+  description: What?
+  abstract: true
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/stock_parts.rsi
+    - type: Item
+      size: Tiny
+    - type: Tag
+      tags:
+      - ConstructionMaterial

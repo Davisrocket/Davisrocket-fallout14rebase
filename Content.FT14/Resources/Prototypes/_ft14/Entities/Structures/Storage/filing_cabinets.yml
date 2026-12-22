@@ -1,0 +1,165 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Storage/filing_cabinets.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: tall cabinet
+  parent: filingCabinet
+  id: filingCabinetTall
+  suffix: Empty
+  components:
+  - type: StaticPrice # #Cythisiax Added - Wizden's graph has no price for this fork cabinet; it drops steel when wrecked
+    price: 60
+  - type: Sprite
+    sprite: Structures/Storage/cabinets.rsi
+    state: tallcabinet
+    layers:
+    - state: tallcabinet
+    - state: tallcabinet-open
+      map: ["openLayer"]
+  - type: Appearance
+  - type: Construction
+    graph: FilingCabinet
+    node: tallCabinet
+
+- type: entity
+  name: filing cabinet
+  parent: [ BaseStructureDynamic, BaseBagOpenClose ]
+  id: filingCabinet
+  suffix: Empty
+  description: A cabinet for all your filing needs.
+  components:
+  - type: Storage
+    grid:
+    - 0,0,9,3
+    maxItemSize: Normal
+    whitelist:
+      tags:
+        - Document
+        - Folder
+        - Write
+      components: # #Cythisiax Added - Wizden's bureaucratic fill (FilingCabinetFillTable) holds rubber stamps and a NanoTask cartridge
+        - Cartridge
+        - Stamp
+  - type: Sprite
+    sprite: Structures/Storage/cabinets.rsi
+    state: filingcabinet
+    noRot: true
+    layers:
+    - state: filingcabinet
+    - state: filingcabinet-open
+      map: ["openLayer"]
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: Transform
+    noRot: true
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.18,-0.48,0.18,0.48"
+        density: 200
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: InteractionOutline
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 1
+            max: 2
+  - type: StaticPrice
+    price: 60 # #Cythisiax Fixed - was 20; it drops up to 2 steel sheets (15 each) when wrecked, a cargo arbitrage
+
+- type: entity
+  name: chest drawer
+  parent: BaseStructureDynamic
+  id: filingCabinetDrawer
+  suffix: Empty
+  description: A small drawer for all your filing needs, Now with wheels!
+  components:
+  - type: Storage
+    grid:
+    - 0,0,7,2
+    maxItemSize: Normal
+    whitelist:
+      tags:
+        - Document
+        - Folder
+        - Write
+      components: # #Cythisiax Added - Wizden's bureaucratic fill (FilingCabinetFillTable) holds rubber stamps and a NanoTask cartridge
+        - Cartridge
+        - Stamp
+  - type: Sprite
+    sprite: Structures/Storage/cabinets.rsi
+    state: chestdrawer
+    noRot: true
+    layers:
+    - state: chestdrawer
+    - state: chestdrawer-open
+      map: ["openLayer"]
+  - type: Appearance
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: Transform
+    noRot: true
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.22,-0.42,0.22,0.34"
+        density: 210
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: InteractionOutline
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 1
+            max: 2
+  - type: Construction
+    graph: FilingCabinet
+    node: chestDrawer
+  - type: StaticPrice
+    price: 60 # #Cythisiax Fixed - was 15; it drops up to 2 steel sheets when wrecked, a cargo arbitrage
+  - type: RequireProjectileTarget

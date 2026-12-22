@@ -1,0 +1,71 @@
+- type: job
+  id: NCRMilitaryPoliceRecruit
+  tier: NCRMPEnlisted # #Cythisiax Added - tier row in the job lists
+  setPreference: true # #Misfits Tweak - visible in job selection
+  hideWithoutJobWhitelist: false # #Misfits Tweak - visible in all menus
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-ncr-military-police-recruit
+  overwatchCategory: OverwatchNcrMp
+  description: job-description-ncr-military-police-recruit
+  playTimeTracker: NCRMilitaryPoliceRecruit
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement
+    department: NCR
+    time: 10h
+  weight: 1
+  startingGear: NCRMilitaryPoliceRecruitGear
+  icon: "JobIconNcrLeader"
+  supervisors: job-supervisors-ncr-militarypolice-recruit
+  alwaysUseSpawner: true
+  access:
+  - NCR
+  - NCRSGT
+  - NCRLT
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - NCR
+    - type: GrantRangerCombat
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinNCRSpecialist}
+    - {pin: ClothingNeckPinNCRSergeant, hours: 20}
+
+- type: startingGear
+  id: NCRMilitaryPoliceRecruitGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatNCRSidecap
+    ears: N14ClothingHeadsetNCR
+    back: N14ClothingBackpackNCR
+    jumpsuit: N14ClothingMPUniformNCRDesert
+    outerClothing: MisfitsNCRMPRecruitArmor
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    id: N14IDNCRDogtagMPRecruit
+  innerClothingSkirt: N14ClothingOfficerUniformNCRDesert
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryNCR
+    - N14WeaponShotgunAuto
+    - Handcuffs
+    - TearGasGrenade
+    - MisfitsNCRMPShockBaton
+    - N14MagazinePistol45
+    - N14MagazinePistol45
+
+- type: playTimeTracker
+  id: NCRMilitaryPoliceRecruit

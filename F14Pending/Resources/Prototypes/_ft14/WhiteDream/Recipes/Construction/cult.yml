@@ -1,0 +1,98 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/WhiteDream/Recipes/Construction/cult.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: construction
+  id: CultPylon
+  category: construction-category-structures
+  hide: true
+  graph: CultPylon
+  startNode: start
+  targetNode: pylon
+  icon:
+    sprite: _ft14/WhiteDream/BloodCult/Entities/Structures/pylon_ee.rsi
+    state: icon_off
+  objectType: Structure
+  placementMode: AlignPylonConstruction
+  canBuildInImpassable: false
+  conditions:
+  - !type:TileNotBlocked
+
+- type: construction
+  id: CultFactoryAltar
+  category: construction-category-structures
+  hide: true
+  graph: CultFactoryAltar
+  startNode: start
+  targetNode: altar
+  icon:
+    sprite: _ft14/WhiteDream/BloodCult/Entities/Structures/altar_ee.rsi
+    state: icon_off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+  - !type:TileNotBlocked
+
+- type: construction
+  id: CultFactoryForge
+  category: construction-category-structures
+  hide: true
+  graph: CultFactoryForge
+  startNode: start
+  targetNode: forge
+  icon:
+    sprite: _ft14/WhiteDream/BloodCult/Entities/Structures/forge_ee.rsi
+    state: icon_off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+  - !type:TileNotBlocked
+
+- type: construction
+  id: CultFactoryArchives
+  category: construction-category-structures
+  hide: true
+  graph: CultFactoryArchives
+  startNode: start
+  targetNode: archives
+  icon:
+    sprite: _ft14/WhiteDream/BloodCult/Entities/Structures/archives_ee.rsi
+    state: icon_off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+  - !type:TileNotBlocked
+
+- type: construction
+  id: CultDoor
+  category: construction-category-structures
+  hide: true
+  graph: CultDoor
+  startNode: start
+  targetNode: door
+  icon:
+    sprite: _ft14/WhiteDream/BloodCult/Entities/Structures/cult_airlock_ee.rsi
+    state: closed
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+  - !type:TileNotBlocked
+
+- type: construction
+  id: CultGirder
+  category: construction-category-structures
+  hide: true
+  graph: CultGirder
+  startNode: start
+  targetNode: girder
+  icon:
+    sprite: _ft14/WhiteDream/BloodCult/Entities/Structures/cult_girder_ee.rsi
+    state: icon
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+  - !type:TileNotBlocked

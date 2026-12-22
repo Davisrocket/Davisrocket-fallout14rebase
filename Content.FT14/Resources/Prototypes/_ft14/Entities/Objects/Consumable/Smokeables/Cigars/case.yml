@@ -1,0 +1,56 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Consumable/Smokeables/Cigars/case.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: CigarRobustCase
+  parent: CigarCase
+  name: Cohiba Cigar Case
+  description: "A case of imported Cohiba cigars, renowned for their strong flavor. They were banned from the country, so naturally most pre-war executives and politicians had some stowed away."
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Smokeables/Cigars/case_robust_ee.rsi
+    layers:
+    - state: closed
+    - state: open
+      map: ["openLayer"]
+    - state: cigar1
+      map: ["cigar1"]
+      visible: false
+    - state: cigar2
+      map: ["cigar2"]
+      visible: false
+    - state: cigar3
+      map: ["cigar3"]
+      visible: false
+    - state: cigar4
+      map: ["cigar4"]
+      visible: false
+    - state: cigar5
+      map: ["cigar5"]
+      visible: false
+  - type: Storage
+    grid:
+    - 0,1,4,1
+  - type: Item
+    sprite: _ft14/Objects/Consumable/Smokeables/Cigars/case_robust_ee.rsi
+    size: Normal
+    shape:
+    - 0,0,2,1
+    storedRotation: 90
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: CigarRobust
+          amount: 5
+  - type: ItemCounter
+    count:
+      tags: [Cigar]
+    composite: true
+    layerStates:
+    - cigar1
+    - cigar2
+    - cigar3
+    - cigar4
+    - cigar5

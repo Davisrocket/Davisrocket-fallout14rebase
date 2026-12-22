@@ -1,0 +1,40 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Weapons/Melee/sword.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: wakizashi
+  parent: BaseItem
+  id: Wakizashi
+  description: A short, multi-purpose sword of plasteel construction.
+  components:
+  - type: Tag
+    tags:
+    - Katana
+  - type: Utensil
+    types:
+      - Knife
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Melee/wakizashi_nyano.rsi
+    state: icon
+  - type: MeleeWeapon
+    attackRate: .5
+    damage:
+      types:
+        Slash: 12
+    soundHit:
+        path: /Audio/Weapons/bladeslice.ogg
+  - type: DamageOtherOnHit
+    staminaCost: 5
+    damage:
+      types:
+        Slash: 12
+  - type: EmbeddableProjectile
+  - type: Item
+    size: Normal
+    sprite: _ft14/Objects/Weapons/Melee/wakizashi_nyano.rsi
+  - type: Tool
+    qualities:
+      - Slicing
+    useSound:
+      path: /Audio/Items/Culinary/chop.ogg
+  - type: DisarmMalus

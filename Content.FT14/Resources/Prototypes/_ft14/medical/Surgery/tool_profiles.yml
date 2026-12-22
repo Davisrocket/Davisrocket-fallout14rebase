@@ -1,0 +1,343 @@
+# #Cythisiax Added - what Wizden items can do in surgery, with the speeds and sounds the live fork gives them.
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolBaseWeaponBatterySmall
+  entities:
+  - BaseWeaponBatterySmall
+  - BaseWeaponBattery
+  - BaseWeaponPowerCell
+  kinds:
+    Cautery: 0.9
+  endSound:
+    path: /Audio/Weapons/Guns/Gunshots/laser.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolBaseKnife
+  entities:
+  - BaseKnife
+  - RitualDagger
+  kinds:
+    Scalpel: 0.65
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel2.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolShardBase
+  entities:
+  - ShardBase
+  kinds:
+    Scalpel: 0.45
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel2.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolPen
+  entities:
+  - Pen
+  kinds:
+    Tending: 0.55
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/hemostat1.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolUtensilBase
+  entities:
+  - UtensilBase
+  kinds:
+    Tweezers: 0.2
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/hemostat1.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolFork
+  entities:
+  - Fork
+  - ForkPlastic
+  kinds:
+    Tweezers: 0.35
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/hemostat1.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolHydroponicsToolClippers
+  entities:
+  - HydroponicsToolClippers
+  kinds:
+    Retractor: 0.35
+    Hemostat: 0.6
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/retractor2.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolHydroponicsToolHatchet
+  entities:
+  - HydroponicsToolHatchet
+  kinds:
+    BoneSaw: 0.35
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/saw.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolCautery
+  entities:
+  - Cautery
+  kinds:
+    Cautery: 1
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/cautery1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/cautery2.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolDrill
+  entities:
+  - Drill
+  kinds:
+    Drill: 1
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/saw.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolScalpel
+  entities:
+  - Scalpel
+  kinds:
+    Scalpel: 1
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel2.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolScalpelAdvanced
+  entities:
+  - ScalpelAdvanced
+  kinds:
+    Scalpel: 1.25
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel2.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolScalpelLaser
+  entities:
+  - ScalpelLaser
+  kinds:
+    Scalpel: 1.25
+    Cautery: 1.25
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel2.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolRetractor
+  entities:
+  - Retractor
+  kinds:
+    Retractor: 1
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/retractor2.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolHemostat
+  entities:
+  - Hemostat
+  kinds:
+    Hemostat: 1
+    Tending: 1
+    Tweezers: 1
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/retractor1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/hemostat1.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolSaw
+  entities:
+  - Saw
+  kinds:
+    BoneSaw: 1
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/saw.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolSawImprov
+  entities:
+  - SawImprov
+  kinds:
+    BoneSaw: 0.5
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/saw.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolSawElectric
+  entities:
+  - SawElectric
+  kinds:
+    BoneSaw: 1.25
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolSawAdvanced
+  entities:
+  - SawAdvanced
+  kinds:
+    BoneSaw: 2
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolWelder
+  entities:
+  - Welder
+  - WelderIndustrial
+  - WelderExperimental
+  - WelderMini
+  kinds:
+    Cautery: 0.7
+  startSound:
+    collection: Welder
+  endSound:
+    collection: WelderOff
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolCrowbar
+  entities:
+  - Crowbar
+  - CrowbarRed
+  kinds:
+    Tweezers: 0.55
+  startSound:
+    path: /Audio/Items/crowbar.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolLighter
+  entities:
+  - Lighter
+  kinds:
+    Cautery: 0.45
+  startSound:
+    collection: lighterOnSounds
+  endSound:
+    collection: lighterOffSounds
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolMatchstick
+  entities:
+  - Matchstick
+  kinds:
+    Cautery: 0.2
+  startSound:
+    path: /Audio/Weapons/Guns/Hits/energy_meat1.ogg
+  endSound:
+    path: /Audio/Weapons/Guns/Hits/energy_meat1.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolWirecutter
+  entities:
+  - Wirecutter
+  kinds:
+    Retractor: 0.35
+    Hemostat: 0.6
+  startSound:
+    path: /Audio/Items/wirecutter.ogg
+    params:
+      variation: 0.125
+  endSound:
+    path: /Audio/Items/wirecutter.ogg
+    params:
+      variation: 0.125
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolScrewdriver
+  entities:
+  - Screwdriver
+  kinds:
+    Retractor: 0.45
+    Tending: 0.65
+  startSound:
+    collection: Screwdriver
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/retractor2.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolPowerDrill
+  entities:
+  - PowerDrill
+  kinds:
+    Drill: 0.8
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolChainsaw
+  entities:
+  - Chainsaw
+  kinds:
+    BoneSaw: 0.5
+  startSound:
+    path: /Audio/_ft14/Weapons/chainsawwield.ogg
+  endSound:
+    path: /Audio/_ft14/Weapons/chainsaw.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolEnergySword
+  entities:
+  - EnergySword
+  - EnergyDagger
+  - EnergyCutlass
+  - EnergySwordDouble
+  kinds:
+    Scalpel: 0.75
+    Cautery: 0.2
+  startSound:
+    path: /Audio/Weapons/ebladehum.ogg
+  endSound:
+    path: /Audio/Weapons/eblade1.ogg
+    params:
+      variation: 0.25
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolFireAxe
+  entities:
+  - FireAxe
+  kinds:
+    Scalpel: 0.3
+    BoneSaw: 0.5
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/saw_ee.ogg
+
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolButchCleaver
+  entities:
+  - ButchCleaver
+  kinds:
+    Scalpel: 0.3
+    BoneSaw: 0.5
+  startSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel1.ogg
+  endSound:
+    path: /Audio/_ft14/Medical/Surgery/scalpel2.ogg
+
+# Built on knife prototypes here, but not surgical tools in the live fork: an empty list stops them inheriting the knife's.
+- type: f14SurgeryToolProfile
+  id: F14SurgeryToolNotATool
+  entities:
+  - WeaponCrusherDagger
+  - WeaponCroissant
+  kinds: {}

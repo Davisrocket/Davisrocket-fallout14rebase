@@ -1,0 +1,87 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingHeadHatFlatBlack
+  dummyEntity: ClothingHeadHatFlatBlack
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+        - Overseer
+- type: f14LoadoutGear
+  id: ClothingHeadHatFlatBlack
+  items:
+    - ClothingHeadHatFlatBlack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingHeadHatFlatBrown
+  dummyEntity: ClothingHeadHatFlatBrown
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+        - Overseer
+- type: f14LoadoutGear
+  id: ClothingHeadHatFlatBrown
+  items:
+    - ClothingHeadHatFlatBrown
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingHeadHatFedoraBlack
+  dummyEntity: ClothingHeadHatFedoraBlack
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+        - Overseer
+- type: f14LoadoutGear
+  id: ClothingHeadHatFedoraBlack
+  items:
+    - ClothingHeadHatFedoraBlack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingHeadHatFedoraChoc
+  dummyEntity: ClothingHeadHatFedoraChoc
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+        - Overseer
+- type: f14LoadoutGear
+  id: ClothingHeadHatFedoraChoc
+  items:
+    - ClothingHeadHatFedoraChoc
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: M14ClothingHeadHatVaultCap
+  dummyEntity: M14ClothingHeadHatVaultCap
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDweller
+        - Overseer
+        - VaultSecurity
+        - VaultEngineer
+- type: f14LoadoutGear
+  id: M14ClothingHeadHatVaultCap
+  items:
+    - M14ClothingHeadHatVaultCap
+  exclusive: true
+  customColorTint: true

@@ -1,0 +1,24 @@
+# #Cythisiax Added - hand-written map migrations for ids the fork's live maps (Wendover, Vault, Enclave, side maps,
+# random towns, expeditions) place that neither the port nor the fork defines any more. Not generated: migrations.py
+# writes ft14.yml only, so this file survives its re-runs. Old id: new id (empty = delete).
+
+PoweredSmallLightMaintenance: PoweredSmallLight
+DecorFloorGlass2: DecorFloorGlass1
+NCDecorFloorBarrelWaste: NCDecorFloorBarrelsToxicDuo1
+NCDecorFloorBarrelsHazard2: NCDecorFloorBarrelsHazard1
+N14MobDeathclawicy: N14MobDeathclawAlbino
+N14SpawnMobJackal: N14MobJackal
+# surgery is dropped in the port
+Autodoc:
+
+# Placed once or twice on the live maps, with no port yet: deleted on load. Take the line out when the thing is ported,
+# or the migration keeps deleting it.
+NanoChatCartridge:              # DeltaV NanoChat
+TeachLessonRandomPersonObjective: # an objective entity saved on Wendover by accident
+UnknownShuttleDisasterEvacPod:  # game-rule shuttle, needs the DisasterEvacPod map
+KitchenDeepFryer:               # fork DeepFryer (~1,400 lines) not ported
+CocoonedHumanoid:               # spider Cocoon not ported
+ReverseEngineeringMachine:      # fork ReverseEngineering not ported
+BaseComputerModularCircuitBoard: # fork ModularComputer not ported
+
+HatSpawner:                     # #Cythisiax Added - Nyanotrasen random hat marker (hats.yml stays in F14Pending); the Mohave and Wendover maps drop their random hats

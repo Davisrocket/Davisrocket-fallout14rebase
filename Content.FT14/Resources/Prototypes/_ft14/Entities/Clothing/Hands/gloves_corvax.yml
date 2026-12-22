@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/Hands/gloves.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingHandsBase
+  id: N14ClothingHandsGlovesLegate
+  name: legate bracers
+  description: "Protective bracers."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Hands/Gloves/legategloves.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Hands/Gloves/legategloves.rsi
+
+- type: entity
+  parent: ClothingHandsBase
+  id: N14ClothingHandsGlovesCenturion
+  name: centurion bracers
+  description: "Protective bracers."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Hands/Gloves/centuriongloves.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Hands/Gloves/centuriongloves.rsi

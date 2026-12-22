@@ -1,0 +1,79 @@
+# #Misfits Add - Flyable vertibird pilot action.
+- type: entity
+  id: ActionVertibirdTakeOff
+  name: Take off
+  description: Lift the vertibird into flight.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    checkCanInteract: false
+    useDelay: 1
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Interface/Actions/flight.rsi
+      state: flight_on
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:VertibirdFlightActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionVertibirdLand
+  name: Land
+  description: Bring the vertibird down to the current level.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    checkCanInteract: false
+    useDelay: 1
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Interface/Actions/flight.rsi
+      state: flight_off
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:VertibirdLandActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionVertibirdMoveUp
+  name: Ascend z-level
+  description: Move the airborne vertibird to the z-level above.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    checkCanInteract: false
+    useDelay: 1
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Actions/misc.rsi
+      state: z_up
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:VertibirdMoveUpActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionVertibirdMoveDown
+  name: Descend z-level
+  description: Move the airborne vertibird to the z-level below.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    checkCanInteract: false
+    useDelay: 1
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Actions/misc.rsi
+      state: z_down
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:VertibirdMoveDownActionEvent
+  parent: BaseAction

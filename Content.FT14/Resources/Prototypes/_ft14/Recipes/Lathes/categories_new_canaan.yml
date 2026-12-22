@@ -1,0 +1,11 @@
+- type: latheCategory
+  id: MisfitsBlueprintNewCanaanReligious
+  name: lathe-category-blueprint-new-canaan-religious
+
+- type: latheCategory
+  id: MisfitsBlueprintNewCanaanBlessings
+  name: lathe-category-blueprint-new-canaan-blessings
+
+- type: latheCategory
+  id: MisfitsBlueprintNewCanaan
+  name: lathe-category-blueprint-new-canaan

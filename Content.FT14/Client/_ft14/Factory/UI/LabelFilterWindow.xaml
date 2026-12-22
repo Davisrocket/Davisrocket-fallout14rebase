@@ -1,0 +1,12 @@
+<!-- #Cythisiax Added - ported from fork Content.Client/_Misfits/Factory/UI/LabelFilterWindow.xaml -->
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Adapted from Goob Station / Trauma Station -->
+
+<controls:FancyWindow xmlns="https://spacestation14.io"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Content.Client._ft14.Factory.UI.LabelFilterWindow"
+        xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+        Title="{Loc 'label-filter-window-title'}"
+        MinSize="300 100">
+    <LineEdit Name="LabelEdit" PlaceHolder="{Loc 'label-filter-placeholder'}"/>
+</controls:FancyWindow>

@@ -1,0 +1,241 @@
+- type: entity
+  name: legion encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyLegion
+  description: A box pre-war encryption keys from park ranger headsets, liberated from the Grand Canyon.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyLegion
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: brotherhood encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyBrotherhoodOfSteel
+  description: A box of old surplus military encryption keys scavenged from the ruins of army facilities.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyBrotherhoodOfSteel
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: ncr army encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyNCR
+  description: A box of encryption keys manufactured in the Boneyard, used by the military and military police.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyNCR
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: ncr rangers encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyNCRRangers
+  description: A box of encryption keys manufactured in the Boneyard, used by the NCR rangers exclusively.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyNCRRangers
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: ncr government encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyOSI
+  description: A box of encryption keys manufactured in the Boneyard, used by civilian government employees.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyOSI
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: vault encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyVault
+  description: A box of pre-war encryption keys from the Vault-Tec company, used by generations of dwellers.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyVault
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: eighties encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyEighties
+  description: A box of pre-war California Highway Patrol encryption keys, liberated from ancient police corpses and wrecked cruisers.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyEighties
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: wasteland encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyWasteland
+  description: A box of handmade encryption keys, put together with basic circuitry from salvaged scrap in the wastes.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyWastelandGlobal
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: followers encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyFollowers
+  description: A box of encryption keys manufactured in the Boneyard, for use by doctors, clinic volunteers, and teachers.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyFollowers
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: enclave encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyEnclave
+  description: A box of pre-war government encryption keys, stockpiled for a rainy day by businessmen and senators with foresight.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyEnclave
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey
+
+- type: entity
+  name: town encryption key box
+  parent: BoxCardboard
+  id: BoxEncryptionKeyTown
+  description: A box of encryption keys manufactured in the local settlement, fixed up from old electronics by the local mechanic.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyTown
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 keys (as its own key boxes do); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: encryptokey
+  - type: Storage
+    whitelist:
+      components:
+      - EncryptionKey

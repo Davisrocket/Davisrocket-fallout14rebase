@@ -1,0 +1,101 @@
+# #Cythisiax Added - fork PR #81 weather pack, converted from EE weather prototypes to Wizden weather status effect entities (same layout as ../weather.yml).
+# sky light weathers, all drawn with the sky glow shader and kept out of the random rotation for now
+
+- type: entity
+  parent: WeatherBase
+  id: Aurora
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: snowfall_light
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 270
+    message: weather-aurora
+  - type: SkyGlowLook
+    mode: aurora
+    strength: 0.65
+    speed: 1.0
+    scale: 1.0
+    flicker: 0.1
+    nightOnly: true
+    colorA: "#33FF73"
+    colorB: "#FF59B3"
+    colorC: "#8059FF"
+
+- type: entity
+  parent: WeatherBase
+  id: AuroraRadioactive
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: fallout
+  - type: WeatherSettings
+    duration: 300
+    chance: 0
+    temperature: 300
+    radioactive: true
+    showMessage: true
+    sender: weather-announcement
+    message: weather-aurora-radioactive
+  - type: SkyGlowLook
+    mode: aurora
+    strength: 0.7
+    speed: 1.3
+    scale: 0.9
+    flicker: 0.8
+    nightOnly: true
+    colorA: "#B8E626"
+    colorB: "#E6FF4D"
+    colorC: "#4DB31A"
+
+- type: entity
+  parent: WeatherBase
+  id: NoctilucentClouds
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: snowfall_light
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 280
+    message: weather-noctilucent-clouds
+  - type: SkyGlowLook
+    mode: noctilucent
+    strength: 0.5
+    speed: 0.6
+    scale: 1.0
+    flicker: 0.0
+    nightOnly: true
+    colorA: "#4D8CFF"
+    colorB: "#D9E6F2"
+    colorC: "#99F2FF"
+
+- type: entity
+  parent: WeatherBase
+  id: HeatShimmer
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: sandstorm
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 335
+    message: weather-heat-shimmer
+  - type: SkyGlowLook
+    mode: shimmer
+    strength: 0.55
+    speed: 1.0
+    scale: 1.0
+    flicker: 0.0
+    nightOnly: false
+    colorA: "#F2E6C7"
+    colorB: "#FFF5DC"
+    colorC: "#7A5E3C"

@@ -1,0 +1,27 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Recipes/Lathes/electronics.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  parent: [ BaseCircuitboardRecipe ]
+  id: VinylPlayerCircuitboard
+  result: VinylPlayerCircuitboard
+
+- type: latheRecipe
+  parent: [ BaseCircuitboardRecipe ]
+  id: StationRadioCircuitboard
+  result: StationRadioCircuitboard
+
+- type: latheRecipe
+  parent: [ BaseSilverCircuitboardRecipe ]
+  id: StationRadioRigCircuitboard
+  result: StationRadioRigCircuitboard
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe ]
+  id: StationRadioServerCircuitboard
+  result: StationRadioServerCircuitboard
+
+- type: latheRecipe
+  parent: [ BaseCircuitboardRecipe ]
+  id: TapeDeckCircuitboard
+  result: TapeDeckCircuitboard

@@ -1,0 +1,66 @@
+- type: entity
+  parent: BaseItem
+  id: MisfitsBlessingBookBase
+  abstract: true
+  components:
+  - type: Item
+    size: Small
+  - type: Tag
+    tags:
+    - Book
+
+- type: entity
+  parent: MisfitsBlessingBookBase
+  id: MisfitsBlessingBookSuffering
+  name: Blessing of Suffering
+  description: A book of prayers for those who must endure. A priest who reads it learns the Blessing of Suffering, raising nearby allies' crit threshold by 15% for 10 minutes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/BlessingBooks/suffering.rsi
+    state: icon
+  - type: Item
+    sprite: _ft14/Objects/Misc/BlessingBooks/suffering.rsi
+  - type: BlessingBook
+    blessing: Suffering
+
+- type: entity
+  parent: MisfitsBlessingBookBase
+  id: MisfitsBlessingBookPurification
+  name: Blessing of Purification
+  description: A book of cleansing prayers. A priest who reads it learns the Blessing of Purification, cleansing 20 radiation and 20 poison over 20 seconds.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/BlessingBooks/purification.rsi
+    state: icon
+  - type: Item
+    sprite: _ft14/Objects/Misc/BlessingBooks/purification.rsi
+  - type: BlessingBook
+    blessing: Purification
+
+- type: entity
+  parent: MisfitsBlessingBookBase
+  id: MisfitsBlessingBookSolomon
+  name: Blessing of Solomon
+  description: A book of prayers for wisdom. A priest who reads it learns the Blessing of Solomon, granting +2 Intelligence for 10 minutes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/BlessingBooks/solomon.rsi
+    state: icon
+  - type: Item
+    sprite: _ft14/Objects/Misc/BlessingBooks/solomon.rsi
+  - type: BlessingBook
+    blessing: Solomon
+
+- type: entity
+  parent: MisfitsBlessingBookBase
+  id: MisfitsBlessingBookWatchman
+  name: Blessing of Watchman
+  description: A book of prayers for the vigilant. A priest who reads it learns the Blessing of the Watchman, granting +2 Perception for 10 minutes.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/BlessingBooks/watchman.rsi
+    state: icon
+  - type: Item
+    sprite: _ft14/Objects/Misc/BlessingBooks/watchman.rsi
+  - type: BlessingBook
+    blessing: Watchman

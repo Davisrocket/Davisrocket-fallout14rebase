@@ -1,0 +1,15 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Roles/Jobs/departments.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: department
+  id: Justice
+  description: department-justice-description
+  color: "#701442"
+  editorHidden: true
+  primary: false # #Cythisiax Fixed - Wizden's Lawyer is primary in Service; a job may have one primary department
+  roles:
+  - ChiefJustice
+  - Clerk
+  - Prosecutor
+  - Lawyer
+  name: department-Justice

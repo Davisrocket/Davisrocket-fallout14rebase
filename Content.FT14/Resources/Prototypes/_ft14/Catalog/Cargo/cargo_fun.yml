@@ -1,0 +1,39 @@
+- type: cargoProduct
+  id: JukeboxDelivery
+  icon:
+    sprite: Structures/Machines/jukebox.rsi
+    state: on
+  product: Jukebox
+  cost: 300 # #Cythisiax Edited - was 150; Wizden's jukebox (machine + board) sells for about 260
+  category: Fun
+  group: market
+
+- type: cargoProduct
+  id: CrayonCrate
+  icon:
+    sprite: Objects/Fun/crayons.rsi
+    state: box
+  product: N14CrateBreakPlainFilledCrayons
+  cost: 260 # #Cythisiax Edited - was 50; Wizden material/item prices sell the contents for 260
+  category: Fun
+  group: market
+
+- type: cargoProduct
+  id: DiceCrate
+  icon:
+    sprite: Objects/Fun/dice.rsi
+    state: dicebag
+  product: N14CrateBreakPlainFilledDice
+  cost: 50
+  category: Fun
+  group: market
+
+- type: cargoProduct
+  id: DartBoardDelivery
+  icon:
+    sprite: Objects/Fun/Darts/target.rsi
+    state: target_dart
+  product: N14CrateBreakPlainFilledDartboard
+  cost: 85 # #Cythisiax Edited - was 80; Wizden material/item prices sell the contents for 85
+  category: Fun
+  group: market

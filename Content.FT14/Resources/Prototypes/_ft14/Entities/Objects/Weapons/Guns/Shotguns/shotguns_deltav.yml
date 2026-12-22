@@ -1,0 +1,50 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Objects/Weapons/Guns/Shotguns/shotguns.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: adjutant
+  parent: BaseWeaponShotgun
+  id: WeaponShotgunAdjutant
+  description: Sold as a "riot" shotgun, this shotgun has a special gas-operated mechanism that makes it highly effective for CQC and suppressive fire.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Shotguns/Adjutant.rsi
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Guns/Shotguns/Adjutant.rsi
+  - type: Item
+    size: Large
+    shape: # #Cythisiax Fixed - a Wizden parent now sets a shape; the fork's Large default
+    - 0,0,3,1
+  - type: Gun
+    fireRate: 1.5
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/shotgun.ogg
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/empty.ogg
+  - type: BallisticAmmoProvider
+#    autoCycle: true
+    whitelist:
+      tags:
+      - ShellShotgun
+    capacity: 6
+    proto: ShellShotgun
+    soundInsert:
+      path: /Audio/Weapons/Guns/MagIn/shotgun_insert.ogg
+
+- type: entity
+  name: Kammerer
+  parent: BaseWeaponShotgun
+  id: WeaponShotgunKammererNonLethal #Legacy name
+  description: When an old Remington design meets modern materials, this is the result. A favourite weapon of militia forces throughout many worlds. Uses .50 shotgun shells.
+  suffix: Beanbag
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Shotguns/pump_deltav.rsi # Delta-V
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Guns/Shotguns/pump_deltav.rsi # Delta-V
+  - type: BallisticAmmoProvider
+    capacity: 4
+    proto: ShellShotgunBeanbag

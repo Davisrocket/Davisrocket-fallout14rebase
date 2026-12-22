@@ -1,0 +1,17 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Objects/Devices/Medical/portafib.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: Portafib
+  parent: Defibrillator
+  name: portafib
+  description: Less weight, same great ZZZAP!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Medical/portafib.rsi
+  - type: Item
+    size: Normal
+  - type: PowerCellDraw
+    useCharge: 140
+  - type: StaticPrice
+    price: 100

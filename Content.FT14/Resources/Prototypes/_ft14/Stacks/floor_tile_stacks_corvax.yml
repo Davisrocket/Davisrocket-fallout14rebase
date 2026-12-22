@@ -1,0 +1,26 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Stacks/floor_tile_stacks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: stack
+  id: FloorTilesItemMS13WoodFancy
+  name: f14-stack-floortilesitemms13woodfancy-name
+  spawn: FloorTilesItemMS13WoodFancy
+  maxCount: 30
+
+- type: stack
+  id: FloorTilesItemMS13WoodWide
+  name: f14-stack-floortilesitemms13woodwide-name
+  spawn: FloorTilesItemMS13WoodWide
+  maxCount: 30
+
+- type: stack
+  id: FloorTilesItemMS13WoodMosaic
+  name: f14-stack-floortilesitemms13woodmosaic-name
+  spawn: FloorTilesItemMS13WoodMosaic
+  maxCount: 30
+
+- type: stack
+  id: FloorTilesItemMS13WoodCommon
+  name: f14-stack-floortilesitemms13woodcommon-name
+  spawn: FloorTilesItemMS13WoodCommon
+  maxCount: 30

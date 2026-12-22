@@ -1,0 +1,66 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Stacks/floor_tile_stacks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: stack
+  id: FloorTileRockVault
+  name: f14-stack-floortilerockvault-name
+  spawn: FloorTileItemRockVault
+  maxCount: 30
+  itemSize: 5
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: stack
+  id: FloorTileTechmaint
+  name: f14-stack-floortiletechmaint-name
+  spawn: FloorTileItemTechmaint
+  maxCount: 30
+  itemSize: 5
+
+- type: stack
+  id: FloorTileDirty
+  name: f14-stack-floortiledirty-name
+  spawn: FloorTileItemDirty
+  maxCount: 30
+  itemSize: 5
+
+- type: stack
+  id: FloorTileStackEighties
+  name: f14-stack-floortilestackeighties-name
+  spawn: FloorTileItemEighties
+  maxCount: 30
+  itemSize: 5
+
+- type: stack
+  id: FloorTileStackArcadeBlue2
+  name: f14-stack-floortilestackarcadeblue2-name
+  spawn: FloorTileItemArcadeBlue2
+  maxCount: 30
+  itemSize: 5
+
+- type: stack
+  id: FloorTileElevatorShaft
+  name: f14-stack-floortileelevatorshaft-name
+  spawn: FloorTileItemElevatorShaft
+  maxCount: 30
+  itemSize: 5
+
+- type: stack
+  id: FloorTileMiningDark
+  name: f14-stack-floortileminingdark-name
+  spawn: FloorTileItemMiningDark
+  maxCount: 30
+  itemSize: 5
+
+- type: stack
+  id: FloorTileGrayConcrete
+  name: f14-stack-floortilegrayconcrete-name
+  spawn: FloorTileItemLaundry
+  maxCount: 30
+  itemSize: 5
+
+- type: stack
+  id: FloorTileOldConcrete
+  name: f14-stack-floortileoldconcrete-name
+  spawn: FloorTileItemOldConcrete
+  maxCount: 30
+  itemSize: 5

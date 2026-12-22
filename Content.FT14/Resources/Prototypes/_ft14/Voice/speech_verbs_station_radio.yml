@@ -1,0 +1,8 @@
+# #Cythisiax Added - speechVerb StationRadio, extracted from fallout14 Resources/Prototypes/_Goobstation/Voice/speech_verbs.yml
+# (used by the radio tables/microphones in _ft14/Entities/Structures/Misc/radio.yml).
+
+- type: speechVerb
+  id: StationRadio
+  name: chat-speech-verb-name-station-radio
+  speechVerbStrings:
+  - chat-speech-verb-station-radio-1

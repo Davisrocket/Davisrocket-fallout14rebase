@@ -1,0 +1,64 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Objects/Weapons/Guns/Lever/lever.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: Chester
+  parent: [ BaseWeaponRifle, BaseGunWieldable ]
+  id: WeaponLeverChester
+  description: An improved lever-action rifle designed to fire specialized .45 caliber ammunition for rapid threat removal.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Lever/chester_goob.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-0
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Guns/Lever/chester_goob.rsi
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: MagazineMagnumLeverRifle
+        insertSound: /Audio/Weapons/Guns/MagIn/rifle_load.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/sfrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - MagazineMagnumLeverRifle
+      gun_chamber:
+        name: Chamber
+        priority: 1
+        whitelist:
+          tags:
+          - CartridgeMagnum
+  - type: Gun
+    fireRate: 0.55
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/batrifle.ogg
+  - type: ChamberMagazineAmmoProvider
+    autoCycle: false
+    autoEject: true
+    soundAutoEject:
+      path: /Audio/_ft14/Weapons/Guns/MagOut/garand_eject_goob.ogg
+    soundRack:
+      path: /Audio/Weapons/Guns/Cock/batrifle_cock.ogg
+      params:
+        volume: -3
+    soundBoltClosed:
+      path: /Audio/_ft14/Weapons/Guns/Bolt/lever_bolt_closed_ee.ogg
+      params:
+        volume: -3  
+    soundBoltOpened:
+      path: /Audio/_ft14/Weapons/Guns/Bolt/lever_bolt_opened_ee.ogg
+      params:
+        volume: -3
+  - type: MagazineVisuals
+    magState: mag
+    steps: 1
+    zeroVisible: true
+  - type: Appearance
+  - type: UseDelay
+    delay: 0.2
+  - type: UseDelayBlockShoot

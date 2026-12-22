@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Structures/Wallmount/signs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14SignBase
+  id: NCSignBarRat
+  name: " Wet Rat Bar Sign "
+  description: Hidden away under the bazaar, its the ideal place to discuss secrets or have a drink without being spotted by passing legionnaires or troopers visiting the settlement.
+  suffix: Mapping
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmount/signs_32x32_corvax.rsi
+    state: bar_rat

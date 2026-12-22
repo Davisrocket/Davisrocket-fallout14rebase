@@ -1,0 +1,1156 @@
+#Misfits Add: Construction prototype for FLAGS!!!
+# Uses cloth as the primary obtainable material
+
+# Flags
+- type: construction
+  id: N14FlagWallUS
+  graph: MisfitsFlagUS
+  startNode: start
+  targetNode: flagus
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_us
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallChina
+  graph: MisfitsFlagCH
+  startNode: start
+  targetNode: flagch
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_china
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallCalifornia
+  graph: MisfitsFlagCI
+  startNode: start
+  targetNode: flagci
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_cali
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallArizona
+  graph: MisfitsFlagAZ
+  startNode: start
+  targetNode: flagaz
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_arizona
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallEnclave
+  graph: MisfitsFlagEN
+  startNode: start
+  targetNode: flagen
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_enclave
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallNCR
+  graph: MisfitsFlagNCR
+  startNode: start
+  targetNode: flagncr
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_ncr
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallLegion
+  graph: MisfitsFlagLE
+  startNode: start
+  targetNode: flagle
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_legion
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallRangers
+  graph: MisfitsFlagRG
+  startNode: start
+  targetNode: flagrg
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_rangers
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallWesternBrotherhood
+  graph: MisfitsFlagBOSW
+  startNode: start
+  targetNode: flagbosw
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor2.rsi
+    state: flag_midwest
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+# #Misfits Add - 509th Brotherhood of Steel wall flag recipe
+- type: construction
+  id: MisfitsFlagWallBrotherhoodBonneville509
+  graph: MisfitsFlagBOS509W
+  startNode: start
+  targetNode: flagbos509w
+  # category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_bos509th.rsi
+    state: flag_509th
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+#- type: construction
+#  name: Washington Brotherhood of Steel flag
+#  id: N14FlagWallWashingtonBrotherhood
+#  graph: MisfitsFlagBOSE
+#  startNode: start
+#  targetNode: flagbose
+# category: construction-category-decorations
+#  description: A Washington Brotherhood of Steel flag.
+#  hide: false
+#  icon:
+#    sprite: _ft14/Structures/Wallmounts/walldecor3.rsi
+#    state: flag_washing
+#  objectType: Structure
+#  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallColorado
+  graph: MisfitsFlagCL
+  startNode: start
+  targetNode: flagcl
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_colorado
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14FlagWallDenver
+  graph: MisfitsFlagDE
+  startNode: start
+  targetNode: flagde
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmounts/walldecor_flags.rsi
+    state: flag_denver
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: MisfitsBannerChildrenOfAtom
+  graph: MisfitsFlagSmallCoA
+  startNode: start
+  targetNode: flagbcoas
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/coa_banner_small.rsi
+    state: banner
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: NCFlagWallBazaar
+  graph: DecorationFlagBazaar
+  startNode: start
+  targetNode: FlagBazaar
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmount/flag.rsi
+    state: flag_bazar
+
+- type: construction
+  id: NCFlagWallTown
+  graph: DecorationFlagTown
+  startNode: start
+  targetNode: FlagTown
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmount/flag.rsi
+    state: flag_town
+
+- type: construction
+  id: NCFlagWallMexico
+  graph: DecorationFlagMexico
+  startNode: start
+  targetNode: FlagMexico
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Wallmount/flag.rsi
+    state: flag_mex
+
+# Banners aka big flags
+
+- type: construction
+  id: MisfitsDecorationFlagChildrenOfAtom
+  graph: MisfitsFlagCoA
+  startNode: start
+  targetNode: flagcoa
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/coa_banner_big.rsi
+    state: banner
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14DecorationFlagOasis
+  graph: DecorationFlagOasis
+  startNode: start
+  targetNode: FlagOasis
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/flags.rsi
+    state: oasisflag
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+#- type: construction
+#  name: Washington Brotherhood of Steel flag
+#  id: N14DecorationFlagBrotherhoodWashington
+#  graph: DecorationFlagBrotherhoodWashington
+#  startNode: start
+#  targetNode: FlagBrotherhoodWashington
+# category: construction-category-decorations
+#  description: A red and black flag with a sword surrounded in gears and wings.
+#  hide: false
+#  icon:
+#    sprite: _ft14/Structures/Decoration/flags.rsi
+#    state: wbosflag
+#  objectType: Structure
+#  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14DecorationFlagEnclave
+  graph: DecorationFlagEnclave
+  startNode: start
+  targetNode: FlagEnclave
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/flags.rsi
+    state: enclaveflag
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14DecorationFlagHighvalleyhills
+  graph: DecorationFlagHighvalleyhills
+  startNode: start
+  targetNode: FlagHighvalleyhills
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/flags.rsi
+    state: hvhflag
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14DecorationFlagVaultTecCityCoalition
+  graph: DecorationFlagVaultTecCityCoalition
+  startNode: start
+  targetNode: FlagVaultTecCityCoalition
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/flags.rsi
+    state: vtccflag
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14DecorationFlagKhans
+  graph: DecorationFlagKhans
+  startNode: start
+  targetNode: FlagKhans
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/flags.rsi
+    state: khanflag
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14DecorationFlagChurch
+  graph: DecorationFlagChurch
+  startNode: start
+  targetNode: FlagChurch
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/flags.rsi
+    state: cotc
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: MisfitsDecorationFlagTribe
+  graph: MisfitsFlagTribe
+  startNode: start
+  targetNode: FlagTribe
+  # category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/tribal_banner.rsi
+    state: banner1
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+# #Misfits Add - 509th Brotherhood of Steel standing flag recipe
+# Official lore link to Operation Sun Burst via CCTV eye bot cam: https://www.youtube.com/watch?v=Z0wL6DXIvoc
+- type: construction
+  id: MisfitsDecorationFlagBoSBonneville509
+  graph: MisfitsFlagBOS509
+  startNode: start
+  targetNode: FlagBOS509
+  # category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/bos509thflag.rsi
+    state: bos509thflag
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+
+- type: construction
+  id: MisfitsDecorationFlagNewCanaan
+  graph: DecorationFlagNewCanaan
+  startNode: start
+  targetNode: FlagNewCanaan
+  # category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/newcanaanflag.rsi
+    state: newcanaanflag
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+# signs like left and right wooden ones in mines
+
+- type: construction
+  id: WoodenSign
+  graph: WoodenSign
+  startNode: start
+  targetNode: sign_left
+  hide: false
+  icon:
+    sprite: Objects/Decoration/mines.rsi
+    state: sign_left
+  objectType: Structure
+
+- type: construction
+  id: WoodenSignRight
+  graph: WoodenSign
+  startNode: start
+  targetNode: sign_right
+  hide: false
+  icon:
+    sprite: Objects/Decoration/mines.rsi
+    state: sign_right
+  objectType: Structure
+
+# mineshaft supports
+
+- type: construction
+  id: WoodenSupport
+  graph: WoodenSupports
+  startNode: start
+  targetNode: support
+  hide: false
+  icon:
+    sprite: Objects/Decoration/mines.rsi
+    state: support
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: WoodenSupportBeam
+  graph: WoodenSupports
+  startNode: start
+  targetNode: support_beams
+  hide: false
+  icon:
+    sprite: Objects/Decoration/mines.rsi
+    state: support_beams
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: WoodenSupportWall
+  graph: WoodenSupports
+  startNode: start
+  targetNode: support_wall
+  hide: false
+  icon:
+    sprite: Objects/Decoration/mines.rsi
+    state: support_wall
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: WoodenSupportWallBroken
+  graph: WoodenSupports
+  startNode: start
+  targetNode: support_wall_broken
+  hide: false
+  icon:
+    sprite: Objects/Decoration/mines.rsi
+    state: support_wall_broken
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+# #Cythisiax Added - Crafting menu expansion: wasteland floor decor
+# Wasteland floor/world decor
+
+- type: construction
+  id: N14DecorFloorBrickrubble
+  graph: DecorFloorBrickrubble
+  startNode: start
+  targetNode: brickrubble
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/world.rsi
+    state: brickrubble
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14DecorFloorPallet
+  graph: DecorFloorPallets
+  startNode: start
+  targetNode: pallet
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/world.rsi
+    state: pallet
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14DecorFloorPalletStack
+  graph: DecorFloorPallets
+  startNode: start
+  targetNode: pallet_stack
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/world.rsi
+    state: pallet_stack
+  objectType: Structure
+  placementMode: PlaceFree
+
+# Floor boards (all variants)
+- type: construction
+  id: N14DecorFloorBoard1
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard1
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_ns-1
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard2
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard2
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_ns-2
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard3
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard3
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_ns-3
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard4
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard4
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_ns-4
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard5
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard5
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_ns-5
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard6
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard6
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_ns-6
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard7
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard7
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_we-1
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard8
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard8
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_we-2
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard9
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard9
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_we-3
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard10
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard10
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_we-4
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard11
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard11
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_we-5
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard12
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard12
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_drought_we-6
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard13
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard13
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_ns-1
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard14
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard14
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_ns-2
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard15
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard15
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_ns-3
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard16
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard16
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_ns-4
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard17
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard17
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_ns-5
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard18
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard18
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_ns-6
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard19
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard19
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_we-1
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard20
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard20
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_we-2
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard21
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard21
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_we-3
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard22
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard22
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_we-4
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard23
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard23
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_we-5
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+- type: construction
+  id: N14DecorFloorBoard24
+  graph: DecorFloorBoards
+  startNode: start
+  targetNode: floorboard24
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/cave_decor.rsi
+    state: boards_mammoth_we-6
+  objectType: Structure
+  placementMode: PlaceFree
+  canRotate: true
+
+# #Cythisiax Added - Crafting menu expansion: rebar structure
+- type: construction
+  id: N14WallRebar
+  graph: WallRebar
+  startNode: start
+  targetNode: rebarwall
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/slanted/girder.rsi
+    state: rebar
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+# #Cythisiax Added - Crafting menu expansion: floor torch (mapping variant, not held item)
+- type: construction
+  id: N14Torch
+  graph: TorchFloor
+  startNode: start
+  targetNode: torchfloor
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/torches_corvax.rsi
+    state: torch_lit
+  objectType: Structure
+  placementMode: PlaceFree
+
+# #Cythisiax Added - Crafting menu expansion: rugs and mats (all variants)
+- type: construction
+  id: N14RugMat
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugmat
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: mat_blank
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatWelcome
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugwelcome
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: mat_welcome
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatVulgar1
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugvulgar1
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: mat_vulgar
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatVulgar2
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugvulgar2
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: mat_vulgar_2
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatTown
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugtown
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: mat_town
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatNCR
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugncr
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: mat_ncr
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatBOS
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugbos
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: mat_bos
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatRubberSingle
+  graph: N14Rugs
+  startNode: start
+  targetNode: rubbersingle
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: rubber_single
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatRubber1
+  graph: N14Rugs
+  startNode: start
+  targetNode: rubber1
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: rubber_1
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatRubber2
+  graph: N14Rugs
+  startNode: start
+  targetNode: rubber2
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: rubber_2
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatRubber3
+  graph: N14Rugs
+  startNode: start
+  targetNode: rubber3
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs.rsi
+    state: rubber_3
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugMatRubberLarge
+  graph: N14Rugs
+  startNode: start
+  targetNode: rubberlarge
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs64x64.rsi
+    state: rug_rubber
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugBlue
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugblue
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs64x64.rsi
+    state: rug_blue
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugBlueShag
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugblueshag
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs64x64.rsi
+    state: rug_blue_shag
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugBrownFancy
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugfancy
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs64x64.rsi
+    state: rug_fancy
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugRed
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugred
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs64x64.rsi
+    state: rug_red
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14RugYellow
+  graph: N14Rugs
+  startNode: start
+  targetNode: rugyellow
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/rugs64x64.rsi
+    state: rug_yellow
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+# #Cythisiax Added - Crafting menu expansion: barrels (all variants)
+- type: construction
+  id: N14BlackBarrel
+  graph: N14Barrels
+  startNode: start
+  targetNode: barrelblack
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Storage/barrels.rsi
+    state: black-closed
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14BlueBarrel
+  graph: N14Barrels
+  startNode: start
+  targetNode: barrelblue
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Storage/barrels.rsi
+    state: blue-closed
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14YellowBarrel
+  graph: N14Barrels
+  startNode: start
+  targetNode: barrelyellow
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Storage/barrels.rsi
+    state: yellow-closed
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14BlackBarrelOpen
+  graph: N14Barrels
+  startNode: start
+  targetNode: barrelblackopen
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Storage/barrels.rsi
+    state: black-open
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14BlueBarrelOpen
+  graph: N14Barrels
+  startNode: start
+  targetNode: barrelblueopen
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Storage/barrels.rsi
+    state: blue-open
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14RedBarrelOpen
+  graph: N14Barrels
+  startNode: start
+  targetNode: barrelredopen
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Storage/barrels.rsi
+    state: red-open
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14YellowBarrelOpen
+  graph: N14Barrels
+  startNode: start
+  targetNode: barrelyellowopen
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Storage/barrels.rsi
+    state: yellow-open
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14BlackBarrelFull
+  graph: N14Barrels
+  startNode: start
+  targetNode: barrelblackfull
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Storage/barrels.rsi
+    state: black-full
+  objectType: Structure
+  placementMode: PlaceFree
+
+- type: construction
+  id: N14YellowBarrelFull
+  graph: N14Barrels
+  startNode: start
+  targetNode: barrelyellowfull
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Storage/barrels.rsi
+    state: yellow-full
+  objectType: Structure
+  placementMode: PlaceFree
+
+# #Misfits Add - Hospitaller banner construction
+- type: construction
+  id: MisfitsDecorationFlagHospitaller
+  graph: MisfitsFlagHospitaller
+  startNode: start
+  targetNode: HospitallerFlag
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/hospitaller_flag.rsi
+    state: hospitaller_flag
+  objectType: Structure
+  placementMode: SnapgridCenter

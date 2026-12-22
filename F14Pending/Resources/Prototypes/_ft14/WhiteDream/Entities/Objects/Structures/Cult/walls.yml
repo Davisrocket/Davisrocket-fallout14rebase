@@ -1,0 +1,35 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/WhiteDream/Entities/Objects/Structures/Cult/walls.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: CultGirder
+  parent: Girder
+  name: runed girder
+  description: Framework made of a strange and shockingly cold metal. It doesn't seem to have any bolts
+  components:
+  - type: Construction
+    graph: CultGirder
+    node: girder
+  - type: Sprite
+    sprite: _ft14/WhiteDream/BloodCult/Entities/Structures/cult_girder_ee.rsi
+    state: icon
+  - type: Destructible
+    f14Thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 200
+      behaviors: #excess damage, don't spawn entities.
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger: !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak

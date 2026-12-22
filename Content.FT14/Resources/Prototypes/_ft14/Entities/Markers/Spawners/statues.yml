@@ -1,0 +1,16 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Markers/Spawners/statues.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: Sophia Spawner
+  id: SophicScribeSpawner
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    layers:
+      - state: green
+  - type: ConditionalSpawner
+# pending-ref:     prototypes:
+    prototypes: [] # pending-ref-new
+# pending-ref:       - SophicScribe

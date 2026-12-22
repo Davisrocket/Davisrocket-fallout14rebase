@@ -1,0 +1,8 @@
+- type: species
+  id: Zetan
+  name: species-name-zetan
+  roundStart: false
+  prototype: N14BaseMobZetan
+  dollPrototype: F14AppearanceZetan
+  skinColoration: HumanToned
+

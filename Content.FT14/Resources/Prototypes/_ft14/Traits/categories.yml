@@ -1,0 +1,50 @@
+# #Misfits Add - Pets perk tree top-level category for the character creation screen
+
+- type: traitCategory
+  id: Pets
+  name: trait-category-pets # #Cythisiax Added - Wizden's TraitCategory takes a LocId name; empty fails validation
+  root: true
+  # #Cythisiax Added - pet size subcategories; the Pets tab renders one tree branch per size
+  # and enforces separate caps (1 large / 2 medium / 3 small / 3 total) on its own point pool.
+  subCategories:
+    - PetsSmall
+    - PetsMedium
+    - PetsLarge
+
+- type: traitCategory
+  id: PetsSmall
+  name: trait-category-pets-small # #Cythisiax Added - Wizden's TraitCategory takes a LocId name; empty fails validation
+
+- type: traitCategory
+  id: PetsMedium
+  name: trait-category-pets-medium # #Cythisiax Added - Wizden's TraitCategory takes a LocId name; empty fails validation
+
+- type: traitCategory
+  id: PetsLarge
+  name: trait-category-pets-large # #Cythisiax Added - Wizden's TraitCategory takes a LocId name; empty fails validation
+
+# #Cythisiax Added - the EE trait categories the fork's traits use (no point caps, so they are unlimited like in EE)
+- type: traitCategory
+  id: Physical
+  name: trait-category-physical
+
+- type: traitCategory
+  id: Mental
+  name: trait-category-mental
+
+- type: traitCategory
+  id: Speech
+  name: trait-category-speech-ee
+
+- type: traitCategory
+  id: Auditory
+  name: trait-category-auditory
+
+- type: traitCategory
+  id: Visual
+  name: trait-category-visual
+
+# #Cythisiax Added - roundstart prosthetics (Traits/prosthetics.yml)
+- type: traitCategory
+  id: Prosthetics
+  name: trait-category-prosthetics

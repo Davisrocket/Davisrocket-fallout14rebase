@@ -1,0 +1,95 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Loadouts/satchel.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackSatchelTrekker
+  dummyEntity: N14ClothingBackpackSatchelTrekker
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDoctor
+        - Overseer
+        - VaultDweller
+        - VaultSecurity
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingBackpackSatchelTrekker
+  items:
+    - N14ClothingBackpackSatchelTrekker
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackSatchelExplorer
+  dummyEntity: N14ClothingBackpackSatchelExplorer
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - VaultDoctor
+        - Overseer
+        - VaultDweller
+        - VaultSecurity
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingBackpackSatchelExplorer
+  items:
+    - N14ClothingBackpackSatchelExplorer
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackSatchelTribal
+  dummyEntity: N14ClothingBackpackSatchelTribal
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRPrisoner
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingBackpackSatchelTribal
+  items:
+    - N14ClothingBackpackSatchelTribal
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ClothingBackpackSatchelMilitary
+  dummyEntity: N14ClothingBackpackSatchelMilitary
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRPrisoner
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Vault
+      inverted: true
+- type: f14LoadoutGear
+  id: N14ClothingBackpackSatchelMilitary
+  items:
+    - N14ClothingBackpackSatchelMilitary
+  exclusive: true
+  customName: false
+  customDescription: false
+  customColorTint: true
+  functions:
+    - !type:F14LoadoutFiledStorage {}

@@ -1,0 +1,51 @@
+- type: entity
+  parent: N14BlueprintBase
+  id: MisfitsBlueprintNewCanaanReligious
+  name: Religious Items Blueprint
+  description: Patterns for bibles, crucifixes, robes and candles.
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - MisfitsBPNewCanaanBible
+    - MisfitsBPNewCanaanCrucifix
+    - MisfitsBPNewCanaanCrucifixGold
+    - MisfitsBPNewCanaanScapular
+    - MisfitsBPNewCanaanPriestRobes
+    - MisfitsBPNewCanaanNunRobe
+    - MisfitsBPNewCanaanMagicCandles
+    - MisfitsBPNewCanaanUrn
+    - MisfitsBPNewCanaanChaplainStole
+    - MisfitsBPNewCanaanChaplainHoodie
+    - MisfitsBPNewCanaanChaplainHood
+    - MisfitsBPNewCanaanMonasticRobeDark
+    - MisfitsBPNewCanaanMonasticRobeLight
+
+- type: entity
+  parent: N14BlueprintBase
+  id: MisfitsBlueprintNewCanaanBlessings
+  name: Blessing Books Blueprint
+  description: How to bind the books of blessing. Each book needs a gold crucifix and offerings from the wasteland.
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - MisfitsBPNewCanaanBookSuffering
+    - MisfitsBPNewCanaanBookPurification
+    - MisfitsBPNewCanaanBookSolomon
+    - MisfitsBPNewCanaanBookWatchman
+
+- type: entity
+  parent: N14BlueprintBase
+  id: MisfitsBlueprintNewCanaan
+  name: New Canaanite Blueprint
+  description: Patterns for New Canaanite vests, shemaghs, riot gear and holsters.
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - MisfitsBPNewCanaanLeatherVest
+    - MisfitsBPNewCanaanShemagh
+    - MisfitsBPNewCanaanShemaghMask
+    - MisfitsBPNewCanaanPoliceVest
+    - MisfitsBPNewCanaanRiot_duster
+    - MisfitsBPNewCanaanRiot_helm
+    - MisfitsBPNewCanaanRiot_gasmask
+    - MisfitsBPNewCanaanHolster

@@ -1,0 +1,46 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Objects/Specific/Fishing/fishingspots.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# SPDX-FileCopyrightText: 2025 Aidenkrz <aiden@djkraz.com>
+# SPDX-FileCopyrightText: 2025 GoobBot <uristmchands@proton.me>
+# SPDX-FileCopyrightText: 2025 Roudenn <romabond091@gmail.com>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+- type: entity
+  id: BaseFishingSpot
+  name: suspicious waves
+  description: Something is floating here...
+  placement:
+    mode: SnapgridCenter
+  components:
+# pending-ref:   - type: FishingSpot
+# pending-ref:     fishList: !type:NestedSelector
+# pending-ref:       tableId: WaterFishingLootTable
+# pending-ref:     fishDefaultTimer: 25.0
+# pending-ref:     fishTimerVariety: 15.0
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        layer:
+        - ItemMask
+        mask:
+        - HighImpassable
+        density: 1000
+        hard: false
+  - type: Transform
+    anchored: true
+    noRot: true
+  - type: Clickable
+  - type: InteractionOutline
+  # TODO: change visuals when it's active
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Fishing/fishing_spot_goob.rsi
+    state: water
+  - type: Icon
+    sprite: _ft14/Objects/Specific/Fishing/fishing_spot_goob.rsi
+    state: water

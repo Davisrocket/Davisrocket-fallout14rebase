@@ -1,0 +1,25 @@
+# #Cythisiax Added - things players keep in their saved bunkers on live that the port has no prototype for (checked
+# against every live save on 2026-12-21). One unknown id stops the whole bunker from opening, so each needs a line here.
+# Old id: new id (empty = delete). Take a deleting line out when the thing is ported.
+
+F14Mannequin: Mannequin                # same slots, so the clothes on it stay
+FishingRodGolden: FishingRod
+FishingRodMakeshift: FishingRod
+Wakizashi: Katana
+SignOpenOn1: N14SignOpenOn1
+ClothingBackpackDuffelSyndicateOperative: ClothingBackpackDuffelSyndicate
+LunchboxServiceFilledRandom: LunchboxGeneric
+MedicalBiofabMachineBoard: BiofabricatorMachineCircuitboard
+PlushieGrey: PlushieXeno
+PlushieMothRandom: PlushieMoth
+MisfitsFoodKebabSlice: N14CookedFoodMeatKebab
+FoodMothPizzaFirecrackerSlice: FoodMothPizzaFiveCheeseSlice
+RP14FloraProduceapple: FoodApple
+RP14FloraProduceglowingfungus: N14FloraProduceWildCaveFungus
+RP14FloraProducestarlightberries: N14FloraProduceWildStarlightBerries
+RP14FloraProducefirecrackerberries: N14FloraProduceWildStarlightBerries
+
+ToggleNightVision:                     # the action button saved inside goggles, the port's goggles make their own
+OperatingTableCircuitboard:            # the port builds operating tables without a board
+ReverseEngineeringMachineCircuitboard: # fork ReverseEngineering not ported
+RP14FloraProducepinecone:

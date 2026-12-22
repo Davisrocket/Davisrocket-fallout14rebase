@@ -1,0 +1,15 @@
+# #Cythisiax Added - from fork Resources/Prototypes/_Misfits/Recipes/Construction/meatspike.yml
+# Renamed from MeatSpike, which is Wizden's graph at a different cost
+- type: constructionGraph
+  id: N14MeatSpike
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: MeatSpikeEnd
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+  - node: MeatSpikeEnd
+    entity: N14KitchenSpike

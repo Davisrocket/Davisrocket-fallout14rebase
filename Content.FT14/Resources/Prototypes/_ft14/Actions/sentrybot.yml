@@ -1,0 +1,25 @@
+# Sentry Bot missile launch world-target action.
+# Fires an N14ProjectileMissile at the targeted location with a warning popup.
+# Granted automatically by SentryBotMissileLauncherSystem on chassis init.
+
+- type: entity
+  id: ActionSentryBotMissileLaunch
+  name: Launch Missile
+  description: Launch a missile at the targeted location. Nearby entities receive a warning.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 10
+    itemIconStyle: BigAction
+    raiseOnUser: true
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Weapons/Guns/Heavy/missilelauncher.rsi
+      state: base
+      map: [enum.ActionVisuals.Icon]
+  - type: WorldTargetAction
+    event: !type:SentryBotMissileLaunchEvent
+  - type: TargetAction
+    range: 20
+    checkCanAccess: false
+  parent: BaseAction

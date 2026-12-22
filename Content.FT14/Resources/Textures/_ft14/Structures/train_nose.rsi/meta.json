@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "license": "CC-BY-NC-SA-3.0",
+    "copyright": "#Cythisiax Added - train nose made from the MS13 rust metal wall (Kill_Me_I_Noobs and Peptide90) cut to the diagonal wall shape by erhardsteinhauer",
+    "states": [
+        {
+            "name": "nose"
+        }
+    ]
+}

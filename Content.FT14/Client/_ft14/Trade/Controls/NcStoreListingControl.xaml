@@ -1,0 +1,67 @@
+<!-- #Cythisiax Changed - moved to the shared theme colours -->
+<PanelContainer x:Class="Content.Client._ft14.Trade.Controls.NcStoreListingControl" StyleClasses="ThemeRaised" xmlns="https://spacestation14.io"
+                xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                xmlns:graphics="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                xmlns:controls="clr-namespace:Content.Client._ft14.Trade.Controls"
+                HorizontalExpand="True"
+                Margin="0">
+
+    <BoxContainer Orientation="Vertical"
+                  SeparationOverride="0"
+                  HorizontalExpand="True">
+
+        <Label Name="TitleLabel"
+               StyleClasses="LabelHeading"
+               ClipText="True"
+               HorizontalExpand="True"
+               Margin="2 0 2 2"/>
+
+        <PanelContainer StyleClasses="ThemeDivider" Name="TitleDivider"
+                        HorizontalExpand="True"
+                        MinSize="0 1"
+                        Margin="0">
+        </PanelContainer>
+
+        <BoxContainer Orientation="Horizontal"
+                      SeparationOverride="0"
+                      HorizontalExpand="True"
+                      Margin="0">
+
+            <PanelContainer Name="IconSlotBackground"
+                            MinSize="96 96"
+                            MaxSize="96 96"
+                            Margin="0 0 4 0">
+                <EntityPrototypeView Name="IconView"
+                                     HorizontalAlignment="Center"
+                                     VerticalAlignment="Top"
+                                     Margin="2"/>
+            </PanelContainer>
+
+            <PanelContainer StyleClasses="ThemeDivider" Name="IconDivider"
+                            MinSize="1 0"
+                            VerticalExpand="True"
+                            Margin="0 0 0 0">
+            </PanelContainer>
+
+            <controls:NcListingDescriptionBox Name="DescriptionBox"
+                                      HorizontalExpand="True"
+                                      VerticalExpand="True"
+                                      Margin="2 0 0 0"/>
+
+            <BoxContainer Orientation="Vertical"
+                          SeparationOverride="4"
+                          HorizontalExpand="False"
+                          MinWidth="96"
+                          Margin="0 0 0 0">
+
+                <controls:NcListingQuantityControl Name="QtyControl" />
+
+                <controls:NcListingPriceButtonControl Name="PriceButton" />
+
+                <controls:NcListingStockInfoControl Name="StockInfo" />
+            </BoxContainer>
+
+        </BoxContainer>
+
+    </BoxContainer>
+</PanelContainer>

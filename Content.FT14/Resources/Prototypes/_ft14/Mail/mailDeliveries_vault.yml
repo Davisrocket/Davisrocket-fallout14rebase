@@ -1,0 +1,136 @@
+# #Cythisiax Edited - fork mailDeliveryPool (job-weighted) flattened to one Wizden entityTable; job weighting not ported, max weight per mail kept.
+# Vault mail pool
+- type: entityTable
+  id: VaultMailDeliveryTable
+  table: !type:GroupSelector
+    children:
+    - id: MailVaultSecurityMeds
+      weight: 2.0
+    - id: MailVaultDwellerOutfit
+      weight: 1.5
+    - id: MailVaultDoctorCombatMedkit
+      weight: 1.0
+    - id: MailVaultDoctorGrenadeKit
+      weight: 1.0
+    - id: MailVaultDoctorStims
+      weight: 1.0
+    - id: MailVaultDoctorSupplies
+      weight: 1.0
+    - id: MailVaultDoctorSurgicalSupplies
+      weight: 1.0
+    - id: MailVaultEngineerWelder
+      weight: 1.0
+    - id: MailVaultPills
+      weight: 1.0
+    - id: MailVaultCargoToolbox
+      weight: 0.8
+    - id: MailVaultCourierCaps
+      weight: 0.8
+    - id: MailVaultDoctorCateye
+      weight: 0.8
+    - id: MailVaultDoctorStimkit
+      weight: 0.8
+    - id: MailVaultDwellerJoints
+      weight: 0.8
+    - id: MailVaultEngineerBelt
+      weight: 0.8
+    - id: MailVaultEngineerGoggles
+      weight: 0.8
+    - id: MailVaultEngineerSatchel
+      weight: 0.8
+    - id: MailVaultMedSupply
+      weight: 0.8
+    - id: MailVaultSecurityFlashbang
+      weight: 0.8
+    - id: MailVaultSecurityTearGas
+      weight: 0.8
+    - id: MailVaultSecuritySword
+      weight: 0.7
+    - id: MailVaultCargoCaps
+      weight: 0.6
+    - id: MailVaultEngineerBeret
+      weight: 0.6
+    - id: MailVaultPreWarMoney
+      weight: 0.6
+    - id: MailVaultSalvageGloves
+      weight: 0.6
+    - id: MailVaultSalvageRadX
+      weight: 0.6
+    - id: MailVaultCargoDuffel
+      weight: 0.5
+    - id: MailVaultCigars
+      weight: 0.5
+    - id: MailVaultCourierBinoculars
+      weight: 0.5
+    - id: MailVaultCourierSatchel
+      weight: 0.5
+    - id: MailVaultDoctorControlled
+      weight: 0.5
+    - id: MailVaultDoctorParamedicOutfit
+      weight: 0.5
+    - id: MailVaultDoctorRadAway
+      weight: 0.5
+    - id: MailVaultDoctorUltraStimpak
+      weight: 0.5
+    - id: MailVaultEngineerJumpsuit
+      weight: 0.5
+    - id: MailVaultFortuneCookies
+      weight: 0.5
+    - id: MailVaultPlushie
+      weight: 0.5
+    - id: MailVaultSalvageDuffel
+      weight: 0.5
+    - id: MailVaultScarf
+      weight: 0.5
+    - id: MailVaultCargoCaravanSuit
+      weight: 0.4
+    - id: MailVaultCargoWinterBoots
+      weight: 0.4
+    - id: MailVaultCargoWinterCoat
+      weight: 0.4
+    - id: MailVaultOverseerJusticeSet
+      weight: 0.4
+    - id: MailVaultSalvageMachete
+      weight: 0.4
+    - id: MailVaultSecurityEMP
+      weight: 0.4
+    - id: MailVaultSecurityPoliceUniform
+      weight: 0.4
+    - id: MailVaultVodka
+      weight: 0.4
+    - id: MailVaultWine
+      weight: 0.4
+    - id: MailVaultWizardRobes
+      weight: 0.4
+    - id: MailVaultBirthdayCake
+      weight: 0.3
+    - id: MailVaultCargoMantle
+      weight: 0.3
+    - id: MailVaultCourierRevolver
+      weight: 0.3
+    - id: MailVaultDwellerCostume
+      weight: 0.3
+    - id: MailVaultDwellerPirateSet
+      weight: 0.3
+    - id: MailVaultDwellerWitchSet
+      weight: 0.2
+    - id: MailVaultEngineerCircuitry
+      weight: 0.2
+    - id: MailVaultEngineerJawsOfLife
+      weight: 0.2
+    - id: MailVaultOverseerNocturine
+      weight: 0.2
+    - id: MailVaultCargoShotgun
+      weight: 0.15
+    - id: MailVaultEngineerPowerDrill
+      weight: 0.1
+    - id: MailVaultSecurityDonuts
+      weight: 0.1
+    - id: MailVaultDwellerPipboy
+      weight: 0.05
+    - id: MailVaultFireBomb
+      weight: 0.05
+    - id: MailVaultOverseerPlasmaRifle
+      weight: 0.01
+    - id: MailVaultSecurityPlasmaDefender
+      weight: 0.01

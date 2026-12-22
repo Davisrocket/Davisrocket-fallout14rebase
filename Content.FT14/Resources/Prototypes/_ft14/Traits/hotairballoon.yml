@@ -1,0 +1,12 @@
+# #Misfits Add - Balloonist perk: unlocks flying hot air balloons (shares the aircraft pilot marker).
+- type: trait
+  id: N14BalloonPilotPerk  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14BalloonPilotPerk
+  description: trait-description-N14BalloonPilotPerk
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: VertibirdPilotPerk
+      removeExisting: false
+  cost: -6
+  category: Mental

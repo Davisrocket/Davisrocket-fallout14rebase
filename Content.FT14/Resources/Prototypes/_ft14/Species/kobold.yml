@@ -1,0 +1,21 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Shitmed/Species/kobold.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: species
+  id: Kobold
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - MaleReptilian
+  - FemaleReptilian
+  - MaleReptilian
+  voices:
+  - MaleReptilian
+  - FemaleReptilian
+  name: species-name-kobold
+  roundStart: false # sad...
+  prototype: MobKobold
+#   sprites: MobKoboldSprites # #Cythisiax Commented - not a Wizden species field (fork-only); Wizden ignores it
+  dollPrototype: MobKoboldDummy
+  skinColoration: Hues
+  defaultSkinTone: "#9a7c5a"
+#   markingLimits: MobKoboldMarkingLimits # #Cythisiax Commented - not a Wizden species field (fork-only); Wizden ignores it

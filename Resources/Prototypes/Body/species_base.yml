@@ -1,0 +1,291 @@
+- type: entity
+  abstract: true
+  parent: BaseSpeciesMobNoCrawl
+  id: BaseSpeciesMob
+  components:
+  - type: Crawler
+
+- type: entity
+  abstract: true
+  parent:
+  - BaseMob
+  - MobCombat
+  - MobDamageable
+  - MobPolymorphable
+  - StripableInventoryBase
+  - BaseSpeciesAppearance
+  id: BaseSpeciesMobNoCrawl
+  save: false
+  components:
+  - type: F14SurgeryContaminable # #Cythisiax Added - dirty surgery can give this patient sepsis
+  # #Cythisiax Fixed - fork speed came from the leg parts (3 walk, 5 sprint). Without it players ran at Wizden's 2.5/4.5 and every NPC outran them
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 5
+  # #Cythisiax Fixed - fork parity: every species knows English. Without it players had no language component and understood everything.
+  - type: LanguageKnowledge
+    speaks:
+    - English
+    understands:
+    - English
+  # #Cythisiax Added - fork parity: fireman carry (Carriable)
+  - type: Carriable
+  # #Cythisiax Added - surgery: every species can be operated on
+  - type: F14SurgeryTarget
+  - type: DamageVisuals
+    thresholds: [ 10, 20, 30, 50, 70, 100 ]
+    targetLayers:
+    - "enum.HumanoidVisualLayers.Chest"
+    - "enum.HumanoidVisualLayers.Head"
+    - "enum.HumanoidVisualLayers.LArm"
+    - "enum.HumanoidVisualLayers.LLeg"
+    - "enum.HumanoidVisualLayers.RArm"
+    - "enum.HumanoidVisualLayers.RLeg"
+    damageOverlayGroups:
+      Brute:
+        sprite: Mobs/Effects/brute_damage.rsi
+        color: "#FF0000"
+      Burn:
+        sprite: Mobs/Effects/burn_damage.rsi
+  - type: StatusIcon
+    bounds: -0.5,-0.5,0.5,0.5
+  - type: JobStatus
+  - type: RotationVisuals
+    defaultRotation: 90
+    horizontalRotation: 90
+  - type: HumanoidProfile
+  - type: TypingIndicator
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      60: 0.7
+      80: 0.5
+  - type: Fixtures
+    fixtures: # TODO: This needs a second fixture just for mob collisions.
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 185
+        restitution: 0.0
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: FloorOcclusion
+  - type: RangedDamageSound
+    soundGroups:
+      Brute:
+        collection:
+          MeatBulletImpact
+    soundTypes:
+      Heat:
+        collection:
+          MeatLaserImpact
+  - type: Reactive
+    groups:
+      Flammable: [ Touch ]
+      Extinguish: [ Touch ]
+      Acidic: [Touch, Ingestion]
+    reactions:
+    - reagents: [ Water, Holywater, SpaceCleaner ]
+      methods: [Touch]
+      effects:
+      - !type:WashCreamPie
+  - type: StatusEffects
+    allowed:
+    - Electrocution
+    - Pacified
+    - Flashed
+    - Adrenaline
+  - type: Identity
+  - type: IdExaminable
+  - type: Internals
+  - type: FloatingVisuals
+  - type: Climbing
+  - type: Cuffable
+  - type: Ensnareable
+    sprite: Objects/Misc/ensnare.rsi
+    state: icon
+  - type: AnimationPlayer
+  - type: Buckle
+  - type: CombatMode
+    canDisarm: true
+  - type: MeleeWeapon
+    soundHit:
+      collection: Punch
+    angle: 30
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 5
+  - type: SleepEmitSound
+  - type: SSDIndicator
+  - type: StandingState
+  - type: Dna
+  - type: MindContainer
+  - type: MindExaminable
+  - type: CanEnterCryostorage
+  - type: InteractionPopup
+    successChance: 1
+    interactSuccessString: hugging-success-generic
+    interactSuccessSound: /Audio/Effects/thudswoosh.ogg
+    messagePerceivedByOthers: hugging-success-generic-others
+  - type: CanHostGuardian
+  - type: NpcFactionMember
+    factions:
+    - NanoTrasen
+  - type: CreamPied
+    sprite:
+      sprite: Effects/creampie.rsi
+      state: creampie_human
+  - type: ParcelWrapOverride
+    parcelPrototype: WrappedParcelHumanoid
+    wrapDelay: 5
+  - type: Stripping
+  - type: UserInterface
+    interfaces:
+      enum.HumanoidMarkingModifierKey.Key:
+        type: HumanoidMarkingModifierBoundUserInterface
+      enum.StrippingUiKey.Key:
+        type: StrippableBoundUserInterface
+  - type: Puller
+  - type: Speech
+    speechSounds: Alto
+  - type: DamageForceSay
+  - type: Vocal
+    emoteSounds: MaleHuman
+  - type: Emoting
+  - type: BodyEmotes
+    soundsId: GeneralBodyEmotes
+  - type: Grammar
+    attributes:
+      proper: true
+  - type: MobPrice
+    price: 1500 # Kidnapping a living person and selling them for cred is a good move.
+    deathPenalty: 0.01 # However they really ought to be living and intact, otherwise they're worth 100x less.
+  - type: RandomPrice
+    maxRandomPrice: 20000
+  - type: KillTracker
+    killState: Dead
+  - type: Tag
+    tags:
+    - CanPilot
+    - FootstepSound
+    - DoorBumpOpener
+    - AnomalyHost
+
+- type: entity
+  abstract: true
+  parent:
+  - MobBloodstream
+  - MobRespirator
+  - MobAtmosStandard
+  - MobFlammable
+  - BaseSpeciesMobNoCrawl
+  - BaseMobDestructible
+  - BaseHungerThirstSlowdown
+  id: BaseSpeciesMobOrganicNoCrawl
+  save: false
+  components:
+  - type: Satiation
+    satiations:
+      Hunger:
+        prototype: F14BaseMobHumanHunger # #Cythisiax Edited - fork human rates (hunger 0.004, thirst 0.02), was NormalSatiationHunger (0.0167 -> 4x faster)
+      Thirst:
+        prototype: F14BaseMobHumanThirst # #Cythisiax Edited - fork human thirst 0.02, was NormalSatiationThirst (0.1, 5x faster)
+  # #Cythisiax Added - fork starvation/dehydration damage (Starvation/Dehydration 0.15 at Starving/Parched or below, recovery -0.30/-0.30 once Okay)
+  - type: SatiationDamage
+    satiations:
+      Hunger:
+        thresholds:
+          Dead:
+            types:
+              Starvation: 0.15
+          Starving:
+            types:
+              Starvation: 0.15
+          Okay:
+            types:
+              Starvation: -0.30
+          Overfed:
+            types:
+              Starvation: -0.30
+      Thirst:
+        thresholds:
+          Dead:
+            types:
+              Dehydration: 0.15
+          Parched:
+            types:
+              Dehydration: 0.15
+          Okay:
+            types:
+              Dehydration: -0.30
+  - type: Barotrauma
+    damage:
+      types:
+        Blunt: 0.50
+        Heat: 0.1
+  - type: Mutatable # #Cythisiax Fixed - fork BaseMobSpeciesOrganic had Mutatable; without it genetics could not scan any species mob (CanMutate false)
+  # #Cythisiax Fixed - match fork passive regen: capped at 20 total damage, Brute group -0.07 split across types (was Wizden per-type -0.05 x3, no cap)
+  - type: PassiveDamage
+    allowedStates:
+    - Alive
+    damageCap: 20
+    damage:
+      types:
+        Heat: -0.07
+        # #Cythisiax Fixed - Brute -0.07 spelled out per type, damage groups are ignored here so bruises never healed on their own
+        Blunt: -0.0234
+        Slash: -0.0233
+        Piercing: -0.0233
+  - type: Fingerprint
+  - type: Blindable
+  - type: Temperature
+  - type: TemperatureDamage
+    heatDamageThreshold: 325
+    coldDamageThreshold: 260
+    coldDamage:
+      types:
+        Cold: 0 # #Cythisiax Edited - fork disables temperature damage (was 0.1)
+    heatDamage:
+      types:
+        Heat: 0 # #Cythisiax Edited - fork disables temperature damage (was 1.5); thresholds now fork 325/260, were 316.15/273.15
+  - type: TemperatureSpeed
+    thresholds:
+      293: 0.8 # #Cythisiax Edited - fork 0.8, was 0.9
+      280: 0.6 # #Cythisiax Edited - fork 0.6, was 0.8
+      260: 0.4 # #Cythisiax Edited - fork 0.4, was 0.7
+  - type: ThermalRegulator
+    metabolismHeat: 800
+    radiatedHeat: 100
+    implicitHeatRegulation: 500
+    sweatHeatRegulation: 2000
+    shiveringHeatRegulation: 2000
+    normalBodyTemperature: 310.15
+    thermalRegulationTemperatureThreshold: 0 # #Cythisiax Edited - fork always regulates (sweat/shiver without the early return), was 2
+  - type: Perishable
+  - type: Butcherable
+    spawned:
+    - id: FoodMeat
+      amount: 5
+  - type: Respirator
+    damage:
+      types:
+        Asphyxiation: 1.0
+    damageRecovery:
+      types:
+        Asphyxiation: -1.0
+  - type: FireVisuals
+    alternateState: Standing
+  - type: StunVisuals
+
+- type: entity
+  abstract: true
+  parent:
+  - BaseSpeciesMobOrganicNoCrawl
+  id: BaseSpeciesMobOrganic
+  save: false
+  components:
+  - type: Crawler

@@ -1,0 +1,45 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Walls/girders.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: ClockworkGirder
+  parent: ReinforcedGirder
+  name: wall gear
+  description: A large gear with mounting brackets for additional plating; This could be made into a wall with more brass plating.
+  components:
+    - type: Sprite
+      sprite: _ft14/Structures/Walls/clock_ee.rsi
+      state: wall_gear
+    - type: Construction
+      graph: ClockworkGirder
+      node: clockGirder
+    - type: StaticPrice # #Cythisiax Fixed - worth at least what breaking it drops (plasteel, brass, rods: ~106);
+      price: 110        # the clock wall built from it is priced above it
+    - type: Destructible
+      f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+        - trigger:
+            !type:DamageTrigger
+            damage: 200
+          behaviors:
+            - !type:DoActsBehavior
+              acts: [ "Destruction" ]
+            - !type:PlaySoundBehavior
+              sound:
+                collection: MetalBreak
+        - trigger:
+            !type:DamageTrigger
+            damage: 50
+          behaviors:
+            - !type:SpawnEntitiesBehavior
+              spawn:
+                SheetBrass1:
+                  min: 1
+                  max: 2
+                PartRodMetal1:
+                  min: 1
+                  max: 2
+            - !type:DoActsBehavior
+              acts: [ "Destruction" ]
+            - !type:PlaySoundBehavior
+              sound:
+                collection: MetalBreak

@@ -1,0 +1,23 @@
+name: Check Merge Conflicts
+
+# #Cythisiax Edited - was pull_request_target, which public repos block. A push to master is what makes PRs conflict,
+# and the action checks every open PR from there
+on:
+  push:
+    branches: [ master ]
+  workflow_dispatch:
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write # changes label
+      issues: write # writes comment
+    steps:
+      - name: Check for Merge Conflicts
+        uses: eps1lon/actions-label-merge-conflict@v3.0.0
+        with:
+          dirtyLabel: "S: Merge Conflict"
+          repoToken: "${{ secrets.GITHUB_TOKEN }}"
+          commentOnDirty: "This pull request has conflicts, please resolve those before we can evaluate the pull request."

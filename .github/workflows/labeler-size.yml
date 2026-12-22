@@ -1,0 +1,29 @@
+name: "Labels: Size"
+
+# #Cythisiax Edited - pull_request instead of pull_request_target (blocked on public repos), so only PRs from
+# branches in this repo get labelled
+on: [ pull_request ]
+
+jobs:
+  label:
+    if: github.event.pull_request.head.repo.full_name == github.repository # #Cythisiax Added - fork PRs get a read only token
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write # #Cythisiax Added - creates the labels the first time
+    steps:
+      - name: size-label
+        uses: "pascalgn/size-label-action@v0.5.5"
+        env:
+          GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
+        with:
+          # Custom size configuration
+          sizes: >
+            {
+              "0": "XS",
+              "10": "S",
+              "100": "M",
+              "1000": "L",
+              "5000": "XL"
+            }

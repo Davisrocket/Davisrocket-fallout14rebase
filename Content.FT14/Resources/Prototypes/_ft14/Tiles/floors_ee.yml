@@ -1,0 +1,402 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Tiles/floors.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: tile
+  id: FloorCaveDrought
+  name: tiles-cave-drought
+  sprite: /Textures/_ft14/Tiles/cavedrought.png
+  variants: 8
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Space
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: true # #Cythisiax Added - outdoor drought dirt accepts weather and sun shadows
+
+- type: tile
+  id: FloorRockVault
+  name: tiles-rock-floor
+  sprite: /Textures/_ft14/Tiles/rock_vault.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepAsteroid
+  itemDrop: FloorTileItemRockVault
+  heatCapacity: 10000
+  tileRipResistance:  400
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: tile
+  id: FloorSteelDiagonal
+  name: tiles-steel-floor-diagonal
+  sprite: /Textures/_ft14/Tiles/steel_diagonal_ee.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemSteel
+  heatCapacity: 10000
+  tileRipResistance: 4500
+
+- type: tile
+  id: FloorSteelOffset
+  name: tiles-steel-floor-offset
+  sprite: /Textures/_ft14/Tiles/steel_offset_ee.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemSteel
+  heatCapacity: 10000
+  tileRipResistance: 4500
+
+- type: tile
+  id: FloorWhiteDiagonal
+  name: tiles-white-floor-diagonal
+  sprite: /Textures/_ft14/Tiles/white_diagonal_ee.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemWhite
+  heatCapacity: 10000
+  tileRipResistance: 80
+
+- type: tile
+  id: FloorWhiteOffset
+  name: tiles-white-floor-offset
+  sprite: /Textures/_ft14/Tiles/white_offset_ee.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemWhite
+  heatCapacity: 10000
+  tileRipResistance: 80
+
+- type: tile
+  id: FloorDarkDiagonal
+  name: tiles-dark-floor-diagonal
+  sprite: /Textures/_ft14/Tiles/dark_diagonal_ee.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemDark
+  heatCapacity: 10000
+  tileRipResistance: 100
+
+- type: tile
+  id: FloorDarkOffset
+  name: tiles-dark-floor-offset
+  sprite: /Textures/_ft14/Tiles/dark_offset_ee.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemDark
+  heatCapacity: 10000
+  tileRipResistance: 100
+
+- type: tile
+  id: FloorTechMaint
+  name: tiles-techmaint-floor
+  sprite: /Textures/_ft14/Tiles/tech_maint_ee.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemTechmaint
+  heatCapacity: 10000
+  tileRipResistance: 250
+
+- type: tile
+  id: FloorSteelDirty
+  name: tiles-dirty-steel-floor
+  sprite: /Textures/_ft14/Tiles/steel_dirty_ee.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepPlating
+  itemDrop: FloorTileItemDirty
+  heatCapacity: 10000
+  tileRipResistance: 4500
+
+- type: tile
+  id: FloorElevatorShaft
+  name: tiles-elevator-shaft
+  sprite: /Textures/_ft14/Tiles/elevator_shaft_ee.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemElevatorShaft
+  heatCapacity: 10000
+  tileRipResistance: 4500
+
+- type: tile
+  id: FloorMiningDark
+  name: tiles-mining-dark-tile
+  sprite: /Textures/_ft14/Tiles/mining_floor_dark_ee.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemMiningDark
+  heatCapacity: 10000
+  tileRipResistance: 250
+
+- type: tile
+  id: FloorSteelBurnt
+  name: tiles-steel-floor
+  sprite: /Textures/_ft14/Tiles/steel_burnt_ee.png
+  variants: 2
+  placementVariants:
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemSteel #Same case as FloorSteelDamaged, make it null when possible
+  heatCapacity: 10000
+  tileRipResistance: 175
+
+- type: tile
+  id: FloorGrayConcrete
+  name: tiles-gray-concrete-tile
+  sprite: /Textures/_ft14/Tiles/Planet/Concrete/grayconcrete_ee.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemGrayConcrete
+  heatCapacity: 10000
+  weather: true
+  tileRipResistance: 300
+
+- type: tile
+  id: FloorGrayConcreteMono
+  name: tiles-gray-concrete-slab
+  sprite: /Textures/_ft14/Tiles/Planet/Concrete/grayconcrete_mono_ee.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemGrayConcrete
+  heatCapacity: 10000
+  weather: true
+  tileRipResistance: 300
+
+- type: tile
+  id: FloorGrayConcreteSmooth
+  name: tiles-gray-concrete-smooth
+  sprite: /Textures/_ft14/Tiles/Planet/Concrete/grayconcrete_smooth_ee.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemGrayConcrete
+  heatCapacity: 10000
+  weather: true
+  tileRipResistance: 300
+
+- type: tile
+  id: FloorOldConcrete
+  name: tiles-old-concrete-tile
+  sprite: /Textures/_ft14/Tiles/Planet/Concrete/oldconcrete_ee.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemOldConcrete
+  heatCapacity: 10000
+  weather: true
+  tileRipResistance: 300
+
+- type: tile
+  id: FloorOldConcreteMono
+  name: tiles-old-concrete-slab
+  sprite: /Textures/_ft14/Tiles/Planet/Concrete/oldconcrete_mono_ee.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemOldConcrete
+  heatCapacity: 10000
+  weather: true
+  tileRipResistance: 300
+
+- type: tile
+  id: FloorOldConcreteSmooth
+  name: tiles-old-concrete-smooth
+  sprite: /Textures/_ft14/Tiles/Planet/Concrete/oldconcrete_smooth_ee.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemOldConcrete
+  heatCapacity: 10000
+  weather: true
+  tileRipResistance: 300
+
+- type: tile
+  id: FloorArcadeBlue2
+  name: tiles-blue-arcade-floor
+  sprite: /Textures/Tiles/arcadeblue2.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepCarpet
+  barestepSounds:
+    collection: BarestepCarpet
+  friction: 0.25
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  itemDrop: FloorTileItemArcadeBlue2
+  heatCapacity: 10000
+  tileRipResistance: 75
+
+- type: tile
+  id: FloorEighties
+  name: tiles-eighties-floor
+  sprite: /Textures/Tiles/eighties.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepCarpet
+  barestepSounds:
+    collection: BarestepCarpet
+  friction: 0.25
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  itemDrop: FloorTileItemEighties
+  heatCapacity: 10000
+  tileRipResistance: 75
+
+# Terrain
+- type: tile
+  id: FloorAsphalt
+  name: tiles-asphalt
+  sprite: /Textures/_ft14/Tiles/Planet/Concrete/asphalt_ee.png
+  variants: 10
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  baseTurf: FloorDirt
+  isSubfloor: false
+  footstepSounds:
+    collection: FootstepTile
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorAsteroidSandUnvariantized
+  name: tiles-asteroid-sand
+  sprite: /Textures/_ft14/Tiles/Asteroid/asteroid0_ee.png
+  baseTurf: Space
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: FloorAsteroidIronsandUnvariantized
+  name: tiles-asteroid-ironsand
+  sprite: /Textures/_ft14/Tiles/Asteroid/ironsand0_ee.png
+  baseTurf: Space
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: true

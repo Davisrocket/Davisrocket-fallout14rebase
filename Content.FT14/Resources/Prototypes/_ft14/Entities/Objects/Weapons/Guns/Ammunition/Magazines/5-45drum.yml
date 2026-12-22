@@ -1,0 +1,48 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Objects/Weapons/Guns/Ammunition/Magazines/5-45drum.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: MagazineDrum545Rifle
+  name: "magazine (5.45mm)"
+  parent: BaseMagazineDrum545Rifle
+  components:
+  - type: BallisticAmmoProvider
+    proto: N14Cartridge545Rifle
+
+- type: entity
+  id: BaseMagazineDrum545Rifle
+  name: "magazine drum (5.45mm)"
+  parent: BaseItem
+  abstract: true
+  components:
+  - type: Item
+    size: Normal
+    shape:
+    - 0,0,1,1
+    - 0,1,0,1
+  - type: Tag
+    tags:
+      - MagazineDrum545Rifle
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    whitelist:
+      tags:
+        - N14Cartridge545Rifle
+    proto: N14Cartridge545Rifle
+    capacity: 100
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Sprite
+    netsync: false
+    sprite: _ft14/Objects/Weapons/Guns/Ammunition/Magazines/5.45/ak112drum.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: false
+  - type: Appearance

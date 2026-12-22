@@ -1,0 +1,30 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   - type: loadout
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     id: LoadoutBoS509ElderT51BC
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     dummyEntity: MisfitsClothingOuterPowerArmorBoS509Elder
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     effects:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - !type:PointsCostLoadoutEffect
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):         cost: 16
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - !type:F14JobLoadoutEffect
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):         jobs:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):           - BoSWestElderCommander
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   - type: f14LoadoutGear
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     id: LoadoutBoS509ElderT51BC
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     items:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - MisfitsClothingOuterPowerArmorBoS509Elder
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     exclusive: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   - type: loadout
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     id: LoadoutBoS509HeadPaladinT51BC
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     dummyEntity: MisfitsClothingOuterPowerArmorBoS509HeadPaladin
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     effects:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - !type:PointsCostLoadoutEffect
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):         cost: 16
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - !type:F14JobLoadoutEffect
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):         jobs:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):           - BoSMidPaladinCommander
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   - type: f14LoadoutGear
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     id: LoadoutBoS509HeadPaladinT51BC
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     items:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - MisfitsClothingOuterPowerArmorBoS509HeadPaladin
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     exclusive: true

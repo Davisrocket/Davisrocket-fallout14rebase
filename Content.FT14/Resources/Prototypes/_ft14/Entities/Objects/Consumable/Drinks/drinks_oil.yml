@@ -1,0 +1,57 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Consumable/Drinks/drinks_oil.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: BaseOilJar
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Drinks/oil_jar_nyano.rsi
+    state: icon
+    layers:
+      - state: icon
+        map: ["drinkCanIcon"]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.OpenableVisuals.Opened:
+        drinkCanIcon:
+          true: {state: "icon_open"}
+          false: {state: "icon"}
+
+- type: entity
+  parent: BaseOilJar
+  id: OilJarCorn
+  name: jar of corn oil
+  description: A large tinted glass jar with a simple label of a corn stalk on it.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon
+        map: ["drinkCanIcon"]
+      - state: corn
+  - type: Solution
+    solution:
+        maxVol: 100
+        reagents:
+        - ReagentId: Cornoil
+          Quantity: 100
+
+- type: entity
+  parent: BaseOilJar
+  id: OilJarOlive
+  name: jar of olive oil
+  description: A large tinted glass jar with a simple label of olives on it.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon
+        map: ["drinkCanIcon"]
+      - state: olives
+  - type: Solution
+    solution:
+        maxVol: 100
+        reagents:
+        - ReagentId: OilOlive
+          Quantity: 100

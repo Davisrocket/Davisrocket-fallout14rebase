@@ -1,0 +1,19 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Eyes/goggles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingEyesBase
+  id: ClothingEyesThermalVisionGoggles
+  name: thermal vision goggles
+  description: Thermals in the shape of glasses.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Goggles/thermal_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Goggles/thermal_ee.rsi
+  - type: ThermalVision
+    isEquipment: true
+    pulseTime: 2
+    toggleAction: PulseThermalVision
+  - type: IdentityBlocker
+    coverage: EYES

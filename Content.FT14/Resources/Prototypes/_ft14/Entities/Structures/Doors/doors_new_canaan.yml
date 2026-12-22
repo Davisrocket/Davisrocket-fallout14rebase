@@ -1,0 +1,129 @@
+- type: entity
+  parent: N14DoorWoodSecure
+  id: MisfitsDoorWoodSecureLockedNewCanaanFarm
+  suffix: New Canaan, Locked, Farm
+  components:
+  - type: AccessReader
+    access: [["NewCanaanFarm"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: N14DoorWoodSlanted
+  id: MisfitsDoorWoodSlantedLockedNewCanaanFarm
+  suffix: New Canaan, Locked, Farm
+  components:
+  - type: AccessReader
+    access: [["NewCanaanFarm"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: FenceWoodHighGate
+  id: MisfitsFenceWoodHighGateLockedNewCanaanFarm
+  suffix: New Canaan, Locked, Farm
+  components:
+  - type: AccessReader
+    access: [["NewCanaanFarm"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: N14DoorWoodSecure
+  id: MisfitsDoorWoodSecureLockedNewCanaanChapelBackrooms
+  suffix: New Canaan, Locked, Chapel Backrooms
+  components:
+  - type: AccessReader
+    access: [["NewCanaanChapelBackrooms"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: N14DoorWoodSlanted
+  id: MisfitsDoorWoodSlantedLockedNewCanaanChapelBackrooms
+  suffix: New Canaan, Locked, Chapel Backrooms
+  components:
+  - type: AccessReader
+    access: [["NewCanaanChapelBackrooms"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: FenceWoodHighGate
+  id: MisfitsFenceWoodHighGateLockedNewCanaanChapelBackrooms
+  suffix: New Canaan, Locked, Chapel Backrooms
+  components:
+  - type: AccessReader
+    access: [["NewCanaanChapelBackrooms"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: N14DoorWoodSecure
+  id: MisfitsDoorWoodSecureLockedNewCanaanStorage
+  suffix: New Canaan, Locked, Storage
+  components:
+  - type: AccessReader
+    access: [["NewCanaanStorage"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: N14DoorWoodSlanted
+  id: MisfitsDoorWoodSlantedLockedNewCanaanStorage
+  suffix: New Canaan, Locked, Storage
+  components:
+  - type: AccessReader
+    access: [["NewCanaanStorage"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: FenceWoodHighGate
+  id: MisfitsFenceWoodHighGateLockedNewCanaanStorage
+  suffix: New Canaan, Locked, Storage
+  components:
+  - type: AccessReader
+    access: [["NewCanaanStorage"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: N14DoorWoodSecure
+  id: MisfitsDoorWoodSecureLockedNewCanaanCraftingArea
+  suffix: New Canaan, Locked, Crafting Area
+  components:
+  - type: AccessReader
+    access: [["NewCanaanCraftingArea"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: N14DoorWoodSlanted
+  id: MisfitsDoorWoodSlantedLockedNewCanaanCraftingArea
+  suffix: New Canaan, Locked, Crafting Area
+  components:
+  - type: AccessReader
+    access: [["NewCanaanCraftingArea"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: FenceWoodHighGate
+  id: MisfitsFenceWoodHighGateLockedNewCanaanCraftingArea
+  suffix: New Canaan, Locked, Crafting Area
+  components:
+  - type: AccessReader
+    access: [["NewCanaanCraftingArea"]]
+  - type: Wires
+    layoutId: AirlockService
+
+- type: entity
+  parent: N14DoorSpikedGate
+  id: MisfitsDoorSpikedGateLockedNewCanaan
+  suffix: New Canaan, Locked
+  components:
+  - type: AccessReader
+    access: [["NewCanaanite"]]
+  - type: Wires
+    layoutId: AirlockService

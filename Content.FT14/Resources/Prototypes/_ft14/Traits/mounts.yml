@@ -1,0 +1,21 @@
+# #Misfits Add - Riding perk trait for perk-gated animal mounts.
+- type: trait
+  id: N14RidingPerk  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14RidingPerk
+  description: trait-description-N14RidingPerk
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: RidingPerk
+    removeExisting: false
+  cost: -2
+  category: Physical
+  requirements:
+  - !type:CharacterJobRequirement
+    inverted: true
+    jobs:
+    - EightiesRoadRash
+    - NCRVeteranRanger
+    - NCRFieldRanger
+    - NCRPatrolRanger
+    - NCRRangerMedic

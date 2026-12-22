@@ -1,0 +1,16 @@
+# #Cythisiax Added - short warning puff that shows where mobs burst out (boss fight); the ambush trigger was dropped with procedural maps
+
+# Short lived warning where a mob is about to appear. No physics and no click box so it never blocks or gets clicked.
+- type: entity
+  id: M14ExpeditionAmbushWarning
+  name: rubble burst
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1
+  - type: Sprite
+    drawdepth: Effects
+    noRot: true
+    layers:
+    - sprite: Effects/rockspawn.rsi
+      state: asteroid

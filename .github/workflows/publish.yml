@@ -1,0 +1,80 @@
+# #Cythisiax Edited - replaces Wizden's publish (stable branch, wizards CDN, Discord and RSS) with the Fallout14 pipeline
+name: Publish
+
+concurrency:
+  group: publish
+
+on:
+  workflow_dispatch:
+
+# #Cythisiax Added - GitHub does the heavy build so the game box doesn't have to. It packs the linux server and the
+# client, locks them with BUILD_KEY and leaves them on this run for a day. Nothing goes up as a public release.
+# The panel on host.fallout14.com checks GitHub every 90 seconds. Once this run passes it downloads the files, unlocks
+# them and publishes them to the cdn. If the build breaks here, nothing gets published and the live server is untouched.
+# Then Deploy Published Build or Restart Server in game (F7, Server tab) puts it live.
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+    - name: Make sure the build key is set
+      env:
+        BUILD_KEY: ${{ secrets.BUILD_KEY }}
+      run: |
+        if [ -z "$BUILD_KEY" ]; then echo "BUILD_KEY repo secret is missing, the panel couldn't unlock the build"; exit 1; fi
+
+    - name: Checkout
+      uses: actions/checkout@v7
+      with:
+        submodules: recursive
+
+    - name: Engine tags
+      run: cd RobustToolbox && git fetch --tags --quiet
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v5
+      with:
+        dotnet-version: 10.0.x
+
+    - name: Build
+      run: |
+        dotnet restore
+        dotnet build Content.Packaging --configuration Release --no-restore /m
+
+    - name: Package the linux server and the client
+      run: |
+        dotnet run --project Content.Packaging server --platform linux-x64
+        dotnet run --project Content.Packaging client --no-wipe-release
+        ls -la release
+
+    # #Cythisiax Added - what the host's builder used to read from the repo itself. Its GitHub key can't read this
+    # private repo, so the build carries the engine version, changelog, commit and publish script with it.
+    # The host keeps getting the file name Changelog.yml, the content is our server's changelog
+    - name: Note what the host needs to publish it
+      run: |
+        mkdir -p f14-info
+        ver=$(cd RobustToolbox && git describe --tags --abbrev=0 2>/dev/null | sed 's/^v//')
+        if [ -z "$ver" ]; then ver=$(grep -o '<Version>[^<]*' RobustToolbox/MSBuild/Robust.Engine.Version.props | cut -d'>' -f2); fi
+        echo "$ver" > f14-info/engine-version.txt
+        git rev-parse HEAD > f14-info/commit.txt
+        cp Content.FT14/Resources/Changelog/Fallout14.yml f14-info/Changelog.yml
+        cp .github/publish_multi_request.py f14-info/publish_multi_request.py
+        echo "engine $ver"
+
+    - name: Lock the files
+      env:
+        BUILD_KEY: ${{ secrets.BUILD_KEY }}
+      run: |
+        # #Cythisiax Added - f14-info rides along next to the release files, the builder takes it back out
+        tar -cf - -C release . -C .. f14-info | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:BUILD_KEY -out build.enc
+        ls -la build.enc
+
+    - name: Keep it on this run for a day
+      uses: actions/upload-artifact@v7
+      with:
+        name: fallout14-build
+        path: build.enc
+        retention-days: 1
+        compression-level: 0
+        if-no-files-found: error

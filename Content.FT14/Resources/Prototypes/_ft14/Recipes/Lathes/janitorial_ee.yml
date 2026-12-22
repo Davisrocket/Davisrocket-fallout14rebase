@@ -1,0 +1,11 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Lathes/janitorial.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: N14VehicleWheelchairFolded
+  result: VehicleWheelchairFolded # #Cythisiax Edited - Wizden has the same wheelchair
+  category: N14Misc
+  completetime: 5
+  materials:
+    Cloth: 500
+    Steel: 500

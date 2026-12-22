@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "license": "CC-BY-NC-SA-3.0",
+  "copyright": "Taken from Nukapop13 and was modified by adom for Nuclear14. Sit and lay states edited from the standing sprite by Cythisiax.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "dog",
+      "directions": 4
+    },
+    {
+      "name": "dead"
+    },
+    {
+      "name": "dog_sit",
+      "directions": 4
+    },
+    {
+      "name": "dog_lay",
+      "directions": 4
+    }
+  ]
+}

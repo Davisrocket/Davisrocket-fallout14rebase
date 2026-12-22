@@ -1,0 +1,19 @@
+# #Cythisiax Edited - loadouts.py: EE characterItemGroup -> Wizden loadoutGroup
+- type: loadoutGroup
+  id: N14LoadoutEyes
+  name: f14-loadout-group-N14LoadoutEyes
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+    - N14ClothingEyesGlassesWelding
+    - N14ClothingEyesSunGlasses
+    - N14ClothingEyesGlasses
+    - N14LoadoutEyesEyepatch
+    - MisfitsLoadoutEyesPilotGoggles
+    - MisfitsLoadoutEyesGoggles
+    - ClothingEyesGlassesHipsterVault
+    - ClothingMaskGasMinerVault
+    - ClothingEyesGlassesChemist
+    - MisfitsLoadoutTownMonocle
+    - N14ClothingEyesJamjars
+    # #Cythisiax Removed - night vision is rare now, Cateye and Nyctalon cover it: F14LoadoutVaultManagementNVGs

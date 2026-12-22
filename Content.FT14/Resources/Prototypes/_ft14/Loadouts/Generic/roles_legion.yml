@@ -1,0 +1,210 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutLegionCloakBlack
+  dummyEntity: N14ClothingNeckCloakLegionBlack
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionCenturion
+        - CaesarLegionFrumentarii
+        - CaesarLegionDean
+        - CaesarLegionLegionnaireRecruit
+        - CaesarLegionLegionnaireWarrior
+        - CaesarLegionLegionnaireVeteran
+        - CaesarLegionAuxilia
+        - CaesarLegionVexillarius
+        - CaesarLegionVeteranDecanus
+        - CaesarLegionForgemaster
+        - CaesarLegionPrimeDecanus
+        - CaesarLegionExplorer
+        - CaesarLegionOptio
+        - CaesarLegionLegate
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: CaesarLegionDean
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutLegionCloakBlack
+  items:
+    - N14ClothingNeckCloakLegionBlack
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckCloakLegionWhite
+  dummyEntity: N14ClothingNeckCloakLegionWhite
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionCenturion
+        - CaesarLegionFrumentarii
+        - CaesarLegionLegionnaireRecruit
+        - CaesarLegionLegionnaireWarrior
+        - CaesarLegionLegionnaireVeteran
+        - CaesarLegionAuxilia
+        - CaesarLegionVexillarius
+        - CaesarLegionVeteranDecanus
+        - CaesarLegionPrimeDecanus
+        - CaesarLegionDean
+        - CaesarLegionForgemaster
+        - CaesarLegionExplorer
+        - CaesarLegionOptio
+        - CaesarLegionLegate
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: CaesarLegionFrumentarii
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutNeckCloakLegionWhite
+  items:
+    - N14ClothingNeckCloakLegionWhite
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckCloakLegionRed
+  dummyEntity: N14ClothingNeckCloakLegionRed
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionCenturion
+        - CaesarLegionLegionnaireRecruit
+        - CaesarLegionLegionnaireWarrior
+        - CaesarLegionLegionnaireVeteran
+        - CaesarLegionAuxilia
+        - CaesarLegionVexillarius
+        - CaesarLegionVeteranDecanus
+        - CaesarLegionPrimeDecanus
+        - CaesarLegionDean
+        - CaesarLegionForgemaster
+        - CaesarLegionFrumentarii
+        - CaesarLegionExplorer
+        - CaesarLegionOptio
+        - CaesarLegionLegate
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: CaesarLegionCenturion
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutNeckCloakLegionRed
+  items:
+    - N14ClothingNeckCloakLegionRed
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutLegionExplorerVeteranArmor
+  dummyEntity: MisfitsExplorerAssasin
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionExplorer
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: CaesarLegionExplorer
+        time: 180000
+- type: f14LoadoutGear
+  id: LoadoutLegionExplorerVeteranArmor
+  items:
+    - MisfitsExplorerAssasin
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutLegionExplorerVeteranHelmet
+  dummyEntity: MisfitsExplorerAssasinHelmet
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionExplorer
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: CaesarLegionExplorer
+        time: 30000
+- type: f14LoadoutGear
+  id: LoadoutLegionExplorerVeteranHelmet
+  items:
+    - MisfitsExplorerAssasinHelmet
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckLegionForgemaster
+  dummyEntity: M14ClothingNeckLegionForgemaster
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionAuxilia
+        - CaesarLegionForgemaster
+- type: f14LoadoutGear
+  id: LoadoutNeckLegionForgemaster
+  items:
+    - M14ClothingNeckLegionForgemaster
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckLegionMedicus
+  dummyEntity: M14ClothingNeckLegionMedicus
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionAuxilia
+        - CaesarLegionPriestessOfMars
+        - CaesarLegionAcolyteOfMars
+- type: f14LoadoutGear
+  id: LoadoutNeckLegionMedicus
+  items:
+    - M14ClothingNeckLegionMedicus
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutNeckLegionTreasurer
+  dummyEntity: M14ClothingNeckLegionTreasurer
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionAuxilia
+        - CaesarLegionPriestessOfMars
+        - CaesarLegionAcolyteOfMars
+- type: f14LoadoutGear
+  id: LoadoutNeckLegionTreasurer
+  items:
+    - M14ClothingNeckLegionTreasurer
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutUniformJumpsuitLegionnaireOther
+  dummyEntity: N14ClothingUniformJumpsuitLegionnaireOther
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - CaesarLegionCenturion
+        - CaesarLegionLegionnaireRecruit
+        - CaesarLegionLegionnaireWarrior
+        - CaesarLegionLegionnaireVeteran
+        - CaesarLegionAuxilia
+        - CaesarLegionVexillarius
+        - CaesarLegionVeteranDecanus
+        - CaesarLegionPrimeDecanus
+        - CaesarLegionDean
+        - CaesarLegionForgemaster
+        - CaesarLegionFrumentarii
+        - CaesarLegionSpeculatore
+        - CaesarLegionExplorer
+        - CaesarLegionOptio
+        - CaesarLegionLegate
+- type: f14LoadoutGear
+  id: LoadoutUniformJumpsuitLegionnaireOther
+  items:
+    - N14ClothingUniformJumpsuitLegionnaireOther
+  exclusive: true
+  customColorTint: true

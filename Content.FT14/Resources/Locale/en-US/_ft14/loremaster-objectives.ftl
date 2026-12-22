@@ -1,0 +1,10 @@
+# #Cythisiax Added - objective issuer names for the Loremaster custom orders (moved from the fork's objectives/round-end.ftl)
+objective-issuer-loremaster-ncr = [color=#cc2f2f]NCR[/color]
+objective-issuer-loremaster-brotherhoodofsteel = [color=#4f81bd]509th Brotherhood of Steel[/color]
+objective-issuer-loremaster-caesarlegion = [color=#8B0000]Legio Vera[/color]
+objective-issuer-loremaster-vault = [color=#FFD700]Vault[/color]
+objective-issuer-loremaster-townsfolk = [color=#8FBC8F]Town[/color]
+objective-issuer-loremaster-playerrobot = [color=#607d8b]Robots[/color]
+objective-issuer-loremaster-playersupermutant = [color=#6b8e23]FEV Mutants[/color]
+objective-issuer-loremaster-playerraider = [color=#c0522a]Raiders[/color]
+objective-issuer-loremaster-enclave = [color=#4a6fa5]Enclave[/color]

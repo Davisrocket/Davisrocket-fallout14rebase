@@ -1,0 +1,33 @@
+## Species Names
+species-name-supermutant = Supermutant
+species-name-nightkin = Nightkin
+species-name-deathclaw = Deathclaw
+species-name-deathclaw-adolescent = Deathclaw (Adolescent)
+species-name-deathclaw-hatchling = Deathclaw (Hatchling)
+species-name-bwonsamdi-deathclaw = Bwonsamdi
+species-name-c27 = C-27 Humanoid Robot
+species-name-c27-ncr = C-27 Humanoid Robot (NCR)
+species-name-c27-bos = C-27 Humanoid Robot (Brotherhood)
+species-name-c27-integrator = C-27 Humanoid Robot (Integrator)
+species-name-c27-assault = C-27 Humanoid Robot (Assault)
+species-name-c27-recon = C-27 Humanoid Robot (Recon)
+
+species-name-robot = Robot
+species-name-robot-mr-handy = Mr. Handy
+species-name-robot-protectron = Protectron
+species-name-robot-protectron-police = Protectron (Police)
+species-name-robot-protectron-builder = Protectron (Builder)
+species-name-robot-protectron-fire = Protectron (Firefighter)
+species-name-robot-securitron-gray = Securitron (Gray)
+species-name-robot-securitron-blue = Securitron (Blue)
+species-name-robot-securitron-brown = Securitron (Brown)
+species-name-robot-securitron-red = Securitron (Red)
+species-name-robot-securitron-yellow = Securitron (Yellow)
+species-name-robot-mr-gutsy = Mr. Gutsy
+species-name-robot-assaultron = Assaultron
+species-name-robot-assaultron-tesla = Assaultron (Tesla)
+species-name-robot-sentrybot = Sentry Bot
+species-name-robot-sentrybot-laser = Sentry Bot (Laser)
+species-name-robot-robobrain = Robobrain
+species-name-robot-robobrain-laser = Robobrain (Laser)
+species-name-robot-protectron-tribal = Protectron (Spirit-Tender)

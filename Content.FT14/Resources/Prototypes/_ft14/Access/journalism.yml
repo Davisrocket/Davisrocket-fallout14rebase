@@ -1,0 +1,6 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Access/journalism.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: accessLevel
+  id: Journalism
+  name: id-card-access-level-journalism

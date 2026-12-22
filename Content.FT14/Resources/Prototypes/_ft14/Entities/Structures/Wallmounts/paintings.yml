@@ -1,0 +1,22 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Structures/Wallmounts/paintings.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: PaintingBase
+  id: PaintingBlunt
+  name: Blunt Painting
+  description: A blunt smoking weird-cat thing with a smug look.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Paintings/ps3moira_deltav.rsi
+    state: bluntpainting
+
+- type: entity
+  parent: PaintingBase
+  id: PaintingSpoon
+  name: Spoon Painting
+  description: The type of painting that really ties together a room.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Wallmounts/Paintings/leonardodabepis_deltav.rsi
+    state: spoonpainting

@@ -1,0 +1,43 @@
+- type: entity
+  id: ActionAssaultronHeadLaser
+  name: Charge Head Laser
+  description: Charge and fire the integrated head laser.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    checkCanInteract: false
+    raiseOnUser: true
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Weapons/Guns/Battery/recharger_rifle.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: WorldTargetAction
+    event: !type:ActionGunShootEvent
+  - type: TargetAction
+    checkCanAccess: false
+    repeat: true
+    range: 20
+  parent: BaseAction
+
+- type: entity
+  id: ActionAssaultronTesla
+  name: Charge Tesla Emitter
+  description: Charge and fire the integrated Tesla emitter.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    checkCanInteract: false
+    raiseOnUser: true
+  - type: Sprite
+    layers:
+    - sprite: Objects/Weapons/Guns/Battery/tesla_gun.rsi
+      state: base
+      map: [enum.ActionVisuals.Icon]
+  - type: WorldTargetAction
+    event: !type:ActionGunShootEvent
+  - type: TargetAction
+    checkCanAccess: false
+    repeat: true
+    range: 20
+  parent: BaseAction

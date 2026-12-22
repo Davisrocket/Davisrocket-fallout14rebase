@@ -1,0 +1,18 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Catalog/Fills/Backpacks/StarterGear/backpack.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingBackpack
+  id: ClothingBackpackFilled
+  categories: [ HideSpawnMenu ]
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: ClothingBackpackScience
+  id: ClothingBackpackScienceFilled
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: ClothingBackpackRobotics
+  id: ClothingBackpackRoboticsFilled

@@ -1,0 +1,987 @@
+# #Cythisiax Edited - fork Mail component converted to Wizden Delivery (contents -> EntityTableContainerFill, orGroup -> GroupSelector)
+# everyone
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultPlushie
+  suffix: vault-plushie
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: PlushieBee
+            weight: 0.1
+          - id: PlushieCorgi
+            weight: 0.1
+          - id: PlushieCatBlack
+            weight: 0.1
+          - id: PlushieCatOrange
+            weight: 0.1
+          - id: PlushieCatTabby
+            weight: 0.1
+          - id: PlushieCatTuxedo
+            weight: 0.08
+          - id: PlushieHampter
+            weight: 0.1
+          - id: PlushieGhost
+            weight: 0.08
+          - id: PlushieSharkBlue
+            weight: 0.08
+          - id: PlushieLizard
+            weight: 0.08
+          - !type:NoneSelector
+            weight: 0.08
+
+# clothing gifts — everyone
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultMedSupply
+  suffix: vault-med-supply
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14Stimpak
+        - id: N14Bandage
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultWrappingPaper
+  suffix: vault-wrapping-paper
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: PresentTrash
+          amount: !type:RangeNumberSelector
+            range: 1, 3
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultScarf
+  suffix: vault-scarf
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: ClothingNeckScarfStripedRed
+            weight: 0.14
+          - id: ClothingNeckScarfStripedBlue
+            weight: 0.14
+          - id: ClothingNeckScarfStripedGreen
+            weight: 0.14
+          - id: ClothingNeckScarfStripedOrange
+            weight: 0.14
+          - id: ClothingNeckScarfStripedPurple
+            weight: 0.14
+          - id: ClothingNeckScarfStripedLightBlue
+            weight: 0.14
+          - id: ClothingNeckScarfStripedBlack
+            weight: 0.14
+          - id: ClothingNeckScarfStripedBrown
+            weight: 0.14
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultVodka
+  suffix: vault-vodka
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: DrinkVodkaBottleFull
+        - id: DrinkShotGlass
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultWine
+  suffix: vault-wine
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: DrinkWineBottleFull
+        - id: DrinkWineGlass
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultBirthdayCake
+  suffix: vault-birthday-cake
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: FoodCakeBirthday
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultPreWarMoney
+  suffix: vault-prewar-money
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14CurrencyPrewarMoney100
+          amount: !type:RangeNumberSelector
+            range: 1, 3
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCigars
+  suffix: vault-cigars
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: CigarCase
+            weight: 0.7
+          - id: CigarGoldCase
+            weight: 0.3
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultFireBomb
+  suffix: vault-firebomb
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: FireBomb
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultFortuneCookies
+  suffix: vault-fortune-cookies
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: FoodSnackCookieFortune
+          amount: !type:RangeNumberSelector
+            range: 1, 3
+
+
+# doc
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorSupplies
+  suffix: vault-doc-supplies
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14Stimpak
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+        - id: N14Bandage
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorRadAway
+  suffix: vault-doc-radaway
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14RadAwayInhaler
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+        - id: N14RadAwayPhial
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorStims
+  suffix: vault-doc-stims
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14SuperStimpak
+        - id: N14CombatInjector
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorUltraStimpak
+  suffix: vault-doc-ultra
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14UltraStimpak
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorControlled
+  suffix: vault-doc-controlled
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14Med-X
+            weight: 0.5
+          - id: N14Jet
+            weight: 0.3
+          - id: N14Hydra
+            weight: 0.2
+
+
+# engineer
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultEngineerPowerDrill
+  suffix: vault-eng-drill
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14PowerDrill
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultEngineerGoggles
+  suffix: vault-eng-goggles
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14ClothingEyesGlassesWelding
+            weight: 0.5
+          - id: N14ClothingEyesGlassesGoggles
+            weight: 0.3
+          - id: N14ClothingDrylanderGoggles
+            weight: 0.2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultEngineerJumpsuit
+  suffix: vault-eng-jumpsuit
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14ClothingUniformJumpsuitMechanic
+
+# security
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSecurityMeds
+  suffix: vault-sec-meds
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14Stimpak
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+        - id: N14CombatInjector
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSecurityDonuts
+  suffix: vault-sec-donuts
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14CookedFoodDonutPink
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+        - id: N14CookedFoodDonutPlain
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+        - id: N14CookedFoodDonutHomer
+          amount: !type:RangeNumberSelector
+            range: 1, 1
+
+# dweller
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDwellerOutfit
+  suffix: vault-dweller-outfit
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14ClothingUniformJumpsuitPreWarRelaxed
+            weight: 0.3
+          - id: N14ClothingUniformJumpsuitPreWarCasual
+            weight: 0.3
+          - id: N14ClothingUniformJumpsuitCheckered
+            weight: 0.2
+          - !type:NoneSelector
+            weight: 0.2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDwellerCostume
+  suffix: vault-dweller-costume
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: ClothingUniformJumpsuitClown
+            weight: 0.5
+          - id: ClothingUniformJumpsuitMime
+            weight: 0.5
+
+# overseer
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultOverseerNocturine
+  suffix: vault-overseer-nocturine
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: NocturineChemistryBottle
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultWizardRobes
+  suffix: vault-wizard
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14ClothingOuterBlackRobes
+            weight: 0.5
+          - id: N14ClothingOuterLeatherRobes
+            weight: 0.3
+          - id: N14ClothingOuterRobeHubologist
+            weight: 0.2
+        - !type:GroupSelector
+          children:
+          - id: N14ClothingHeadHatHoodBlackRobe
+            weight: 0.5
+          - id: N14ClothingHeadHatHoodLeatherRobe
+            weight: 0.5
+
+# doc
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorCateye
+  suffix: vault-doc-cateye
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14CateyeCanisterFilled
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorSurgicalSupplies
+  suffix: vault-doc-surgical
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: RegenerativeMesh
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+        - id: MedicatedSuture
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorCombatMedkit
+  suffix: vault-doc-combatmedkit
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14MedkitCombatFilled
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorStimkit
+  suffix: vault-doc-stimkit
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14MedkitStimkitFilled
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorParamedicOutfit
+  suffix: vault-doc-paramedic
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingUniformJumpsuitParamedic
+        - id: ClothingHeadHatParamedicsoft
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDoctorGrenadeKit
+  suffix: vault-doc-grenade
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ChemicalPayload
+        - id: ModularGrenade
+        - id: TimerTrigger
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultPills
+  suffix: vault-pills
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14MentatsCanisterFilled
+            weight: 0.35
+          - id: N14BuffoutCanisterFilled
+            weight: 0.3
+          - id: N14RadXCanisterFilled
+            weight: 0.2
+          - id: N14FixerCanisterFilled
+            weight: 0.15
+          - !type:NoneSelector
+            weight: 0.0
+
+# engineer
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultEngineerWelder
+  suffix: vault-eng-welder
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14WelderIndustrial
+            weight: 0.45
+          - id: N14WelderIndustrialAdvanced
+            weight: 0.45
+          - id: N14WelderExperimental
+            weight: 0.35
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultEngineerJawsOfLife
+  suffix: vault-eng-jaws
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: JawsOfLife
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultEngineerCircuitry
+  suffix: vault-eng-circuitry
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14MaterialCircuitry10
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultEngineerBelt
+  suffix: vault-eng-belt
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingBeltChiefEngineer
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultEngineerSatchel
+  suffix: vault-eng-satchel
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingBackpackSatchelEngineering
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultEngineerBeret
+  suffix: vault-eng-beret
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingHeadHatBeretEngineering
+
+# security
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSecuritySword
+  suffix: vault-sec-sword
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14ChineseSword
+            weight: 0.5
+          - id: N14LongSword
+            weight: 0.5
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSecurityTearGas
+  suffix: vault-sec-teargas
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: TearGasGrenade
+          amount: !type:RangeNumberSelector
+            range: 1, 4
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSecurityEMP
+  suffix: vault-sec-emp
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: GrenadeEMP
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSecurityFlashbang
+  suffix: vault-sec-flashbang
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: BoxFlashbang
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSecurityPoliceUniform
+  suffix: vault-sec-police
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14ClothingOuterPoliceChief
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSecurityPlasmaDefender
+  suffix: vault-sec-plasmadefender
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14WeaponPlasmaDefender
+
+# dweller
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDwellerPipboy
+  suffix: vault-dweller-pipboy
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14WastelanderPipboy
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDwellerJoints
+  suffix: vault-dweller-joints
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: Joint
+          amount: !type:RangeNumberSelector
+            range: 1, 4
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDwellerPirateSet
+  suffix: vault-dweller-pirate
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingUniformJumpsuitPirate
+        - id: ClothingHeadHatPirate
+        - id: ClothingNeckCloakPirateCap
+        - id: ClothingOuterCoatPirate
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultDwellerWitchSet
+  suffix: vault-dweller-witch
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingHeadHatWitch
+        - id: ClothingOuterSuitWitchRobes
+
+# overseer
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultOverseerPlasmaRifle
+  suffix: vault-overseer-plasma
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14WeaponPlasmaRifle
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultOverseerJusticeSet
+  suffix: vault-overseer-justice
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingUniformJumpsuitChiefJustice
+        - id: ClothingOuterChiefJustice
+
+# cargo specialist
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCargoToolbox
+  suffix: vault-cargo-toolbox
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14ToolboxMechanical
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCargoCaps
+  suffix: vault-cargo-caps
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14CurrencyPrewarMoney100
+          amount: !type:RangeNumberSelector
+            range: 1, 10
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCargoCaravanSuit
+  suffix: vault-cargo-caravan-suit
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14ClothingUniformJumpsuitCaravan
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCargoDuffel
+  suffix: vault-cargo-duffel
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14ClothingBackpackDuffel
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCargoMantle
+  suffix: vault-cargo-mantle
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingNeckMantleQM
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCargoWinterCoat
+  suffix: vault-cargo-winter-coat
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingOuterWinterCargo
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCargoWinterBoots
+  suffix: vault-cargo-winter-boots
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: ClothingShoesBootsWinterCargo
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCargoShotgun
+  suffix: vault-cargo-shotgun
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14WeaponShotgunCaravan
+
+# courier
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCourierRevolver
+  suffix: vault-courier-revolver
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14WeaponRevolver9mm
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCourierBinoculars
+  suffix: vault-courier-binoculars
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14Binoculars
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCourierSatchel
+  suffix: vault-courier-satchel
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14ClothingBackpackSatchelExplorer
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultCourierCaps
+  suffix: vault-courier-caps
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14CurrencyPrewarMoney100
+          amount: !type:RangeNumberSelector
+            range: 1, 2
+
+# salvage specialist
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSalvageDuffel
+  suffix: vault-salvage-duffel
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14ClothingBackpackDuffelSalvage
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSalvageMachete
+  suffix: vault-salvage-machete
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14Machete
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSalvageGloves
+  suffix: vault-salvage-gloves
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14ClothingHandsGlovesLeather
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMail
+  id: MailVaultSalvageRadX
+  suffix: vault-salvage-radx
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      delivery: !type:AllSelector
+        children:
+        - id: N14RadXCanisterFilled

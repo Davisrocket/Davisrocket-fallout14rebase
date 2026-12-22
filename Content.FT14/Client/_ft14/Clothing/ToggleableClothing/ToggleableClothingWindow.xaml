@@ -1,0 +1,8 @@
+<!-- #Cythisiax Added - piece picker for multi-piece toggleable clothing (Fallout14 power armor) -->
+<controls:FancyWindow xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Content.Client._ft14.Clothing.ToggleableClothing.ToggleableClothingWindow" xmlns="https://spacestation14.io"
+        xmlns:controls="using:Content.Client.UserInterface.Controls"
+        Title="{Loc 'toggleable-clothing-window-title'}"
+        MinSize="260 120"
+        SetSize="260 120">
+    <BoxContainer Name="PieceList" Orientation="Vertical" Margin="8" />
+</controls:FancyWindow>

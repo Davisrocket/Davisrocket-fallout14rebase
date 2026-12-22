@@ -1,0 +1,12 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Construction/clothing.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: ClothingClothWrap
+  graph: ClothingClothWrap
+  startNode: start
+  targetNode: shoes
+  category: construction-category-clothing
+  icon: { sprite: _ft14/Clothing/Shoes/Misc/clothWrap.rsi, state: icon }
+  objectType: Item

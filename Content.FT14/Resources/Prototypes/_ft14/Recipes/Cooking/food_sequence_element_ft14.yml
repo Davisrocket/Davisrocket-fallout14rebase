@@ -1,0 +1,10 @@
+# Mushroom skewer, referenced by the chanterelle cluster (N14FoodMushroom).
+# Sprite state skewer-mushroom is only in the FT14 overlay copy of skewer.rsi, so point at it directly.
+- type: foodSequenceElement
+  id: MushroomSkewer
+  name: food-sequence-content-mushroom
+  sprites:
+  - sprite: _ft14/Overlay/Objects/Consumable/Food/skewer.rsi
+    state: skewer-mushroom
+  tags:
+  - Vegetable

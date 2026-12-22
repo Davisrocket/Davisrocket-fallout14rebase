@@ -1,0 +1,86 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Construction/structures.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: ClockworkGirder
+  graph: ClockworkGirder
+  startNode: start
+  targetNode: clockGirder
+  category: construction-category-structures
+  icon:
+    sprite: /Textures/_ft14/Structures/Walls/clock_ee.rsi
+    state: wall_gear
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: WallClock
+  graph: ClockworkGirder
+  startNode: start
+  targetNode: clockworkWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/clock_ee.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: ClockGrille
+  graph: ClockGrille
+  startNode: start
+  targetNode: clockGrille
+  category: construction-category-structures
+  conditions:
+    - !type:TileNotBlocked
+      failIfSpace: false
+  icon:
+    sprite: _ft14/Structures/Walls/clockwork_grille_ee.rsi
+    state: ratvargrille
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: ClockworkGrilleDiagonal
+  graph: GrilleDiagonal
+  startNode: start
+  targetNode: clockworkGrilleDiagonal
+  category: construction-category-structures
+  conditions:
+    - !type:TileNotBlocked
+      failIfSpace: false
+  icon:
+    sprite: _ft14/Structures/Walls/clockwork_grille_ee.rsi
+    state: ratvargrille_diagonal
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: WindowClockworkDirectional
+  graph: WindowDirectional
+  startNode: start
+  targetNode: windowClockworkDirectional
+  category: construction-category-structures
+  canBuildInImpassable: true
+  conditions:
+    - !type:EmptyOrWindowValidInTile
+    - !type:NoWindowsInTile
+  icon:
+    sprite: Structures/Windows/directional.rsi
+    state: clock_window
+  objectType: Structure
+  placementMode: SnapgridCenter

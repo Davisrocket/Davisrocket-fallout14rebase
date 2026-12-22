@@ -1,0 +1,79 @@
+// #Cythisiax Added - ported from fork Content.Shared/_NC/DayNightCycle/DayNightCycleComponent.cs
+// Data for the fork day/night. The clock itself is Wizden LightCycle (driven server side by DayNightCycleLightCycleSystem);
+// this component only carries the fork's keyed colour table, tint and cycle length.
+using Robust.Shared.GameStates;
+using Robust.Shared.Serialization;
+
+namespace Content.Shared._ft14.DayNightCycle
+{
+    [RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+    public sealed partial class DayNightCycleComponent : Component
+    {
+        /// <summary>
+        /// Length of one full day/night cycle in minutes. Written to LightCycleComponent.Duration on startup.
+        /// </summary>
+        [ViewVariables(VVAccess.ReadWrite)]
+        [DataField("cycleDuration")]
+        public float CycleDurationMinutes { get; set; } = 240f;
+
+        /// <summary>
+        /// Offset into the cycle (0-1) applied at startup. 0 = start at dawn, which is where each round begins.
+        /// Written to LightCycleComponent.Offset.
+        /// </summary>
+        [DataField("startOffset")]
+        [AutoNetworkedField]
+        public float StartOffset { get; set; } = 0f;
+
+        /// <summary>
+        /// Colour multiplied over the whole cycle so a map can have its own look,
+        /// like the green glow over the Glowing Sea. White leaves the normal cycle alone.
+        /// </summary>
+        [DataField("tint")]
+        [AutoNetworkedField]
+        public Color Tint { get; set; } = Color.White;
+
+        /// <summary>
+        /// Keyed colours over the cycle (time 0-1, 0 = round start / dawn). Interpolated on the client
+        /// and handed to LightCycle through LightCycleColorEvent.
+        /// </summary>
+        [DataField("timeEntries")]
+        [AutoNetworkedField]
+        public List<TimeEntry> TimeEntries { get; set; } = new()
+        {
+            new() { Time = 0.00f, ColorHex = "#9A8A7A" },  // Dawn (round start)
+            new() { Time = 0.03f, ColorHex = "#D2BC96" },  // Golden hour start
+            new() { Time = 0.06f, ColorHex = "#D6C09C" },  // Sunrise
+            new() { Time = 0.10f, ColorHex = "#DDCDB0" },  // Golden hour fade
+            new() { Time = 0.15f, ColorHex = "#E0DAD0" },  // Early morning
+            new() { Time = 0.25f, ColorHex = "#EDEAE4" },  // Morning
+            new() { Time = 0.375f, ColorHex = "#F3F2EE" }, // Late morning
+            new() { Time = 0.50f, ColorHex = "#F6F6F3" },  // Noon (peak)
+            new() { Time = 0.56f, ColorHex = "#F1F0EC" },  // Early afternoon
+            new() { Time = 0.60f, ColorHex = "#E9DEC8" },  // Golden hour start
+            new() { Time = 0.63f, ColorHex = "#E2CFA8" },  // Late afternoon
+            new() { Time = 0.66f, ColorHex = "#B09A78" },  // Sunset (2h 38m)
+            new() { Time = 0.68f, ColorHex = "#6E6A7C" },  // Sun just gone
+            new() { Time = 0.70f, ColorHex = "#435274" },  // Blue hour
+            new() { Time = 0.73f, ColorHex = "#303C5E" },  // Blue hour fade
+            new() { Time = 0.75f, ColorHex = "#26304A" },  // Night falls
+            new() { Time = 0.82f, ColorHex = "#192236" },  // Night
+            new() { Time = 0.89f, ColorHex = "#0E1423" },  // Deep night
+            new() { Time = 0.93f, ColorHex = "#1F2A48" },  // Pre-dawn blue hour start
+            new() { Time = 0.95f, ColorHex = "#34456C" },  // Pre-dawn blue hour
+            new() { Time = 0.97f, ColorHex = "#566686" },  // Pre-dawn blue fading
+            new() { Time = 0.985f, ColorHex = "#7E7270" }, // Dawn
+            new() { Time = 1.00f, ColorHex = "#9A8A7A" }   // Full dawn (round end, wraps to start)
+        };
+    }
+
+    [DataDefinition, NetSerializable, Serializable]
+    public sealed partial class TimeEntry
+    {
+        [DataField("colorHex")]
+        public string ColorHex { get; set; } = "#FFFFFF";
+
+        /// <summary>Normalized time (0-1) within the cycle.</summary>
+        [DataField("time")]
+        public float Time { get; set; }
+    }
+}

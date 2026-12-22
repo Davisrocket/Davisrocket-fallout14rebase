@@ -1,0 +1,68 @@
+# #Misfits Add - Universal dog inventory template.
+- type: inventoryTemplate
+  id: misfits_dog
+  slots:
+# not yet. Need to make a seperate directional offset graphics system/comp so any human helmets match up correctly to sprite
+#  - name: head
+#    slotTexture: head
+#    slotFlags: HEAD
+#    uiWindowPos: 1,3
+#    strippingWindowPos: 1,0
+#    displayName: Head
+#    blacklist:
+#      tags:
+#      - SuperMutantWearable
+#      - C27Wearable
+#      - BrahdoWearable
+  # Mask
+  - name: mask
+    slotTexture: mask
+    slotFlags: MASK
+    uiWindowPos: 1,0
+    strippingWindowPos: 1,1
+    displayName: Mask
+    whitelist:
+      tags:
+      - DogWearable
+
+  # Neck / collar
+  - name: neck
+    slotTexture: neck
+    slotFlags: NECK
+    uiWindowPos: 0,0
+    strippingWindowPos: 0,1
+    displayName: Neck
+  # belt slot. For dog treats and maybe belts or whatever
+  - name: belt
+    slotTexture: belt
+    fullTextureName: template_small
+    slotFlags: BELT
+    slotGroup: SecondHotbar
+    stripTime: 6
+    uiWindowPos: 3,1
+    strippingWindowPos: 2,3
+    displayName: Belt
+  # Back slot - pouches and air tanks only
+  - name: back
+    slotTexture: back
+    fullTextureName: template_small
+    slotFlags: BACK
+    slotGroup: SecondHotbar
+    stripTime: 6
+    uiWindowPos: 2,0
+    strippingWindowPos: 2,1
+    displayName: Back
+    blacklist:
+      components:
+      - Jetpack
+
+  # ID card
+  - name: id
+    slotTexture: id
+    fullTextureName: template_small
+    slotFlags: IDCARD
+    slotGroup: SecondHotbar
+    stripTime: 6
+    uiWindowPos: 2,1
+    strippingWindowPos: 2,4
+    displayName: ID

@@ -1,0 +1,572 @@
+# Misfits - medicine chemistry bottles
+#
+#
+- type: entity
+  id: AntibioticsChemistryBottle
+  name: antibiotics bottle
+  description: A broad-spectrum antimicrobial treatment intended for serious or uncertain infections.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-antibiotics-30u # #Cythisiax Edited - was currentLabel: antibiotics 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Antibiotics
+          Quantity: 30
+
+- type: entity
+  id: RadShieldChemistryBottle
+  name: rad shield bottle
+  description: A potent radioprotective compound that shields the body from incoming radiation without removing contamination already absorbed.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-rad-shield-30u # #Cythisiax Edited - was currentLabel: rad shield 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: RadShield
+          Quantity: 30
+
+- type: entity
+  id: X111CompoundChemistryBottle
+  name: x-111 compound bottle
+  description: An advanced radiological treatment that strips large amounts of radiation from the body at alarming speed.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-x-111-compound-30u # #Cythisiax Edited - was currentLabel: x-111 compound 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: X111Compound
+          Quantity: 30
+
+- type: entity
+  id: RushingWaterChemistryBottle
+  name: rushing water bottle
+  description: A diluted stimulant mixture that accelerates the body and provides a brief burst of recovery.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-rushing-water-30u # #Cythisiax Edited - was currentLabel: rushing water 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: RushingWater
+          Quantity: 30
+
+- type: entity
+  id: BloodShieldChemistryBottle
+  name: blood shield bottle
+  description: A thick wasteland tonic that promotes recovery while helping the body clear circulating toxins.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-blood-shield-30u # #Cythisiax Edited - was currentLabel: blood shield 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: BloodShield
+          Quantity: 30
+
+- type: entity
+  id: FieryPurgativeChemistryBottle
+  name: fiery purgative bottle
+  description: A foul, burning mixture that purges poison and radiation at the cost of weakness and nausea.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-fiery-purgative-30u # #Cythisiax Edited - was currentLabel: fiery purgative 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: FieryPurgative
+          Quantity: 30
+
+- type: entity
+  id: RefreshingBeverageChemistryBottle
+  name: refreshing beverage bottle
+  description: An extraordinarily rich restorative drink that treats wounds, toxins, radiation and withdrawal all at once.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-refreshing-beverage-30u # #Cythisiax Edited - was currentLabel: refreshing beverage 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: RefreshingBeverage
+          Quantity: 30
+
+- type: entity
+  id: HerbalStimulantChemistryBottle
+  name: herbal stimulant bottle
+  description: A sharp herbal tonic that drives away drowsiness and keeps an exhausted patient moving.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-herbal-stimulant-30u # #Cythisiax Edited - was currentLabel: herbal stimulant 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: HerbalStimulant
+          Quantity: 30
+
+- type: entity
+  id: SkeetoSpitChemistryBottle
+  name: skeeto spit bottle
+  description: A crude blood-based tonic that temporarily bolsters physical endurance.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-skeeto-spit-30u # #Cythisiax Edited - was currentLabel: skeeto spit 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: SkeetoSpit
+          Quantity: 30
+
+- type: entity
+  id: PenicillinChemistryBottle
+  name: penicillin bottle
+  description: A classic antibacterial drug useful against susceptible bacterial infections.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-penicillin-30u # #Cythisiax Edited - was currentLabel: penicillin 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Penicillin
+          Quantity: 30
+
+- type: entity
+  id: PrussianBlueChemistryBottle
+  name: prussian blue bottle
+  description: An insoluble binding agent used to slowly draw certain radioactive contaminants and toxins out of the body.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-prussian-blue-30u # #Cythisiax Edited - was currentLabel: prussian blue 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: PrussianBlue
+          Quantity: 30
+
+- type: entity
+  id: PilgrimsRemedyChemistryBottle
+  name: pilgrim's remedy bottle
+  description: A mild wasteland cure-all made from common medicinal plants, useful for wounds, toxins and light radiation exposure.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-pilgrim-s-remedy-30u # #Cythisiax Edited - was currentLabel: pilgrim's remedy 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: PilgrimsRemedy
+          Quantity: 30
+
+- type: entity
+  id: FuryChemistryBottle
+  name: fury bottle
+  description: A violent combat chem that greatly increases close-quarters aggression, strength and tolerance for injury.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-fury-30u # #Cythisiax Edited - was currentLabel: fury 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Fury
+          Quantity: 30
+
+- type: entity
+  id: CalmexChemistryBottle
+  name: calmex bottle
+  description: A refined performance drug that sharpens perception and coordination while producing an unnatural sense of calm.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-calmex-30u # #Cythisiax Edited - was currentLabel: calmex 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Calmex
+          Quantity: 30
+
+- type: entity
+  id: OverdriveChemistryBottle
+  name: overdrive bottle
+  description: A psycho-derived combat stimulant intended to push damage output and combat performance beyond safe limits.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-overdrive-30u # #Cythisiax Edited - was currentLabel: overdrive 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Overdrive
+          Quantity: 30
+
+- type: entity
+  id: XCellChemistryBottle
+  name: x-cell bottle
+  description: A rare pre-war prototype chem that enhances nearly every aspect of physical and mental performance.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-x-cell-30u # #Cythisiax Edited - was currentLabel: x-cell 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: XCell
+          Quantity: 30
+
+- type: entity
+  id: CrankChemistryBottle
+  name: crank bottle
+  description: A harsh improvised stimulant that increases speed and wakefulness while placing heavy strain on the body.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-crank-30u # #Cythisiax Edited - was currentLabel: crank 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Crank
+          Quantity: 30
+
+- type: entity
+  id: LazarusCompoundChemistryBottle
+  name: lazarus compound bottle
+  description: An experimental emergency serum capable of dragging a critically injured patient back from the edge, while inflicting severe cellular stress.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-lazarus-compound-30u # #Cythisiax Edited - was currentLabel: lazarus compound 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: LazarusCompound
+          Quantity: 30
+
+- type: entity
+  id: ClearwakeChemistryBottle
+  name: clearwake bottle
+  description: An emergency wakefulness drug that breaks through sedation and collapse long enough to keep a patient conscious.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-clearwake-30u # #Cythisiax Edited - was currentLabel: clearwake 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Clearwake
+          Quantity: 30
+
+- type: entity
+  id: WidowbaneChemistryBottle
+  name: widowbane bottle
+  description: A specialized antidote formulated to neutralize widow's mercy and relieve its respiratory effects.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-widowbane-30u # #Cythisiax Edited - was currentLabel: widowbane 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Widowbane
+          Quantity: 30
+
+- type: entity
+  id: CinderSerumChemistryBottle
+  name: cinder serum bottle
+  description: A specialized antidote designed to neutralize red bell poison and stabilize its victim.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-cinder-serum-30u # #Cythisiax Edited - was currentLabel: cinder serum 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: CinderSerum
+          Quantity: 30
+
+- type: entity
+  id: GravesaltChemistryBottle
+  name: gravesalt bottle
+  description: A brutal emergency purgative that clears several dangerous venoms at the cost of violent sickness and bodily strain.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-gravesalt-30u # #Cythisiax Edited - was currentLabel: gravesalt 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Gravesalt
+          Quantity: 30
+
+- type: entity
+  id: ClearheadChemistryBottle
+  name: clearhead bottle
+  description: A basic psychiatric stabilizer used to clear drug haze and reduce mild perceptual disturbances.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-clearhead-30u # #Cythisiax Edited - was currentLabel: clearhead 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Clearhead
+          Quantity: 30
+
+- type: entity
+  id: ChlorpromazineChemistryBottle
+  name: chlorpromazine bottle
+  description: A sedating antipsychotic intended to control agitation, delirium and hallucinations.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-chlorpromazine-30u # #Cythisiax Edited - was currentLabel: chlorpromazine 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Chlorpromazine
+          Quantity: 30
+
+- type: entity
+  id: LucidineChemistryBottle
+  name: lucidine bottle
+  description: A refined neural stabilizer designed to suppress persistent hallucinations with less sedation than older antipsychotics.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-lucidine-30u # #Cythisiax Edited - was currentLabel: lucidine 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Lucidine
+          Quantity: 30
+
+- type: entity
+  id: PsychoclineChemistryBottle
+  name: psychocline bottle
+  description: A powerful emergency psychiatric drug used to suppress severe delirium and psychotic episodes, often leaving the patient heavily sedated.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-psychocline-30u # #Cythisiax Edited - was currentLabel: psychocline 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Psychocline
+          Quantity: 30
+
+- type: entity
+  id: NeurostaticChemistryBottle
+  name: neurostatic bottle
+  description: An advanced neurological stabilizer intended for severe hallucinations, toxic delirium and other forms of neural instability.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-neurostatic-30u # #Cythisiax Edited - was currentLabel: neurostatic 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Neurostatic
+          Quantity: 30
+
+- type: entity
+  id: WillowbarkChemistryBottle
+  name: willowbark analgesic bottle
+  description: A bitter medicinal preparation that dulls persistent pain for a short time.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-willowbark-analgesic-30u # #Cythisiax Edited - was currentLabel: willowbark analgesic 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Willowbark
+          Quantity: 30
+
+- type: entity
+  id: AnodyneChemistryBottle
+  name: anodyne bottle
+  description: A basic clinical painkiller that suppresses chronic pain while producing mild drowsiness.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-anodyne-30u # #Cythisiax Edited - was currentLabel: anodyne 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Anodyne
+          Quantity: 30
+
+- type: entity
+  id: AnalgesineChemistryBottle
+  name: analgesine bottle
+  description: A refined long-lasting analgesic used when ordinary herbal pain relief is no longer sufficient.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-analgesine-30u # #Cythisiax Edited - was currentLabel: analgesine 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Analgesine
+          Quantity: 30
+
+- type: entity
+  id: NerveblockChemistryBottle
+  name: nerveblock bottle
+  description: A heavy analgesic that strongly suppresses pain by numbing nerve activity, at the cost of sluggish movement and respiratory risk.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-nerveblock-30u # #Cythisiax Edited - was currentLabel: nerveblock 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Nerveblock
+          Quantity: 30
+
+- type: entity
+  id: TraumadolChemistryBottle
+  name: traumadol bottle
+  description: A battlefield analgesic that dulls pain while providing limited wound treatment and bleeding control.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-traumadol-30u # #Cythisiax Edited - was currentLabel: traumadol 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Traumadol
+          Quantity: 30
+
+- type: entity
+  id: AnesthezineChemistryBottle
+  name: anesthezine bottle
+  description: A surgical anesthetic that suppresses pain and induces profound sedation, with dangerous consequences at excessive doses.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-anesthezine-30u # #Cythisiax Edited - was currentLabel: anesthezine 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Anesthezine
+          Quantity: 30
+
+- type: entity
+  id: NeuroblockChemistryBottle
+  name: neuroblock bottle
+  description: A high-grade neural analgesic that provides prolonged pain suppression with far less routine sedation than conventional nerve blockers.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-neuroblock-30u # #Cythisiax Edited - was currentLabel: neuroblock 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Neuroblock
+          Quantity: 30
+
+- type: entity
+  id: NeuroregulineChemistryBottle
+  name: neuroreguline bottle
+  description: An experimental neural regulator intended to suppress severe pain and stabilize disturbed perception at the same time.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-neuroreguline-30u # #Cythisiax Edited - was currentLabel: neuroreguline 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Neuroreguline
+          Quantity: 30
+
+- type: entity
+  id: VigilazineChemistryBottle
+  name: vigilazine bottle
+  description: An inexpensive stimulant-derived medicine that postpones narcoleptic attacks without the extreme effects of combat stimulants.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-vigilazine-30u # #Cythisiax Edited - was currentLabel: vigilazine 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Vigilazine
+          Quantity: 30
+
+- type: entity
+  id: WakeguardChemistryBottle
+  name: wakeguard bottle
+  description: A maintenance drug for narcolepsy that keeps sudden sleep attacks at bay without significantly increasing physical performance.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-wakeguard-30u # #Cythisiax Edited - was currentLabel: wakeguard 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Wakeguard
+          Quantity: 30
+
+- type: entity
+  id: SomnoregulineChemistryBottle
+  name: somnoreguline bottle
+  description: An advanced sleep-regulation medicine that delays narcoleptic episodes for an extended period and can break through forced sleep.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Label
+    localizedLabel: ft14-label-somnoreguline-30u # #Cythisiax Edited - was currentLabel: somnoreguline 30u
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Somnoreguline
+          Quantity: 30

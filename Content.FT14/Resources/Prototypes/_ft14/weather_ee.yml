@@ -1,0 +1,8 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/weather.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: soundCollection
+  id: RainThunder
+  files:
+    - /Audio/_ft14/Effects/thunderclap1.ogg
+    - /Audio/_ft14/Effects/thunderclap2.ogg

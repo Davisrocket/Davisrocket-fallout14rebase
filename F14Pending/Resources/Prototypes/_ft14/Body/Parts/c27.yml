@@ -1,0 +1,9 @@
+- type: entity
+  parent: MisfitsLeftLegC27
+  id: MisfitsLeftLegC27ZAX
+  name: "left c-27 leg (z.a.x)"
+
+- type: entity
+  parent: MisfitsRightLegC27
+  id: MisfitsRightLegC27ZAX
+  name: "right c-27 leg (z.a.x)"

@@ -1,0 +1,24 @@
+# #Cythisiax Added - the live fork's gun target query. Wizden's NearbyGunTargets skips stunned targets, the fork shot them.
+- type: utilityQuery
+  id: N14NearbyGunTargets
+  query:
+    - !type:NearbyHostilesQuery
+  considerations:
+    - !type:TargetIsAliveCon
+      curve: !type:BoolCurve
+    - !type:TargetDistanceCon
+      curve: !type:PresetCurve
+        preset: TargetDistance
+    - !type:TargetHealthCon
+      curve: !type:PresetCurve
+        preset: TargetHealth
+    - !type:TargetAccessibleCon
+      curve: !type:BoolCurve
+    - !type:TargetInLOSOrCurrentCon
+      curve: !type:BoolCurve
+    # Whoever hit us recently scores higher so we go for them first, everyone else still counts
+    - !type:RecentAttackerCon
+      curve: !type:QuadraticCurve
+        slope: 0.8
+        exponent: 1
+        yOffset: 0.2

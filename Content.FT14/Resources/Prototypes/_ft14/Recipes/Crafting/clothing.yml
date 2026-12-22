@@ -1,0 +1,182 @@
+#MARK: Bandanas
+- type: construction
+  id: N14ClothingMaskBlackMask # Forge-Change
+  graph: blackbandana
+  startNode: start
+  targetNode: bandanablack
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: Clothing/Head/Bandanas/black.rsi
+    state: icon_mask
+  hide: false
+
+- type: construction
+  id: N14ClothingMaskBlueMask # Forge-Change
+  graph: bluebandana
+  startNode: start
+  targetNode: bandanablue
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: Clothing/Head/Bandanas/blue.rsi
+    state: icon_mask
+  hide: true #MARK: Hide
+
+- type: construction
+  id: goldbandana
+  graph: goldbandana
+  startNode: start
+  targetNode: bandanagold
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: Clothing/Head/Bandanas/gold.rsi
+    state: icon_mask
+  hide: true #MARK: Hide
+
+- type: construction
+  id: N14ClothingMaskGreenMask # Forge-Change
+  graph: greenbandana
+  startNode: start
+  targetNode: bandanagreen
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: Clothing/Head/Bandanas/green.rsi
+    state: icon_mask
+  hide: true #MARK: Hide
+
+- type: construction
+  id: N14ClothingMaskRedMask # Forge-Change
+  graph: redbandana
+  startNode: start
+  targetNode: bandanared
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: Clothing/Head/Bandanas/red.rsi
+    state: icon_mask
+  hide: true #MARK: Hide
+
+- type: construction
+  id: N14ClothingMaskPatriotMask # Forge-Change
+  graph: skullbandana
+  startNode: start
+  targetNode: bandanaskull
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: Clothing/Head/Bandanas/skull.rsi
+    state: icon_mask
+  hide: true #MARK: Hide
+
+- type: construction
+  id: N14ClothingMaskBrownMask # Forge-Change
+  graph: brownbandana
+  startNode: start
+  targetNode: bandanabrown
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: Clothing/Head/Bandanas/brown.rsi
+    state: icon_mask
+  hide: false
+
+- type: construction
+  id: N14ClothingMaskDesertMask # Forge-Change
+  graph: greybandana
+  startNode: start
+  targetNode: bandanagrey
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: Clothing/Head/Bandanas/grey.rsi
+    state: icon_mask
+  hide: false
+
+#MARK: Uniform's
+- type: construction
+  id: N14ClothingUniformJumpsuitRags # Forge-Change
+  graph: WastelanderRagsGraph
+  startNode: start
+  targetNode: rags
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: _ft14/Clothing/Uniforms/FalloutSuits/wastelanderrags.rsi
+    state: icon
+  hide: false
+
+- type: construction
+  id: N14ClothingOuterCoatFollowersArmored # Forge-Change
+  graph: CoatFollowersArmoredGraph
+  startNode: start
+  targetNode: followercoat
+  category: construction-category-clothing
+  objectType: Item
+  icon:
+    sprite: _ft14/Clothing/OuterClothing/Armor/falloutfoaarmoredcoat.rsi
+    state: icon
+  hide: false
+
+#MARK: Mantle's
+- type: construction
+  id: N14ClothingNeckMantleLeather # Forge-Change
+  category: construction-category-clothing
+  objectType: Item
+  graph: LeatherMantleGraph
+  startNode: start
+  targetNode: mantle
+  icon:
+    sprite: _ft14/Clothing/Neck/leathermantle.rsi
+    state: icon
+  hide: false
+
+- type: construction
+  id: N14ClothingNeckCloakLeather # Forge-Change
+  category: construction-category-clothing
+  objectType: Item
+  graph: LeatherCloakGraph
+  startNode: start
+  targetNode: cloak
+  icon:
+    sprite: _ft14/Clothing/Neck/leathercloak.rsi
+    state: icon
+  hide: false
+
+- type: construction
+  id: N14ClothingNeckCloakYaoguai # Forge-Change
+  category: construction-category-clothing
+  objectType: Item
+  graph: YaoguaiCloakGraph
+  startNode: start
+  targetNode: cloak
+  icon:
+    sprite: _ft14/Clothing/Neck/yaoguai.rsi
+    state: icon
+  hide: false
+
+- type: construction
+  id: N14ClothingHandsGlovesCloth # Forge-Change
+  category: construction-category-clothing
+  objectType: Item
+  graph: GlovesClothGraph
+  startNode: start
+  targetNode: gloves
+  icon:
+    sprite: _ft14/Clothing/Hands/Gloves/clothgloves.rsi
+    state: icon
+  hide: false
+
+- type: construction
+  id: N14ClothingHeadHatNightstalker # Forge-Change
+  category: construction-category-clothing
+  objectType: Item
+  graph: NightstalkerhatGraph
+  startNode: start
+  targetNode: head
+  icon:
+    sprite: _ft14/Clothing/Head/FalloutHats/nightstalkerhat.rsi
+    state: icon
+  hide: false

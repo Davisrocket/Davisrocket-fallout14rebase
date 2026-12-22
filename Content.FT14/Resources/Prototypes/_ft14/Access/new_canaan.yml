@@ -1,0 +1,33 @@
+- type: accessLevel
+  id: NewCanaanFarm
+  name: id-card-access-level-new-canaan-farm
+
+- type: accessLevel
+  id: NewCanaanChapelBackrooms
+  name: id-card-access-level-new-canaan-chapel-backrooms
+
+- type: accessLevel
+  id: NewCanaanStorage
+  name: id-card-access-level-new-canaan-storage
+
+- type: accessLevel
+  id: NewCanaanCraftingArea
+  name: id-card-access-level-new-canaan-crafting-area
+
+- type: accessLevel
+  id: NewCanaanite
+  name: id-card-access-level-new-canaanite
+
+- type: accessLevel
+  id: NewCanaanPriest
+  name: id-card-access-level-new-canaan-priest
+
+- type: accessGroup
+  id: NewCanaan
+  tags:
+  - NewCanaanite
+  - NewCanaanPriest
+  - NewCanaanFarm
+  - NewCanaanChapelBackrooms
+  - NewCanaanStorage
+  - NewCanaanCraftingArea

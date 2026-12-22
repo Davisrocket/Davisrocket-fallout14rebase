@@ -1,0 +1,18 @@
+# #Cythisiax Added - nightkin share the mutant body but keep full human speed, so they get their own legs
+- type: entity
+  id: MisfitsLeftLegNightkin
+  parent: MisfitsLeftLegSuperMutant
+  name: "left nightkin leg"
+  components:
+  - type: MovementBodyPart
+    walkSpeed: 3
+    sprintSpeed: 5
+
+- type: entity
+  id: MisfitsRightLegNightkin
+  parent: MisfitsRightLegSuperMutant
+  name: "right nightkin leg"
+  components:
+  - type: MovementBodyPart
+    walkSpeed: 3
+    sprintSpeed: 5

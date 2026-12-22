@@ -1,0 +1,73 @@
+<!-- #Cythisiax Added - science suite panel for the faction research bench -->
+<BoxContainer xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="Content.Client._ft14.FactionResearch.FactionResearchSuitePanel" xmlns="https://spacestation14.io"
+              xmlns:fr="clr-namespace:Content.Client._ft14.FactionResearch"
+              Orientation="Vertical"
+              HorizontalExpand="True"
+              VerticalExpand="True">
+    <!-- #Cythisiax Changed - static panels and labels use the theme style classes so they follow a live palette swap -->
+    <PanelContainer Name="Backdrop" StyleClasses="ThemeRaised" HorizontalExpand="True" VerticalExpand="True">
+        <BoxContainer Orientation="Vertical" Margin="10" SeparationOverride="8">
+            <!-- Title row -->
+            <BoxContainer Orientation="Vertical">
+                <Label Name="NodeTitle" StyleClasses="ThemeHeading"/>
+                <Label Name="ItemLine" StyleClasses="ThemeText"/>
+            </BoxContainer>
+
+            <!-- Step strip -->
+            <BoxContainer Orientation="Horizontal" SeparationOverride="6" HorizontalExpand="True">
+                <PanelContainer Name="Step1Panel" HorizontalExpand="True">
+                    <Label Name="Step1Label" StyleClasses="ThemeHeading" HorizontalAlignment="Center" Margin="4"/>
+                </PanelContainer>
+                <PanelContainer Name="Step2Panel" HorizontalExpand="True">
+                    <Label Name="Step2Label" StyleClasses="ThemeHeading" HorizontalAlignment="Center" Margin="4"/>
+                </PanelContainer>
+                <PanelContainer Name="Step3Panel" HorizontalExpand="True">
+                    <Label Name="Step3Label" StyleClasses="ThemeHeading" HorizontalAlignment="Center" Margin="4"/>
+                </PanelContainer>
+            </BoxContainer>
+
+            <!-- Calibrate -->
+            <BoxContainer Name="CalibrateBox" Orientation="Vertical" SeparationOverride="6" Visible="False">
+                <RichTextLabel Name="CalibrateHelp"/>
+                <fr:FactionResearchWaveGraph Name="Graph" SetSize="396 120" HorizontalAlignment="Center"/>
+                <Label Name="FieldLabel" StyleClasses="ThemeText"/>
+                <Slider Name="FrequencySlider" HorizontalExpand="True"/>
+                <Label Name="TensionLabel" StyleClasses="ThemeText"/>
+                <Slider Name="AmplitudeSlider" HorizontalExpand="True"/>
+                <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                    <Label Name="HintLabel" HorizontalExpand="True"/>
+                    <Label Name="LockLabel" StyleClasses="ThemeAccent" HorizontalAlignment="Right"/>
+                </BoxContainer>
+                <Button Name="CalibrateButton" Disabled="True" HorizontalExpand="True"/>
+            </BoxContainer>
+
+            <!-- Alloy -->
+            <BoxContainer Name="AlloyBox" Orientation="Vertical" SeparationOverride="6" Visible="False">
+                <RichTextLabel Name="AlloyHelp"/>
+                <BoxContainer Orientation="Horizontal" SeparationOverride="6" HorizontalExpand="True">
+                    <PanelContainer Name="OddsPanel" StyleClasses="ThemeSunken" HorizontalExpand="True">
+                        <Label Name="OddsLabel" StyleClasses="ThemeText" HorizontalAlignment="Center" Margin="4"/>
+                    </PanelContainer>
+                    <PanelContainer Name="StacksPanel" StyleClasses="ThemeSunken" HorizontalExpand="True">
+                        <Label Name="StacksLabel" StyleClasses="ThemeText" HorizontalAlignment="Center" Margin="4"/>
+                    </PanelContainer>
+                    <PanelContainer Name="RollPanel" HorizontalExpand="True">
+                        <Label Name="RollLabel" HorizontalAlignment="Center" Margin="4"/>
+                    </PanelContainer>
+                </BoxContainer>
+                <Button Name="HeatButton" HorizontalExpand="True"/>
+            </BoxContainer>
+
+            <!-- Record -->
+            <BoxContainer Name="RecordBox" Orientation="Vertical" SeparationOverride="6" Visible="False">
+                <PanelContainer Name="RecordPanel" HorizontalExpand="True">
+                    <BoxContainer Orientation="Vertical" Margin="8">
+                        <Label Name="RecordHeading" StyleClasses="ThemeGood"/>
+                        <RichTextLabel Name="RecordText"/>
+                    </BoxContainer>
+                </PanelContainer>
+                <Button Name="BackButton" HorizontalExpand="True"/>
+            </BoxContainer>
+        </BoxContainer>
+    </PanelContainer>
+</BoxContainer>

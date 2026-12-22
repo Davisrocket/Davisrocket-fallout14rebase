@@ -1,0 +1,7 @@
+# #Cythisiax Added - a plain weathered note, the map generator writes the words into it after it is spawned
+- type: entity
+  parent: PaperScrap
+  id: M14ExpeditionLoreNote
+  name: weathered note
+  description: A crumpled note left behind by whoever was here before.
+  categories: [ HideSpawnMenu ]

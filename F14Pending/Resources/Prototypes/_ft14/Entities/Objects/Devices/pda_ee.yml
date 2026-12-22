@@ -1,0 +1,19 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Devices/pda.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: SciencePDA
+  name: robotics PDA
+  id: RoboticsPDA
+  description: It has its back panel covered in duct tape.
+  components:
+  - type: Pda
+    id: RoboticsIDCard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType: !type:String pda-robotics
+  - type: PdaBorderColor
+    borderColor: "#d7d7d0"
+    accentVColor: "#952004"
+  - type: Icon
+    state: pda-robotics

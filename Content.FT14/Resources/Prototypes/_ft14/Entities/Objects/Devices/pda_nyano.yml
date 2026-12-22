@@ -1,0 +1,64 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Devices/pda.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BasePDA
+  id: MartialArtistPDA
+  name: martial artist PDA
+  description: Smells like straw.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Devices/pda.rsi
+    layers:
+    - map: [ "enum.PdaVisualLayers.Base" ]
+      state: pda-martialartist
+    - state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Pda
+    id: MartialArtistIDCard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType: !type:String pda-martialartist
+  - type: PdaBorderColor
+    borderColor: "#d7d7d0"
+    accentHColor: "#232323"
+  - type: Icon
+    sprite: _ft14/Objects/Devices/pda.rsi
+    state: pda-martialartist
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: PrisonerPDA
+  id: GladiatorPDA
+  name: gladiator PDA
+  components:
+  - type: Pda
+    id: GladiatorIDCard
+
+- type: entity
+  parent: BasePDA
+  id: ForensicMantisPDA
+  name: mantis PDA
+  description: Smells like illegal substances.
+  components:
+  - type: Pda
+    id: ForensicMantisIDCard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType: !type:String pda-science
+  - type: Icon
+    state: pda-science
+  - type: CartridgeLoader
+    preinstalled:
+     - CrewManifestCartridge
+     - NotekeeperCartridge
+     - NewsReaderCartridge
+# pending-ref:      - GlimmerMonitorCartridge
+# pending-ref:      - NanoChatCartridge
+# pending-ref:      - PsiWatchCartridge

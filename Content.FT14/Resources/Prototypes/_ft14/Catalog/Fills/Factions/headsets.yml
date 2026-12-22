@@ -1,0 +1,126 @@
+- type: entity
+  name: legion headset box
+  parent: BoxCardboard
+  id: BoxHeadsetLegion
+  description: A box of ancient headsets scavenged from the Grand Canyon, repurposed for use by Caesar's Legion.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14ClothingHeadsetLegion
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 (2x2 grid); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: headset
+
+- type: entity
+  name: brotherhood headset box
+  parent: BoxCardboard
+  id: BoxHeadsetBrotherhoodOfSteel
+  description: A box of old headsets scavenged from old military installations, updated to the current Brotherhood frequency.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14ClothingHeadsetBrotherhoodOfSteel
+          amount: 3 # #Cythisiax Fixed - Wizden's small box holds 4; 4 + the scribe headset spilled one out
+        - id: ClothingHeadBrotherhoodScribeHeadset
+  - type: Sprite
+    layers:
+    - state: box
+    - state: headset
+
+- type: entity
+  name: ncr headset box
+  parent: BoxCardboard
+  id: BoxHeadsetNCR
+  description: A box of factory fresh headsets manufactured in the Boneyard, a sign of the country's growing industrial strength.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14ClothingHeadsetNCR
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 (2x2 grid); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: headset
+
+- type: entity
+  name: vault headset box
+  parent: BoxCardboard
+  id: BoxHeadsetVault
+  description: A box of pre-war headsets, manufactured by Vault-Tec and passing between generations of vault dwellers. Wipe them down before use.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14ClothingHeadsetVaultDweller
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 (2x2 grid); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: headset
+
+- type: entity
+  name: wasteland headset box
+  parent: BoxCardboard
+  id: BoxHeadsetWasteland
+  description: A box of scrap headsets cobbled together from spare parts, used by the unaligned drifters to keep in touch on matters of gossip and trade.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: EncryptionKeyWastelandGlobal
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 (2x2 grid); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: headset
+
+- type: entity
+  name: followers headset box
+  parent: BoxCardboard
+  id: BoxHeadsetFollowers
+  description: A box of headsets manufacted in the Boneyard's factories, used by the Followers of the Apocalypse to manage their charitable efforts and coordinate in emergencies.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14ClothingHeadsetFollowers
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 (2x2 grid); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: headset
+
+- type: entity
+  name: enclave headset box
+  parent: BoxCardboard
+  id: BoxHeadsetEnclave
+  description: A box of pre-war government headsets, skimmed off the top of some ancient equipment shipment and hidden away for decades.
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14ClothingHeadsetEnclave
+          amount: 4 # #Cythisiax Fixed - Wizden's small box holds 4 (2x2 grid); 6 spilled out
+  - type: Sprite
+    layers:
+    - state: box
+    - state: headset

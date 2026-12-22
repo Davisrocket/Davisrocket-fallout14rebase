@@ -1,0 +1,28 @@
+# #Misfits Change - Consolidated from _Nuclear14/Guidebooks/survivalbasics.yml
+# All text paths updated to _Misfits/Guidebooks/ location
+
+# Survival basics overview page
+- type: guideEntry
+  id: N14SurvivalBasics
+  name: guide-entry-survivalindex
+  text: "/ServerInfo/_ft14/Guidebooks/Survival/index.xml"
+  children:
+  - N14Basics
+  - F14PersonalBunkers
+  - F14BunkerComputers
+
+- type: guideEntry
+  id: N14Basics
+  name: guide-entry-basics
+  text: "/ServerInfo/_ft14/Guidebooks/Survival/Basics.xml"
+  filterEnabled: True
+
+- type: guideEntry
+  id: F14PersonalBunkers
+  name: guide-entry-personal-bunkers
+  text: "/ServerInfo/_ft14/Guidebooks/Survival/PersonalBunkers.xml"
+
+- type: guideEntry
+  id: F14BunkerComputers
+  name: guide-entry-bunker-computers
+  text: "/ServerInfo/_ft14/Guidebooks/Survival/BunkerComputers.xml"

@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/StatusEffects/job.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconMartialArtist
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons_deltav.rsi
+    state: nyanoMartialArtist
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconGladiator
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons_deltav.rsi
+    state: nyanoGladiator
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconForensicMantis
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons_deltav.rsi
+    state: nyanoMantis

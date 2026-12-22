@@ -1,0 +1,15 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Objects/Misc/rubber_stamp.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: chief justice stamp
+  parent: RubberStampBase
+  id: RubberStampChiefJustice
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-chiefjustice
+    stampedColor: "#6b2833"
+    stampState: "paper_stamp-ok" # Forge-Change
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/clutter_n14.rsi # Forge-Change
+    state: stamp-ok # Forge-Change

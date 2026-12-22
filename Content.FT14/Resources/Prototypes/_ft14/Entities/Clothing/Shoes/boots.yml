@@ -1,0 +1,30 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/Shoes/boots.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingShoesBase
+  id: N14ClothingBootsLegate
+  name: legate boots
+  description: "Durable military boots that protect the wearer."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Shoes/Boots/legateboots.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Shoes/Boots/legateboots.rsi
+  - type: NoSlip
+  - type: ClothingSlowOnDamageModifier # Forge-Add
+    modifier: 0.85
+
+- type: entity
+  parent: ClothingShoesBase
+  id: N14ClothingBootsCenturion
+  name: centurion boots
+  description: "Protective boots for the needs of the Legion army."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Shoes/Boots/centurionboots.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Shoes/Boots/centurionboots.rsi
+  - type: NoSlip
+  - type: ClothingSlowOnDamageModifier # Forge-Add
+    modifier: 0.85

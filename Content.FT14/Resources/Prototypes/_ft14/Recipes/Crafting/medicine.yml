@@ -1,0 +1,938 @@
+# Shared base for single-use topical medicines.
+
+- type: stack
+  id: MisfitsDaturaHide
+  name: f14-stack-misfitsdaturahide-name
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: ointment4
+  spawn: MisfitsDaturaHide
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: MisfitsSnakebiteTourniquet
+  name: f14-stack-misfitssnakebitetourniquet-name
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: tourniquet
+  spawn: MisfitsSnakebiteTourniquet
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: MisfitsHealingSalve
+  name: f14-stack-misfitshealingsalve-name
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: ointment1
+  spawn: MisfitsHealingSalve
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: MisfitsHerbalAnodyne
+  name: f14-stack-misfitsherbalanodyne-name
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: aloe2
+  spawn: MisfitsHerbalAnodyne
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: MisfitsHerbalAntimicrobial
+  name: f14-stack-misfitsherbalantimicrobial-name
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: aloe3
+  spawn: MisfitsHerbalAntimicrobial
+  maxCount: 10
+  itemSize: 1
+
+- type: entity
+  parent: BaseHealingItem
+  id: MisfitsDaturaHide
+  name: datura hide
+  description: A numbing datura ointment for severe thermal burns. It is specialized for Heat and Shock damage and is poor treatment for other wounds.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: ointment4
+  - type: Item
+    heldPrefix: ointment
+  - type: Healing
+    damageContainers:
+    - Biological
+    damage:
+      types:
+        Heat: -10
+        Shock: -10
+        Caustic: -2.5
+        Cold: -2.5
+    delay: 2.5
+    healingBeginSound:
+      path: "/Audio/Items/Medical/ointment_begin.ogg"
+    healingEndSound:
+      path: "/Audio/Items/Medical/ointment_end.ogg"
+  - type: Stack
+    stackType: MisfitsDaturaHide
+    count: 1
+  - type: Construction
+    graph: MisfitsDaturaHide
+    node: daturahide
+
+- type: entity
+  parent: BaseHealingItem
+  id: MisfitsSnakebiteTourniquet
+  name: snakebite tourniquet
+  description: A treated binding packed with ground buffalo gourd for venomous bites and severe bleeding.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical.rsi
+    state: 5,0
+  - type: Healing
+    damageContainers:
+    - Biological
+    damage:
+      types:
+        Poison: -10
+        Radiation: -1
+        Blunt: 0.17
+        Slash: 0.17
+        Piercing: 0.17
+    bloodlossModifier: -10
+    delay: 1.5
+    healingBeginSound:
+      path: "/Audio/Items/Medical/brutepack_begin.ogg"
+    healingEndSound:
+      path: "/Audio/Items/Medical/brutepack_end.ogg"
+  - type: Stack
+    stackType: MisfitsSnakebiteTourniquet
+    count: 1
+  - type: Construction
+    graph: MisfitsSnakebiteTourniquet
+    node: snakebitetourniquet
+
+- type: entity
+  parent: N14HealingPowder
+  id: MisfitsPowderedHealingSalve
+  name: powdered healing salve
+  description: A dry pouch of ground broc, xander root and agave. Swallowed as a mild healing remedy; gentler than ordinary healing powder.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical.rsi
+    state: powder2
+  - type: Solution
+    id: food
+    solution:
+        maxVol: 25
+        reagents:
+        - ReagentId: HealingSalve
+          Quantity: 25
+  - type: Construction
+    graph: MisfitsPowderedHealingSalve
+    node: powderedhealingsalve
+
+- type: entity
+  parent: DrinkBottlePatron
+  id: MisfitsFieryPurgative
+  name: fiery purgative
+  description: A viciously hot herbal purge used to flush venom and radiation from the body.
+  components:
+  - type: Solution
+    solution:
+        maxVol: 50
+        reagents:
+        - ReagentId: FieryPurgative
+          Quantity: 50
+  - type: Construction
+    graph: MisfitsFieryPurgative
+    node: fierypurgative
+
+- type: entity
+  parent: N14Antidote
+  id: MisfitsBloodShield
+  name: blood shield
+  description: A bitter herbal mash used to strengthen the body against poison.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/drugs.rsi
+    state: bottle_primitive
+  - type: Solution
+    solution:
+        maxVol: 50
+        reagents:
+        - ReagentId: BloodShield
+          Quantity: 40
+  - type: Construction
+    graph: MisfitsBloodShield
+    node: bloodshield
+
+- type: entity
+  parent: N14Antidote
+  id: MisfitsPilgrimsRemedy
+  name: pilgrim's remedy
+  description: A mild wasteland mixture of medicinal roots, fungus and agave intended for long journeys.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical.rsi
+    state: bottle
+  - type: Solution
+    solution:
+        maxVol: 50
+        reagents:
+        - ReagentId: PilgrimsRemedy
+          Quantity: 20
+  - type: Construction
+    graph: MisfitsPilgrimsRemedy
+    node: pilgrimsremedy
+
+- type: entity
+  parent: BaseHealingItem
+  id: MisfitsHealingSalve
+  name: healing salve
+  description: A sticky herbal salve used to close lacerations and other slashing or piercing wounds.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: ointment1
+  - type: Item
+    heldPrefix: ointment
+  - type: Healing
+    damageContainers:
+    - Biological
+    damage:
+      types:
+        Slash: -12
+        Piercing: -12
+        Blunt: -3
+    bloodlossModifier: -3
+    delay: 2
+    healingBeginSound:
+      path: "/Audio/Items/Medical/ointment_begin.ogg"
+    healingEndSound:
+      path: "/Audio/Items/Medical/ointment_end.ogg"
+  - type: Stack
+    stackType: MisfitsHealingSalve
+    count: 1
+  - type: Construction
+    graph: MisfitsHealingSalve
+    node: healingsalve
+
+- type: entity
+  parent: N14Antidote
+  id: MisfitsGravesalt
+  name: gravesalt
+  description: A harsh pouch of ash, bitter herbs and mineral-rich plant matter used as an emergency poison purge.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/drugs.rsi
+    state: smellingsalts
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Gravesalt
+          Quantity: 20
+  - type: Construction
+    graph: MisfitsGravesalt
+    node: gravesalt
+
+# ============================================================================
+# CONSTRUCTION MENU ENTRIES
+# ============================================================================
+
+- type: construction
+  id: MisfitsDaturaHide
+  graph: MisfitsDaturaHide
+  startNode: start
+  targetNode: daturahide
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: ointment4
+  objectType: Item
+
+- type: construction
+  id: MisfitsSnakebiteTourniquet
+  graph: MisfitsSnakebiteTourniquet
+  startNode: start
+  targetNode: snakebitetourniquet
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: tourniquet
+  objectType: Item
+
+- type: construction
+  id: MisfitsFieryPurgative
+  graph: MisfitsFieryPurgative
+  startNode: start
+  targetNode: fierypurgative
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/drugs.rsi
+    state: bitterdrink
+  objectType: Item
+
+- type: construction
+  id: MisfitsBloodShield
+  graph: MisfitsBloodShield
+  startNode: start
+  targetNode: bloodshield
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/drugs.rsi
+    state: bottle_primitive
+  objectType: Item
+
+- type: construction
+  id: MisfitsPilgrimsRemedy
+  graph: MisfitsPilgrimsRemedy
+  startNode: start
+  targetNode: pilgrimsremedy
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical.rsi
+    state: bottle
+  objectType: Item
+
+- type: construction
+  id: MisfitsHealingSalve
+  graph: MisfitsHealingSalve
+  startNode: start
+  targetNode: healingsalve
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: ointment1
+  objectType: Item
+
+- type: construction
+  id: MisfitsPowderedHealingSalve
+  graph: MisfitsPowderedHealingSalve
+  startNode: start
+  targetNode: powderedhealingsalve
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/drugs.rsi
+    state: healingpowder
+  objectType: Item
+
+- type: construction
+  id: MisfitsGravesalt
+  graph: MisfitsGravesalt
+  startNode: start
+  targetNode: gravesalt
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/drugs.rsi
+    state: smellingsalts
+  objectType: Item
+
+# ============================================================================
+# CONSTRUCTION GRAPHS
+# ============================================================================
+
+# Honest Hearts canon: Sacred Datura Root x4 + Wonderglue x1.
+
+- type: constructionGraph
+  id: MisfitsDaturaHide
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: daturahide
+      steps:
+      - material: DaturaFlower
+        amount: 4
+      - tag: WonderGlue
+        name: construction-graph-tag-ft14-wonderglue
+        icon:
+          sprite: _ft14/Objects/Misc/crafting_junk.rsi
+          state: wonderglue
+        doAfter: 3
+  - node: daturahide
+    entity: MisfitsDaturaHide10
+
+# Lonesome Road canon: Buffalo Gourd Seed x1 + Surgical Tubing x1.
+# Surgical tubing does not currently exist as an N14 crafting material, so Cloth & Plastic is used.
+
+- type: constructionGraph
+  id: MisfitsSnakebiteTourniquet
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: snakebitetourniquet
+      steps:
+      - material: WildBuffaloGourd
+      - material: Cloth
+        amount: 1
+      - material: Plastic
+        amount: 1
+        doAfter: 2
+  - node: snakebitetourniquet
+    entity: MisfitsSnakebiteTourniquet3
+
+# Lonesome Road canon: Vodka or Ethanol x1 + Jalapeno x1 + White Horsenettle x1.
+# WildGlowpepper substitutes for jalapeno
+
+- type: constructionGraph
+  id: MisfitsFieryPurgative
+  start: start
+  graph:
+  - node: start
+    edges:
+    # Medical ethanol route.
+    - to: fierypurgative
+      steps:
+      - tag: MisfitsEthanolBottle
+        name: construction-graph-tag-ft14-ethanol-bottle
+        icon:
+          sprite: _ft14/Objects/Specific/Medical/drugs.rsi
+          state: ethanol
+      - material: WildGlowpepper
+      - material: WildWhiteHorsenettle
+        doAfter: 4
+  - node: fierypurgative
+    entity: MisfitsFieryPurgative
+
+# Honest Hearts canon: Spore Plant Pods x1 + Barrel Cactus Fruit x1 + Cave Fungus x1.
+# Broc Flower substitutes for unavailable spore-plant pods as the medicinal binder.
+
+- type: constructionGraph
+  id: MisfitsBloodShield
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: bloodshield
+      steps:
+      - material: BarrelCactusFruit
+        amount: 2
+      - material: CaveFungus
+        amount: 2
+      - material: BrocFlower
+        amount: 2
+        doAfter: 4
+  - node: bloodshield
+    entity: MisfitsBloodShield
+
+# Misfits-original tribal remedy.
+
+- type: constructionGraph
+  id: MisfitsPilgrimsRemedy
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: pilgrimsremedy
+      steps:
+      - material: BrocFlower
+      - material: XanderRoot
+      - material: CaveFungus
+      - material: AgaveLeaf
+      - material: DaturaFlower
+        doAfter: 3
+  - node: pilgrimsremedy
+    entity: MisfitsPilgrimsRemedy
+
+# Fallout 76's regional salves use local medicinal plants + boiled water.
+# This N14 version uses the same local-survival idea with Broc, Xander and Agave.
+
+- type: constructionGraph
+  id: MisfitsHealingSalve
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: healingsalve
+      steps:
+      - material: BrocFlower
+      - material: XanderRoot
+      - material: AgaveLeaf
+        doAfter: 2
+  - node: healingsalve
+    entity: MisfitsHealingSalve3
+
+
+# Misfits-original field purgative.
+# The laboratory formulation uses Antidote + TableSalt + Ammonia.
+# This rough field version substitutes ash and antitoxic wasteland plants.
+
+- type: constructionGraph
+  id: MisfitsGravesalt
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: gravesalt
+      steps:
+      - tag: Ash
+        name: construction-graph-tag-ft14-ash
+        icon:
+          sprite: Objects/Materials/materials.rsi
+          state: ash
+      - material: CaveFungus
+      - material: WildWhiteHorsenettle
+        amount: 2
+      - material: AgaveLeaf
+        doAfter: 4
+  - node: gravesalt
+    entity: MisfitsGravesalt
+
+# ============================================================================
+# CRAFTED MEDICINE ITEMS
+# ============================================================================
+
+# Uses the working RadAway bloodbag injector as its functional base, then swaps
+# the contained reagent to GlowingBloodPack.
+
+- type: entity
+  parent: N14RadAwayBloodbag
+  id: MisfitsGlowingBloodPack
+  name: glowing blood pack
+  description: A blood pack treated with irradiated fungus and medical alcohol. It emits a faint, unhealthy glow.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: ivbag-irradiated
+  - type: Solution
+    id: pen
+    solution:
+        maxVol: 50
+        reagents:
+        - ReagentId: GlowingBloodPack
+          Quantity: 50
+  - type: Injector
+    solutionName: pen
+    currentTransferAmount: 10
+    activeModeProtoId: HyposprayDynamicMode
+    allowedModes:
+    - HyposprayDynamicMode
+  - type: UseDelay
+    delay: 0.5
+  - type: Construction
+    graph: MisfitsGlowingBloodPack
+    node: glowingbloodpack
+
+- type: entity
+  parent: BaseHealingItem
+  id: MisfitsHerbalAnodyne
+  name: herbal anodyne
+  description: A soothing herbal balm massaged into bruised and battered tissue.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: aloe2
+  - type: Item
+    heldPrefix: ointment
+  - type: Healing
+    damageContainers:
+    - Biological
+    damage:
+      types:
+        Blunt: -10
+        Heat: -3.75
+        Shock: -3.75
+        Cold: -3.75
+        Caustic: -3.75
+    delay: 2.5
+    healingBeginSound:
+      path: "/Audio/Items/Medical/ointment_begin.ogg"
+    healingEndSound:
+      path: "/Audio/Items/Medical/ointment_end.ogg"
+  - type: Stack
+    stackType: MisfitsHerbalAnodyne
+    count: 1
+  - type: Construction
+    graph: MisfitsHerbalAnodyne
+    node: herbalanodyne
+
+
+- type: entity
+  parent: BaseHealingItem
+  id: MisfitsHerbalAntimicrobial
+  name: herbal antimicrobial
+  description: A pungent herbal poultice used to neutralize chemical burns and clean contaminated tissue.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: aloe3
+  - type: Item
+    heldPrefix: ointment
+  - type: Healing
+    damageContainers:
+    - Biological
+    damage:
+      types:
+        Caustic: -10
+        Heat: -5
+        Poison: -3
+    delay: 2.5
+    healingBeginSound:
+      path: "/Audio/Items/Medical/ointment_begin.ogg"
+    healingEndSound:
+      path: "/Audio/Items/Medical/ointment_end.ogg"
+  - type: Stack
+    stackType: MisfitsHerbalAntimicrobial
+    count: 1
+  - type: Construction
+    graph: MisfitsHerbalAntimicrobial
+    node: herbalantimicrobial
+
+
+- type: entity
+  parent: N14HealingPowder
+  id: MisfitsHerbalStimulant
+  name: herbal stimulant
+  description: A sharp herbal mixture prepared to keep an exhausted traveler awake and moving.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical.rsi
+    state: bitterdrank
+  - type: Solution
+    id: food
+    solution:
+        maxVol: 25
+        reagents:
+        - ReagentId: HerbalStimulant
+          Quantity: 25
+  - type: Construction
+    graph: MisfitsHerbalStimulant
+    node: herbalstimulant
+
+# ============================================================================
+# CONSTRUCTION MENU ENTRIES
+# ============================================================================
+
+- type: construction
+  id: MisfitsGlowingBloodPack
+  graph: MisfitsGlowingBloodPack
+  startNode: start
+  targetNode: glowingbloodpack
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: ivbag-irradiated
+  objectType: Item
+
+- type: construction
+  id: MisfitsHerbalAnodyne
+  graph: MisfitsHerbalAnodyne
+  startNode: start
+  targetNode: herbalanodyne
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: aloe2
+  objectType: Item
+
+- type: construction
+  id: MisfitsHerbalAntimicrobial
+  graph: MisfitsHerbalAntimicrobial
+  startNode: start
+  targetNode: herbalantimicrobial
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical_new.rsi
+    state: aloe3
+  objectType: Item
+
+- type: construction
+  id: MisfitsHerbalStimulant
+  graph: MisfitsHerbalStimulant
+  startNode: start
+  targetNode: herbalstimulant
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ms13_medical.rsi
+    state: bitterdrank
+  objectType: Item
+
+# ============================================================================
+# CONSTRUCTION GRAPHS
+# ============================================================================
+
+# Field-medic Glowing Blood Pack.
+# The normal Bloodpack already carries the Bloodpack crafting tag.
+# MisfitsEthanolBottle specifically targets the N14 medical ethanol bottle.
+
+- type: constructionGraph
+  id: MisfitsGlowingBloodPack
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: glowingbloodpack
+      steps:
+      - tag: Bloodpack
+        name: construction-graph-tag-ft14-blood-pack
+        icon:
+          sprite: Objects/Specific/Medical/medical.rsi
+          state: bloodpack
+      - material: CaveFungusRad
+        amount: 2
+      - tag: MisfitsEthanolBottle
+        name: construction-graph-tag-ft14-ethanol-bottle
+        icon:
+          sprite: _ft14/Objects/Specific/Medical/drugs.rsi
+          state: ethanol
+        doAfter: 5
+  - node: glowingbloodpack
+    entity: MisfitsGlowingBloodPack
+
+# Fallout 4-inspired preventative herbal medicine.
+
+- type: constructionGraph
+  id: MisfitsHerbalAnodyne
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: herbalanodyne
+      steps:
+      - material: WildCarrot
+        amount: 2
+      - material: CaveFungusRad
+      - material: Nettles
+        amount: 2
+      - material: WildWhiteHorsenettle
+      - material: AgaveLeaf
+        doAfter: 4
+  - node: herbalanodyne
+    entity: MisfitsHerbalAnodyne3
+
+- type: constructionGraph
+  id: MisfitsHerbalAntimicrobial
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: herbalantimicrobial
+      steps:
+      - material: WildCarrot
+      - material: CaveFungusRad
+      - material: WildBuffaloGourd
+        amount: 2
+      - material: Nettles
+      - material: AgaveLeaf
+        doAfter: 4
+  - node: herbalantimicrobial
+    entity: MisfitsHerbalAntimicrobial3
+
+- type: constructionGraph
+  id: MisfitsHerbalStimulant
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: herbalstimulant
+      steps:
+      - material: CaveFungusRad
+      - material: WildBuffaloGourd
+      - material: Nettles
+      - material: WildWhiteHorsenettle
+        amount: 2
+        doAfter: 4
+  - node: herbalstimulant
+    entity: MisfitsHerbalStimulant
+
+- type: constructionGraph
+  id: MisfitsPowderedHealingSalve
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: powderedhealingsalve
+      steps:
+      - material: BrocFlower
+        amount: 1
+      - material: XanderRoot
+        amount: 1
+      - material: AgaveLeaf
+        amount: 1
+        doAfter: 2
+  - node: powderedhealingsalve
+    entity: MisfitsPowderedHealingSalve
+
+
+# ============================================================================
+# NUTRIENT POUltice
+# ============================================================================
+
+- type: entity
+  parent: N14BaseHealingItem
+  id: MisfitsNutrientPoultice
+  name: nutrient poultice
+  description: A thick poultice of nourishing wasteland herbs. Treats starvation injuries and briefly takes the edge off hunger, but cannot replace a meal.
+  components:
+  - type: Tag
+    tags:
+    - Ointment
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ss13_chemical.rsi
+    state: bandaid_both
+  - type: Healing
+    damageContainers:
+    - Biological
+    damage:
+      types:
+        Starvation: -25
+    delay: 3
+    healingBeginSound:
+      path: "/Audio/Items/Medical/ointment_begin.ogg"
+    healingEndSound:
+      path: "/Audio/Items/Medical/ointment_end.ogg"
+  - type: Stack
+    stackType: MisfitsNutrientPoultice
+    count: 1
+  - type: Construction
+    graph: MisfitsNutrientPoultice
+    node: nutrientpoultice
+
+# ============================================================================
+# HYDRATION POULTICE
+# ============================================================================
+
+- type: entity
+  parent: N14BaseHealingItem
+  id: MisfitsHydrationPoultice
+  name: hydration poultice
+  description: A cooling herbal poultice made from agave and banana yucca. Treats dehydration injuries and offers temporary relief from thirst, but cannot replace drinking water.
+  components:
+  - type: Tag
+    tags:
+    - Ointment
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ss13_chemical.rsi
+    state: bandaid
+  - type: Healing
+    damageContainers:
+    - Biological
+    damage:
+      types:
+        Dehydration: -25
+    delay: 3
+    healingBeginSound:
+      path: "/Audio/Items/Medical/ointment_begin.ogg"
+    healingEndSound:
+      path: "/Audio/Items/Medical/ointment_end.ogg"
+  - type: Stack
+    stackType: MisfitsHydrationPoultice
+    count: 1
+  - type: Construction
+    graph: MisfitsHydrationPoultice
+    node: hydrationpoultice
+
+# ============================================================================
+# STACK PROTOTYPES
+# ============================================================================
+
+- type: stack
+  id: MisfitsNutrientPoultice
+  name: f14-stack-misfitsnutrientpoultice-name
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ss13_chemical.rsi
+    state: bandaid_both
+  spawn: MisfitsNutrientPoultice
+  maxCount: 10
+  itemSize: 1
+
+- type: stack
+  id: MisfitsHydrationPoultice
+  name: f14-stack-misfitshydrationpoultice-name
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ss13_chemical.rsi
+    state: bandaid
+  spawn: MisfitsHydrationPoultice
+  maxCount: 10
+  itemSize: 1
+
+# ============================================================================
+# CONSTRUCTION MENU ENTRIES
+# ============================================================================
+
+- type: construction
+  id: MisfitsNutrientPoultice
+  graph: MisfitsNutrientPoultice
+  startNode: start
+  targetNode: nutrientpoultice
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ss13_chemical.rsi
+    state: bandaid_both
+  objectType: Item
+
+- type: construction
+  id: MisfitsHydrationPoultice
+  graph: MisfitsHydrationPoultice
+  startNode: start
+  targetNode: hydrationpoultice
+  category: construction-category-medical
+  hide: false
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/ss13_chemical.rsi
+    state: bandaid
+  objectType: Item
+
+# ============================================================================
+# CONSTRUCTION GRAPHS
+# ============================================================================
+
+- type: constructionGraph
+  id: MisfitsNutrientPoultice
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: nutrientpoultice
+      steps:
+      - material: AgaveLeaf
+        amount: 1
+      - material: WildTato
+        amount: 2
+      - tag: Ash
+        name: construction-graph-tag-ft14-ash
+        icon:
+          sprite: Objects/Materials/materials.rsi
+          state: ash
+        doAfter: 3
+  - node: nutrientpoultice
+    entity: MisfitsNutrientPoultice
+
+- type: constructionGraph
+  id: MisfitsHydrationPoultice
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: hydrationpoultice
+      steps:
+      - material: WildBananaYucca
+        amount: 2
+      - material: AgaveLeaf
+        amount: 1
+      - tag: Ash
+        name: construction-graph-tag-ft14-ash
+        icon:
+          sprite: Objects/Materials/materials.rsi
+          state: ash
+        doAfter: 3
+  - node: hydrationpoultice
+    entity: MisfitsHydrationPoultice

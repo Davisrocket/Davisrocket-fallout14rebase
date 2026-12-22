@@ -1,0 +1,12 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Recipes/Lathes/ammo.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: Magazine556Rifle30
+  result: Magazine556Rifle30
+  category: N14AmmoMagazine
+  completetime: 5
+  materials:
+    Lead: 90
+    Steel: 190
+    N14Gunpowder: 60

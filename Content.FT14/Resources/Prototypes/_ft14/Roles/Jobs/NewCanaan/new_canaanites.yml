@@ -1,0 +1,252 @@
+- type: department
+  id: NewCanaan
+  description: department-NewCanaan-description
+  color: "#2b3a6b"
+  weight: -99
+  uiCategory: MinorFaction
+  roles:
+  - NewCanaanitePriest
+  - NewCanaaniteCitizen
+  - NewCanaaniteConvert
+
+  name: department-NewCanaan
+
+- type: job
+  id: NewCanaanitePriest
+  setPreference: true
+  weight: 20
+  name: job-name-new-canaanite-priest
+  description: job-description-new-canaanite-priest
+  playTimeTracker: NewCanaanitePriest
+  access:
+  - NewCanaanite
+  - NewCanaanPriest
+  - NewCanaanFarm
+  - NewCanaanChapelBackrooms
+  - NewCanaanStorage
+  - NewCanaanCraftingArea
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+    - GhoulGlowing
+  startingGear: NewCanaanitePriestGear
+  icon: "JobIconNewCanaanitePriest"
+  supervisors: job-supervisors-new-canaanite-priest
+  canBeAntag: false
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: BlessingCaster
+      - type: NpcFactionMember
+        factions:
+          - Wastelander
+          - Townsfolk
+
+- type: job
+  id: NewCanaaniteCitizen
+  setPreference: true
+  weight: 10
+  name: job-name-new-canaanite-citizen
+  description: job-description-new-canaanite-citizen
+  playTimeTracker: NewCanaaniteCitizen
+  access:
+  - NewCanaanite
+  - NewCanaanFarm
+  - NewCanaanChapelBackrooms
+  - NewCanaanStorage
+  - NewCanaanCraftingArea
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+    - GhoulGlowing
+  startingGear: NewCanaaniteCitizenGear
+  icon: "JobIconNewCanaaniteCitizen"
+  supervisors: job-supervisors-new-canaanite
+  canBeAntag: false
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NpcFactionMember
+        factions:
+          - Wastelander
+          - Townsfolk
+
+- type: job
+  id: NewCanaaniteConvert
+  setPreference: true
+  name: job-name-new-canaanite-convert
+  description: job-description-new-canaanite-convert
+  playTimeTracker: NewCanaaniteConvert
+  access:
+  - NewCanaanite
+  - NewCanaanFarm
+  - NewCanaanStorage
+  - NewCanaanCraftingArea
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+    - GhoulGlowing
+  startingGear: NewCanaaniteConvertGear
+  icon: "JobIconNewCanaaniteConvert"
+  supervisors: job-supervisors-new-canaanite
+  canBeAntag: false
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NpcFactionMember
+        factions:
+          - Wastelander
+          - Townsfolk
+
+- type: startingGear
+  id: NewCanaanitePriestGear
+  equipment:
+    wallet: N14Wallet
+    ears: MisfitsClothingHeadsetNewCanaan
+    id: MisfitsNewCanaanitePassportPriest
+    jumpsuit: ClothingUniformJumpsuitMonasticRobeDark
+    outerClothing: MisfitsClothingOuterNewCanaanPriestRobes
+    neck: ClothingNeckCrucifixGold
+    shoes: N14ClothingBootsCowboy
+    back: ClothingBackpackSatchelLeather
+  storage:
+    back:
+    - Bible
+    - N14WeaponPistolM1911
+    - N14HealingPowder # #Cythisiax Added - healing powder for all New Canaanite members
+
+- type: startingGear
+  id: NewCanaaniteCitizenGear
+  equipment:
+    wallet: N14Wallet
+    ears: MisfitsClothingHeadsetNewCanaan
+    id: MisfitsNewCanaanitePassportCitizen
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    neck: MisfitsClothingNeckNewCanaanShemagh
+    shoes: N14ClothingBootsCowboy
+    back: ClothingBackpackSatchelLeather
+  storage:
+    back:
+    - N14WeaponPistolM1911
+    - N14HealingPowder # #Cythisiax Added - healing powder for all New Canaanite members
+
+- type: startingGear
+  id: NewCanaaniteConvertGear
+  equipment:
+    wallet: N14Wallet
+    ears: MisfitsClothingHeadsetNewCanaan
+    id: MisfitsNewCanaanitePassportConvert
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCowboy
+    back: ClothingBackpackSatchelLeather
+  storage:
+    back:
+    - N14HealingPowder # #Cythisiax Added - healing powder for all New Canaanite members
+
+- type: playTimeTracker
+  id: NewCanaanitePriest
+
+- type: playTimeTracker
+  id: NewCanaaniteCitizen
+
+- type: playTimeTracker
+  id: NewCanaaniteConvert
+
+- type: entity
+  parent: N14IDPassportPhoto
+  id: MisfitsNewCanaanitePassportPriest
+  name: New Canaanite priest's passport
+  description: Marks the bearer as a priest of New Canaan.
+  components:
+  - type: PresetIdCard
+    job: NewCanaanitePriest
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/newcanaan_passport.rsi
+    state: icon
+
+- type: entity
+  parent: N14IDPassportPhoto
+  id: MisfitsNewCanaanitePassportCitizen
+  name: New Canaanite passport
+  description: Marks the bearer as a citizen of New Canaan.
+  components:
+  - type: PresetIdCard
+    job: NewCanaaniteCitizen
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/newcanaan_passport.rsi
+    state: icon
+
+- type: entity
+  parent: N14IDPassportPhoto
+  id: MisfitsNewCanaanitePassportConvert
+  name: New Canaanite convert's passport
+  description: Marks the bearer as a convert, newly welcomed into New Canaan.
+  components:
+  - type: PresetIdCard
+    job: NewCanaaniteConvert
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/newcanaan_passport.rsi
+    state: icon
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNewCanaanitePriest
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: wastelandChaplain
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNewCanaaniteCitizen
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townPerson
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNewCanaaniteConvert
+  icon:
+    sprite: /Textures/_ft14/Interface/Misc/job_icons.rsi
+    state: townPerson
+
+- type: entity
+  parent: SpawnPointJobBase
+  id: MisfitsSpawnPointNewCanaaniteBase
+  name: New Canaanite
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _ft14/Markers/jobs.rsi
+    layers:
+      - state: green
+      - state: raider
+
+- type: entity
+  parent: MisfitsSpawnPointNewCanaaniteBase
+  id: MisfitsSpawnPointNewCanaanitePriest
+  name: New Canaanite Priest
+  components:
+  - type: SpawnPoint
+    job_id: NewCanaanitePriest
+
+- type: entity
+  parent: MisfitsSpawnPointNewCanaaniteBase
+  id: MisfitsSpawnPointNewCanaaniteCitizen
+  name: New Canaanite Citizen
+  components:
+  - type: SpawnPoint
+    job_id: NewCanaaniteCitizen
+
+- type: entity
+  parent: MisfitsSpawnPointNewCanaaniteBase
+  id: MisfitsSpawnPointNewCanaaniteConvert
+  name: New Canaanite Convert
+  components:
+  - type: SpawnPoint
+    job_id: NewCanaaniteConvert

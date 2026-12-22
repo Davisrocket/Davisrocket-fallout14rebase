@@ -1,0 +1,17 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Storage/filing_cabinets.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: [filingCabinet, BaseBureaucraticStorageFill]
+  id: filingCabinetRandom
+  suffix: Random
+
+- type: entity
+  parent: [filingCabinetTall, BaseBureaucraticStorageFill]
+  id: filingCabinetTallRandom
+  suffix: Random
+
+- type: entity
+  parent: [filingCabinetDrawer, BaseBureaucraticStorageFill]
+  id: filingCabinetDrawerRandom
+  suffix: Random

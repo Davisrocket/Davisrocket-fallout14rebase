@@ -1,0 +1,7 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Shitmed/DeviceLinking/sink_ports.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: sinkPort
+  id: OperatingTableReceiver
+  name: signal-port-name-operating-table
+  description: signal-port-description-operating-table-receiver

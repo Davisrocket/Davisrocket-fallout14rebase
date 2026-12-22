@@ -1,0 +1,11 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Reagents/Materials/ores.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: material
+  id: RawBluespace
+  stackEntity: BluespaceOre1
+  name: materials-raw-bluespace
+  unit: materials-unit-piece
+  icon: {sprite: _ft14/Overlay/Objects/Materials/ore.rsi, state: bluespace}
+  color: "#53a9ff"
+  price: 7.5

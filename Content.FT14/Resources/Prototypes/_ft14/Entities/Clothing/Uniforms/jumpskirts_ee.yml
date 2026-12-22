@@ -1,0 +1,167 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Uniforms/jumpskirts.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressFormalRed
+  name: formal red dress
+  description: A big formal red dress, a totally regular outfit in NanoTrasen stations.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/formalred.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/formalred.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressBlackTango
+  name: black tango dress
+  description: An earthen black tango dress.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/black_tango.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/black_tango.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressVictorianRed
+  name: red victorian dress
+  description: A red Victorian-style dress often paired with the red Victorian coat.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/victorian_red_dress.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/victorian_red_dress.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressLongSleeve
+  name: long sleeve A-line dress
+  description: A dress with a flared bottom and sleeves that cover the arms.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/longsleeve_dress.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/longsleeve_dress.rsi
+
+- type: entity
+  parent: ClothingUniformJumpskirtDressBlackTango
+  id: ClothingUniformJumpskirtDressBlackTangoAlt
+  suffix: alternative
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/black_tango_alt.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/black_tango_alt.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressAsymmetric
+  name: asymmetric dress
+  description: This dress forced the mothermatter to deyassinate in slaygineering.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/asymmetric_dress.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/asymmetric_dress.rsi
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressEvening
+  name: evening gown
+  description: A floor-length dress to impress.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/evening_gown_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/evening_gown_ee.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressTea
+  name: tea-length dress
+  description: Perfect for tea time!
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/tea_dress_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/tea_dress_ee.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressBlackAndGold
+  name: black and gold gown
+  description: Luckily it's not a white and blue gown.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/black_and_gold_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/black_and_gold_ee.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtSuitBlueBlazer
+  name: blue blazer skirt
+  description: A bold yet conservative outfit, a red pencil skirt and a navy blazer.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/blue_blazer_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/blue_blazer_ee.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtKimonoColor
+  name: kimono
+  description: A traditional Japanese kimono.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/kimono_color_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/kimono_color_ee.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressLacyGown
+  name: lacy gown
+  description: A beautiful lacy gown with laces at the bottom.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/lacy_gown_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/lacy_gown_ee.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressLong
+  name: long dress
+  description: A long dress that reaches the floor.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/long_dress_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/long_dress_ee.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressSundress
+  name: sundress
+  description: Makes you want to frolic in a field of daisies.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/sundress_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/sundress_ee.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: ClothingUniformJumpskirtDressVictorianBlack
+  name: black victorian dress
+  description: A black Victorian-style dress often paired with the black Victorian coat.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/victorian_black_dress_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpskirt/victorian_black_dress_ee.rsi

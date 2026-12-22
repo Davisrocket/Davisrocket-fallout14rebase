@@ -1,0 +1,348 @@
+- type: trait
+  id: N14CarefulSteps  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14CarefulSteps
+  description: trait-description-N14CarefulSteps
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: NoSlip
+        # #Cythisiax Edited - 16a: Wizden keeps step-trigger protection on ProtectedFromStepTriggers. It covers every preventable
+        # trigger (glass shards, mousetraps, dice, road spikes); the fork also listed landmines, which Wizden does not mark preventable.
+        - type: ProtectedFromStepTriggers
+
+      removeExisting: false
+  cost: -2
+
+  category: Mental
+
+- type: trait
+  id: N14Pickpocket  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Pickpocket
+  description: trait-description-N14Pickpocket
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        # #Cythisiax Edited - 16a: Wizden Thieving has a flat time reduction (seconds) and a stealthy flag; the fork scaled the strip
+        # time by 0.667 and had no hidden-slot flag here.
+        - type: Thieving
+          stealthy: true
+          stripTimeReduction: 1
+
+  cost: -6
+
+  category: Mental
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - CaesarLegionSlave
+        - NCRPrisoner
+
+- type: trait
+  id: N14Pacifist  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Pacifist
+  description: trait-description-N14Pacifist
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: Pacified
+
+      removeExisting: false
+  cost: 8
+
+  category: Mental
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - TownSheriff
+        - TownDeputy
+        - NCRCommander
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRRangerRecruit
+        - NCRVeteranRanger
+        - NCRFieldRanger
+        - NCRPatrolRanger
+        - NCRRangerMedic
+        - NCRDoctor
+        - NCRFirstSergeant
+        - NCRStaffSergeant
+        - NCRNCO
+        - NCRWS
+        - NCRRO
+        - NCREngineer
+        - NCRMedic
+        - NCRPrivateFirstClass
+        - NCRSoldier
+        - NCRCadet
+        - BoSMidPaladinCommander
+        - BoSHonorGuard
+        - BoSMidPaladin
+        - BoSMidKnight
+        - BoSLancerKnight
+        - BoSMidSquire
+        - BoSWestElderCommander
+        - CaesarLegionCenturion
+        - CaesarLegionLegate
+        - CaesarLegionVeteranDecanus
+        - CaesarLegionFrumentarii
+        - CaesarLegionSpeculatore
+        - CaesarLegionPrimeDecanus
+        - CaesarLegionVexillarius
+        - CaesarLegionExplorer
+        - CaesarLegionOptio
+        - CaesarLegionDean
+        - CaesarLegionForgemaster
+        - CaesarLegionLegionnaireVeteran
+        - CaesarLegionLegionnaireWarrior
+        - CaesarLegionLegionnaireRecruit
+# pending-ref:         - CaesarLegionHoundmaster
+        - CaesarLegionAuxilia
+        - CaesarLegionTempleGuard
+        - VaultSecurity
+
+- type: trait
+  id: N14Narcolepsy  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Narcolepsy
+  description: trait-description-N14Narcolepsy
+  specials:
+    - !type:AddComponentSpecial
+      components:
+      - type: Narcolepsy
+        # #Cythisiax Edited - 16a: Wizden spells the ranges out (seconds)
+        minTimeBetweenIncidents: 300
+        maxTimeBetweenIncidents: 600
+        minDurationOfIncident: 10
+        maxDurationOfIncident: 30
+
+      removeExisting: false
+  cost: 4
+
+  category: Mental
+
+- type: trait
+  id: N14CPRTraining  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14CPRTraining
+  description: trait-description-N14CPRTraining
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: CPRTraining
+
+      removeExisting: false
+  cost: -6
+
+  category: Mental
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - TribalShaman
+        - TribalGreatShaman
+        - NCRDoctor
+        - NCRMedic
+        - NCRRangerMedic
+        - BoSMidScribe
+        - BoSScribe
+        - BoSWestScribe
+        - VaultDoctor
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerGuard
+        - FollowerVolunteer
+        - SuperMutantFollowerDoctor
+        - CaesarLegionPriestessOfMars
+        - CaesarLegionAuxilia
+        - EnclaveJuniorScientist
+        - EnclaveScientist
+        - EnclaveHeadScientist
+
+- type: trait
+  id: N14SelfAware  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14SelfAware
+  description: trait-description-N14SelfAware
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: SelfAware
+          analyzableTypes:
+            - Blunt
+            - Slash
+            - Piercing
+            - Heat
+            - Shock
+            - Cold
+            - Caustic
+          detectableGroups:
+            - Airloss
+            - Toxin
+
+      removeExisting: false
+  cost: -4
+
+  category: Mental
+
+- type: trait
+  id: N14Liar  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Liar
+  description: trait-description-N14Liar
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: ReplacementAccent
+          replacementChance: 0.2
+          accent: liar
+
+# The flood of various & mixed pet traits shall begin here
+      removeExisting: false
+  cost: 1
+  category: Mental
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14SpeechAccents
+- type: trait
+  id: N14PetRoach   # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetRoach
+  description: trait-description-N14PetRoach
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory; #Misfits Change - moved from Mental to Pets tab; removed inter-pet exclusion to allow stacking
+  cost: -3
+
+  requirements:
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+        - Townsfolk
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerRoach
+
+- type: trait
+  id: N14PetPigrat  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetPigrat
+  description: trait-description-N14PetPigrat
+  category: PetsSmall # #Cythisiax Edited - pet size subcategory; #Misfits Change - moved from Mental to Pets tab; removed inter-pet exclusion to allow stacking
+  cost: -4
+  requirements:
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+        - Townsfolk
+        - Eighties
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerPigrat
+- type: trait
+  id: N14PetEyebot   # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetEyebot
+  description: trait-description-N14PetEyebot
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory; #Misfits Change - moved from Mental to Pets tab; removed inter-pet exclusion to allow stacking
+  cost: -6
+
+  requirements:
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Townsfolk
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerEyebot
+
+- type: trait
+  id: N14PetEyebotMBoS # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetEyebotMBoS
+  description: trait-description-N14PetEyebotMBoS
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory; #Misfits Change - moved from Mental to Pets tab; removed inter-pet exclusion to allow stacking
+  cost: -6
+  requirements:
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerEyebotMBoS
+- type: trait
+  id: N14PetDog      # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetDog
+  description: trait-description-N14PetDog
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory; #Misfits Change - moved from Mental to Pets tab; removed inter-pet exclusion to allow stacking
+  cost: -6
+
+  requirements:
+    - !type:CharacterOverallTimeRequirement
+      min: 72000
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - Wastelander
+        - Tribe
+        - Townsfolk
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerDogGeneric
+
+- type: trait
+  id: N14PetDogMBoS  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetDogMBoS
+  description: trait-description-N14PetDogMBoS
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory; #Misfits Change - moved from Mental to Pets tab; removed inter-pet exclusion to allow stacking
+  cost: -6
+
+  requirements:
+    - !type:CharacterOverallTimeRequirement
+      min: 72000
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - BrotherhoodOfSteel
+        - BrotherhoodOfSteelLancers
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerDogMBoS
+
+- type: trait
+  id: N14PetDogNCR   # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetDogNCR
+  description: trait-description-N14PetDogNCR
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory; #Misfits Change - moved from Mental to Pets tab
+  cost: -6
+
+  requirements:
+    - !type:CharacterOverallTimeRequirement
+      min: 72000
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - NCR
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerDogNCR
+
+- type: trait
+  id: N14PetDogNCRK9Medical # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PetDogNCRK9Medical
+  description: trait-description-N14PetDogNCRK9Medical
+  category: PetsMedium # #Cythisiax Edited - pet size subcategory; #Misfits Change - moved from Mental to Pets tab
+  cost: -6
+  requirements:
+    - !type:CharacterOverallTimeRequirement
+      min: 72000
+    - !type:CharacterDepartmentRequirement
+      departments:
+        - NCR
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - NCRPrisoner
+  specials:
+    - !type:TraitSpawnEntity
+      prototypes:
+        - MisfitsPetSpawnerDogNCRK9Medical

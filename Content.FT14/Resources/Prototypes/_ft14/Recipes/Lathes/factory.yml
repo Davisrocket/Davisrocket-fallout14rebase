@@ -1,0 +1,67 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Adapted from Goob Station / Trauma Station
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   parent: BaseCircuitboardRecipe
+# pending-ref:   id: RoboticArmCircuitboard
+# pending-ref:   icon:
+# pending-ref:     sprite: _ft14/Structures/Machines/robotic_arm.rsi
+# pending-ref:     state: icon
+# pending-ref:   result: RoboticArmCircuitboard
+# pending-ref:   category: MisfitsBlueprintFactoryAutomation
+# pending-ref:   requiresBlueprint: true
+# pending-ref:   materials:
+# pending-ref:     Steel: 100
+# pending-ref:     Glass: 50
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   parent: BaseCircuitboardRecipe
+# pending-ref:   id: ConstructorCircuitboard
+# pending-ref:   icon:
+# pending-ref:     sprite: _ft14/Structures/Machines/constructor.rsi
+# pending-ref:     state: icon
+# pending-ref:   result: ConstructorCircuitboard
+# pending-ref:   category: MisfitsBlueprintFactoryAutomation
+# pending-ref:   requiresBlueprint: true
+# pending-ref:   materials:
+# pending-ref:     Steel: 100
+# pending-ref:     Glass: 50
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   parent: BaseCircuitboardRecipe
+# pending-ref:   id: StorageBinCircuitboard
+# pending-ref:   icon:
+# pending-ref:     sprite: _ft14/Structures/Machines/storage_bin.rsi
+# pending-ref:     state: icon
+# pending-ref:   result: StorageBinCircuitboard
+# pending-ref:   category: MisfitsBlueprintFactoryAutomation
+# pending-ref:   requiresBlueprint: true
+# pending-ref:   materials:
+# pending-ref:     Steel: 100
+# pending-ref:     Glass: 50
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   parent: BaseCircuitboardRecipe
+# pending-ref:   id: InteractorCircuitboard
+# pending-ref:   icon:
+# pending-ref:     sprite: _ft14/Structures/Machines/interactor.rsi
+# pending-ref:     state: icon
+# pending-ref:   result: InteractorCircuitboard
+# pending-ref:   category: MisfitsBlueprintFactoryAutomation
+# pending-ref:   requiresBlueprint: true
+# pending-ref:   materials:
+# pending-ref:     Steel: 100
+# pending-ref:     Glass: 50
+
+- type: latheRecipe
+  parent: BaseCircuitboardRecipe
+  id: PlumbingPumpCircuitboard
+  icon:
+    sprite: _ft14/Structures/Machines/Plumbing/liquid_pump.rsi
+    state: icon
+  result: PlumbingPumpCircuitboard
+  categories: [MisfitsBlueprintFactoryAutomation]
+  requiresBlueprint: true
+  materials:
+    Steel: 100
+    Glass: 50

@@ -1,0 +1,79 @@
+- type: cargoProduct
+  id: SteelSheetCrate
+  icon:
+    sprite: /Textures/Objects/Materials/Sheets/metal.rsi
+    state: steel
+  product: N14CrateBreakPlainFilledSteelSheet
+  cost: 450 # #Cythisiax Edited - was 120; Wizden material/item prices sell the contents for 450
+  category: Materials
+  group: market
+
+- type: cargoProduct
+  id: PlasticSheetCrate
+  icon:
+    sprite: /Textures/Objects/Materials/Sheets/other.rsi
+    state: plastic
+  product: N14CrateBreakPlainFilledPlasticSheet
+  cost: 600 # #Cythisiax Edited - was 100; Wizden material/item prices sell the contents for 600
+  category: Materials
+  group: market
+
+- type: cargoProduct
+  id: GlassSheetCrate
+  icon:
+    sprite: /Textures/Objects/Materials/Sheets/glass.rsi
+    state: glass
+  product: N14CrateBreakPlainFilledGlassSheet
+  cost: 450 # #Cythisiax Edited - was 120; Wizden material/item prices sell the contents for 450
+  category: Materials
+  group: market
+
+- type: cargoProduct
+  id: WoodPlankCrate
+  icon:
+    sprite: /Textures/Objects/Materials/materials.rsi
+    state: wood
+  product: N14CrateBreakPlainFilledWood
+  cost: 300 # #Cythisiax Edited - was 100; Wizden material/item prices sell the contents for 300
+  category: Materials
+  group: market
+
+- type: cargoProduct
+  id: GunpowderCrate
+  icon:
+    sprite: /Textures/_ft14/Objects/Misc/materials.rsi
+    state: powder_lead
+  product: N14CrateBreakPlainFilledGunpowder
+  cost: 200 # Corvax-Change
+  category: Materials
+  group: market
+
+- type: cargoProduct
+  id: LeadBarCrate
+  icon:
+    sprite: /Textures/_ft14/Objects/Misc/materials.rsi
+    state: ingot_lead
+  product: N14CrateBreakPlainFilledLeadBar
+  cost: 175
+  category: Materials
+  group: market
+
+- type: cargoProduct
+  id: AdhesivesCrate
+  icon:
+    sprite: _ft14/Objects/Misc/crafting_junk.rsi
+    state: duct_tape
+  product: N14CrateBreakPlainFilledAdhesive
+  cost: 40
+  category: Materials
+  group: market
+
+- type: cargoProduct
+  id: MechanicPartsCrate
+  icon:
+    sprite: _ft14/Objects/Misc/crafting_junk.rsi
+    state: gear_small
+  product: N14CrateBreakPlainFilledMechanicParts
+  cost: 60
+  category: Materials
+  group: market

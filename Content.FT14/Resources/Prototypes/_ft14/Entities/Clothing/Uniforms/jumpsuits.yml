@@ -1,0 +1,56 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/Uniforms/jumpsuits.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14ClothingUniformBase
+  id: N14ClothingUniformJumpsuitShortOperative
+  name: Black short jumpsuit
+  description:  black jumpsuit with cropped sleeves
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/shortjumpsuit.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/shortjumpsuit.rsi
+
+- type: entity
+  parent: N14ClothingUniformBase
+  id: N14ClothingUniformJumpsuitRangerRoman
+  name:  Tunic of Fire
+  description:  A set of clothes consisting of a tunic that once belonged to a legionary, and a white cloth on top, richly decorated with the remains of fabric from the legionary clothing and several gold aureles of legionaries, on the belt is visible a richly decorated harness made of gold
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/rangeroman.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/rangeroman.rsi
+
+#Misfits Change /Fix/: Redirected sprite — Corvax NCRMPUniform.rsi removed (All Rights Reserved). Using _Nuclear14 NCR MP uniform.
+- type: entity
+  parent: N14ClothingUniformBase
+  id: N14ClothingUniformJumpsuitNCRMP
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/FalloutSuits/NCRmp.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/FalloutSuits/NCRmp.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: N14ClothingUniformJumpsuitLegionnaireOther
+  name: legionnaire Tunic
+  description: "Legionnaires skirt..."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/romanskirt.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/romanskirt.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: N14ClothingUniformJumpsuitLegionnaire
+  name: legionnaire Tunic
+  description: Legionnaires tunic in standard colors.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/roman.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Uniforms/Jumpsuit/roman.rsi

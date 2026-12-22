@@ -1,0 +1,239 @@
+# Misfits - filled first aid kits
+# ============================================================================
+# GENERAL FIRST AID
+# Basic wounds, burns, pain, and routine infection coverage.
+# ============================================================================
+
+- type: entity
+  id: MisfitsMedkitGeneralFilled
+  name: doctors bag
+  suffix: Filled, Misfits
+  parent: Medkit
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: doctorsbag
+    scale: 0.6, 0.6 # #Cythisiax Edited - doctors bag sprite was too big
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14CleanGauze10
+        - id: N14Ointment10
+        - id: N14Stimpak
+          amount: 2
+        - id: MisfitsPillCanisterAntibiotics
+        - id: MisfitsPillCanisterAnodyne
+- type: entity
+  id: MisfitsMedkitTraumaFilled
+  name: trauma treatment kit
+  suffix: Filled, Misfits
+  parent: MedkitBrute
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: brute1
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14CleanGauze10
+          amount: 2
+        - id: Bloodpack
+        - id: N14Stimpak
+        - id: MisfitsPillCanisterTraumadol
+        - id: MisfitsPillCanisterAnodyne
+- type: entity
+  id: MisfitsMedkitBurnFilled
+  name: burn treatment kit
+  suffix: Filled, Misfits
+  parent: MedkitBurn
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: burn1
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14Ointment10
+          amount: 2
+        - id: MisfitsHealingSalve10
+        - id: N14Stimpak
+        - id: MisfitsPillCanisterAnodyne
+- type: entity
+  id: MisfitsMedkitToxinFilled
+  name: toxin and venom treatment kit
+  suffix: Filled, Misfits
+  parent: MedkitToxin
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: toxin1
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14ChemicalSyringeAntidote
+          amount: 2
+        - id: MisfitsPillCanisterWidowbane
+        - id: MisfitsPillCanisterCinderSerum
+        - id: MisfitsPillCanisterGravesalt
+        - id: MisfitsSnakebiteTourniquet10
+- type: entity
+  id: MisfitsMedkitRadiationFilled
+  name: radiation treatment kit
+  suffix: Filled, Misfits
+  parent: MedkitRadiation
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: radiation1
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14RadAwayBloodbag
+          amount: 2
+        - id: MisfitsPillCanisterRadShield
+        - id: MisfitsPillCanisterX111Compound
+        - id: MisfitsPillCanisterPrussianBlue
+- type: entity
+  id: MisfitsMedkitCombatFilled
+  name: combat medical kit
+  suffix: Filled, Misfits
+  parent: MedkitCombat
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: ifak
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MedicatedSuture
+        - id: RegenerativeMesh
+        - id: N14Stimpak
+          amount: 2
+        - id: MisfitsPillCanisterTraumadol
+        - id: MisfitsPillCanisterClearwake
+- type: entity
+  id: MisfitsMedkitPainManagementFilled
+  name: pain management kit
+  suffix: Filled, Misfits
+  parent: MedkitAdvanced
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: firstaid2
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MisfitsPillCanisterAnodyne
+        - id: MisfitsPillCanisterAnalgesine
+        - id: MisfitsPillCanisterNerveblock
+        - id: MisfitsPillCanisterTraumadol
+        - id: MisfitsHerbalAnodyne10
+- type: entity
+  id: MisfitsMedkitPsychiatricFilled
+  name: psychiatric treatment kit
+  suffix: Filled, Misfits
+  parent: MedkitAdvanced
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: firstaid3
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MisfitsPillCanisterClearhead
+        - id: MisfitsPillCanisterChlorpromazine
+        - id: MisfitsPillCanisterLucidine
+        - id: MisfitsPillCanisterPsychocline
+        - id: MisfitsPillCanisterNeurostatic
+- type: entity
+  id: MisfitsMedkitNarcolepsyFilled
+  name: sleep disorder treatment kit
+  suffix: Filled, Misfits
+  parent: MedkitO2
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: oxygen1
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MisfitsPillCanisterVigilazine
+        - id: MisfitsPillCanisterWakeguard
+        - id: MisfitsPillCanisterSomnoreguline
+        - id: MisfitsPillCanisterClearwake
+- type: entity
+  id: MisfitsMedkitInfectionFilled
+  name: infection treatment kit
+  suffix: Filled, Misfits
+  parent: MedkitToxin
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: firstaid1
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MisfitsPillCanisterAntibiotics
+        - id: MisfitsPillCanisterPenicillin
+        - id: MisfitsHerbalAntimicrobial10
+        - id: N14CleanGauze10
+          amount: 2
+- type: entity
+  id: MisfitsMedkitFieldFilled
+  name: field medicine kit
+  suffix: Filled, Misfits
+  parent: Medkit
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: leatherbag
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MisfitsHealingSalve10
+        - id: MisfitsHerbalAnodyne10
+        - id: MisfitsHerbalAntimicrobial10
+        - id: MisfitsSnakebiteTourniquet10
+        - id: MisfitsPillCanisterPilgrimsRemedy
+- type: entity
+  id: MisfitsMedkitAdvancedEmergencyFilled
+  name: advanced emergency medical kit
+  suffix: Filled, Misfits
+  parent: MedkitAdvanced
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/storage_n14.rsi
+    state: medbriefcase
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14SuperStimpak
+        - id: Bloodpack
+        - id: MedicatedSuture
+        - id: RegenerativeMesh
+        - id: MisfitsPillCanisterClearwake
+        - id: MisfitsPillCanisterLazarusCompound

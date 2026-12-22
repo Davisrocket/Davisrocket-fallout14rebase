@@ -1,0 +1,51 @@
+- type: entity
+  id: ActionTribalStartHunt
+  name: Begin Hunt Rite
+  description: Declare a tribal hunt and open a 2 minute join-up call. The legendary beast comes for the rite.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 900
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/hunt_major.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    # #Cythisiax Changed - matches the legendary rest
+    event: !type:PerformTribalStartHuntActionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: ActionTribalStartMinorHunt
+  name: Call a Hunt
+  description: Call a hunt for the tribe. The more hunters join, the bigger the prey.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 300
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/hunt_minor.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    # #Cythisiax Changed - matches the minor rest
+    event: !type:PerformTribalStartMinorHuntActionEvent
+
+# #Cythisiax Removed - the offer trophy action is gone
+  parent: BaseAction
+- type: entity
+  id: ActionTribalToggleHuntGui
+  name: Tribal Hunt Tracker
+  description: Open or close the tribal hunt tracker.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 0.5
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Actions/hunt_tracker.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:PerformTribalToggleHuntGuiActionEvent
+  parent: BaseAction

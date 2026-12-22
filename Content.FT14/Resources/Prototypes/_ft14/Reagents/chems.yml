@@ -1,0 +1,764 @@
+#MARK: Chems
+- type: reagent
+  id: Jet
+  name: reagent-name-jet
+  group: Chems
+  desc: reagent-desc-stimpak
+  physicalDesc: reagent-physical-desc-refreshing
+  color: "#9e1d1d"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:SpecialStatBoostEffect
+        perceptionBoost: -1
+        agilityBoost: 2
+      - !type:AmbientDrugFlavorText
+        cooldownId: JetAmbient
+        cooldown: 40
+        messageKeys:
+        - jet-1
+        - jet-2
+        - jet-3
+        - jet-4
+        - jet-5
+        - jet-6
+        - jet-7
+      # - !type:StrengthModifierReagent # Nuclear 14 Example of adding modifier to Chemicals
+      #   strengthModifier: 1
+      #   # statusLifetime: 5 # may be useful if we want to make it last longer after reagent is gone from blood?
+      # - !type:PerceptionModifierReagent # Nuclear 14 Example of adding modifier to Chemicals
+      #   perceptionModifier: 1
+      # - !type:EnduranceModifierReagent # Nuclear 14 Example of adding modifier to Chemicals
+      #   enduranceModifier: 1
+      # - !type:CharismaModifierReagent # Nuclear 14 Example of adding modifier to Chemicals
+      #   charismaModifier: 1
+      # - !type:IntelligenceModifierReagent # Nuclear 14 Example of adding modifier to Chemicals
+      #   intelligenceModifier: 1
+      # - !type:AgilityModifierReagent # Nuclear 14 Example of adding modifier to Chemicals
+      #   agilityModifier: 1
+      # - !type:LuckModifierReagent # Nuclear 14 Example of adding modifier to Chemicals
+      #   luckModifier: 1
+      - !type:MovementSpeedModifier
+        walkSpeedModifier: 1.1
+        sprintSpeedModifier: 1.1
+      - !type:GenericStatusEffect
+        key: SeeingRainbows
+        component: SeeingRainbows
+        type: Add
+        time: 5
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.2
+      - !type:Jitter
+      - !type:Addicting #Misfits Change
+        reagent: Jet
+        time: 8
+        # Jet withdrawal: lethargy and exhaustion without the speed rush.
+        # Mood handled separately via JetBenefit moodletOnEnd → JetWithdrawal.
+        withdrawalSpeedPenalty: 0.80
+        withdrawalStaminaDrain: 5.0
+      - !type:GenericStatusEffect
+        key: Stun
+        time: 3
+        type: Remove
+        conditions:
+        - !type:ReagentCondition
+          reagent: Jet
+          min: 30
+      - !type:GenericStatusEffect
+        key: KnockedDown
+        time: 3
+        type: Remove
+        conditions:
+        - !type:ReagentCondition
+          reagent: Jet
+          min: 30
+
+- type: reagent
+  id: Turbo
+  name: reagent-name-turbo
+  group: Chems
+  desc: reagent-name-turbo
+  physicalDesc: reagent-physical-desc-roaring
+  color: "#ffc8ff"
+  boilingPoint: 255.0
+  meltingPoint: 36.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:SpecialStatBoostEffect
+        perceptionBoost: -2
+        enduranceBoost: -1
+        agilityBoost: 3
+      - !type:AmbientDrugFlavorText
+        cooldownId: TurboAmbient
+        cooldown: 35
+        messageKeys:
+        - turbo-1
+        - turbo-2
+        - turbo-3
+        - turbo-4
+        - turbo-5
+        - turbo-6
+        - turbo-7
+      - !type:MovementSpeedModifier
+        walkSpeedModifier: 1.15
+        sprintSpeedModifier: 1.15
+      - !type:Drunk
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.5
+      - !type:Jitter
+      - !type:Addicting #Misfits Change
+        reagent: Turbo
+        time: 10
+        # Turbo (Turbo) withdrawal: harder crash than regular Jet — severe fatigue and lethargy.
+        withdrawalSpeedPenalty: 0.70
+        withdrawalStaminaDrain: 7.0
+      - !type:GenericStatusEffect
+        key: Stun
+        time: 5
+        type: Remove
+        conditions:
+        - !type:ReagentCondition
+          reagent: Turbo
+          min: 12
+      - !type:GenericStatusEffect
+        key: KnockedDown
+        time: 5
+        type: Remove
+        conditions:
+        - !type:ReagentCondition
+          reagent: Turbo
+          min: 12
+      - !type:HealthChange #Misfits Change /Add:/ Overdose — suffocates the player when stacking too much Turbo
+        conditions:
+        - !type:ReagentCondition
+          reagent: Turbo
+          min: 15
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        damage:
+          types:
+            Asphyxiation: 6
+      - !type:OverdoseScaledDamage #Misfits Change /Add:/ Toxic damage scaling with excess Turbo in bloodstream
+        reagent: Turbo
+        conditions:
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        threshold: 15
+        damagePerUnit: 0.05
+
+
+- type: reagent
+  id: Psycho
+  name: reagent-name-psycho
+  group: Chems
+  desc: reagent-desc-psycho
+  physicalDesc: reagent-physical-desc-enraging
+  color: "#c6ba10"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:SpecialStatBoostEffect
+        strengthBoost: 4
+        enduranceBoost: 2
+        charismaBoost: -2
+        intelligenceBoost: -2
+      - !type:AmbientDrugFlavorText
+        cooldownId: PsychoAmbient
+        cooldown: 45
+        messageKeys:
+        # #Cythisiax Removed - psycho-1 / psycho-2: no such loc keys, even in the fork
+        - psycho-3
+        - psycho-4
+        - psycho-5
+        - psycho-6
+        - psycho-7
+      - !type:Drunk
+      - !type:Emote
+        emote: Scream
+        showInChat: true
+        probability: 0.1
+      - !type:Addicting #Misfits Change
+        reagent: Psycho
+        time: 8
+        # Psycho (Psycho) withdrawal: aggression crash, body aching from the comedown.
+        # Mood handled separately via PsychoBenefit moodletOnEnd → PsychoWithdrawal.
+        withdrawalDamage:
+          types:
+            Blunt: 0.07
+            Slash: 0.07
+            Piercing: 0.07
+        withdrawalStaminaDrain: 6.0
+      - !type:MovementSpeedModifier
+        walkSpeedModifier: 1.05
+        sprintSpeedModifier: 1.05
+      - !type:HealthChange #Misfits Change /Add:/ Overdose — suffocates the player when stacking too much Psycho
+        conditions:
+        - !type:ReagentCondition
+          reagent: Psycho
+          min: 30
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        damage:
+          types:
+            Asphyxiation: 20
+      - !type:OverdoseScaledDamage #Misfits Change /Add:/ Toxic damage scaling with excess Psycho in bloodstream
+        reagent: Psycho
+        conditions:
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        threshold: 30
+        damagePerUnit: 0.05
+
+- type: reagent
+  id: Daytripper
+  name: reagent-name-daytripper
+  group: Medicine
+  desc: reagent-desc-daytripper
+  physicalDesc: reagent-physical-desc-sticky
+  color: "#00e5ff"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:SpecialStatBoostEffect
+        perceptionBoost: -1
+        charismaBoost: 2
+        luckBoost: 1
+      - !type:AmbientDrugFlavorText
+        cooldownId: DaytripperAmbient
+        cooldown: 45
+        messageKeys:
+        - daytripper-1
+        - daytripper-2
+        - daytripper-3
+        - daytripper-4
+        - daytripper-5
+        - daytripper-6
+        - daytripper-7
+      - !type:GenericStatusEffect
+        key: SeeingRainbows
+        component: SeeingRainbows
+        type: Add
+        time: 10
+      - !type:Addicting #Misfits Change
+        reagent: Daytripper
+        time: 6
+        # Daytripper withdrawal: the colours drain away; the world feels flat and exhausting.
+        withdrawalSpeedPenalty: 0.90
+        withdrawalStaminaDrain: 4.0
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: -0.2
+
+- type: reagent
+  id: Cateye
+  name: reagent-name-cateye
+  group: Chems
+  desc: reagent-desc-cateye
+  physicalDesc: reagent-physical-desc-glittery
+  color: "#924d17"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.067 # Forge-Change
+      effects:
+      - !type:SpecialStatBoostEffect
+        perceptionBoost: 3
+      - !type:AmbientDrugFlavorText
+        cooldownId: CateyeAmbient
+        cooldown: 55
+        messageKeys:
+        - cateye-1
+        - cateye-2
+        - cateye-3
+        - cateye-4
+        - cateye-5
+        - cateye-6
+        - cateye-7
+      - !type:ModifyStatusEffect # Forge-Change
+        effectProto: N14StatusEffectCateyeVision # #Cythisiax Fixed - Wizden's status night vision is only a faint lift, the fork's was full green night vision
+        time: 5.0
+        type: Update
+      - !type:Addicting #Misfits Change
+        reagent: Cateye
+        time: 4
+        # Cateye withdrawal: mild, but losing sharp night vision leaves the world dim and tiresome.
+        withdrawalStaminaDrain: 2.0
+
+- type: reagent
+  id: Buffout
+  name: reagent-name-buffout
+  group: Chems
+  desc: reagent-desc-buffout
+  physicalDesc: reagent-physical-desc-fortifying
+  color: "#8b4513"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: BuffoutAmbient
+        cooldown: 45
+        messageKeys:
+        - buffout-1
+        - buffout-2
+        - buffout-3
+        - buffout-4
+        - buffout-5
+        - buffout-6
+        - buffout-7
+      - !type:Emote #Misfits Change - something to add a visible sign of drug use
+        emote: Laugh
+        showInChat: true
+        probability: 0.05
+      - !type:Addicting #Misfits Change
+        reagent: Buffout
+        time: 6
+        # Buffout withdrawal: muscles ache from sudden loss of chemical strength augmentation.
+        withdrawalDamage:
+          types:
+            Blunt: 0.07
+            Slash: 0.07
+            Piercing: 0.07
+        withdrawalStaminaDrain: 8.0
+      - !type:HealthChange #Misfits Change /Add:/ Minor wound healing — Buffout's physical enhancement knits minor cuts.
+        conditions:
+        - !type:ReagentCondition # Only heals when not at overdose threshold.
+          reagent: Buffout
+          max: 30
+        damage:
+          types:
+            Blunt: -0.1
+            Slash: -0.1
+            Piercing: -0.1
+            Heat: -0.07
+            Shock: -0.07
+            Cold: -0.07
+            Caustic: -0.07
+      - !type:HealthChange #Misfits Change /Add:/ Overdose — suffocates the player when stacking too much Buffout
+        conditions:
+        - !type:ReagentCondition
+          reagent: Buffout
+          min: 30
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        damage:
+          types:
+            Asphyxiation: 15
+      - !type:OverdoseScaledDamage #Misfits Change /Add:/ Toxic damage scaling with excess Buffout in bloodstream
+        reagent: Buffout
+        conditions:
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        threshold: 30
+        damagePerUnit: 0.05
+      - !type:SpecialStatBoostEffect #Misfits Change /Add:/ Temporary Strength boost — scales melee damage while drug is active.
+        strengthBoost: 2
+        enduranceBoost: 2
+        intelligenceBoost: -1
+      # TODO: Implement HealthIncreaseReagent effect type to temporarily boost max HP
+      # - !type:HealthIncreaseReagent
+      #   increaseAmount: 50
+
+- type: reagent
+  id: Buffjet
+  name: reagent-name-buffjet
+  group: Chems
+  desc: reagent-desc-buffjet
+  physicalDesc: reagent-physical-desc-swirling
+  color: "#800000"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.1 # Misfits Change - Temporary change to give Buffjet a reason to exist. It lasts longer than regular Jet. Should be changed/removed when SPECIAL chems are fixed.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: BuffjetAmbient
+        cooldown: 40
+        messageKeys:
+        - buffjet-1
+        - buffjet-2
+        - buffjet-3
+        - buffjet-4
+        - buffjet-5
+        - buffjet-6
+        - buffjet-7
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.2
+      - !type:Jitter
+      - !type:Emote
+        emote: Laugh
+        showInChat: true
+        probability: 0.05
+      - !type:MovementSpeedModifier
+        walkSpeedModifier: 1.1
+        sprintSpeedModifier: 1.1
+      - !type:Addicting #Misfits Change
+        reagent: Buffjet
+        time: 10
+        # Buffjet withdrawal: worst of both Jet and Buffout — speed crash, muscle pain, nausea.
+        withdrawalDamage:
+          types:
+            Poison: 0.2
+            Blunt: 0.03
+            Slash: 0.03
+            Piercing: 0.03
+        withdrawalSpeedPenalty: 0.75
+        withdrawalStaminaDrain: 7.0
+      - !type:SpecialStatBoostEffect #Misfits Change /Add:/ Strength (melee dmg) + Agility (extra speed) boosts from Buffout+Jet combination.
+        strengthBoost: 2
+        perceptionBoost: -1
+        enduranceBoost: 1
+        agilityBoost: 2
+      # - !type:HealthIncreaseReagent
+        # increaseAmount: 50
+
+- type: reagent
+  id: Bufftats
+  name: reagent-name-bufftats
+  group: Chems
+  desc: reagent-desc-bufftats
+  physicalDesc: reagent-physical-desc-bubbling
+  color: "#15162a"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: BufftatsAmbient
+        cooldown: 45
+        messageKeys:
+        - bufftats-1
+        - bufftats-2
+        - bufftats-3
+        - bufftats-4
+        - bufftats-5
+        - bufftats-6
+        - bufftats-7
+      # - !type:Jitter was placeholder for SPECIAL — replaced by SpecialStatBoostEffect below.
+      - !type:Addicting #Misfits Change
+        reagent: Bufftats
+        time: 8
+        # Bufftats withdrawal: agility gone, body slow and sore.
+        withdrawalDamage:
+          types:
+            Blunt: 0.05
+            Slash: 0.05
+            Piercing: 0.05
+        withdrawalSpeedPenalty: 0.90
+        withdrawalStaminaDrain: 5.0
+      - !type:SpecialStatBoostEffect #Misfits Change /Add:/ Strength (melee dmg) + Perception (gun spread) boosts from Buffout+Mentats combination.
+        strengthBoost: 2
+        perceptionBoost: 2
+        enduranceBoost: 2
+        intelligenceBoost: 1
+      # - !type:HealthIncreaseReagent
+        # increaseAmount: 50
+
+- type: reagent
+  id: Mentats
+  name: reagent-name-mentats
+  group: Chems
+  desc: reagent-desc-mentats
+  physicalDesc: reagent-physical-desc-tangy
+  color: "#9f321f"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: MentatsAmbient
+        cooldown: 50
+        messageKeys:
+        - mentats-1
+        - mentats-2
+        - mentats-3
+        - mentats-4
+        - mentats-5
+        - mentats-6
+        - mentats-7
+      # - !type:Jitter was placeholder for SPECIAL — replaced by SpecialStatBoostEffect below.
+      - !type:SpecialStatBoostEffect #Misfits Change /Add:/ Perception boost → tighter gun spread/recoil. Intelligence stored for future systems.
+        perceptionBoost: 2
+        intelligenceBoost: 2
+      - !type:Addicting #Misfits Change
+        reagent: Mentats
+        time: 5
+        # Mentats withdrawal: mental clarity evaporates, leaving fatigue and brain fog.
+        withdrawalStaminaDrain: 3.0
+
+- type: reagent
+  id: MentatsBerry
+  name: reagent-name-mentats-berry
+  group: Chems
+  desc: reagent-desc-mentats-berry
+  physicalDesc: reagent-physical-desc-tangy
+  color: "#2E0071"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:SpecialStatBoostEffect
+        perceptionBoost: 1
+        intelligenceBoost: 3
+      - !type:AmbientDrugFlavorText
+        cooldownId: MentatsBerryAmbient
+        cooldown: 50
+        messageKeys:
+        - mentats-berry-1
+        - mentats-berry-2
+        - mentats-berry-3
+        - mentats-berry-4
+        - mentats-berry-5
+        - mentats-berry-6
+        - mentats-berry-7
+      - !type:Addicting #Misfits Change
+        reagent: MentatsBerry
+        time: 5
+        withdrawalStaminaDrain: 3.0
+
+- type: reagent
+  id: MentatsGrape
+  name: reagent-name-mentats-grape
+  group: Chems
+  desc: reagent-desc-mentats-grape
+  physicalDesc: reagent-physical-desc-tangy
+  color: "#9932a4"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:SpecialStatBoostEffect
+        charismaBoost: 3
+        intelligenceBoost: 1
+      - !type:AmbientDrugFlavorText
+        cooldownId: MentatsGrapeAmbient
+        cooldown: 50
+        messageKeys:
+        - mentats-grape-1
+        - mentats-grape-2
+        - mentats-grape-3
+        - mentats-grape-4
+        - mentats-grape-5
+        - mentats-grape-6
+        - mentats-grape-7
+      - !type:Addicting #Misfits Change
+        reagent: MentatsGrape
+        time: 5
+        withdrawalStaminaDrain: 3.0
+
+- type: reagent
+  id: MentatsOrange
+  name: reagent-name-mentats-orange
+  group: Chems
+  desc: reagent-desc-mentats-orange
+  physicalDesc: reagent-physical-desc-tangy
+  color: "#ffb82e"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:SpecialStatBoostEffect
+        perceptionBoost: 3
+        intelligenceBoost: 1
+      - !type:AmbientDrugFlavorText
+        cooldownId: MentatsOrangeAmbient
+        cooldown: 50
+        messageKeys:
+        - mentats-orange-1
+        - mentats-orange-2
+        - mentats-orange-3
+        - mentats-orange-4
+        - mentats-orange-5
+        - mentats-orange-6
+        - mentats-orange-7
+      - !type:Addicting #Misfits Change
+        reagent: MentatsOrange
+        time: 5
+        withdrawalStaminaDrain: 3.0
+
+- type: reagent
+  id: MedX #This is Med-X
+  name: reagent-name-med-x
+  group: Medicine
+  desc: reagent-desc-med-x
+  physicalDesc: reagent-physical-desc-cloudy
+  color: "#581572"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:SpecialStatBoostEffect
+        enduranceBoost: 2
+        agilityBoost: -1
+      - !type:AmbientDrugFlavorText
+        cooldownId: MedXAmbient
+        cooldown: 45
+        messageKeys:
+        - med-x-1
+        - med-x-2
+        - med-x-3
+        - med-x-4
+        - med-x-5
+        - med-x-6
+        - med-x-7
+      - !type:GenericStatusEffect
+        key: MedXProtection
+        component: MedXProtection
+        type: Add
+        time: 7
+      - !type:HealthChange #Misfits Change /Add:/ Overdose — suffocates the player when stacking too much Med-X
+        conditions:
+        - !type:ReagentCondition
+          reagent: MedX
+          min: 30
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        damage:
+          types:
+            Asphyxiation: 20
+      - !type:OverdoseScaledDamage #Misfits Change /Add:/ Toxic damage scaling with excess Med-X in bloodstream
+        reagent: MedX
+        conditions:
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        threshold: 30
+        damagePerUnit: 0.05
+      - !type:SuppressChronicPainReagent
+        SuppressionTime: 1200
+
+- type: reagent
+  id: Hydra
+  name: reagent-name-hydra
+  group: Chems
+  desc: reagent-desc-hydra
+  physicalDesc: reagent-physical-desc-volatile
+  color: "#990099"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2
+      effects:
+      - !type:SpecialStatBoostEffect
+        enduranceBoost: 2
+        intelligenceBoost: -1
+      - !type:AmbientDrugFlavorText
+        cooldownId: HydraAmbient
+        cooldown: 40
+        messageKeys:
+        - hydra-1
+        - hydra-2
+        - hydra-3
+        - hydra-4
+        - hydra-5
+        - hydra-6
+        - hydra-7
+      - !type:GenericStatusEffect
+        key: MedXProtection
+        component: MedXProtection
+        type: Add
+        time: 7
+      - !type:Addicting #Misfits Change
+        reagent: Hydra
+        time: 6
+        # Hydra withdrawal: the painkilling protection fades hard and leaves the body craving more.
+        withdrawalDamage:
+          types:
+            Poison: 0.3
+        withdrawalStaminaDrain: 3.0
+      - !type:Jitter
+      - !type:HealthChange #Misfits Change /Add:/ Overdose — suffocates the player when stacking too much Hydra
+        conditions:
+        - !type:ReagentCondition
+          reagent: Hydra
+          min: 22
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        damage:
+          types:
+            Asphyxiation: 15
+      - !type:OverdoseScaledDamage #Misfits Change /Add:/ Toxic damage scaling with excess Hydra in bloodstream
+        reagent: Hydra
+        conditions:
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        threshold: 22
+        damagePerUnit: 0.05
+
+#MARK: Tribal Chems
+- type: reagent
+  id: MourningPoultice
+  name: reagent-name-mourning-poultice
+  group: Medicine
+  desc: reagent-desc-mourning-poultice
+  physicalDesc: reagent-physical-desc-murky
+  color: "#1d3d22"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:SpecialStatBoostEffect
+        perceptionBoost: -2
+        charismaBoost: -1
+        intelligenceBoost: -2
+        agilityBoost: -1
+      - !type:AmbientDrugFlavorText
+        cooldownId: MourningPoulticeAmbient
+        cooldown: 50
+        messageKeys:
+        - mourning-poultice-1
+        - mourning-poultice-2
+        - mourning-poultice-3
+        - mourning-poultice-4
+        - mourning-poultice-5
+        - mourning-poultice-6
+        - mourning-poultice-7
+      - !type:HealthChange
+        damage:
+          types:
+            Radiation: 0.75
+            Poison: 0.25
+      - !type:ModifyBleed
+        amount: 0.1
+      - !type:GenericStatusEffect
+        key: SeeingRainbows
+        component: SeeingRainbows
+        type: Add
+        time: 5
+      - !type:GenericStatusEffect
+        key: Stutter
+        component: ScrambledAccent
+      - !type:GenericStatusEffect
+        key: SlurredSpeech
+        component: TelepathicRepeater
+
+- type: reagent
+  id: BubGames
+  name: reagent-name-mourning-poultice
+  physicalDesc: reagent-physical-desc-murky
+  desc: reagent-desc-mourning-poultice
+  recognizable: false
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: BubGamesMisfitsAmbient
+        cooldown: 55
+        messageKeys:
+        - bub-games-1 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - bub-games-2 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - bub-games-3 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - bub-games-4 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - bub-games-5 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - bub-games-6 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - bub-games-7 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+      - !type:SpecialStatBoostEffect
+        strengthBoost: 1

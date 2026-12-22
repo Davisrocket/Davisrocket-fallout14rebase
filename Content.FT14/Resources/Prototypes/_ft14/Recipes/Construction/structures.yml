@@ -1,0 +1,598 @@
+# Wood
+# Walls
+- type: construction
+  id: N14WallWoodLog # Forge-Change
+  description: construction-recipe-ft14-n14wallwoodlog-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14WoodWall
+  startNode: start
+  targetNode: logWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/nc14/woodlog.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+# # Doors
+- type: construction
+  id: N14DoorMakeshift # Forge-Change
+  name: construction-recipe-ft14-n14doormakeshift # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14doormakeshift-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14DoorGraph
+  startNode: start
+  targetNode: woodDoorMakeshift
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Doors/FalloutDoors/wooddoor.rsi
+    state: closed
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14DoorBunker
+  description: construction-recipe-ft14-n14doorbunker-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14DoorBunker
+  startNode: start
+  targetNode: bunker
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Doors/FalloutDoors/bunkerdoor.rsi
+    state: closed
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14DoorBunkerGlass
+  name: construction-recipe-ft14-n14doorbunkerglass # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14doorbunkerglass-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14DoorBunker
+  startNode: start
+  targetNode: glassBunker
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Doors/FalloutDoors/glassbunkerdoor.rsi
+    state: closed
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+# Slanted Structures
+## Walls
+- type: construction
+  id: N14WallWoodSlanted
+  name: construction-recipe-ft14-n14wallwoodslanted # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14wallwoodslanted-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14WoodWall
+  startNode: start
+  targetNode: WoodWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/slanted/wood.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallWoodTall
+  name: construction-recipe-ft14-n14wallwoodtall # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14wallwoodtall-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14WoodWall
+  startNode: start
+  targetNode: WallWoodTall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/tall/wood.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallScrapSlanted
+  description: construction-recipe-ft14-n14wallscrapslanted-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: SheetScrapWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/slanted/scrap.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallScrapTall
+  description: construction-recipe-ft14-n14wallscraptall-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: SheetScrapWallTall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/tall/scrap.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallScrapWhiteSlanted
+  description: construction-recipe-ft14-n14wallscrapwhiteslanted-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: WhiteScrapWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/slanted/scrapwhite.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallScrapWhiteTall
+  description: construction-recipe-ft14-n14wallscrapwhitetall-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: WhiteScrapWallTall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/tall/scrapwhite.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallScrapBlueSlanted
+  description: construction-recipe-ft14-n14wallscrapblueslanted-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: BlueScrapWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/slanted/scrapblue.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallScrapBlueTall
+  description: construction-recipe-ft14-n14wallscrapbluetall-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: BlueScrapWallTall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/tall/scrapblue.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallScrapRedSlanted
+  description: construction-recipe-ft14-n14wallscrapredslanted-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: RedScrapWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/slanted/scrapred.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallScrapRedTall
+  description: construction-recipe-ft14-n14wallscrapredtall-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: RedScrapWallTall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/tall/scrapred.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallRoughScrapSlanted
+  description: construction-recipe-ft14-n14wallroughscrapslanted-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: RoughScrapWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/slanted/roughscrap.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallRoughScrapTall
+  description: construction-recipe-ft14-n14wallroughscraptall-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ScrapWall
+  startNode: start
+  targetNode: RoughScrapWallTall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/tall/roughscrap.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+## Half Walls
+- type: construction
+  id: N14WallWoodHalf # Forge-Change
+  name: construction-recipe-ft14-n14wallwoodhalf # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14wallwoodhalf-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14HalfWall
+  startNode: start
+  targetNode: Wood
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/half/wood.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+## Doors
+- type: construction
+  id: N14DoorWoodSlanted # Forge-Change
+  description: construction-recipe-ft14-n14doorwoodslanted-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14DoorGraph
+  startNode: start
+  targetNode: WoodDoor
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Doors/SlantedDoors/wood.rsi
+    state: closed
+  conditions:
+    - !type:TileNotBlocked
+
+## Windows
+- type: construction
+  id: N14WindowSlanted # Forge-Change
+  name: construction-recipe-ft14-n14windowslanted # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14windowslanted-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14WindowPane
+  startNode: start
+  targetNode: N14WindowSlanted
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: true
+  hide: false
+  canRotate: false
+  icon:
+    sprite: _ft14/Structures/Windows/slanted/slantedwindow.rsi
+    state: full
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallMetalHalf
+  name: construction-recipe-ft14-n14wallmetalhalf # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14wallmetalhalf-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14HalfWall
+  startNode: start
+  targetNode: Metal
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/half/metal.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WindowBars
+  name: construction-recipe-ft14-n14windowbars # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14windowbars-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14WindowBars
+  startNode: start
+  targetNode: bars
+  category: construction-category-structures
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Windows/windowbars.rsi
+    state: icon
+  conditions:
+    - !type:TileNotBlocked
+
+
+
+# #Misfits Add: Concrete and brick wall construction recipes
+
+- type: construction
+  id: N14WallConcreteLight
+  name: construction-recipe-ft14-n14wallconcretelight # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14wallconcretelight-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ConcreteWall
+  startNode: start
+  targetNode: ConcreteWallLight
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/nc14/concrete.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallConcreteDark
+  name: construction-recipe-ft14-n14wallconcretedark # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14wallconcretedark-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14ConcreteWall
+  startNode: start
+  targetNode: ConcreteWallDark
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/nc14/concretedark.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallBrick
+  description: construction-recipe-ft14-n14wallbrick-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14BrickWall
+  startNode: start
+  targetNode: BrickWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/nc14/brick.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallAdobe
+  graph: N14AdobeWall
+  startNode: start
+  targetNode: AdobeWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/slanted/adobe.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14WallAdobeTall
+  name: construction-recipe-ft14-n14walladobetall # #Cythisiax Added - the menu text the fork shows
+  graph: N14AdobeWall
+  startNode: start
+  targetNode: AdobeWallTall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/tall/adobe.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+# #Misfits Add: Tent construction recipes
+
+- type: construction
+  id: N14TentLeatherWall
+  description: construction-recipe-ft14-n14tentleatherwall-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14TentWall
+  startNode: start
+  targetNode: LeatherTentWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/nc14/tents.rsi
+    state: leather_edge  # #Misfits Tweak - leather_wall state doesn't exist, leather_edge is the closest available
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true # #Cythisiax Fixed - tents can face any way now (issue 81)
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14TentClothWall
+  description: construction-recipe-ft14-n14tentclothwall-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14TentWall
+  startNode: start
+  targetNode: ClothTentWall
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/nc14/tents.rsi
+    state: cloth_edge  # #Misfits Tweak - cloth_wall state doesn't exist, cloth_edge is the closest available
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true # #Cythisiax Fixed - tents can face any way now (issue 81)
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14TentLeatherCorner
+  description: construction-recipe-ft14-n14tentleathercorner-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14TentWall
+  startNode: start
+  targetNode: LeatherTentCorner
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/nc14/tents.rsi
+    state: leather_corner
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true # #Cythisiax Fixed - tents can face any way now (issue 81)
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: N14TentClothCorner
+  description: construction-recipe-ft14-n14tentclothcorner-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14TentWall
+  startNode: start
+  targetNode: ClothTentCorner
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Walls/nc14/tents.rsi
+    state: cloth_corner
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true # #Cythisiax Fixed - tents can face any way now (issue 81)
+  canBuildInImpassable: false
+  hide: false
+  conditions:
+    - !type:TileNotBlocked
+
+# #Cythisiax Added - tent flaps had no recipe at all, so there was no way to build a door for a tent (issue 81)
+- type: construction
+  id: N14TentLeatherFlap
+  name: construction-recipe-ft14-n14tentleatherflap # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14tentleatherflap-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14TentWall
+  startNode: start
+  targetNode: LeatherTentFlap
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Doors/FalloutDoors/tentleather.rsi
+    state: closed
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false # #Cythisiax Fixed - recipes are hidden by default here, so this makes the flap show in the G menu
+
+- type: construction
+  id: N14TentClothFlap
+  name: construction-recipe-ft14-n14tentclothflap # #Cythisiax Added - the menu text the fork shows
+  description: construction-recipe-ft14-n14tentclothflap-desc # #Cythisiax Added - the menu text the fork shows
+  graph: N14TentWall
+  startNode: start
+  targetNode: ClothTentFlap
+  category: construction-category-structures
+  icon:
+    sprite: _ft14/Structures/Doors/FalloutDoors/tentcloth.rsi
+    state: closed
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+  hide: false # #Cythisiax Fixed - recipes are hidden by default here, so this makes the flap show in the G menu
+
+

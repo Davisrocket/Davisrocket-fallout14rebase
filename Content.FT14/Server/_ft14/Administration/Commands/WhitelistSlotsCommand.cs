@@ -1,0 +1,32 @@
+// #Cythisiax Added - ported from fork _Misfits Administration. Console command to open the job slots admin panel
+using Content.Server.Administration;
+using Content.Server.EUI;
+using Content.Shared.Administration;
+using Robust.Shared.Console;
+
+namespace Content.Server._ft14.Administration.Commands;
+
+/// <summary>
+/// Opens the Job Slots panel so admins can view and adjust per-job slot counts
+/// on the active station without needing to select a player first.
+/// </summary>
+// Whitelist flag not universally assigned; gate on Admin instead.
+[AdminCommand(AdminFlags.Admin)]
+public sealed partial class WhitelistSlotsCommand : LocalizedCommands
+{
+    [Dependency] private EuiManager _eui = default!;
+
+    public override string Command => "whitelistslots";
+
+    public override void Execute(IConsoleShell shell, string argStr, string[] args)
+    {
+        if (shell.Player is not { } player)
+        {
+            shell.WriteError(Loc.GetString("shell-cannot-run-command-from-server"));
+            return;
+        }
+
+        var ui = new JobSlotsEui();
+        _eui.OpenEui(ui, player);
+    }
+}

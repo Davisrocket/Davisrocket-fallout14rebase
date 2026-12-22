@@ -1,0 +1,64 @@
+- type: construction
+  id: N14BarricadeTanktrap
+  graph: BarricadeTanktrap
+  startNode: start
+  targetNode: Tanktrap
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/barricades.rsi
+    state: iron_barricade
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14BarricadeRazorwire
+  graph: BarricadeRazorwire
+  startNode: start
+  targetNode: Razorwire
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/barricades.rsi
+    state: barbedwire_single
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14BarricadeMetal
+  graph: BarricadeMetal
+  startNode: start
+  targetNode: Metal
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Furniture/ms13_barricades.rsi
+    state: black
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14DecorConcreteBarrier
+  graph: BarricadeConcrete
+  startNode: start
+  targetNode: Concrete
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Decoration/barriers.rsi
+    state: concrete_barrier
+  objectType: Structure
+  placementMode: SnapgridCenter
+
+- type: construction
+  id: N14BarricadeWoodTall
+  graph: BarricadeWoodTall
+  startNode: start
+  targetNode: WoodTall
+# category: construction-category-decorations
+  hide: false
+  icon:
+    sprite: _ft14/Structures/Walls/ms13/tallobstacles.rsi
+    state: barricade
+  objectType: Structure
+  placementMode: SnapgridCenter

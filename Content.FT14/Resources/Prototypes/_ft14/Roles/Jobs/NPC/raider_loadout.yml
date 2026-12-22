@@ -1,0 +1,2212 @@
+- type: startingGear   #Misfits added more raider varitants by wassuy
+  id: RaiderPistol1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskBrownMask
+    outerClothing: N14ClothingOuterLightMetalArmor
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskBrownMask
+    outerClothing: N14ClothingOuterRaiderBadlands # #Cythisiax Edited - regular raiders shouldn't wear armor this heavy, keeping that for the bosses. Was N14ClothingOuterMetalArmor
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol5Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    mask: ClothingMaskGasFire
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol6Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    head: ClothingHeadHatWelding
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol7Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesTribal
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol8Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskHockey
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol22lr1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskBrownMask
+    outerClothing: N14ClothingOuterLightMetalArmor
+    belt: M14ClothingBeltRaider22lrPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol22lr2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider22lrPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol22lr3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingHeadHatVaultBlueprintHelmetMetal
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider22lrPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol22lr4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider22lrPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol22lr5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    mask: ClothingMaskGasFire
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider22lrPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol22lr6Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    head: ClothingHeadHatWelding
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider22lrPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol22lr7Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesTribal
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider22lrPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol22lr8Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskHockey
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider22lrPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol9Rounds1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskBrownMask
+    outerClothing: N14ClothingOuterLightMetalArmor
+    belt: M14ClothingBeltRaider9mmPistolRoundsRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol9Rounds2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider9mmPistolRoundsRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol9Rounds3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingHeadHatVaultBlueprintHelmetMetal
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider9mmPistolRoundsRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol9Rounds4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider9mmPistolRoundsRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol9Rounds5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    mask: ClothingMaskGasFire
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider9mmPistolRoundsRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol9Rounds6Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    head: ClothingHeadHatWelding
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider9mmPistolRoundsRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol9Rounds7Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesTribal
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider9mmPistolRoundsRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol9Rounds8Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskHockey
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider9mmPistolRoundsRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol91Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskBrownMask
+    outerClothing: N14ClothingOuterLightMetalArmor
+    belt: M14ClothingBeltRaider9mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol92Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider9mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol93Gear
+  equipment:
+    jumpsuit: N14ClothingUniformDesertPants
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingHeadHatVaultBlueprintHelmetMetal
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider9mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol94Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskBrownMask
+    belt: M14ClothingBeltRaider9mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol95Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    mask: ClothingMaskGasFire
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider9mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol96Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    head: ClothingHeadHatWelding
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider9mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol97Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuittribalpantsm
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesTribal
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider9mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderPistol98Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRDFormal
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskHockey
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider9mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunter1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitBrahminFarmer
+    shoes: N14ClothingBootsCowboy
+    head: N14ClothingHeadHatCowboyBrown
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider308RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunter2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatNightstalker
+    mask: N14ClothingMaskDesertMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider308RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunter3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingHeadHatHelmetFirefighterHelmet
+    outerClothing: N14ClothingOuterPainspike
+    belt: M14ClothingBeltRaider308RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunter4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitBrahminFarmer
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingHeadHatAnimal
+    mask: N14ClothingMaskRedMask
+    outerClothing: M14ClothingOuterArmorKitPunk
+    belt: M14ClothingBeltRaider308RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunter5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingBootsBlack
+    gloves: N14ClothingHandsGlovesCloth
+    head: ClothingHeadHatWelding
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider308RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunter6Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    mask: ClothingMaskGasFire
+    outerClothing: M14ClothingOuterArmorKit
+    belt: M14ClothingBeltRaider308RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunter7Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitBrahminFarmer
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingTribalRadstagSkull
+    mask: N14ClothingMaskRedMask
+    outerClothing: M14ClothingOuterArmorKitPunk
+    belt: M14ClothingBeltRaider308RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunter8Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesCloth
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider308RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunterMark1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingBootsBlack
+    gloves: N14ClothingHandsGlovesCloth
+    head: ClothingHeadHatWelding
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider308MarkRifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunterMark2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatNightstalker
+    mask: N14ClothingMaskDesertMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider308MarkRifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunterMark3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingHeadHatHelmetFirefighterHelmet
+    outerClothing: N14ClothingOuterPainspike
+    belt: M14ClothingBeltRaider308MarkRifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunterMark4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitBrahminFarmer
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingHeadHatAnimal
+    mask: N14ClothingMaskRedMask
+    outerClothing: M14ClothingOuterArmorKitPunk
+    belt: M14ClothingBeltRaider308MarkRifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunterMark5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingBootsBlack
+    gloves: N14ClothingHandsGlovesCloth
+    head: ClothingHeadHatWelding
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider308MarkRifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunterMark6Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    mask: ClothingMaskGasFire
+    outerClothing: M14ClothingOuterArmorKit
+    belt: M14ClothingBeltRaider308MarkRifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunterMark7Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitBrahminFarmer
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingTribalRadstagSkull
+    mask: N14ClothingMaskRedMask
+    outerClothing: M14ClothingOuterArmorKitPunk
+    belt: M14ClothingBeltRaider308MarkRifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderHunterMark8Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesCloth
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider308MarkRifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderSkrimisher1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingBootsLeather
+    head: ClothingHeadHelmetBone
+    mask: N14ClothingMaskPlate
+    outerClothing: N14ClothingOuterRaiderBlastmaster
+    belt: M14ClothingBeltRaider12gShotgunRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderSkrimisher2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    head: N14ClothingHeadHatAnimal
+    mask: N14ClothingMaskBlackMask
+    outerClothing: N14ClothingOuterPainspike
+    belt: M14ClothingBeltRaider12gShotgunRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderSkrimisher3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatNightstalker
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider12gShotgunRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderSkrimisher4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingBootsMountie
+    gloves: N14ClothingHandsGlovesNCR
+    neck: N14ClothingNeckMantleLeather
+    head: N14ClothingHeadHatHoodLeatherCloak
+    mask: N14ClothingMaskBrownBalaclava
+    outerClothing: N14ClothingOuterVestLeather
+    belt: M14ClothingBeltRaider12gShotgunRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderSkrimisher5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskPlate
+    outerClothing: N14ClothingOuterLightMetalArmor
+    belt: M14ClothingBeltRaider12gShotgunRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderSkrimisher6Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider12gShotgunRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderSkrimisher7Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesCloth
+    mask: ClothingMaskGasFire
+    outerClothing: N14ClothingOuterRaiderBlastmaster
+    belt: M14ClothingBeltRaider12gShotgunRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderSkrimisher8Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingTribalRadstagSkull
+    mask: N14ClothingMaskPlate
+    outerClothing: N14ClothingOuterRaiderBadlands # #Cythisiax Edited - regular raiders shouldn't wear armor this heavy, keeping that for the bosses. Was N14ClothingOuterCombatRaider
+    belt: M14ClothingBeltRaider12gShotgunRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatBeanie
+    mask: N14ClothingMaskBrownMask
+    eyes: N14ClothingEyesGlassesWelding
+    outerClothing: N14ClothingOuterRaiderCombat1
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider10mmSMGRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss2Gear
+  equipment:
+    jumpsuit: ClothingUniformTShirtKhakiPants
+    shoes: N14ClothingBootsLeather
+    gloves: ClothingHandsGlovesFingerless
+    head: N14ClothingHeadHatVaultBlueprintHelmetMetal
+    mask: N14ClothingMaskPlate
+    outerClothing: N14ClothingOuterRaiderCombat2
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider10mmSMGRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitShortOperative
+    shoes: N14ClothingBootsCombat
+    gloves: N14ClothingHandsGlovesLeather
+    mask: ClothingMaskGasExplorer
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider10mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderCombat2
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider10mmSMGRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingBootsBlack
+    mask: N14ClothingMaskBlackBalaclava
+    outerClothing: N14ClothingOuterCombatPainspike
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider10mmSMGRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss6Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingBootsBlack
+    gloves: N14ClothingHandsGlovesLeather
+    mask: ClothingMaskGasExplorer
+    outerClothing: N14ClothingOuterCombatTribal
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider10mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss7Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskWhiteBalaclava
+    outerClothing: N14ClothingOuterCombatRaider
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider10mmSMGRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuittribalpantsm
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderCombat2
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider10mmSMGRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBossRifle1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatBeanie
+    mask: N14ClothingMaskBrownMask
+    eyes: N14ClothingEyesGlassesWelding
+    outerClothing: N14ClothingOuterRaiderCombat1
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider545RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBossRifle2Gear
+  equipment:
+    jumpsuit: ClothingUniformTShirtKhakiPants
+    shoes: N14ClothingBootsLeather
+    gloves: ClothingHandsGlovesFingerless
+    head: N14ClothingHeadHatVaultBlueprintHelmetMetal
+    mask: N14ClothingMaskPlate
+    outerClothing: N14ClothingOuterRaiderCombat2
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider545RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBossRifle3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitShortOperative
+    shoes: N14ClothingBootsCombat
+    gloves: N14ClothingHandsGlovesLeather
+    mask: ClothingMaskGasExplorer
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider545RiflePouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBossRifle4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderCombat2
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider545RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBossRifle5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingBootsBlack
+    mask: N14ClothingMaskBlackBalaclava
+    outerClothing: N14ClothingOuterCombatPainspike
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider545RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBossRifle6Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingBootsBlack
+    gloves: N14ClothingHandsGlovesLeather
+    mask: ClothingMaskGasExplorer
+    outerClothing: N14ClothingOuterCombatTribal
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider545RiflePouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBossRifle7Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskWhiteBalaclava
+    outerClothing: N14ClothingOuterCombatRaider
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider545RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBossRifle8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuittribalpantsm
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderCombat2
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider545RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss762Rifle1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatBeanie
+    mask: N14ClothingMaskBrownMask
+    eyes: N14ClothingEyesGlassesWelding
+    outerClothing: N14ClothingOuterRaiderCombat1
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider762RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss762Rifle2Gear
+  equipment:
+    jumpsuit: ClothingUniformTShirtKhakiPants
+    shoes: N14ClothingBootsLeather
+    gloves: ClothingHandsGlovesFingerless
+    head: N14ClothingHeadHatVaultBlueprintHelmetMetal
+    mask: N14ClothingMaskPlate
+    outerClothing: N14ClothingOuterRaiderCombat2
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider762RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss762Rifle3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitShortOperative
+    shoes: N14ClothingBootsCombat
+    gloves: N14ClothingHandsGlovesLeather
+    mask: ClothingMaskGasExplorer
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider762RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss762Rifle4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderCombat2
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider762RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss762Rifle5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingBootsBlack
+    mask: N14ClothingMaskBlackBalaclava
+    outerClothing: N14ClothingOuterCombatPainspike
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider762RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss762Rifle6Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingBootsBlack
+    gloves: N14ClothingHandsGlovesLeather
+    mask: ClothingMaskGasExplorer
+    outerClothing: N14ClothingOuterCombatTribal
+    back: N14ClothingBackpackRandomFill
+    belt: M14ClothingBeltRaider762RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss762Rifle7Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskWhiteBalaclava
+    outerClothing: N14ClothingOuterCombatRaider
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider762RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: RaiderBoss762Rifle8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuittribalpantsm
+    shoes: N14ClothingShoesRaider
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterRaiderCombat2
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider762RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercPrivate1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatArmyCap
+    mask: N14ClothingMaskPatriotMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider556RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercPrivate2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskPatriotMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider556RiflePouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercPrivate3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsCombat
+    head: N14ClothingHeadHatCombatHelmet
+    mask: N14ClothingMaskPatriotMask
+    outerClothing: N14ClothingOuterLightLeatherArmor
+    belt: M14ClothingBeltRaider556RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercPrivate4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskBrownMask
+    outerClothing: N14ClothingOuterRaiderBadlands
+    belt: M14ClothingBeltRaider556RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercPrivate5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsLeather
+    mask: ClothingMaskGasExplorer
+    outerClothing: N14ClothingOuterLightLeatherArmor
+    belt: M14ClothingBeltRaider556RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercPrivate6Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskPatriotMask
+    outerClothing: N14ClothingOuterLeatherArmor
+    belt: M14ClothingBeltRaider556RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercPrivate7Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsLeather
+    gloves: ClothingClothWrap
+    head: N14ClothingHeadHatBaseball
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterVestLeather
+    belt: M14ClothingBeltRaider556RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercPrivate8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBrownBiker
+    mask: N14ClothingMaskPatriotMask
+    outerClothing: N14ClothingOuterLeatherArmor
+    belt: M14ClothingBeltRaider556RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercPrivate9Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBrownBiker
+    mask: N14ClothingMaskRedMask
+    outerClothing: N14ClothingOuterLightMetalArmor
+    belt: M14ClothingBeltRaider556RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear #10!
+  id: FernMercPrivate10Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatPrewarMilitaryHelmet
+    mask: N14ClothingMaskPatriotMask
+    belt: M14ClothingBeltRaider556RifleRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercRecruit1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskPatriotMask
+    eyes: N14ClothingEyesSunGlasses
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBlackBiker
+    head: N14ClothingHeadHatArmyCap
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercRecruit2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitMilUniform
+    mask: N14ClothingMaskPatriotMask
+    eyes: N14ClothingEyesSunGlasses
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBlackBiker
+    head: N14ClothingHeadHatPrewarMilitaryHelmet
+    outerClothing: M14ClothingOuterArmorKitPunk
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercRecruit3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskPatriotMask
+    eyes: N14ClothingEyesSunGlasses
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBlackBiker
+    head: N14ClothingHeadHatArmyCap
+    outerClothing: N14ClothingOuterReinforcedLeatherArmor
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercRecruit4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskRedMask
+    shoes: N14ClothingBootsLeather
+    outerClothing: N14ClothingOuterLightLeatherArmor
+    head: N14ClothingHeadHatArmyCap
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercRecruit5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: ClothingMaskGasExplorer
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatCombatHelmet
+    outerClothing: N14ClothingOuterVestLeather
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercRecruit6Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskRedMask
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesNCR
+    outerClothing: N14ClothingOuterReinforcedLeatherArmor
+    head: N14ClothingHeadHatCombatHelmet
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercRecruit7Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskPatriotMask
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBlackBiker
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercRecruit8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskRedMask
+    shoes: N14ClothingBootsLeather
+    outerClothing: N14ClothingOuterLeatherArmor
+    head: N14ClothingHeadHatArmyCap
+    belt: M14ClothingBeltRaider10mmPistolRope
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercSergeantGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCombat
+    shoes: N14ClothingBootsBlack
+    head: N14ClothingHeadHatCombatHelmet
+    mask: N14ClothingMaskBrownBalaclava
+    eyes: N14ClothingEyesGlassesWelding
+    outerClothing: N14ClothingOuterCombatArmor
+    belt: ClothingBeltMilitary
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernMercLieutenantGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCombat
+    shoes: N14ClothingBootsCombat
+    head: N14ClothingHeadHatArmyBeret
+    mask: N14ClothingMaskBrownBalaclava
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterCombatArmorMK2
+    back: N14ClothingBackpackRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper1Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider9mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper2Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingShoesBlack
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlueMask
+    outerClothing:  N14ClothingOuterPoliceVest
+    belt: M14ClothingBeltRaider9mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper3Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsBlack
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider9mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper4Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterPoliceVest
+    belt: M14ClothingBeltRaider9mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper5Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    head: MisfitsClothingHeadAHPhelmet
+    mask: N14ClothingMaskBlueMask
+    outerClothing: M14ClothingOuterHighwayPatrolJacket
+    belt: M14ClothingBeltRaider9mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper6Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider9mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper7Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider9mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper8Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider9mmSMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper451Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45SMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper452Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingShoesBlack
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlueMask
+    outerClothing:  N14ClothingOuterPoliceVest
+    belt: M14ClothingBeltRaider45SMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper453Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsBlack
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45SMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper454Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterPoliceVest
+    belt: M14ClothingBeltRaider45SMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper455Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    head: MisfitsClothingHeadAHPhelmet
+    mask: N14ClothingMaskBlueMask
+    outerClothing: M14ClothingOuterHighwayPatrolJacket
+    belt: M14ClothingBeltRaider45SMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper456Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45SMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper457Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45SMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper458Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45SMGPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper45Pistol1Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45PistolPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper45Pistol2Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingShoesBlack
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlueMask
+    outerClothing:  N14ClothingOuterPoliceVest
+    belt: M14ClothingBeltRaider45PistolPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper45Pistol3Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsBlack
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45PistolPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper45Pistol4Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterPoliceVest
+    belt: M14ClothingBeltRaider45PistolPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper45Pistol5Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    head: MisfitsClothingHeadAHPhelmet
+    mask: N14ClothingMaskBlueMask
+    outerClothing: M14ClothingOuterHighwayPatrolJacket
+    belt: M14ClothingBeltRaider45PistolPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper45Pistol6Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45PistolPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper45Pistol7Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45PistolPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerTrooper45Pistol8Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesCloth
+    mask: N14ClothingMaskBlueMask
+    belt: M14ClothingBeltRaider45PistolPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerWarden1Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsBlack
+    mask: N14ClothingMaskGrill
+    outerClothing: N14ClothingOuterPoliceVest
+    belt: M14ClothingBeltRaider20gDrumShotgunPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerWarden2Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombat
+    head: ClothingHeadHelmetBasic
+    mask: N14ClothingMaskGrill
+    outerClothing: N14ClothingOuterPoliceVest
+    belt: M14ClothingBeltRaider20gDrumShotgunPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerWarden3Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombat
+    head: N14ClothingHeadHatVaultRiot
+    eyes: N14ClothingEyesSunGlasses
+    mask: N14ClothingMaskBlackMask
+    outerClothing: N14ClothingOuterPoliceCombat
+    belt: M14ClothingBeltRaider20gDrumShotgunPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerWarden4Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingShoesBlack
+    mask: ClothingMaskNeckGaiter
+    outerClothing: M14ClothingOuterHighwayPatrolJacket
+    belt: M14ClothingBeltRaider20gDrumShotgunPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerWarden5Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombat
+    head: ClothingHeadHatWarden
+    eyes: N14ClothingEyesSunGlasses
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterPoliceOfficer
+    belt: M14ClothingBeltRaider20gDrumShotgunPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerWarden6Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombat
+    head: ClothingHeadHatWarden
+    eyes: N14ClothingEyesSunGlasses
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterPoliceCombat
+    belt: M14ClothingBeltRaider20gDrumShotgunPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerWarden7Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombat
+    head: N14ClothingHeadHatVaultRiot
+    eyes: N14ClothingEyesSunGlasses
+    mask: N14ClothingMaskGrill
+    outerClothing: N14ClothingOuterVaultSecVest
+    belt: M14ClothingBeltRaider20gDrumShotgunPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerWarden8Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombat
+    head: ClothingHeadHatWarden
+    eyes: N14ClothingEyesSunGlasses
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterPoliceVest
+    belt: M14ClothingBeltRaider20gDrumShotgunPouches
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief1Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: ClothingHeadHatCowboyBountyHunter
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterPoliceChief
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider545RifleMilitary
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief2Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatDeputy
+    mask: ClothingMaskNeckGaiter
+    outerClothing: N14ClothingOuterMBoSKnightArmor
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider545RifleMilitary
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief3Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatMountie
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider545RifleMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief4Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatMountie
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider545RifleMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatVaultBlueprintHelmetMetal
+    mask: ClothingMaskGasRangerBroken
+    outerClothing: N14ClothingOuterCoatCombatDuster
+    belt: M14ClothingBeltRaider545RifleMilitary
+    back: N14WeaponShotgunLever
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief6Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCowboyGreyBanded
+    mask: N14ClothingMaskSheriff
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider545RifleMilitary
+    back: N14WeaponShotgunLever
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief7Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCowboyGreyBanded
+    mask: ClothingMaskNeckGaiter
+    outerClothing: N14ClothingOuterRaiderCombat2
+    belt: M14ClothingBeltRaider545RifleMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCombatHelmetMK2
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterBoSCombatArmor
+    belt: M14ClothingBeltRaider545RifleMilitary
+    back: N14ClothingBackpackDuffelSalvage
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBAR1Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatDeputy
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider308ShortMagMilitary
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBAR2Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatDeputy
+    mask: ClothingMaskNeckGaiter
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    belt: M14ClothingBeltRaider308ShortMagMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBAR3Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatMountie
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider308ShortMagMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBAR4Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatMountie
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider308ShortMagMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBAR5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatMountie
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterCoatCombatDuster
+    belt: M14ClothingBeltRaider308ShortMagMilitary
+    back: N14WeaponShotgunLever
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBAR6Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCowboyGreyBanded
+    mask: N14ClothingMaskSheriff
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider308ShortMagMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBAR7Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCowboyGreyBanded
+    mask: ClothingMaskNeckGaiter
+    outerClothing: N14ClothingOuterRaiderCombat2
+    belt: M14ClothingBeltRaider308ShortMagMilitary
+    back: N14WeaponShotgunLever
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBAR8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCombatHelmetMK2
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    belt: M14ClothingBeltRaider308ShortMagMilitary
+    back: N14ClothingBackpackDuffelSalvage
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief3571Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatDeputy
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider357RevolverMountie
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief3572Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatDeputy
+    mask: ClothingMaskNeckGaiter
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider357RevolverMountie
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief3573Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatMountie
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider357RevolverMountie
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief3574Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatMountie
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    belt: M14ClothingBeltRaider357RevolverMountie
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief3575Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: ClothingHeadHatCowboyBlack
+    mask: ClothingMaskNeckGaiter
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterTownHeavyCoat
+    belt: M14ClothingBeltRaider357RevolverMountie
+    back: N14WeaponShotgunLever
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief3576Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCowboyGreyBanded
+    mask: N14ClothingMaskSheriff
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider357RevolverHolster
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief3577Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCowboyGreyBanded
+    mask: ClothingMaskNeckGaiter
+    outerClothing: N14ClothingOuterRaiderCombat2
+    belt: M14ClothingBeltRaider357RevolverHolster
+    back: N14WeaponShotgunLever
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChief3578Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCombatHelmetMK2
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    belt: M14ClothingBeltRaider357RevolverHolster
+    back: N14ClothingBackpackDuffelSalvage
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBren1Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatDeputy
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider308LongMagMilitary
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBren2Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatDeputy
+    mask: ClothingMaskNeckGaiter
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    back: M14ClothingSatchelRandomFill
+    belt: M14ClothingBeltRaider308LongMagMilitary
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBren3Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatMountie
+    mask: N14ClothingMaskBlueMask
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider308LongMagMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBren4Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatMountie
+    eyes: N14ClothingEyesSunGlasses
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider308LongMagMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBren5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatVaultBlueprintHelmetMetal
+    mask: ClothingMaskGasRangerBroken
+    outerClothing: N14ClothingOuterCoatCombatDuster
+    belt: M14ClothingBeltRaider308LongMagMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBren6Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCowboyGreyBanded
+    mask: N14ClothingMaskSheriff
+    outerClothing: N14ClothingOuterVestRCMP
+    belt: M14ClothingBeltRaider308LongMagMilitary
+    back: M14ClothingSatchelRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBren7Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHoSBlue
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCowboyGreyBanded
+    mask: ClothingMaskGasRangerBroken
+    outerClothing: N14ClothingOuterRaiderCombat2
+    belt: M14ClothingBeltRaider308LongMagMilitary
+    back: N14WeaponShotgunLever
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerChiefBren8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitCowboyGrey
+    shoes: N14ClothingBootsCombatMK2
+    gloves: N14ClothingHandsGlovesCombat
+    head: N14ClothingHeadHatCombatHelmetMK2
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterCombatArmorChinese
+    belt: M14ClothingBeltRaider308LongMagMilitary
+    back: M14ClothingDuffelbagRandomFill
+# pending-ref:     pocket1: N14RaiderStash
+
+#MARK: Melee
+
+
+- type: startingGear
+  id: EnforcerShieldman1Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsCombat
+    gloves: N14ClothingHandsGlovesCloth
+    head: ClothingHeadHelmetBasic
+    mask: N14ClothingMaskGrill
+    outerClothing: N14ClothingOuterPoliceVest
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerBeatcop1Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsFire
+    mask: N14ClothingMaskBlackMask
+    head: ClothingHeadHelmetBasic
+    outerClothing: N14ClothingOuterPoliceVest
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14PoliceBaton
+
+- type: startingGear        
+  id: EnforcerBeatcop2Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingShoesBlack
+    mask: N14ClothingMaskBlackMask
+    head: ClothingHeadHatWarden
+    outerClothing: N14ClothingOuterPoliceVest
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14PoliceBaton
+
+- type: startingGear
+  id: EnforcerBeatcop3Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingShoesBlack
+    head: MisfitsClothingHeadAHPhelmet
+    mask: N14ClothingMaskHockey
+    outerClothing: M14ClothingOuterHighwayPatrolJacket
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14TrenchClub
+
+- type: startingGear
+  id: EnforcerBeatcop4Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingShoesBlack
+    mask: N14ClothingMaskBlackMask
+    outerClothing: M14ClothingOuterHighwayPatrolJacket
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14PoliceBaton
+
+- type: startingGear
+  id: EnforcerBeatcop5Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsBlack
+    gloves: ClothingHandsGlovesFingerless
+    mask: N14ClothingMaskBlackBalaclava
+    outerClothing: N14ClothingOuterPoliceVest
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerBeatcop6Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingShoesBlack
+    head: ClothingHeadHatWarden
+    mask: N14ClothingMaskBlackBalaclava
+    outerClothing: N14ClothingOuterPoliceVest
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14TrenchClub
+
+- type: startingGear
+  id: EnforcerBeatcop7Gear
+  equipment:
+    jumpsuit: M14ClothingUniformADPUniform
+    shoes: N14ClothingShoesBlack
+    mask: N14ClothingMaskBlackBalaclava
+    outerClothing: M14ClothingOuterHighwayPatrolJacket
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14PoliceBaton
+
+- type: startingGear
+  id: EnforcerBeatcop8Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsBlack
+    head: ClothingHeadHelmetBasic
+    gloves: ClothingHandsGlovesFingerless
+    mask: N14ClothingMaskBlackBalaclava
+    outerClothing: N14ClothingOuterPoliceVest
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerBeatcop9Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsBlack
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterPoliceVest
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: EnforcerBeatcop10Gear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecBlue
+    shoes: N14ClothingBootsBlack
+    head: ClothingHeadHelmetBasic
+    gloves: ClothingHandsGlovesFingerless
+    mask: N14ClothingMaskBreather
+    outerClothing: N14ClothingOuterPoliceVest
+# pending-ref:     pocket1: N14RaiderStash
+
+- type: startingGear
+  id: FernConscript1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskPatriotMask
+    eyes: N14ClothingEyesSunGlasses
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBlackBiker
+    head: N14ClothingHeadHatArmyCap
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14TrenchClub
+
+- type: startingGear
+  id: FernConscript2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitMilUniform
+    mask: N14ClothingMaskPatriotMask
+    eyes: N14ClothingEyesSunGlasses
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBlackBiker
+    head: N14ClothingHeadHatPrewarMilitaryHelmet
+    outerClothing: M14ClothingOuterArmorKitPunk
+    belt: N14ClothingBeltLeatherPouches
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14TrenchClub
+
+- type: startingGear
+  id: FernConscript3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskPatriotMask
+    eyes: N14ClothingEyesSunGlasses
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBlackBiker
+    head: N14ClothingHeadHatArmyCap
+    outerClothing: N14ClothingOuterReinforcedLeatherArmor
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14ScrapMachete
+
+- type: startingGear
+  id: FernConscript4Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskRedMask
+    shoes: N14ClothingBootsLeather
+    outerClothing: N14ClothingOuterLightLeatherArmor
+    head: N14ClothingHeadHatArmyCap
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14CombatKnife
+
+- type: startingGear
+  id: FernConscript5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: ClothingMaskGasExplorer
+    shoes: N14ClothingBootsLeather
+    head: N14ClothingHeadHatCombatHelmet
+    outerClothing: N14ClothingOuterVestLeather
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14CombatKnife
+
+- type: startingGear
+  id: FernConscript6Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskRedMask
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesNCR
+    outerClothing: N14ClothingOuterReinforcedLeatherArmor
+    head: N14ClothingHeadHatCombatHelmet
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14TrenchClub
+
+- type: startingGear
+  id: FernConscript7Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskPatriotMask
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBlackBiker
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14TrenchClub
+
+- type: startingGear
+  id: FernConscript8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskRedMask
+    shoes: N14ClothingBootsLeather
+    outerClothing: N14ClothingOuterLeatherArmor
+    head: N14ClothingHeadHatArmyCap
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14CombatKnife
+
+- type: startingGear
+  id: FernConscript9Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: ClothingMaskGasExplorer
+    shoes: N14ClothingBootsLeather
+    outerClothing: N14ClothingOuterVestLeather
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14CombatKnife
+
+- type: startingGear
+  id: FernConscript10Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitFudd
+    mask: N14ClothingMaskPatriotMask
+    shoes: N14ClothingBootsLeather
+    outerClothing: N14ClothingOuterVestLeather
+    head: N14ClothingHeadHatArmyCap
+# pending-ref:     pocket1: N14RaiderStash
+  inhand:
+  - N14TrenchClub
+
+- type: startingGear
+  id: PsychoRaider1Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesCloth
+    mask: N14ClothingMaskBrownBalaclava
+    outerClothing: N14ClothingOuterRaiderBadlands
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14KitchenKnife
+
+- type: startingGear
+  id: PsychoRaider2Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitRags
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesCloth
+    outerClothing: N14ClothingOuterRaiderBlastmaster
+    head: ClothingHeadHatWelding
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14CombatKnife
+
+- type: startingGear
+  id: PsychoRaider3Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuittribalpantsm
+    shoes: MisfitsMilitarySteelTippedBoots
+    gloves: N14ClothingHandsGlovesBlackLeather
+    head: N14ClothingHeadHatHelmetFirefighterHelmet
+    outerClothing: N14ClothingOuterPainspike
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14BrokenPipe
+
+- type: startingGear
+  id: PsychoRaider4Gear
+  equipment:
+    jumpsuit: ClothingUniformTShirtKhakiPants
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesLeather
+    head: N14ClothingHeadHatVaultBlueprintHelmetMetal
+    mask: N14ClothingMaskBrownMask
+    outerClothing: N14ClothingOuterLeatherArmor
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14BaseBallBat
+
+- type: startingGear
+  id: PsychoRaider5Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingBootsLeather
+    gloves: N14ClothingHandsGlovesBrownBiker
+    head: N14ClothingHeadHatHeadscarf
+    outerClothing: ClothingOuterVestFlak
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14Hatchet
+
+- type: startingGear
+  id: PsychoRaider6Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesBrown
+    mask: ClothingMaskGasFire
+    outerClothing: M14ClothingOuterArmorKit
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14BrassKnife
+
+- type: startingGear
+  id: PsychoRaider7Gear
+  equipment:
+    jumpsuit: M14ClothingUniformRaider
+    shoes: N14ClothingShoesRaider
+    mask: ClothingMaskGas
+    outerClothing: N14ClothingOuterRaiderBadlands
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14KitchenKnife
+
+- type: startingGear
+  id: PsychoRaider8Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitMechanic
+    shoes: N14ClothingShoesBrown
+    mask: N14ClothingMaskWhiteBalaclava
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14GolfClub
+
+- type: startingGear
+  id: PsychoRaider9Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingBootsLeather
+    mask: N14ClothingMaskBrownBalaclava
+    outerClothing: ClothingOuterVestFlak
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14NailBoard
+
+- type: startingGear
+  id: PsychoRaider10Gear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitWastelandDoc
+    shoes: N14ClothingShoesRaider
+    gloves: N14ClothingHandsGlovesBrownBiker
+    head: N14ClothingHeadHatHeadscarf
+# pending-ref:     pocket1: N14RaiderStash
+    pocket2: Brutepack1 # Corvax-Change
+  inhand:
+  - N14KitchenKnife

@@ -1,0 +1,29 @@
+# #Cythisiax Edited - loadouts.py: EE characterItemGroup -> Wizden loadoutGroup
+- type: loadoutGroup
+  id: N14LoadoutShoes
+  name: f14-loadout-group-N14LoadoutShoes
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+    - N14LoadoutShoesBlack
+    - N14LoadoutShoesBrown
+    - N14LoadoutShoesRags
+    - N14LoadoutBootsCowboy
+    - N14LoadoutBootsBlack
+    - N14ClothingBootsCombat
+    - MisfitsLoadoutShoesJamrock
+    - MisfitsLoadoutShoesLeatherBoots
+    - MisfitsLoadoutShoesTribal
+    - MisfitsLoadoutShoesRaider
+    - ClothingShoesBootsLaceupVault
+    - N14LoadoutUniversalBootsCombatMK2
+    - N14LoadoutUniversalBootsFire
+    - N14LoadoutUniversalBootsMountie
+    - MisfitsLoadoutMilitaryCowboyBoots
+    - MisfitsLoadoutMilitarySteelTippedBoots
+    - MisfitsLoadoutShoesPeltBoots
+    - ClothingSuperMutantZootBoot
+    - MisfitsLoadoutSuperMutantGladiatorBoots
+    - MisfitsLoadoutSuperMutantLeatherBoots
+    - MisfitsLoadoutSuperMutantScavengedBoots
+    - MisfitsLoadoutSuperMutantShoes

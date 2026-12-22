@@ -1,0 +1,16 @@
+# #Cythisiax Added - ported from fallout14 Nyanotrasen drinks_bottles.yml; Wendover places this flask
+
+- type: entity
+  parent: DrinkBottleGlassBaseFull
+  id: DrinkHolyWaterFull
+  name: flask of holy water
+  description: A flask of holy water.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        reagents:
+        - ReagentId: Holywater # Wizden reagent id
+          Quantity: 100
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Drinks/flaskholywater.rsi

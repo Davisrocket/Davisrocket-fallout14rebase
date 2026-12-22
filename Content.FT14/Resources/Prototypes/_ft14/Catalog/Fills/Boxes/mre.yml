@@ -1,0 +1,114 @@
+- type: entity
+  name: cardboard box
+  parent: BoxBase
+  id: N14BoxCardboardMREBox
+  description: An old cardboard box for storing things.
+  components:
+    - type: Sprite
+      sprite: _ft14/Objects/Misc/storage_n14.rsi
+      state: c-ration
+    # #Cythisiax Fixed - a full ration (three tins, matches, sauce, drink, smokes) is more than BoxBase's 3x3 holds;
+    # the fork lost the last items too. One row wider so the whole ration fits.
+    - type: Storage
+      # #Cythisiax Fixed - Wizden bottles are Normal (the fork's were Small), and a K ration's worst-case fill
+      # (3 tins, lighter, condiment, bottle, cigarettes) is 13 cells
+      maxItemSize: Normal
+      grid:
+      - 0,0,3,3
+# #Misfits Fix - Match disposable box cleanup behavior while preserving boxes stored in backpacks or containers.
+    - type: TimedDespawn
+      lifetime: 300
+    - type: PauseTimedDespawnInEntityStorage
+
+- type: entity
+  name: C ration
+  parent: N14BoxCardboardMREBox
+  id: N14BoxCardboardMREBoxCFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14FoodTinC1
+            - id: N14FoodTinC2
+            - id: N14FoodTinC3
+            - id: Matchbox
+            - !type:GroupSelector
+              children:
+                - id: FoodCondimentPacketHotsauce
+                  weight: 0.2
+                - id: FoodCondimentPacketKetchup
+                  weight: 0.2
+                - id: FoodCondimentPacketBbq
+                  weight: 0.2
+                - id: FoodCondimentPacketHorseradish
+                  weight: 0.2
+                - id: FoodCondimentPacketMustard
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: DrinkWaterBottleFull
+                  weight: 0.9
+                - id: DrinkBeerBottleFull
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: N14CigaretteWinston
+                  weight: 0.1
+                - id: N14CigaretteSalem
+                  weight: 0.1
+                - id: N14CigaretteRepublic
+                  weight: 0.1
+                - id: N14CigaretteMarlboro
+                  weight: 0.2
+                - id: N14CigaretteKool
+                  weight: 0.1
+- type: entity
+  name: K ration
+  parent: N14BoxCardboardMREBox
+  id: N14BoxCardboardMREBoxKFilled
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: N14FoodTinK
+            - id: N14FoodTinKCracker
+            - id: N14FoodTinC3
+            - id: Lighter
+            - !type:GroupSelector
+              children:
+                - id: FoodCondimentPacketHotsauce
+                  weight: 0.2
+                - id: FoodCondimentPacketKetchup
+                  weight: 0.2
+                - id: FoodCondimentPacketBbq
+                  weight: 0.2
+                - id: FoodCondimentPacketHorseradish
+                  weight: 0.2
+                - id: FoodCondimentPacketMustard
+                  weight: 0.2
+            - !type:GroupSelector
+              children:
+                - id: DrinkWaterBottleFull
+                  weight: 0.6
+                - id: DrinkBeerBottleFull
+                  weight: 0.2
+                - id: DrinkMREFlask
+                  weight: 0.1
+                - id: DrinkSodaWaterBottleFull
+                  weight: 0.1
+            - !type:GroupSelector
+              children:
+                - id: N14CigarettePackWinston
+                  weight: 0.1
+                - id: N14CigarettePackSalem
+                  weight: 0.1
+                - id: N14CigarettePackRepublics
+                  weight: 0.1
+                - id: N14CigarettePackMarlboro
+                  weight: 0.2
+                - id: N14CigarettePackKool
+                  weight: 0.1

@@ -1,0 +1,15 @@
+- type: entity
+  save: false
+  name: zetan
+  id: N14BaseMobZetan
+  parent: [F14AppearanceZetan, BaseSpeciesMobOrganic]
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Icon
+    sprite: _ft14/Mobs/Species/Zetan/parts.rsi
+    state: full
+  - type: Sprite
+    # sprite: _ft14/Mobs/Species/Zetan/parts.rsi # #Cythisiax Removed - this RSI has only blank/body/full; nubody's part layers (head_m, torso_m...) come from the Zetan organs
+    netsync: false
+    noRot: true
+    drawdepth: Mobs

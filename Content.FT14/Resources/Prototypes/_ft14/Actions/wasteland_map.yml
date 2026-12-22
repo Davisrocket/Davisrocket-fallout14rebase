@@ -1,0 +1,36 @@
+# #Cythisiax Added - ported from fork Resources/Prototypes/_Misfits/Actions/wasteland_map.yml
+- type: entity
+  id: ActionOpenWastelandMap
+  name: Tactical HUD
+  description: Open the compact tactical map display.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Misc/pipboy.rsi
+      state: pda
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:OpenUiActionEvent
+      key: enum.WastelandMapUiKey.Key
+
+# #Misfits Add — ghost observer variant: skips interaction checks so spectators can view the map
+  parent: BaseAction
+- type: entity
+  id: ActionGhostViewWastelandMap
+  name: Wendover Map
+  description: Open a map of the Wendover area.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    checkCanInteract: false
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Misc/clutter.rsi
+      state: map
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:OpenUiActionEvent
+      key: enum.WastelandMapUiKey.Key
+  parent: BaseAction

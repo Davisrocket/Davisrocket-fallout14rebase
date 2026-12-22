@@ -1,0 +1,36 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/Hats/hatsbos.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingHeadBase
+  id: N14ClothingHeadHatCapkhighBoS
+  name: BoS Knight Cap
+  description: Knights cap. Convenient, easy, practical
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/capknighbos.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/capknighbos.rsi
+
+#Misfits Change /Uncomment/: Re-enabled BoS hats needed for new consolidated Brotherhood jobs.
+- type: entity
+  parent: ClothingHeadBase
+  id: N14ClothingHeadHatBanganeBoS
+  name: Brotherhood of Steel Bandana
+  description: A great bandana for a great fighter
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/banganebos.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/banganebos.rsi
+
+- type: entity
+  parent: ClothingHeadBase
+  id: N14ClothingHeadHatBeretknighBoS
+  name: BoS Knight Beret
+  description: Knights beret. Distinguishing mark of an experienced soldier
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/beretknighbos.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/beretknighbos.rsi

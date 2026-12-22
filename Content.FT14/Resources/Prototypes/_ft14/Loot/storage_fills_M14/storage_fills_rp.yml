@@ -1,0 +1,3742 @@
+- type: entity
+  abstract: true
+  id: N14BaseStorageFill
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: PaperOffice
+            amount: !type:RangeNumberSelector
+              range: 1, 2
+            weight: 0.07
+          - id: Pen
+            weight: 0.07
+          - !type:NoneSelector
+            weight: 0.42
+        - !type:GroupSelector
+          children:
+          - id: N14Screwdriver
+            weight: 0.045
+          - id: N14Wirecutter
+            weight: 0.045
+          - id: N14Wrench
+            weight: 0.045
+          - !type:NoneSelector
+            weight: 0.36
+        - !type:GroupSelector
+          children:
+          - id: N14DrinkNukaColaBottleFull
+            weight: 0.075
+          - id: N14DrinkIrradiatedNukaColaBottleFull
+            weight: 0.05
+          - !type:NoneSelector
+            weight: 0.5
+        - !type:GroupSelector
+          children:
+          - id: N14FoodBubblegum
+            weight: 0.07
+          - id: N14FoodDogfood
+            weight: 0.07
+          - !type:NoneSelector
+            weight: 0.39
+        - !type:GroupSelector
+          children:
+          - id: MisfitsItemRaiserCan
+            weight: 0.055
+          - id: N14ReagentContainerFlour
+            weight: 0.055
+          - id: N14ReagentContainerRice
+            weight: 0.055
+          - id: N14ReagentContainerSugar
+            weight: 0.055
+          - !type:NoneSelector
+            weight: 1.074
+        - !type:GroupSelector
+          children:
+          - id: CocoaSeeds
+            weight: 0.025
+          - id: GarlicSeeds
+            weight: 0.025
+          - id: RiceSeeds
+            weight: 0.025
+          - id: SugarcaneSeeds
+            weight: 0.025
+          - !type:NoneSelector
+            weight: 0.56
+        - !type:GroupSelector
+          children:
+          - id: N14DirtyGauze10
+            weight: 0.07
+          - id: N14SmellingSalts
+            weight: 0.045
+          - id: N14Antidote
+            weight: 0.03
+          - id: N14RadAwayBloodbag
+            weight: 0.018
+          - id: MisfitsHealingSalve
+            weight: 0.017
+          - !type:NoneSelector
+            weight: 0.54
+        - !type:GroupSelector
+          children:
+          - id: MisfitsPillAntibiotics
+            weight: 0.012
+          - id: MisfitsPillWillowbark
+            weight: 0.012
+          - id: N14Stimpak
+            weight: 0.012
+          - id: N14ChemicalSyringeAntidote
+            weight: 0.003
+          - id: N14SuperStimpak
+            weight: 0.0015
+          - !type:NoneSelector
+            weight: 0.85
+        - !type:GroupSelector
+          children:
+          - id: N14CombatKnife
+            weight: 0.013
+          - !type:NoneSelector
+            weight: 0.50
+        - !type:GroupSelector
+          children:
+          - id: N14MagazinePistol10mm
+            weight: 0.038
+          - id: N14MagazinePistol22lr
+            weight: 0.038
+          - id: N14MagazinePistol45
+            weight: 0.038
+          - id: N14MagazinePistol9mm
+            weight: 0.038
+          - id: N14MagazineSMG10mm
+            weight: 0.038
+          - id: N14MagazineSMGwt550
+            weight: 0.038
+          - id: N14MagazineShotgun12
+            weight: 0.038
+          - id: N14MagazineShotgun20
+            weight: 0.038
+          - id: MagazineBox10mm
+            weight: 0.022
+          - id: MagazineBox22
+            weight: 0.022
+          - id: MagazineBox9mm
+            weight: 0.022
+          - id: LongMagazine556Rifle
+            weight: 0.018
+          - id: Magazine45SubMachineGun
+            weight: 0.018
+          - id: Magazine556Rifle
+            weight: 0.018
+          - id: Magazine762Rifle
+            weight: 0.018
+          - id: N14MagazinePistol12mm
+            weight: 0.018
+          - id: N14MagazineSMG12mm
+            weight: 0.018
+          - id: MagazineBox12
+            weight: 0.014
+          - id: MagazineBox12gauge
+            weight: 0.014
+          - id: MagazineBox20gauge
+            weight: 0.014
+          - id: MagazineBox308
+            weight: 0.014
+          - id: MagazineBox44
+            weight: 0.014
+          - id: MagazineBox45
+            weight: 0.014
+          - id: MagazineBox556
+            weight: 0.014
+          - id: MagazineBox762
+            weight: 0.014
+          - !type:NoneSelector
+            weight: 1.095
+        - !type:GroupSelector
+          children:
+          - id: N14ClothingShoesRags
+            weight: 0.06
+          - id: N14ClothingShoesRaider
+            weight: 0.06
+          - id: N14ClothingUniformJumpsuitRags
+            weight: 0.06
+          - id: N14ClothingUniformJumpsuitSettlerRags
+            weight: 0.06
+          - id: N14ClothingEyesGlassesWelding
+            weight: 0.038
+          - id: N14ClothingHandsGlovesDriver
+            weight: 0.038
+          - id: N14ClothingHandsGlovesLeather
+            weight: 0.038
+          - id: N14ClothingHandsGlovesNitrile
+            weight: 0.038
+          - id: N14ClothingHeadHatBandit
+            weight: 0.038
+          - id: N14ClothingHeadHatBaseball
+            weight: 0.038
+          - id: N14ClothingMaskDesertMask
+            weight: 0.038
+          - id: N14ClothingMaskRedMask
+            weight: 0.038
+          - id: N14ClothingBootsCowboy
+            weight: 0.03
+          - id: N14ClothingBootsFire
+            weight: 0.03
+          - id: N14ClothingBootsLeather
+            weight: 0.03
+          - id: N14ClothingHeadHatArmyBeret
+            weight: 0.03
+          - id: N14ClothingOuterCoatDuster
+            weight: 0.03
+          - id: N14ClothingOuterCoatFollowerLab
+            weight: 0.03
+          - id: N14ClothingOuterCoatLeatherDuster
+            weight: 0.03
+          - id: N14ClothingShoesJamrock
+            weight: 0.03
+          - id: ClothingBeltUtility
+            weight: 0.018
+          - id: N14ClothingUniformJumpskirtDressBlack
+            weight: 0.018
+          - id: N14ClothingUniformJumpskirtDressBlue
+            weight: 0.018
+          - id: N14ClothingUniformJumpskirtFalloutBlack
+            weight: 0.018
+          - id: N14ClothingUniformJumpskirtFalloutBlue
+            weight: 0.018
+          - id: N14ClothingUniformJumpskirtMerc
+            weight: 0.018
+          - id: N14ClothingUniformJumpskirtSundress
+            weight: 0.018
+          - id: N14ClothingUniformJumpskirtTribal
+            weight: 0.018
+          - id: N14ClothingUniformJumpskirtWastelandDoc
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitBartenderAlt
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitBlueSuit
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitBrahminFarmer
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitCaravan
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitCheckered
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitCowboyBrown
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitCowboyGrey
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitDetectiveAlt
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitFollowers
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitManagerSuit
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitMechanic
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitMerc
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitMerchant
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitPreWarCasual
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitPreWarLumberjack
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitPreWarManager
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitPreWarRelaxed
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitTrader
+            weight: 0.018
+          - id: N14ClothingUniformJumpsuitWastelandDoc
+            weight: 0.018
+          - id: N14ClothingBootsCombat
+            weight: 0.009
+          - id: N14ClothingHandsGlovesCombat
+            weight: 0.009
+          - id: N14ClothingHeadHatCombatHelmet
+            weight: 0.009
+          - id: N14ClothingOuterBattlecoatCoat
+            weight: 0.009
+          - id: N14ClothingOuterBattlecoatTan
+            weight: 0.009
+          - id: N14ClothingUniformJumpsuitCombat
+            weight: 0.009
+          - id: N14ClothingUniformJumpsuitVault
+            weight: 0.008
+          - id: N14ClothingUniformJumpsuitVault14
+            weight: 0.008
+          - id: N14ClothingBeltCleanerFilled
+            weight: 0.007
+          - id: N14ClothingBeltUtilityFilled
+            weight: 0.007
+          - id: N14ClothingOuterZealotDuster
+            weight: 0.0003
+          - !type:NoneSelector
+            weight: 1.37
+        - !type:GroupSelector
+          children:
+          - id: N14CurrencyCap
+            amount: !type:RangeNumberSelector
+              range: 1, 11
+            weight: 0.55
+          - id: N14CurrencyPrewar
+            amount: !type:RangeNumberSelector
+              range: 1, 11
+            weight: 0.32
+          - id: N14CurrencyNCRDollar
+            amount: !type:RangeNumberSelector
+              range: 1, 11
+            weight: 0.25
+          - !type:NoneSelector
+            weight: 0.916
+- type: entity
+  abstract: true
+  id: N14BaseLockerStorageFill
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: BriefcaseBrown
+            weight: 0.04
+          - id: Blunt
+            weight: 0.015
+          - id: CigCartonBlack
+            weight: 0.015
+          - id: CigCartonRed
+            weight: 0.015
+          - id: CigarCase
+            weight: 0.015
+          - id: SmokingPipeFilledTobacco
+            weight: 0.015
+          - id: AcousticGuitarInstrument
+            weight: 0.007
+          - id: SaxophoneInstrument
+            weight: 0.007
+          - !type:NoneSelector
+            weight: 0.40
+        - !type:GroupSelector
+          children:
+          - id: PowerCellHigh
+            weight: 0.06
+          - id: GeigerCounter
+            weight: 0.03
+          - id: RadioHandheld
+            weight: 0.027
+          - !type:NoneSelector
+            weight: 0.57
+        - !type:GroupSelector
+          children:
+          - id: N14Screwdriver
+            weight: 0.075
+          - id: N14Welder
+            weight: 0.075
+          - id: N14Wirecutter
+            weight: 0.075
+          - id: N14Wrench
+            weight: 0.075
+          - id: Torch
+            weight: 0.075
+          - id: MopItem
+            weight: 0.04
+          - !type:NoneSelector
+            weight: 0.57
+        - !type:GroupSelector
+          children:
+          - id: MisfitsItemRaiserCan
+            weight: 0.055
+          - id: N14ReagentContainerFlour
+            weight: 0.055
+          - id: N14ReagentContainerRice
+            weight: 0.055
+          - id: N14ReagentContainerSugar
+            weight: 0.055
+          - !type:NoneSelector
+            weight: 0.69
+        - !type:GroupSelector
+          children:
+          - id: CocoaSeeds
+            weight: 0.035
+          - id: GarlicSeeds
+            weight: 0.035
+          - id: RiceSeeds
+            weight: 0.035
+          - id: SugarcaneSeeds
+            weight: 0.035
+          - id: N14FloraWildBrocFlowerClippingSeed
+            weight: 0.024
+          - id: N14FloraWildMaizeClippingSeed
+            weight: 0.024
+          - id: N14FloraWildMutfruitClippingSeed
+            weight: 0.024
+          - id: N14FloraWildRazorgrainClippingSeed
+            weight: 0.024
+          - id: N14FloraWildTatoClippingSeed
+            weight: 0.024
+          - id: MisfitsKokoaSeeds
+            weight: 0.017
+          - id: N14FloraWildAgaveClippingSeed
+            weight: 0.017
+          - id: N14FloraWildBananaYuccaClippingSeed
+            weight: 0.017
+          - id: N14FloraWildBarrelCactusClippingSeed
+            weight: 0.017
+          - id: N14FloraWildBlackberryClippingSeed
+            weight: 0.017
+          - id: N14FloraWildBuffaloGourdClippingSeed
+            weight: 0.017
+          - id: N14FloraWildCabbageClippingSeed
+            weight: 0.017
+          - id: N14FloraWildCannabisClippingSeed
+            weight: 0.017
+          - id: N14FloraWildCarrotClippingSeed
+            weight: 0.017
+          - id: N14FloraWildCoyoteTobaccoClippingSeed
+            weight: 0.017
+          - id: N14FloraWildGlowpepperClippingSeed
+            weight: 0.017
+          - id: N14FloraWildHoneyMesquiteClippingSeed
+            weight: 0.017
+          - id: N14FloraWildPinyonClippingSeed
+            weight: 0.017
+          - id: N14FloraWildPricklyPearClippingSeed
+            weight: 0.017
+          - id: N14FloraWildWhiteHorsenettleClippingSeed
+            weight: 0.017
+          - id: N14FloraWildXanderRootClippingSeed
+            weight: 0.017
+          - id: N14FloraDaturaClippingSeed
+            weight: 0.007
+          - id: N14FloraWildStarlightBerryClippingSeed
+            weight: 0.007
+          - !type:NoneSelector
+            weight: 2.48
+        - !type:GroupSelector
+          children:
+          - id: N14DirtyGauze10
+            weight: 0.07
+          - id: Bloodpack
+            weight: 0.055
+          - id: Brutepack
+            weight: 0.055
+          - id: N14Ointment10
+            weight: 0.055
+          - id: N14Ethanol
+            weight: 0.04
+          - id: N14RadAwayBloodbag
+            weight: 0.027
+          - !type:NoneSelector
+            weight: 0.70
+        - !type:GroupSelector
+          children:
+          - id: N14Stimpak
+            weight: 0.025
+          - id: MisfitsPillAntibiotics
+            weight: 0.012
+          - id: MisfitsPillPenicillin
+            weight: 0.012
+          - id: MisfitsPillWillowbark
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.61
+        - !type:GroupSelector
+          children:
+          - id: MisfitsDaturaHide
+            weight: 0.017
+          - id: MisfitsHealingSalve
+            weight: 0.017
+          - id: MisfitsSnakebiteTourniquet
+            weight: 0.017
+          - !type:NoneSelector
+            weight: 0.73
+        - !type:GroupSelector
+          children:
+          - id: MisfitsMedkitGeneralFilled
+            weight: 0.012
+          - id: MisfitsMedkitFieldFilled
+            weight: 0.004
+          - !type:NoneSelector
+            weight: 0.62
+        - !type:GroupSelector
+          children:
+          - id: MisfitsInsulationPatch
+            weight: 0.012
+          - id: MisfitsMakeshiftRepairPatch
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.27
+        - !type:GroupSelector
+          children:
+          - id: N14HemostatRusted
+            weight: 0.014
+          - id: N14ScalpelRusted
+            weight: 0.014
+          - !type:NoneSelector
+            weight: 0.25
+        - !type:GroupSelector
+          children:
+          - id: Bola
+            weight: 0.035
+          - id: FireAxe
+            weight: 0.035
+          - id: N14BaseAxe
+            weight: 0.035
+          - id: N14BaseBallBat
+            weight: 0.035
+          - id: N14CombatKnife
+            weight: 0.035
+          - id: N14FireAxe
+            weight: 0.035
+          - id: N14Hatchet
+            weight: 0.035
+          - id: N14Machete
+            weight: 0.035
+          - id: N14ScrapMachete
+            weight: 0.035
+          - id: N14SledgeHammer
+            weight: 0.035
+          - id: N14TribalMachete
+            weight: 0.035
+          - id: N14WastelandSpear
+            weight: 0.035
+          - id: N14WeaponPistol9mm
+            weight: 0.035
+          - id: N14WeaponRevolver9mm
+            weight: 0.035
+          - id: N14WeaponPistol10mm
+            weight: 0.018
+          - id: N14WeaponPistol10mmPipe
+            weight: 0.018
+          - id: N14WeaponPistol12mm
+            weight: 0.018
+          - id: N14WeaponPistol45Colt
+            weight: 0.018
+          - id: N14WeaponRevolver44Magnum
+            weight: 0.018
+          - id: N14WeaponShotgun
+            weight: 0.018
+          - id: N14WeaponShotgunCaravan
+            weight: 0.018
+          - id: N14WeaponShotgunDoubleBarrel
+            weight: 0.018
+          - id: N14WeaponSniper556VarmintRifle
+            weight: 0.018
+          - id: N14WeaponRifle556CarbineOld
+            weight: 0.009
+          - id: N14WeaponRifle762M14
+            weight: 0.009
+          - id: N14WeaponSMG10mmPipe
+            weight: 0.009
+          - id: N14WeaponShotgunLever
+            weight: 0.009
+          - id: N14WeaponSniper308LeverRifle
+            weight: 0.009
+          - id: N14WeaponSniper44LeverCarbine
+            weight: 0.009
+          - id: N14WeaponSniperHunting
+            weight: 0.009
+          - id: N14WeaponSMG45
+            weight: 0.007
+          - id: N14WeaponSMG12mmPipe
+            weight: 0.005
+          - id: N14SuperSledgeHammer
+            weight: 0.003
+          - id: N14ripper
+            weight: 0.003
+          - id: N14WeaponLaserPistol
+            weight: 0.0025
+          - id: N14WeaponSniperPaciencia
+            weight: 0.0002
+          - !type:NoneSelector
+            weight: 0.89
+        - !type:GroupSelector
+          children:
+          - id: N14MagazinePistol10mm
+            weight: 0.0437
+          - id: N14MagazinePistol22lr
+            weight: 0.0437
+          - id: N14MagazinePistol45
+            weight: 0.0437
+          - id: N14MagazinePistol9mm
+            weight: 0.0437
+          - id: N14MagazineSMG10mm
+            weight: 0.0437
+          - id: N14MagazineSMGwt550
+            weight: 0.0437
+          - id: N14MagazineShotgun12
+            weight: 0.0437
+          - id: N14MagazineShotgun20
+            weight: 0.0437
+          - id: MagazineBox10mm
+            weight: 0.0253
+          - id: MagazineBox22
+            weight: 0.0253
+          - id: MagazineBox9mm
+            weight: 0.0253
+          - id: LongMagazine556Rifle
+            weight: 0.0207
+          - id: Magazine45SubMachineGun
+            weight: 0.0207
+          - id: Magazine556Rifle
+            weight: 0.0207
+          - id: Magazine762Rifle
+            weight: 0.0207
+          - id: N14MagazinePistol12mm
+            weight: 0.0207
+          - id: N14MagazineSMG12mm
+            weight: 0.0207
+          - id: MagazineBox12
+            weight: 0.0161
+          - id: MagazineBox12gauge
+            weight: 0.0161
+          - id: MagazineBox20gauge
+            weight: 0.0161
+          - id: MagazineBox308
+            weight: 0.0161
+          - id: MagazineBox44
+            weight: 0.0161
+          - id: MagazineBox45
+            weight: 0.0161
+          - id: MagazineBox556
+            weight: 0.0161
+          - id: MagazineBox762
+            weight: 0.0161
+          - !type:NoneSelector
+            weight: 1.017
+        - !type:GroupSelector
+          children:
+          - id: N14ClothingShoesRags
+            weight: 0.051
+          - id: N14ClothingShoesRaider
+            weight: 0.051
+          - id: N14ClothingUniformJumpsuitRags
+            weight: 0.051
+          - id: N14ClothingUniformJumpsuitSettlerRags
+            weight: 0.051
+          - id: N14ClothingOuterLeatherArmor
+            weight: 0.042
+          - id: N14ClothingOuterTribalArmor
+            weight: 0.042
+          - id: N14ClothingOuterRaiderBadlands
+            weight: 0.035
+          - id: N14ClothingOuterRaiderBlastmaster
+            weight: 0.035
+          - id: N14ClothingEyesGlassesWelding
+            weight: 0.0323
+          - id: N14ClothingHandsGlovesDriver
+            weight: 0.0323
+          - id: N14ClothingHandsGlovesLeather
+            weight: 0.0323
+          - id: N14ClothingHandsGlovesNitrile
+            weight: 0.0323
+          - id: N14ClothingHeadHatBandit
+            weight: 0.0323
+          - id: N14ClothingHeadHatBaseball
+            weight: 0.0323
+          - id: N14ClothingMaskDesertMask
+            weight: 0.0323
+          - id: N14ClothingMaskRedMask
+            weight: 0.0323
+          - id: N14ClothingBootsCowboy
+            weight: 0.0255
+          - id: N14ClothingBootsFire
+            weight: 0.0255
+          - id: N14ClothingBootsLeather
+            weight: 0.0255
+          - id: N14ClothingHeadHatArmyBeret
+            weight: 0.0255
+          - id: N14ClothingOuterCoatDuster
+            weight: 0.0255
+          - id: N14ClothingOuterCoatFollowerLab
+            weight: 0.0255
+          - id: N14ClothingOuterCoatLeatherDuster
+            weight: 0.0255
+          - id: N14ClothingShoesJamrock
+            weight: 0.0255
+          - id: ClothingBeltUtility
+            weight: 0.0153
+          - id: N14ClothingUniformJumpskirtDressBlack
+            weight: 0.0153
+          - id: N14ClothingUniformJumpskirtDressBlue
+            weight: 0.0153
+          - id: N14ClothingUniformJumpskirtFalloutBlack
+            weight: 0.0153
+          - id: N14ClothingUniformJumpskirtFalloutBlue
+            weight: 0.0153
+          - id: N14ClothingUniformJumpskirtMerc
+            weight: 0.0153
+          - id: N14ClothingUniformJumpskirtSundress
+            weight: 0.0153
+          - id: N14ClothingUniformJumpskirtTribal
+            weight: 0.0153
+          - id: N14ClothingUniformJumpskirtWastelandDoc
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitBartenderAlt
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitBlueSuit
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitBrahminFarmer
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitCaravan
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitCheckered
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitCowboyBrown
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitCowboyGrey
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitDetectiveAlt
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitFollowers
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitManagerSuit
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitMechanic
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitMerc
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitMerchant
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitPreWarCasual
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitPreWarLumberjack
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitPreWarManager
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitPreWarRelaxed
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitTrader
+            weight: 0.0153
+          - id: N14ClothingUniformJumpsuitWastelandDoc
+            weight: 0.0153
+          - id: N14ClothingOuterMetalArmor
+            weight: 0.012
+          - id: N14ClothingOuterTribalArmorHeavy
+            weight: 0.012
+          - id: N14ClothingBootsCombat
+            weight: 0.009
+          - id: N14ClothingHandsGlovesCombat
+            weight: 0.009
+          - id: N14ClothingOuterBattlecoatCoat
+            weight: 0.009
+          - id: N14ClothingOuterBattlecoatTan
+            weight: 0.009
+          - id: N14ClothingUniformJumpsuitCombat
+            weight: 0.009
+          - id: N14ClothingUniformJumpsuitVault
+            weight: 0.008
+          - id: N14ClothingUniformJumpsuitVault14
+            weight: 0.008
+          - id: N14ClothingBeltCleanerFilled
+            weight: 0.007
+          - id: N14ClothingBeltUtilityFilled
+            weight: 0.007
+          - id: N14ClothingOuterZealotDuster
+            weight: 0.0003
+          - !type:NoneSelector
+            weight: 1.34
+        - !type:GroupSelector
+          children:
+          - id: N14JunkCoffeepot
+            weight: 0.054
+          - id: N14JunkDuctTape
+            weight: 0.054
+          - id: N14JunkLunchbox
+            weight: 0.054
+          - id: N14JunkTeapot
+            weight: 0.054
+          - id: N14JunkTincan
+            weight: 0.054
+          - id: N14JunkToaster
+            weight: 0.054
+          - id: N14JunkToyNukaTruck
+            weight: 0.054
+          - id: N14JunkToyRacecar
+            weight: 0.054
+          - id: N14JunkWonderglue
+            weight: 0.054
+          - id: N14Junk8Ball
+            weight: 0.045
+          - id: N14JunkAbraxoCleaner
+            weight: 0.045
+          - id: N14JunkBaseball
+            weight: 0.045
+          - id: N14JunkComponentGearLarge
+            weight: 0.045
+          - id: N14JunkComponentGearSmall
+            weight: 0.045
+          - id: N14JunkComponentScrew
+            weight: 0.045
+          - id: N14JunkComponentSwitch
+            weight: 0.045
+          - id: N14JunkCookpot
+            weight: 0.045
+          - id: N14JunkCrutch
+            weight: 0.045
+          - id: N14JunkIron
+            weight: 0.045
+          - id: N14JunkTimer
+            weight: 0.045
+          - id: N14JunkTurpentine
+            weight: 0.045
+          - id: N14JunkVaultCanteen
+            weight: 0.045
+          - id: N14JunkComponentBoard1
+            weight: 0.028
+          - id: N14JunkComponentBoard2
+            weight: 0.028
+          - id: N14JunkComponentBoard3
+            weight: 0.028
+          - id: N14JunkComponentBulb1
+            weight: 0.028
+          - id: N14JunkComponentBulb2
+            weight: 0.028
+          - id: N14JunkComponentBulb3
+            weight: 0.028
+          - id: N14JunkComponentBuzzer
+            weight: 0.028
+          - id: N14JunkComponentCapacitor1
+            weight: 0.028
+          - id: N14JunkComponentCapacitor2
+            weight: 0.028
+          - id: N14JunkComponentCapacitor3
+            weight: 0.028
+          - id: N14JunkComponentDiode1
+            weight: 0.028
+          - id: N14JunkComponentDiode2
+            weight: 0.028
+          - id: N14JunkComponentDiode3
+            weight: 0.028
+          - id: N14JunkComponentFuse1
+            weight: 0.028
+          - id: N14JunkComponentFuse2
+            weight: 0.028
+          - id: N14JunkComponentIgniter
+            weight: 0.028
+          - id: N14JunkComponentResistor1
+            weight: 0.028
+          - id: N14JunkComponentResistor2
+            weight: 0.028
+          - id: N14JunkComponentResistor3
+            weight: 0.028
+          - id: N14JunkComponentSensor
+            weight: 0.028
+          - id: N14JunkComponentTransistor1
+            weight: 0.028
+          - id: N14JunkComponentTransistor2
+            weight: 0.028
+          - id: N14JunkComponentTransistor3
+            weight: 0.028
+          - id: N14JunkComponentMainboard
+            weight: 0.021
+          - id: N14JunkComponentSensorModule
+            weight: 0.021
+          - id: N14JunkGunpartsAction
+            weight: 0.011
+          - id: N14JunkGunpartsBarrel
+            weight: 0.011
+          - id: N14JunkGunpartsBolt
+            weight: 0.011
+          - id: N14JunkGunpartsFrame
+            weight: 0.011
+          - id: N14JunkGunpartsFramePistol
+            weight: 0.011
+          - id: N14JunkGunpartsReceiver
+            weight: 0.011
+          - id: N14JunkGunpartsRecoilComp
+            weight: 0.011
+          - id: N14JunkGunpartsRifleFrame
+            weight: 0.011
+          - id: N14JunkGunpartsRifleScope
+            weight: 0.011
+          - id: N14JunkGunpartsRifleStock
+            weight: 0.011
+          - id: N14JunkGunpartsStock
+            weight: 0.011
+          - id: N14JunkGunpartsStockWood
+            weight: 0.011
+          - id: N14JunkGunpartsTrigger
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts1
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts2
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts3
+            weight: 0.011
+          - id: N14JunkGunpartsAdvancedFrame
+            weight: 0.002
+          - !type:NoneSelector
+            weight: 0.82
+        - !type:GroupSelector
+          children:
+          - id: N14CurrencyCap
+            amount: !type:RangeNumberSelector
+              range: 1, 24
+            weight: 0.55
+          - id: N14CurrencyPrewar
+            amount: !type:RangeNumberSelector
+              range: 1, 24
+            weight: 0.32
+          - id: N14CurrencyNCRDollar
+            amount: !type:RangeNumberSelector
+              range: 1, 24
+            weight: 0.25
+          - !type:NoneSelector
+            weight: 0.91
+- type: entity
+  abstract: true
+  id: N14BaseSmallLockerStorageFill
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14Paper1
+            amount: !type:RangeNumberSelector
+              range: 1, 2
+            weight: 0.07
+          - id: PaperOffice
+            amount: !type:RangeNumberSelector
+              range: 1, 2
+            weight: 0.07
+          - id: Pen
+            weight: 0.07
+          - id: MisfitsWendoverMap
+            weight: 0.065
+          - !type:NoneSelector
+            weight: 0.707
+        - !type:GroupSelector
+          children:
+          - id: N14Binoculars
+            weight: 0.015
+          - !type:NoneSelector
+            weight: 0.10
+        - !type:GroupSelector
+          children:
+          - id: N14Screwdriver
+            weight: 0.075
+          - id: N14Wirecutter
+            weight: 0.075
+          - id: N14Wrench
+            weight: 0.075
+          - id: Matchbox
+            weight: 0.065
+          - id: JugWeldingFuel
+            weight: 0.04
+          - !type:NoneSelector
+            weight: 0.53
+        - !type:GroupSelector
+          children:
+          - id: N14DrinkNukaColaBottleFull
+            weight: 0.075
+          - id: N14DrinkIrradiatedNukaColaBottleFull
+            weight: 0.05
+          - !type:NoneSelector
+            weight: 0.53
+        - !type:GroupSelector
+          children:
+          - id: N14FoodBubblegum
+            weight: 0.07
+          - id: N14FoodDogfood
+            weight: 0.07
+          - !type:NoneSelector
+            weight: 0.56
+        - !type:GroupSelector
+          children:
+          - id: MisfitsItemRaiserCan
+            weight: 0.055
+          - id: N14ReagentContainerFlour
+            weight: 0.055
+          - id: N14ReagentContainerRice
+            weight: 0.055
+          - id: N14ReagentContainerSugar
+            weight: 0.055
+          - !type:NoneSelector
+            weight: 0.69
+        # #Cythisiax Removed - seeds group (cocoa/garlic/rice/sugarcane); junk piles inherit this table and playtesters did not want seeds from them
+        - !type:GroupSelector
+          children:
+          - id: N14DirtyGauze10
+            weight: 0.07
+          - id: N14Ethanol
+            weight: 0.068
+          - id: Bloodpack
+            weight: 0.055
+          - id: N14SmellingSalts
+            weight: 0.045
+          - id: N14Antidote
+            weight: 0.03
+          - id: N14RadAwayBloodbag
+            weight: 0.018
+          - !type:NoneSelector
+            weight: 0.858
+        - !type:GroupSelector
+          children:
+          - id: MisfitsPillAntibiotics
+            weight: 0.012
+          - id: MisfitsPillWillowbark
+            weight: 0.012
+          - id: N14Stimpak
+            weight: 0.012
+          - id: N14ChemicalSyringeAntidote
+            weight: 0.003
+          - id: N14SuperStimpak
+            weight: 0.0015
+          - !type:NoneSelector
+            weight: 0.69
+        - !type:GroupSelector
+          children:
+          - id: MisfitsDaturaHide
+            weight: 0.017
+          - id: MisfitsHealingSalve
+            weight: 0.017
+          - id: MisfitsSnakebiteTourniquet
+            weight: 0.017
+          - !type:NoneSelector
+            weight: 0.79
+        - !type:GroupSelector
+          children:
+          - id: MisfitsMedkitGeneralFilled
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.78
+        - !type:GroupSelector
+          children:
+          - id: MisfitsInsulationPatch
+            weight: 0.012
+          - id: MisfitsMakeshiftRepairPatch
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.31
+        - !type:GroupSelector
+          children:
+          - id: SurgicalSterileWipe
+            weight: 0.035
+          - id: N14HemostatRusted
+            weight: 0.014
+          - id: N14ScalpelRusted
+            weight: 0.014
+          - id: SurgicalSterilanSpray
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.86
+        - !type:GroupSelector
+          children:
+          - id: N14CombatKnife
+            weight: 0.04
+          - !type:NoneSelector
+            weight: 0.96
+        - !type:GroupSelector
+          children:
+          - id: N14MagazinePistol10mm
+            weight: 0.0304
+          - id: N14MagazinePistol22lr
+            weight: 0.0304
+          - id: N14MagazinePistol45
+            weight: 0.0304
+          - id: N14MagazinePistol9mm
+            weight: 0.0304
+          - id: N14MagazineSMG10mm
+            weight: 0.0304
+          - id: N14MagazineSMGwt550
+            weight: 0.0304
+          - id: N14MagazineShotgun12
+            weight: 0.0304
+          - id: N14MagazineShotgun20
+            weight: 0.0304
+          - id: LongMagazine556Rifle
+            weight: 0.0144
+          - id: Magazine45SubMachineGun
+            weight: 0.0144
+          - id: Magazine556Rifle
+            weight: 0.0144
+          - id: Magazine762Rifle
+            weight: 0.0144
+          - id: N14MagazinePistol12mm
+            weight: 0.0144
+          - id: N14MagazineSMG12mm
+            weight: 0.0144
+          - !type:NoneSelector
+            weight: 0.84
+        - !type:GroupSelector
+          children:
+          - id: GrenadeShrapnel
+            weight: 0.0006
+          - id: MisfitsGrenadeFragDefensive
+            weight: 0.0006
+          - id: MisfitsGrenadeImpact
+            weight: 0.0006
+          - id: 40mmGrenadeFire
+            weight: 0.0003
+          - id: 40mmGrenadeFrag
+            weight: 0.0003
+          - id: Misfits40mmGrenadeBuckshot
+            weight: 0.0003
+          - id: Misfits40mmGrenadeFlashbang
+            weight: 0.0003
+          - id: Misfits40mmGrenadeHEDP
+            weight: 0.0003
+          - id: Misfits40mmGrenadePlasma
+            weight: 0.0003
+          - id: Misfits40mmGrenadePulse
+            weight: 0.0003
+          - id: Misfits40mmGrenadeSmoke
+            weight: 0.0003
+          - id: Misfits40mmGrenadeTearGas
+            weight: 0.0003
+          - id: Misfits40mmGrenadeWhitePhosphorus
+            weight: 0.0003
+          - !type:NoneSelector
+            weight: 0.99
+        - !type:GroupSelector
+          children:
+          - id: N14ClothingEyesGlassesWelding
+            weight: 0.038
+          - id: N14ClothingHandsGlovesDriver
+            weight: 0.038
+          - id: N14ClothingHandsGlovesLeather
+            weight: 0.038
+          - id: N14ClothingHandsGlovesNitrile
+            weight: 0.038
+          - id: N14ClothingHeadHatBandit
+            weight: 0.038
+          - id: N14ClothingHeadHatBaseball
+            weight: 0.038
+          - id: N14ClothingMaskDesertMask
+            weight: 0.038
+          - id: N14ClothingMaskRedMask
+            weight: 0.038
+          - id: N14ClothingHeadHatArmyBeret
+            weight: 0.03
+          - id: N14ClothingBootsCombat
+            weight: 0.009
+          - id: N14ClothingHandsGlovesCombat
+            weight: 0.009
+          - id: N14ClothingOuterBattlecoatCoat
+            weight: 0.009
+          - id: N14ClothingOuterBattlecoatTan
+            weight: 0.009
+          - id: N14ClothingUniformJumpsuitCombat
+            weight: 0.009
+          - id: N14ClothingUniformJumpsuitVault
+            weight: 0.008
+          - id: N14ClothingUniformJumpsuitVault14
+            weight: 0.008
+          - id: N14ClothingBootsCowboy
+            weight: 0.0015
+          - id: N14ClothingBootsFire
+            weight: 0.0015
+          - id: N14ClothingBootsLeather
+            weight: 0.0015
+          - id: N14ClothingOuterCoatDuster
+            weight: 0.0015
+          - id: N14ClothingOuterCoatFollowerLab
+            weight: 0.0015
+          - id: N14ClothingOuterCoatLeatherDuster
+            weight: 0.0015
+          - id: N14ClothingShoesJamrock
+            weight: 0.0015
+          - id: N14ClothingShoesRags
+            weight: 0.0015
+          - id: N14ClothingShoesRaider
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtDressBlack
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtDressBlue
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtFalloutBlack
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtFalloutBlue
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtMerc
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtSundress
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtTribal
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtWastelandDoc
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitBartenderAlt
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitBlueSuit
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitBrahminFarmer
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitCaravan
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitCheckered
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitCowboyBrown
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitCowboyGrey
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitDetectiveAlt
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitFollowers
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitManagerSuit
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitMechanic
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitMerc
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitMerchant
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitPreWarCasual
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitPreWarLumberjack
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitPreWarManager
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitPreWarRelaxed
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitRags
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitSettlerRags
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitTrader
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitWastelandDoc
+            weight: 0.0015
+          - !type:NoneSelector
+            weight: 0.96
+        - !type:GroupSelector
+          children:
+          - id: N14JunkCoffeepot
+            weight: 0.054
+          - id: N14JunkDuctTape
+            weight: 0.054
+          - id: N14JunkLunchbox
+            weight: 0.054
+          - id: N14JunkTeapot
+            weight: 0.054
+          - id: N14JunkTincan
+            weight: 0.054
+          - id: N14JunkToaster
+            weight: 0.054
+          - id: N14JunkToyNukaTruck
+            weight: 0.054
+          - id: N14JunkToyRacecar
+            weight: 0.054
+          - id: N14JunkWonderglue
+            weight: 0.054
+          - id: N14Junk8Ball
+            weight: 0.045
+          - id: N14JunkAbraxoCleaner
+            weight: 0.045
+          - id: N14JunkBaseball
+            weight: 0.045
+          - id: N14JunkComponentGearLarge
+            weight: 0.045
+          - id: N14JunkComponentGearSmall
+            weight: 0.045
+          - id: N14JunkComponentScrew
+            weight: 0.045
+          - id: N14JunkComponentSwitch
+            weight: 0.045
+          - id: N14JunkCookpot
+            weight: 0.045
+          - id: N14JunkCrutch
+            weight: 0.045
+          - id: N14JunkIron
+            weight: 0.045
+          - id: N14JunkTimer
+            weight: 0.045
+          - id: N14JunkTurpentine
+            weight: 0.045
+          - id: N14JunkVaultCanteen
+            weight: 0.045
+          - id: N14JunkComponentBoard1
+            weight: 0.028
+          - id: N14JunkComponentBoard2
+            weight: 0.028
+          - id: N14JunkComponentBoard3
+            weight: 0.028
+          - id: N14JunkComponentBulb1
+            weight: 0.028
+          - id: N14JunkComponentBulb2
+            weight: 0.028
+          - id: N14JunkComponentBulb3
+            weight: 0.028
+          - id: N14JunkComponentBuzzer
+            weight: 0.028
+          - id: N14JunkComponentCapacitor1
+            weight: 0.028
+          - id: N14JunkComponentCapacitor2
+            weight: 0.028
+          - id: N14JunkComponentCapacitor3
+            weight: 0.028
+          - id: N14JunkComponentDiode1
+            weight: 0.028
+          - id: N14JunkComponentDiode2
+            weight: 0.028
+          - id: N14JunkComponentDiode3
+            weight: 0.028
+          - id: N14JunkComponentFuse1
+            weight: 0.028
+          - id: N14JunkComponentFuse2
+            weight: 0.028
+          - id: N14JunkComponentIgniter
+            weight: 0.028
+          - id: N14JunkComponentResistor1
+            weight: 0.028
+          - id: N14JunkComponentResistor2
+            weight: 0.028
+          - id: N14JunkComponentResistor3
+            weight: 0.028
+          - id: N14JunkComponentSensor
+            weight: 0.028
+          - id: N14JunkComponentTransistor1
+            weight: 0.028
+          - id: N14JunkComponentTransistor2
+            weight: 0.028
+          - id: N14JunkComponentTransistor3
+            weight: 0.028
+          - id: N14JunkComponentMainboard
+            weight: 0.021
+          - id: N14JunkComponentSensorModule
+            weight: 0.021
+          - id: N14JunkGunpartsAction
+            weight: 0.011
+          - id: N14JunkGunpartsBarrel
+            weight: 0.011
+          - id: N14JunkGunpartsBolt
+            weight: 0.011
+          - id: N14JunkGunpartsFrame
+            weight: 0.011
+          - id: N14JunkGunpartsFramePistol
+            weight: 0.011
+          - id: N14JunkGunpartsReceiver
+            weight: 0.011
+          - id: N14JunkGunpartsRecoilComp
+            weight: 0.011
+          - id: N14JunkGunpartsRifleFrame
+            weight: 0.011
+          - id: N14JunkGunpartsRifleScope
+            weight: 0.011
+          - id: N14JunkGunpartsRifleStock
+            weight: 0.011
+          - id: N14JunkGunpartsStock
+            weight: 0.011
+          - id: N14JunkGunpartsStockWood
+            weight: 0.011
+          - id: N14JunkGunpartsTrigger
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts1
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts2
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts3
+            weight: 0.011
+          - id: N14JunkGunpartsAdvancedFrame
+            weight: 0.002
+          - !type:NoneSelector
+            weight: 0.82
+        - !type:GroupSelector
+          children:
+          - id: N14CurrencyCap
+            amount: !type:RangeNumberSelector
+              range: 1, 23
+            weight: 0.55
+          - id: N14CurrencyPrewar
+            amount: !type:RangeNumberSelector
+              range: 1, 23
+            weight: 0.32
+          - id: N14CurrencyNCRDollar
+            amount: !type:RangeNumberSelector
+              range: 1, 23
+            weight: 0.25
+          - !type:NoneSelector
+            weight: 1.03
+        - !type:GroupSelector
+          children:
+          - id: MisfitsClothingHeadsetWastelandScrap
+            weight: 0.002
+          - id: N14Pipboy
+            weight: 0.0005
+          - id: WastelandPowerArmor
+            weight: 0.0008
+          - !type:NoneSelector
+            weight: 1.97
+- type: entity
+  abstract: true
+  id: N14BaseSmallLockerStorageFillStorage
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14Paper1
+            amount: !type:RangeNumberSelector
+              range: 1, 2
+            weight: 0.07
+          - id: PaperOffice
+            amount: !type:RangeNumberSelector
+              range: 1, 2
+            weight: 0.07
+          - id: Pen
+            weight: 0.07
+          - id: MisfitsWendoverMap
+            weight: 0.065
+          - !type:NoneSelector
+            weight: 0.707
+        - !type:GroupSelector
+          children:
+          - id: N14Binoculars
+            weight: 0.015
+          - !type:NoneSelector
+            weight: 0.10
+        - !type:GroupSelector
+          children:
+          - id: N14Screwdriver
+            weight: 0.075
+          - id: N14Wirecutter
+            weight: 0.075
+          - id: N14Wrench
+            weight: 0.075
+          - id: Matchbox
+            weight: 0.065
+          - id: JugWeldingFuel
+            weight: 0.04
+          - !type:NoneSelector
+            weight: 0.53
+        - !type:GroupSelector
+          children:
+          - id: N14DrinkNukaColaBottleFull
+            weight: 0.075
+          - id: N14DrinkIrradiatedNukaColaBottleFull
+            weight: 0.05
+          - !type:NoneSelector
+            weight: 0.53
+        - !type:GroupSelector
+          children:
+          - id: N14FoodBubblegum
+            weight: 0.07
+          - id: N14FoodDogfood
+            weight: 0.07
+          - !type:NoneSelector
+            weight: 0.56
+        - !type:GroupSelector
+          children:
+          - id: MisfitsItemRaiserCan
+            weight: 0.055
+          - id: N14ReagentContainerFlour
+            weight: 0.055
+          - id: N14ReagentContainerRice
+            weight: 0.055
+          - id: N14ReagentContainerSugar
+            weight: 0.055
+          - !type:NoneSelector
+            weight: 0.69
+        - !type:GroupSelector
+          children:
+          - id: CocoaSeeds
+            weight: 0.03
+          - id: GarlicSeeds
+            weight: 0.03
+          - id: RiceSeeds
+            weight: 0.03
+          - id: SugarcaneSeeds
+            weight: 0.03
+          - !type:NoneSelector
+            weight: 0.63
+        - !type:GroupSelector
+          children:
+          - id: N14DirtyGauze10
+            weight: 0.07
+          - id: N14Ethanol
+            weight: 0.068
+          - id: Bloodpack
+            weight: 0.055
+          - id: N14SmellingSalts
+            weight: 0.045
+          - id: N14Antidote
+            weight: 0.03
+          - id: N14RadAwayBloodbag
+            weight: 0.018
+          - !type:NoneSelector
+            weight: 0.858
+        - !type:GroupSelector
+          children:
+          - id: MisfitsPillAntibiotics
+            weight: 0.012
+          - id: MisfitsPillWillowbark
+            weight: 0.012
+          - id: N14Stimpak
+            weight: 0.012
+          - id: N14ChemicalSyringeAntidote
+            weight: 0.003
+          - id: N14SuperStimpak
+            weight: 0.0015
+          - !type:NoneSelector
+            weight: 0.69
+        - !type:GroupSelector
+          children:
+          - id: MisfitsDaturaHide
+            weight: 0.017
+          - id: MisfitsHealingSalve
+            weight: 0.017
+          - id: MisfitsSnakebiteTourniquet
+            weight: 0.017
+          - !type:NoneSelector
+            weight: 0.79
+        - !type:GroupSelector
+          children:
+          - id: MisfitsMedkitGeneralFilled
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.78
+        - !type:GroupSelector
+          children:
+          - id: MisfitsInsulationPatch
+            weight: 0.012
+          - id: MisfitsMakeshiftRepairPatch
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.31
+        - !type:GroupSelector
+          children:
+          - id: SurgicalSterileWipe
+            weight: 0.035
+          - id: N14HemostatRusted
+            weight: 0.014
+          - id: N14ScalpelRusted
+            weight: 0.014
+          - id: SurgicalSterilanSpray
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.86
+        - !type:GroupSelector
+          children:
+          - id: N14CombatKnife
+            weight: 0.04
+          - !type:NoneSelector
+            weight: 0.96
+        - !type:GroupSelector
+          children:
+          - id: N14MagazinePistol10mm
+            weight: 0.0304
+          - id: N14MagazinePistol22lr
+            weight: 0.0304
+          - id: N14MagazinePistol45
+            weight: 0.0304
+          - id: N14MagazinePistol9mm
+            weight: 0.0304
+          - id: N14MagazineSMG10mm
+            weight: 0.0304
+          - id: N14MagazineSMGwt550
+            weight: 0.0304
+          - id: N14MagazineShotgun12
+            weight: 0.0304
+          - id: N14MagazineShotgun20
+            weight: 0.0304
+          - id: LongMagazine556Rifle
+            weight: 0.0144
+          - id: Magazine45SubMachineGun
+            weight: 0.0144
+          - id: Magazine556Rifle
+            weight: 0.0144
+          - id: Magazine762Rifle
+            weight: 0.0144
+          - id: N14MagazinePistol12mm
+            weight: 0.0144
+          - id: N14MagazineSMG12mm
+            weight: 0.0144
+          - !type:NoneSelector
+            weight: 0.84
+        - !type:GroupSelector
+          children:
+          - id: GrenadeShrapnel
+            weight: 0.0006
+          - id: MisfitsGrenadeFragDefensive
+            weight: 0.0006
+          - id: MisfitsGrenadeImpact
+            weight: 0.0006
+          - id: 40mmGrenadeFire
+            weight: 0.0003
+          - id: 40mmGrenadeFrag
+            weight: 0.0003
+          - id: Misfits40mmGrenadeBuckshot
+            weight: 0.0003
+          - id: Misfits40mmGrenadeFlashbang
+            weight: 0.0003
+          - id: Misfits40mmGrenadeHEDP
+            weight: 0.0003
+          - id: Misfits40mmGrenadePlasma
+            weight: 0.0003
+          - id: Misfits40mmGrenadePulse
+            weight: 0.0003
+          - id: Misfits40mmGrenadeSmoke
+            weight: 0.0003
+          - id: Misfits40mmGrenadeTearGas
+            weight: 0.0003
+          - id: Misfits40mmGrenadeWhitePhosphorus
+            weight: 0.0003
+          - !type:NoneSelector
+            weight: 0.99
+        - !type:GroupSelector
+          children:
+          - id: N14ClothingEyesGlassesWelding
+            weight: 0.038
+          - id: N14ClothingHandsGlovesDriver
+            weight: 0.038
+          - id: N14ClothingHandsGlovesLeather
+            weight: 0.038
+          - id: N14ClothingHandsGlovesNitrile
+            weight: 0.038
+          - id: N14ClothingHeadHatBandit
+            weight: 0.038
+          - id: N14ClothingHeadHatBaseball
+            weight: 0.038
+          - id: N14ClothingMaskDesertMask
+            weight: 0.038
+          - id: N14ClothingMaskRedMask
+            weight: 0.038
+          - id: N14ClothingHeadHatArmyBeret
+            weight: 0.03
+          - id: N14ClothingBootsCombat
+            weight: 0.009
+          - id: N14ClothingHandsGlovesCombat
+            weight: 0.009
+          - id: N14ClothingOuterBattlecoatCoat
+            weight: 0.009
+          - id: N14ClothingOuterBattlecoatTan
+            weight: 0.009
+          - id: N14ClothingUniformJumpsuitCombat
+            weight: 0.009
+          - id: N14ClothingUniformJumpsuitVault
+            weight: 0.008
+          - id: N14ClothingUniformJumpsuitVault14
+            weight: 0.008
+          - id: N14ClothingBootsCowboy
+            weight: 0.0015
+          - id: N14ClothingBootsFire
+            weight: 0.0015
+          - id: N14ClothingBootsLeather
+            weight: 0.0015
+          - id: N14ClothingOuterCoatDuster
+            weight: 0.0015
+          - id: N14ClothingOuterCoatFollowerLab
+            weight: 0.0015
+          - id: N14ClothingOuterCoatLeatherDuster
+            weight: 0.0015
+          - id: N14ClothingShoesJamrock
+            weight: 0.0015
+          - id: N14ClothingShoesRags
+            weight: 0.0015
+          - id: N14ClothingShoesRaider
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtDressBlack
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtDressBlue
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtFalloutBlack
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtFalloutBlue
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtMerc
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtSundress
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtTribal
+            weight: 0.0015
+          - id: N14ClothingUniformJumpskirtWastelandDoc
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitBartenderAlt
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitBlueSuit
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitBrahminFarmer
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitCaravan
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitCheckered
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitCowboyBrown
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitCowboyGrey
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitDetectiveAlt
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitFollowers
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitManagerSuit
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitMechanic
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitMerc
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitMerchant
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitPreWarCasual
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitPreWarLumberjack
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitPreWarManager
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitPreWarRelaxed
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitRags
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitSettlerRags
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitTrader
+            weight: 0.0015
+          - id: N14ClothingUniformJumpsuitWastelandDoc
+            weight: 0.0015
+          - !type:NoneSelector
+            weight: 0.96
+        - !type:GroupSelector
+          children:
+          - id: N14JunkCoffeepot
+            weight: 0.054
+          - id: N14JunkDuctTape
+            weight: 0.054
+          - id: N14JunkLunchbox
+            weight: 0.054
+          - id: N14JunkTeapot
+            weight: 0.054
+          - id: N14JunkTincan
+            weight: 0.054
+          - id: N14JunkToaster
+            weight: 0.054
+          - id: N14JunkToyNukaTruck
+            weight: 0.054
+          - id: N14JunkToyRacecar
+            weight: 0.054
+          - id: N14JunkWonderglue
+            weight: 0.054
+          - id: N14Junk8Ball
+            weight: 0.045
+          - id: N14JunkAbraxoCleaner
+            weight: 0.045
+          - id: N14JunkBaseball
+            weight: 0.045
+          - id: N14JunkComponentGearLarge
+            weight: 0.045
+          - id: N14JunkComponentGearSmall
+            weight: 0.045
+          - id: N14JunkComponentScrew
+            weight: 0.045
+          - id: N14JunkComponentSwitch
+            weight: 0.045
+          - id: N14JunkCookpot
+            weight: 0.045
+          - id: N14JunkCrutch
+            weight: 0.045
+          - id: N14JunkIron
+            weight: 0.045
+          - id: N14JunkTimer
+            weight: 0.045
+          - id: N14JunkTurpentine
+            weight: 0.045
+          - id: N14JunkVaultCanteen
+            weight: 0.045
+          - id: N14JunkComponentBoard1
+            weight: 0.028
+          - id: N14JunkComponentBoard2
+            weight: 0.028
+          - id: N14JunkComponentBoard3
+            weight: 0.028
+          - id: N14JunkComponentBulb1
+            weight: 0.028
+          - id: N14JunkComponentBulb2
+            weight: 0.028
+          - id: N14JunkComponentBulb3
+            weight: 0.028
+          - id: N14JunkComponentBuzzer
+            weight: 0.028
+          - id: N14JunkComponentCapacitor1
+            weight: 0.028
+          - id: N14JunkComponentCapacitor2
+            weight: 0.028
+          - id: N14JunkComponentCapacitor3
+            weight: 0.028
+          - id: N14JunkComponentDiode1
+            weight: 0.028
+          - id: N14JunkComponentDiode2
+            weight: 0.028
+          - id: N14JunkComponentDiode3
+            weight: 0.028
+          - id: N14JunkComponentFuse1
+            weight: 0.028
+          - id: N14JunkComponentFuse2
+            weight: 0.028
+          - id: N14JunkComponentIgniter
+            weight: 0.028
+          - id: N14JunkComponentResistor1
+            weight: 0.028
+          - id: N14JunkComponentResistor2
+            weight: 0.028
+          - id: N14JunkComponentResistor3
+            weight: 0.028
+          - id: N14JunkComponentSensor
+            weight: 0.028
+          - id: N14JunkComponentTransistor1
+            weight: 0.028
+          - id: N14JunkComponentTransistor2
+            weight: 0.028
+          - id: N14JunkComponentTransistor3
+            weight: 0.028
+          - id: N14JunkComponentMainboard
+            weight: 0.021
+          - id: N14JunkComponentSensorModule
+            weight: 0.021
+          - id: N14JunkGunpartsAction
+            weight: 0.011
+          - id: N14JunkGunpartsBarrel
+            weight: 0.011
+          - id: N14JunkGunpartsBolt
+            weight: 0.011
+          - id: N14JunkGunpartsFrame
+            weight: 0.011
+          - id: N14JunkGunpartsFramePistol
+            weight: 0.011
+          - id: N14JunkGunpartsReceiver
+            weight: 0.011
+          - id: N14JunkGunpartsRecoilComp
+            weight: 0.011
+          - id: N14JunkGunpartsRifleFrame
+            weight: 0.011
+          - id: N14JunkGunpartsRifleScope
+            weight: 0.011
+          - id: N14JunkGunpartsRifleStock
+            weight: 0.011
+          - id: N14JunkGunpartsStock
+            weight: 0.011
+          - id: N14JunkGunpartsStockWood
+            weight: 0.011
+          - id: N14JunkGunpartsTrigger
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts1
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts2
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts3
+            weight: 0.011
+          - id: N14JunkGunpartsAdvancedFrame
+            weight: 0.002
+          - !type:NoneSelector
+            weight: 0.82
+        - !type:GroupSelector
+          children:
+          - id: N14CurrencyCap
+            amount: !type:RangeNumberSelector
+              range: 1, 23
+            weight: 0.55
+          - id: N14CurrencyPrewar
+            amount: !type:RangeNumberSelector
+              range: 1, 23
+            weight: 0.32
+          - id: N14CurrencyNCRDollar
+            amount: !type:RangeNumberSelector
+              range: 1, 23
+            weight: 0.25
+          - !type:NoneSelector
+            weight: 1.03
+        - !type:GroupSelector
+          children:
+          - id: MisfitsClothingHeadsetWastelandScrap
+            weight: 0.002
+          - id: N14Pipboy
+            weight: 0.0005
+          - id: WastelandPowerArmor
+            weight: 0.0008
+          - !type:NoneSelector
+            weight: 1.97
+- type: entity
+  abstract: true
+  id: N14StorageFillDomestic
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14KitchenKnife
+            weight: 0.075
+          - id: N14Screwdriver
+            weight: 0.045
+          - id: N14Wrench
+            weight: 0.045
+          - !type:NoneSelector
+            weight: 0.49
+        - !type:GroupSelector
+          children:
+          - id: N14DrinkIrradiatedNukaColaBottleFull
+            weight: 0.055
+          - id: N14DrinkNukaColaBottleFull
+            weight: 0.045
+          - !type:NoneSelector
+            weight: 0.31
+        - !type:GroupSelector
+          children:
+          - id: N14FoodBlamcomaccheese
+            weight: 0.07
+          - id: N14FoodBlamcomaccheeseLarge
+            weight: 0.07
+          - id: N14FoodBubblegum
+            weight: 0.07
+          - id: N14FoodCram
+            weight: 0.07
+          - id: N14FoodCrisps
+            weight: 0.07
+          - id: N14FoodDandyboyapples
+            weight: 0.07
+          - id: N14FoodDogfood
+            weight: 0.07
+          - id: N14FoodFancyladssnackcakes
+            weight: 0.07
+          - id: N14FoodInstamash
+            weight: 0.07
+          - id: N14FoodMouldy
+            weight: 0.07
+          - id: N14FoodPorkBeans
+            weight: 0.07
+          - id: N14FoodSalisburysteak
+            weight: 0.07
+          - id: N14FoodSugarbombs
+            weight: 0.07
+          - id: N14FoodYumyumdeviledeggs
+            weight: 0.07
+          - !type:NoneSelector
+            weight: 0.65
+        - !type:GroupSelector
+          children:
+          - id: MisfitsItemRaiserCan
+            weight: 0.055
+          - id: N14ReagentContainerFlour
+            weight: 0.055
+          - id: N14ReagentContainerRice
+            weight: 0.055
+          - id: N14ReagentContainerSugar
+            weight: 0.055
+          - !type:NoneSelector
+            weight: 0.56
+        - !type:GroupSelector
+          children:
+          - id: N14FoodBlamcomaccheeseLargeTrash
+            weight: 0.055
+          - id: N14FoodBlamcomaccheeseTrash
+            weight: 0.055
+          - id: N14FoodBubblegumTrash
+            weight: 0.055
+          - id: N14FoodCrispsTrash
+            weight: 0.055
+          - id: N14FoodDandyboyapplesTrash
+            weight: 0.055
+          - id: N14FoodFancyladssnackcakesTrash
+            weight: 0.055
+          - id: N14FoodInstamashTrash
+            weight: 0.055
+          - id: N14FoodSalisburysteakTrash
+            weight: 0.055
+          - id: N14FoodSugarbombsTrash
+            weight: 0.055
+          - id: N14FoodTinCanTrash
+            weight: 0.055
+          - id: N14FoodYumyumdeviledeggsTrash
+            weight: 0.055
+          - !type:NoneSelector
+            weight: 0.51
+        - !type:GroupSelector
+          children:
+          - id: CocoaSeeds
+            weight: 0.042
+          - id: GarlicSeeds
+            weight: 0.042
+          - id: RiceSeeds
+            weight: 0.042
+          - id: SugarcaneSeeds
+            weight: 0.042
+          - !type:NoneSelector
+            weight: 0.88
+        - !type:GroupSelector
+          children:
+          - id: N14Ethanol
+            weight: 0.068
+          - !type:NoneSelector
+            weight: 0.45
+        - !type:GroupSelector
+          children:
+          - id: MisfitsHealingSalve
+            weight: 0.017
+          - id: MisfitsHerbalAnodyne
+            weight: 0.017
+          - id: MisfitsHerbalAntimicrobial
+            weight: 0.017
+          - !type:NoneSelector
+            weight: 0.73
+        - !type:GroupSelector
+          children:
+          - id: MisfitsMakeshiftRepairPatch
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.33
+        - !type:GroupSelector
+          children:
+          - id: N14WeaponPistol9mm
+            weight: 0.03
+          - id: N14WeaponRevolver9mm
+            weight: 0.03
+          - id: N14WeaponPistol10mm
+            weight: 0.013
+          - id: N14WeaponPistol10mmPipe
+            weight: 0.013
+          - id: N14WeaponPistol22lr
+            weight: 0.013
+          - id: N14WeaponPistol45Colt
+            weight: 0.013
+          - id: N14WeaponRevolver10mm
+            weight: 0.013
+          - id: N14WeaponRevolver44Magnum
+            weight: 0.013
+          - id: N14WeaponShotgun
+            weight: 0.013
+          - id: N14WeaponShotgunCaravan
+            weight: 0.013
+          - id: N14WeaponShotgunDoubleBarrel
+            weight: 0.013
+          - id: N14WeaponSniper556VarmintRifle
+            weight: 0.013
+          - id: N14WeaponSMG10mmPipe
+            weight: 0.007
+          - id: N14WeaponShotgunLever
+            weight: 0.007
+          - id: N14WeaponSniper308LeverRifle
+            weight: 0.007
+          - id: N14WeaponSniper308PipeRifle
+            weight: 0.007
+          - id: N14WeaponSniper44LeverCarbine
+            weight: 0.007
+          - id: N14WeaponSniperHunting
+            weight: 0.007
+          - id: N14WeaponSMG12mmPipe
+            weight: 0.003
+          - id: N14WeaponLaserPistol
+            weight: 0.001
+          - !type:NoneSelector
+            weight: 0.94
+        - !type:GroupSelector
+          children:
+          - id: N14MagazinePistol10mm
+            weight: 0.0266
+          - id: N14MagazinePistol22lr
+            weight: 0.0266
+          - id: N14MagazinePistol45
+            weight: 0.0266
+          - id: N14MagazinePistol9mm
+            weight: 0.0266
+          - id: N14MagazineSMG10mm
+            weight: 0.0266
+          - id: N14MagazineSMGwt550
+            weight: 0.0266
+          - id: N14MagazineShotgun12
+            weight: 0.0266
+          - id: N14MagazineShotgun20
+            weight: 0.0266
+          - id: MagazineBox10mm
+            weight: 0.0154
+          - id: MagazineBox22
+            weight: 0.0154
+          - id: MagazineBox9mm
+            weight: 0.0154
+          - id: N14MagazinePistol12mm
+            weight: 0.0126
+          - id: N14MagazineSMG12mm
+            weight: 0.0126
+          - id: MagazineBox12
+            weight: 0.0098
+          - id: MagazineBox12gauge
+            weight: 0.0098
+          - id: MagazineBox20gauge
+            weight: 0.0098
+          - id: MagazineBox308
+            weight: 0.0098
+          - id: MagazineBox44
+            weight: 0.0098
+          - id: MagazineBox45
+            weight: 0.0098
+          - !type:NoneSelector
+            weight: 1.67
+        - !type:GroupSelector
+          children:
+          - id: N14JunkCoffeepot
+            weight: 0.054
+          - id: N14JunkDuctTape
+            weight: 0.054
+          - id: N14JunkLunchbox
+            weight: 0.054
+          - id: N14JunkTeapot
+            weight: 0.054
+          - id: N14JunkTincan
+            weight: 0.054
+          - id: N14JunkToaster
+            weight: 0.054
+          - id: N14JunkToyNukaTruck
+            weight: 0.054
+          - id: N14JunkToyRacecar
+            weight: 0.054
+          - id: N14JunkWonderglue
+            weight: 0.054
+          - id: N14Junk8Ball
+            weight: 0.045
+          - id: N14JunkAbraxoCleaner
+            weight: 0.045
+          - id: N14JunkBaseball
+            weight: 0.045
+          - id: N14JunkComponentGearLarge
+            weight: 0.045
+          - id: N14JunkComponentGearSmall
+            weight: 0.045
+          - id: N14JunkComponentScrew
+            weight: 0.045
+          - id: N14JunkComponentSwitch
+            weight: 0.045
+          - id: N14JunkCookpot
+            weight: 0.045
+          - id: N14JunkCrutch
+            weight: 0.045
+          - id: N14JunkIron
+            weight: 0.045
+          - id: N14JunkTimer
+            weight: 0.045
+          - id: N14JunkTurpentine
+            weight: 0.045
+          - id: N14JunkVaultCanteen
+            weight: 0.045
+          - id: N14JunkComponentBoard1
+            weight: 0.028
+          - id: N14JunkComponentBoard2
+            weight: 0.028
+          - id: N14JunkComponentBoard3
+            weight: 0.028
+          - id: N14JunkComponentBulb1
+            weight: 0.028
+          - id: N14JunkComponentBulb2
+            weight: 0.028
+          - id: N14JunkComponentBulb3
+            weight: 0.028
+          - id: N14JunkComponentBuzzer
+            weight: 0.028
+          - id: N14JunkComponentCapacitor1
+            weight: 0.028
+          - id: N14JunkComponentCapacitor2
+            weight: 0.028
+          - id: N14JunkComponentCapacitor3
+            weight: 0.028
+          - id: N14JunkComponentDiode1
+            weight: 0.028
+          - id: N14JunkComponentDiode2
+            weight: 0.028
+          - id: N14JunkComponentDiode3
+            weight: 0.028
+          - id: N14JunkComponentFuse1
+            weight: 0.028
+          - id: N14JunkComponentFuse2
+            weight: 0.028
+          - id: N14JunkComponentIgniter
+            weight: 0.028
+          - id: N14JunkComponentResistor1
+            weight: 0.028
+          - id: N14JunkComponentResistor2
+            weight: 0.028
+          - id: N14JunkComponentResistor3
+            weight: 0.028
+          - id: N14JunkComponentSensor
+            weight: 0.028
+          - id: N14JunkComponentTransistor1
+            weight: 0.028
+          - id: N14JunkComponentTransistor2
+            weight: 0.028
+          - id: N14JunkComponentTransistor3
+            weight: 0.028
+          - id: N14JunkComponentMainboard
+            weight: 0.021
+          - id: N14JunkComponentSensorModule
+            weight: 0.021
+          - id: N14JunkGunpartsAction
+            weight: 0.011
+          - id: N14JunkGunpartsBarrel
+            weight: 0.011
+          - id: N14JunkGunpartsBolt
+            weight: 0.011
+          - id: N14JunkGunpartsFrame
+            weight: 0.011
+          - id: N14JunkGunpartsFramePistol
+            weight: 0.011
+          - id: N14JunkGunpartsReceiver
+            weight: 0.011
+          - id: N14JunkGunpartsRecoilComp
+            weight: 0.011
+          - id: N14JunkGunpartsRifleFrame
+            weight: 0.011
+          - id: N14JunkGunpartsRifleScope
+            weight: 0.011
+          - id: N14JunkGunpartsRifleStock
+            weight: 0.011
+          - id: N14JunkGunpartsStock
+            weight: 0.011
+          - id: N14JunkGunpartsStockWood
+            weight: 0.011
+          - id: N14JunkGunpartsTrigger
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts1
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts2
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts3
+            weight: 0.011
+          - id: N14JunkGunpartsAdvancedFrame
+            weight: 0.002
+          - !type:NoneSelector
+            weight: 0.75
+        - !type:GroupSelector
+          children:
+          - id: N14CurrencyCap
+            amount: !type:RangeNumberSelector
+              range: 1, 17
+            weight: 0.55
+          - id: N14CurrencyPrewar
+            amount: !type:RangeNumberSelector
+              range: 1, 17
+            weight: 0.32
+          - id: N14CurrencyNCRDollar
+            amount: !type:RangeNumberSelector
+              range: 1, 17
+            weight: 0.25
+          - !type:NoneSelector
+            weight: 1.12
+- type: entity
+  abstract: true
+  id: N14StorageFillDomesticStorage
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14KitchenKnife
+            weight: 0.075
+          - id: N14Screwdriver
+            weight: 0.045
+          - id: N14Wrench
+            weight: 0.045
+          - !type:NoneSelector
+            weight: 0.49
+        - !type:GroupSelector
+          children:
+          - id: N14DrinkIrradiatedNukaColaBottleFull
+            weight: 0.055
+          - id: N14DrinkNukaColaBottleFull
+            weight: 0.045
+          - !type:NoneSelector
+            weight: 0.31
+        - !type:GroupSelector
+          children:
+          - id: N14FoodBlamcomaccheese
+            weight: 0.07
+          - id: N14FoodBlamcomaccheeseLarge
+            weight: 0.07
+          - id: N14FoodBubblegum
+            weight: 0.07
+          - id: N14FoodCram
+            weight: 0.07
+          - id: N14FoodCrisps
+            weight: 0.07
+          - id: N14FoodDandyboyapples
+            weight: 0.07
+          - id: N14FoodDogfood
+            weight: 0.07
+          - id: N14FoodFancyladssnackcakes
+            weight: 0.07
+          - id: N14FoodInstamash
+            weight: 0.07
+          - id: N14FoodMouldy
+            weight: 0.07
+          - id: N14FoodPorkBeans
+            weight: 0.07
+          - id: N14FoodSalisburysteak
+            weight: 0.07
+          - id: N14FoodSugarbombs
+            weight: 0.07
+          - id: N14FoodYumyumdeviledeggs
+            weight: 0.07
+          - !type:NoneSelector
+            weight: 0.65
+        - !type:GroupSelector
+          children:
+          - id: MisfitsItemRaiserCan
+            weight: 0.055
+          - id: N14ReagentContainerFlour
+            weight: 0.055
+          - id: N14ReagentContainerRice
+            weight: 0.055
+          - id: N14ReagentContainerSugar
+            weight: 0.055
+          - !type:NoneSelector
+            weight: 0.56
+        - !type:GroupSelector
+          children:
+          - id: N14FoodBlamcomaccheeseLargeTrash
+            weight: 0.055
+          - id: N14FoodBlamcomaccheeseTrash
+            weight: 0.055
+          - id: N14FoodBubblegumTrash
+            weight: 0.055
+          - id: N14FoodCrispsTrash
+            weight: 0.055
+          - id: N14FoodDandyboyapplesTrash
+            weight: 0.055
+          - id: N14FoodFancyladssnackcakesTrash
+            weight: 0.055
+          - id: N14FoodInstamashTrash
+            weight: 0.055
+          - id: N14FoodSalisburysteakTrash
+            weight: 0.055
+          - id: N14FoodSugarbombsTrash
+            weight: 0.055
+          - id: N14FoodTinCanTrash
+            weight: 0.055
+          - id: N14FoodYumyumdeviledeggsTrash
+            weight: 0.055
+          - !type:NoneSelector
+            weight: 0.51
+        - !type:GroupSelector
+          children:
+          - id: CocoaSeeds
+            weight: 0.042
+          - id: GarlicSeeds
+            weight: 0.042
+          - id: RiceSeeds
+            weight: 0.042
+          - id: SugarcaneSeeds
+            weight: 0.042
+          - !type:NoneSelector
+            weight: 0.88
+        - !type:GroupSelector
+          children:
+          - id: N14Ethanol
+            weight: 0.068
+          - !type:NoneSelector
+            weight: 0.45
+        - !type:GroupSelector
+          children:
+          - id: MisfitsHealingSalve
+            weight: 0.017
+          - id: MisfitsHerbalAnodyne
+            weight: 0.017
+          - id: MisfitsHerbalAntimicrobial
+            weight: 0.017
+          - !type:NoneSelector
+            weight: 0.73
+        - !type:GroupSelector
+          children:
+          - id: MisfitsMakeshiftRepairPatch
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.33
+        - !type:GroupSelector
+          children:
+          - id: N14WeaponPistol9mm
+            weight: 0.03
+          - id: N14WeaponRevolver9mm
+            weight: 0.03
+          - id: N14WeaponPistol10mm
+            weight: 0.013
+          - id: N14WeaponPistol10mmPipe
+            weight: 0.013
+          - id: N14WeaponPistol22lr
+            weight: 0.013
+          - id: N14WeaponPistol45Colt
+            weight: 0.013
+          - id: N14WeaponRevolver10mm
+            weight: 0.013
+          - id: N14WeaponRevolver44Magnum
+            weight: 0.013
+          - id: N14WeaponShotgun
+            weight: 0.013
+          - id: N14WeaponShotgunCaravan
+            weight: 0.013
+          - id: N14WeaponShotgunDoubleBarrel
+            weight: 0.013
+          - id: N14WeaponSniper556VarmintRifle
+            weight: 0.013
+          - id: N14WeaponSMG10mmPipe
+            weight: 0.007
+          - id: N14WeaponShotgunLever
+            weight: 0.007
+          - id: N14WeaponSniper308LeverRifle
+            weight: 0.007
+          - id: N14WeaponSniper308PipeRifle
+            weight: 0.007
+          - id: N14WeaponSniper44LeverCarbine
+            weight: 0.007
+          - id: N14WeaponSniperHunting
+            weight: 0.007
+          - id: N14WeaponSMG12mmPipe
+            weight: 0.003
+          - id: N14WeaponLaserPistol
+            weight: 0.001
+          - !type:NoneSelector
+            weight: 0.94
+        - !type:GroupSelector
+          children:
+          - id: N14MagazinePistol10mm
+            weight: 0.0266
+          - id: N14MagazinePistol22lr
+            weight: 0.0266
+          - id: N14MagazinePistol45
+            weight: 0.0266
+          - id: N14MagazinePistol9mm
+            weight: 0.0266
+          - id: N14MagazineSMG10mm
+            weight: 0.0266
+          - id: N14MagazineSMGwt550
+            weight: 0.0266
+          - id: N14MagazineShotgun12
+            weight: 0.0266
+          - id: N14MagazineShotgun20
+            weight: 0.0266
+          - id: MagazineBox10mm
+            weight: 0.0154
+          - id: MagazineBox22
+            weight: 0.0154
+          - id: MagazineBox9mm
+            weight: 0.0154
+          - id: N14MagazinePistol12mm
+            weight: 0.0126
+          - id: N14MagazineSMG12mm
+            weight: 0.0126
+          - id: MagazineBox12
+            weight: 0.0098
+          - id: MagazineBox12gauge
+            weight: 0.0098
+          - id: MagazineBox20gauge
+            weight: 0.0098
+          - id: MagazineBox308
+            weight: 0.0098
+          - id: MagazineBox44
+            weight: 0.0098
+          - id: MagazineBox45
+            weight: 0.0098
+          - !type:NoneSelector
+            weight: 1.67
+        - !type:GroupSelector
+          children:
+          - id: N14JunkCoffeepot
+            weight: 0.054
+          - id: N14JunkDuctTape
+            weight: 0.054
+          - id: N14JunkLunchbox
+            weight: 0.054
+          - id: N14JunkTeapot
+            weight: 0.054
+          - id: N14JunkTincan
+            weight: 0.054
+          - id: N14JunkToaster
+            weight: 0.054
+          - id: N14JunkToyNukaTruck
+            weight: 0.054
+          - id: N14JunkToyRacecar
+            weight: 0.054
+          - id: N14JunkWonderglue
+            weight: 0.054
+          - id: N14Junk8Ball
+            weight: 0.045
+          - id: N14JunkAbraxoCleaner
+            weight: 0.045
+          - id: N14JunkBaseball
+            weight: 0.045
+          - id: N14JunkComponentGearLarge
+            weight: 0.045
+          - id: N14JunkComponentGearSmall
+            weight: 0.045
+          - id: N14JunkComponentScrew
+            weight: 0.045
+          - id: N14JunkComponentSwitch
+            weight: 0.045
+          - id: N14JunkCookpot
+            weight: 0.045
+          - id: N14JunkCrutch
+            weight: 0.045
+          - id: N14JunkIron
+            weight: 0.045
+          - id: N14JunkTimer
+            weight: 0.045
+          - id: N14JunkTurpentine
+            weight: 0.045
+          - id: N14JunkVaultCanteen
+            weight: 0.045
+          - id: N14JunkComponentBoard1
+            weight: 0.028
+          - id: N14JunkComponentBoard2
+            weight: 0.028
+          - id: N14JunkComponentBoard3
+            weight: 0.028
+          - id: N14JunkComponentBulb1
+            weight: 0.028
+          - id: N14JunkComponentBulb2
+            weight: 0.028
+          - id: N14JunkComponentBulb3
+            weight: 0.028
+          - id: N14JunkComponentBuzzer
+            weight: 0.028
+          - id: N14JunkComponentCapacitor1
+            weight: 0.028
+          - id: N14JunkComponentCapacitor2
+            weight: 0.028
+          - id: N14JunkComponentCapacitor3
+            weight: 0.028
+          - id: N14JunkComponentDiode1
+            weight: 0.028
+          - id: N14JunkComponentDiode2
+            weight: 0.028
+          - id: N14JunkComponentDiode3
+            weight: 0.028
+          - id: N14JunkComponentFuse1
+            weight: 0.028
+          - id: N14JunkComponentFuse2
+            weight: 0.028
+          - id: N14JunkComponentIgniter
+            weight: 0.028
+          - id: N14JunkComponentResistor1
+            weight: 0.028
+          - id: N14JunkComponentResistor2
+            weight: 0.028
+          - id: N14JunkComponentResistor3
+            weight: 0.028
+          - id: N14JunkComponentSensor
+            weight: 0.028
+          - id: N14JunkComponentTransistor1
+            weight: 0.028
+          - id: N14JunkComponentTransistor2
+            weight: 0.028
+          - id: N14JunkComponentTransistor3
+            weight: 0.028
+          - id: N14JunkComponentMainboard
+            weight: 0.021
+          - id: N14JunkComponentSensorModule
+            weight: 0.021
+          - id: N14JunkGunpartsAction
+            weight: 0.011
+          - id: N14JunkGunpartsBarrel
+            weight: 0.011
+          - id: N14JunkGunpartsBolt
+            weight: 0.011
+          - id: N14JunkGunpartsFrame
+            weight: 0.011
+          - id: N14JunkGunpartsFramePistol
+            weight: 0.011
+          - id: N14JunkGunpartsReceiver
+            weight: 0.011
+          - id: N14JunkGunpartsRecoilComp
+            weight: 0.011
+          - id: N14JunkGunpartsRifleFrame
+            weight: 0.011
+          - id: N14JunkGunpartsRifleScope
+            weight: 0.011
+          - id: N14JunkGunpartsRifleStock
+            weight: 0.011
+          - id: N14JunkGunpartsStock
+            weight: 0.011
+          - id: N14JunkGunpartsStockWood
+            weight: 0.011
+          - id: N14JunkGunpartsTrigger
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts1
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts2
+            weight: 0.011
+          - id: N14JunkGunpartsWeaponParts3
+            weight: 0.011
+          - id: N14JunkGunpartsAdvancedFrame
+            weight: 0.002
+          - !type:NoneSelector
+            weight: 0.75
+        - !type:GroupSelector
+          children:
+          - id: N14CurrencyCap
+            amount: !type:RangeNumberSelector
+              range: 1, 17
+            weight: 0.55
+          - id: N14CurrencyPrewar
+            amount: !type:RangeNumberSelector
+              range: 1, 17
+            weight: 0.32
+          - id: N14CurrencyNCRDollar
+            amount: !type:RangeNumberSelector
+              range: 1, 17
+            weight: 0.25
+          - !type:NoneSelector
+            weight: 1.12
+- type: entity
+  abstract: true
+  id: N14BaseMilitaryStorageFill
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: GeigerCounter
+            weight: 0.03
+          - !type:NoneSelector
+            weight: 0.24
+        - !type:GroupSelector
+          children:
+          - id: Syringe
+            amount: !type:RangeNumberSelector
+              range: 1, 2
+            weight: 0.075
+          - id: Bloodpack
+            weight: 0.068
+          - id: N14DirtyGauze10
+            weight: 0.068
+          - id: N14Ethanol
+            weight: 0.068
+          - id: N14RadAwayBloodbag
+            weight: 0.035
+          - !type:NoneSelector
+            weight: 0.26
+        - !type:GroupSelector
+          children:
+          - id: N14Stimpak
+            weight: 0.035
+          - id: N14Traumapack
+            weight: 0.035
+          - id: N14ChemicalSyringeAntidote
+            weight: 0.024
+          - id: MisfitsPillAntibiotics
+            weight: 0.012
+          - id: MisfitsPillBloodShield
+            weight: 0.012
+          - id: MisfitsPillRadShield
+            weight: 0.006
+          - id: MisfitsPillTraumadol
+            weight: 0.006
+          - id: MisfitsPillLazarusCompound
+            weight: 0.002
+          - !type:NoneSelector
+            weight: 0.44
+        - !type:GroupSelector
+          children:
+          - id: MisfitsMedkitGeneralFilled
+            weight: 0.012
+          - id: MisfitsMedkitTraumaFilled
+            weight: 0.004
+          - id: MisfitsMedkitCombatFilled
+            weight: 0.001
+          - id: MisfitsMedkitAdvancedEmergencyFilled
+            weight: 0.0007
+          - !type:NoneSelector
+            weight: 0.12
+        - !type:GroupSelector
+          children:
+          - id: MisfitsMakeshiftRepairPatch
+            weight: 0.012
+          - id: MisfitsReinforcedPlatingPatch
+            weight: 0.006
+          - id: MisfitsAdvancedRepairPatch
+            weight: 0.003
+          - !type:NoneSelector
+            weight: 0.15
+        - !type:GroupSelector
+          children:
+          - id: SurgicalSterileWipe
+            weight: 0.008
+          - id: SurgicalSterilanSpray
+            weight: 0.003
+          - !type:NoneSelector
+            weight: 0.12
+        - !type:GroupSelector
+          children:
+          - id: N14WeaponPistol10mmPipe
+            weight: 0.085
+          - id: N14WeaponRifle556Pipe
+            weight: 0.075
+          - id: N14WeaponRifle556Service
+            weight: 0.075
+          - id: N14WeaponShotgunPipe
+            weight: 0.075
+          - id: N14WeaponPistol9mm
+            weight: 0.07
+          - id: N14WeaponSMG9mm
+            weight: 0.07
+          - id: N14WeaponPistol9mmChinese
+            weight: 0.065
+          - id: N14WeaponPistol9mmSpy
+            weight: 0.065
+          - id: N14WeaponRevolver9mm
+            weight: 0.065
+          - id: N14WeaponRifle556Scout
+            weight: 0.065
+          - id: N14WeaponShotgunSawedOff
+            weight: 0.065
+          - id: N14WeaponPistol10mm
+            weight: 0.06
+          - id: N14WeaponPistol12mm
+            weight: 0.06
+          - id: N14WeaponPistol45Colt
+            weight: 0.06
+          - id: N14WeaponPistolM1911
+            weight: 0.06
+          - id: N14WeaponRevolver44Magnum
+            weight: 0.06
+          - id: N14WeaponRifle556Butchered
+            weight: 0.06
+          - id: N14WeaponSMG9mmCanadian
+            weight: 0.06
+          - id: N14WeaponShotgun
+            weight: 0.06
+          - id: N14WeaponShotgunCaravan
+            weight: 0.06
+          - id: N14WeaponShotgunDoubleBarrel
+            weight: 0.06
+          - id: N14WeaponSniper556VarmintRifle
+            weight: 0.06
+          - id: N14WeaponSniperCowboyRepeater
+            weight: 0.06
+          - id: N14WeaponSniper308PipeRifle
+            weight: 0.058
+          - id: N14WeaponPistolWebley
+            weight: 0.055
+          - id: N14WeaponRifle762SKS
+            weight: 0.055
+          - id: N14WeaponRifleSKS
+            weight: 0.055
+          - id: N14WeaponSniper308Tribal
+            weight: 0.055
+          - id: N14WeaponSniper556Tribal
+            weight: 0.055
+          - id: N14WeaponRifle10mmM1Carbine
+            weight: 0.05
+          - id: N14WeaponSMGGreaseGun
+            weight: 0.05
+          - id: N14WeaponShotgunShort
+            weight: 0.05
+          - id: N14WeaponSniper44LeverShortCarbine
+            weight: 0.05
+          - id: N14WeaponRevolverWebley
+            weight: 0.048
+          - id: N14WeaponRifle762Canadian
+            weight: 0.048
+          - id: N14WeaponLaserRifleMakeshift
+            weight: 0.045
+          - id: N14WeaponRifle556Carbine
+            weight: 0.045
+          - id: N14WeaponRifle556CarbineOld
+            weight: 0.045
+          - id: N14WeaponRifle762Chinese
+            weight: 0.045
+          - id: N14WeaponRifle762M14
+            weight: 0.045
+          - id: N14WeaponRifleM1Garand
+            weight: 0.045
+          - id: N14WeaponSMG10mm
+            weight: 0.045
+          - id: N14WeaponSMG10mmChinese
+            weight: 0.045
+          - id: N14WeaponSMG10mmPipe
+            weight: 0.045
+          - id: N14WeaponSMG45
+            weight: 0.045
+          - id: N14WeaponSMGWt550
+            weight: 0.045
+          - id: N14WeaponShotgunLever
+            weight: 0.045
+          - id: N14WeaponSniper308LeverRifle
+            weight: 0.045
+          - id: N14WeaponSniper44LeverCarbine
+            weight: 0.045
+          - id: N14WeaponSniperHunting
+            weight: 0.045
+          - id: N14WeaponShotgunChinese
+            weight: 0.042
+          - id: N14WeaponSniperEnfield
+            weight: 0.042
+          - id: N14WeaponRevolver357Detective
+            weight: 0.04
+          - id: N14WeaponRifle762Fal
+            weight: 0.04
+          - id: N14WeaponShotgunCanadian
+            weight: 0.04
+          - id: N14WeaponRifle762Rangemaster
+            weight: 0.036
+          - id: Bola
+            weight: 0.035
+          - id: FireAxe
+            weight: 0.035
+          - id: N14BaseBallBat
+            weight: 0.035
+          - id: N14CombatKnife
+            weight: 0.035
+          - id: N14Hatchet
+            weight: 0.035
+          - id: N14Machete
+            weight: 0.035
+          - id: N14SledgeHammer
+            weight: 0.035
+          - id: N14WastelandSpear
+            weight: 0.035
+          - id: N14WeaponLaserRifleCrude
+            weight: 0.035
+          - id: N14WeaponRifle556EM2
+            weight: 0.034
+          - id: N14WeaponRevolver44Tribal
+            weight: 0.033
+          - id: N14WeaponSniper308Ross
+            weight: 0.033
+          - id: N14WeaponSniper556TribalUpgraded
+            weight: 0.033
+          - id: N14WeaponLaserPistolRecharger
+            weight: 0.032
+          - id: N14WeaponRifle556ServiceScoped
+            weight: 0.032
+          - id: N14WeaponSniper45-70BrushGun
+            weight: 0.032
+          - id: N14WeaponSMGPPSh41
+            weight: 0.03
+          - id: N14WeaponShotgunTrench
+            weight: 0.029
+          - id: N14WeaponLaserRifleRecharger
+            weight: 0.028
+          - id: N14WeaponSMGAmerican180
+            weight: 0.028
+          - id: N14WeaponSniper308TribalUpgraded
+            weight: 0.028
+          - id: N14WeaponAutoRifle556Legion
+            weight: 0.027
+          - id: N14WeaponAutoRifle556Tribal
+            weight: 0.027
+          - id: N14WeaponRifle308Battle
+            weight: 0.026
+          - id: N14WeaponRifle762Marksman
+            weight: 0.026
+          - id: N14WeaponRifle762MarksmanCanadian
+            weight: 0.026
+          - id: N14WeaponShotgunBlowback
+            weight: 0.026
+          - id: N14WeaponPlasmaRifleCrude
+            weight: 0.025
+          - id: N14WeaponRifle762MarksmanChinese
+            weight: 0.025
+          - id: N14WeaponRevolver45-70Hunter
+            weight: 0.024
+          - id: N14WeaponRifle308SniperRifle
+            weight: 0.024
+          - id: N14WeaponRifle556R91
+            weight: 0.024
+          - id: N14WeaponRifleOperative
+            weight: 0.024
+          - id: N14WeaponSMG12mm
+            weight: 0.024
+          - id: N14WeaponSMG12mmPipe
+            weight: 0.024
+          - id: N14WeaponShotgunRiot
+            weight: 0.024
+          - id: N14WeaponSMG10mmSuppressed
+            weight: 0.023
+          - id: N14WeaponLaserPistol
+            weight: 0.022
+          - id: N14WeaponLaserRevolver
+            weight: 0.022
+          - id: N14WeaponPlasmaPistol
+            weight: 0.022
+          - id: N14WeaponSniper308Canadian
+            weight: 0.022
+          - id: N14WeaponLaserRifleWattz2000
+            weight: 0.021
+          - id: N14WeaponLaserRifleWattz3000
+            weight: 0.02
+          - id: N14WeaponSMG12mmAdvanced
+            weight: 0.02
+          - id: N14WeaponPistolM1911Custom
+            weight: 0.018
+          - id: N14WeaponRevolver45-70Handcannon
+            weight: 0.017
+          - id: N14WeaponRevolver44TribalUpgraded
+            weight: 0.016
+          - id: N14WeaponShotgunAuto
+            weight: 0.016
+          - id: N14WeaponLMG
+            weight: 0.014
+          - id: N14WeaponLMGBren
+            weight: 0.013
+          - id: N14WeaponPlasmaDefender
+            weight: 0.013
+          - id: N14WeaponSMG12mmAdvancedCanadian
+            weight: 0.013
+          - id: N14WeaponSMG12mmAdvancedChinese
+            weight: 0.013
+          - id: N14WeaponDesertEagle44
+            weight: 0.012
+          - id: N14WeaponLMGchinese
+            weight: 0.012
+          - id: N14WeaponLaserRifle
+            weight: 0.012
+          - id: N14WeaponRifle556HeavyAssault
+            weight: 0.012
+          - id: N14WeaponShotgunNeostead
+            weight: 0.012
+          - id: N14WeaponPulsePistol
+            weight: 0.011
+          - id: N14WeaponLaserRifleAuto
+            weight: 0.01
+          - id: N14WeaponSniper50Pipe
+            weight: 0.01
+          - id: N14WeaponLaserRCW
+            weight: 0.009
+          - id: N14WeaponPulseCarbine
+            weight: 0.009
+          - id: N14WeaponLMGAutoRifle
+            weight: 0.008
+          - id: N14WeaponLaserRifleAER12
+            weight: 0.008
+          - id: N14WeaponRevolver44Peacekeeper
+            weight: 0.008
+          - id: N14WeaponGaussPistol
+            weight: 0.007
+          - id: N14WeaponM60GPMG
+            weight: 0.007
+          - id: N14WeaponRevolver45-70HandcannonUpgraded
+            weight: 0.007
+          - id: N14WeaponSMG9mminfiltrator
+            weight: 0.007
+          - id: N14WeaponHMGcanadian
+            weight: 0.006
+          - id: N14WeaponPlasmaRifle
+            weight: 0.006
+          - id: N14WeaponPlasmaRifleAuto
+            weight: 0.006
+          - id: N14WeaponPlasmaMultiplas
+            weight: 0.005
+          - id: N14WeaponPlasmaRifleUrban
+            weight: 0.005
+          - id: N14WeaponGaussRifle
+            weight: 0.004
+          - id: N14WeaponPulseRifle
+            weight: 0.004
+          - id: N14WeaponLaserRifleAER15
+            weight: 0.003
+          - id: N14WeaponRifleGrenade
+            weight: 0.003
+          - id: N14WeaponSniper50AntiMateriel
+            weight: 0.003
+          - id: N14WeaponLaserdotDesertEagle44
+            weight: 0.002
+          - id: N14WeaponPlasmaCaster
+            weight: 0.002
+          - id: N14WeaponLauncherGrenade
+            weight: 0.0015
+          - id: N14WeaponSniper50NCRRifle
+            weight: 0.0015
+          - id: MisfitsWeaponRangerPowerArmorPistol
+            weight: 0.001
+          - id: MisfitsWeaponRifle308ChurchKey
+            weight: 0.001
+          - id: N14WeaponLaserRiflePrototypeAER14
+            weight: 0.001
+          - id: N14WeaponLaserGatling
+            weight: 0.0007
+          - id: MisfitsWeaponRangerPowerArmorLMG
+            weight: 0.0006
+          - id: N14WeaponTeslaCannon
+            weight: 0.0005
+          - id: MisfitsWeaponLaserRiflePrism
+            weight: 0.0004
+          - id: N14WeaponMinigunAvenger
+            weight: 0.0004
+          - id: N14WeaponMinigun
+            weight: 0.0003
+          - !type:NoneSelector
+            weight: 1.98
+        - !type:GroupSelector
+          children:
+          - id: N14MagazinePistol10mm
+            weight: 0.0836
+          - id: N14MagazinePistol22lr
+            weight: 0.0836
+          - id: N14MagazinePistol45
+            weight: 0.0836
+          - id: N14MagazinePistol9mm
+            weight: 0.0836
+          - id: N14MagazineSMG10mm
+            weight: 0.0836
+          - id: N14MagazineSMGwt550
+            weight: 0.0836
+          - id: N14MagazineShotgun12
+            weight: 0.0836
+          - id: N14MagazineShotgun20
+            weight: 0.0836
+          - id: MagazineBox10mm
+            weight: 0.0484
+          - id: MagazineBox22
+            weight: 0.0484
+          - id: MagazineBox9mm
+            weight: 0.0484
+          - id: ClipMagazine308Rifle
+            weight: 0.0396
+          - id: LongMagazine556Rifle
+            weight: 0.0396
+          - id: Magazine308Rifle
+            weight: 0.0396
+          - id: Magazine45SubMachineGun
+            weight: 0.0396
+          - id: Magazine556Rifle
+            weight: 0.0396
+          - id: Magazine762Rifle
+            weight: 0.0396
+          - id: N14MagazinePistol12mm
+            weight: 0.0396
+          - id: N14MagazineSMG12mm
+            weight: 0.0396
+          - id: MagazineBox12
+            weight: 0.0308
+          - id: MagazineBox12gauge
+            weight: 0.0308
+          - id: MagazineBox20gauge
+            weight: 0.0308
+          - id: MagazineBox308
+            weight: 0.0308
+          - id: MagazineBox44
+            weight: 0.0308
+          - id: MagazineBox45
+            weight: 0.0308
+          - id: MagazineBox556
+            weight: 0.0308
+          - id: MagazineBox762
+            weight: 0.0308
+          - id: N14MicrofusionCellBlue
+            weight: 0.026
+          - id: N14MicrofusionCellRed
+            weight: 0.026
+          - id: N14PlasmaCartridge
+            weight: 0.026
+          - id: MagazineBoxAntiMateriel
+            weight: 0.003
+          - id: N14MagazineMinigun5mm
+            weight: 0.0008
+          - !type:NoneSelector
+            weight: 0.38
+        - !type:GroupSelector
+          children:
+          - id: 40mmGrenadeFire
+            weight: 0.02
+          - id: 40mmGrenadeFrag
+            weight: 0.02
+          - id: Misfits40mmGrenadeBuckshot
+            weight: 0.02
+          - id: Misfits40mmGrenadeFlashbang
+            weight: 0.02
+          - id: Misfits40mmGrenadeHEDP
+            weight: 0.02
+          - id: Misfits40mmGrenadePlasma
+            weight: 0.02
+          - id: Misfits40mmGrenadePulse
+            weight: 0.02
+          - id: Misfits40mmGrenadeSmoke
+            weight: 0.02
+          - id: Misfits40mmGrenadeTearGas
+            weight: 0.02
+          - id: Misfits40mmGrenadeWhitePhosphorus
+            weight: 0.02
+          - id: GrenadeShrapnel
+            weight: 0.01
+          - id: MisfitsGrenadeFragDefensive
+            weight: 0.01
+          - id: MisfitsGrenadeImpact
+            weight: 0.01
+          - !type:NoneSelector
+            weight: 2.64
+        - !type:GroupSelector
+          children:
+          - id: N14ClothingEyesGlassesWelding
+            weight: 0.0304
+          - id: N14ClothingHandsGlovesDriver
+            weight: 0.0304
+          - id: N14ClothingHandsGlovesLeather
+            weight: 0.0304
+          - id: N14ClothingHandsGlovesNitrile
+            weight: 0.0304
+          - id: N14ClothingMaskDesertMask
+            weight: 0.0304
+          - id: N14ClothingMaskRedMask
+            weight: 0.0304
+          - id: N14ClothingBootsCowboy
+            weight: 0.024
+          - id: N14ClothingBootsFire
+            weight: 0.024
+          - id: N14ClothingBootsLeather
+            weight: 0.024
+          - id: N14ClothingHeadHatArmyBeret
+            weight: 0.024
+          - id: N14ClothingHeadHatVaultRiot
+            weight: 0.024
+          - id: ClothingBeltUtility
+            weight: 0.0144
+          - id: N14ClothingOuterRaiderCombat1
+            weight: 0.012
+          - id: N14ClothingBootsCombat
+            weight: 0.009
+          - id: N14ClothingBootsCombatMK2
+            weight: 0.009
+          - id: N14ClothingHandsGlovesCombat
+            weight: 0.009
+          - id: N14ClothingHeadHatCombatHelmet
+            weight: 0.009
+          - id: ClothingBeltAssault
+            weight: 0.007
+          - id: ClothingBeltMedical
+            weight: 0.007
+          - id: N14ClothingBeltCleanerFilled
+            weight: 0.007
+          - id: N14ClothingBeltMedicalFilled
+            weight: 0.007
+          - id: N14ClothingBeltUtilityFilled
+            weight: 0.007
+          - id: N14ClothingBeltWebbingFilled
+            weight: 0.007
+          - id: N14ClothingOuterRaiderCombat2
+            weight: 0.006
+          - id: N14ClothingHeadHatCombatHelmetMK2
+            weight: 0.002
+          - id: PowerArmorFrameT45Core # #Cythisiax Edited - was N14ClothingOuterPowerArmorT45, old PA suit retired for the PA frame (user, 2026-12-21)
+            weight: 0.0015
+          - id: N14ClothingOuterZealotDuster
+            weight: 0.0003
+          - !type:NoneSelector
+            weight: 0.74
+- type: entity
+  abstract: true
+  id: N14StorageFillMedical
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: GeigerCounter
+            weight: 0.02
+          - !type:NoneSelector
+            weight: 0.20
+        - !type:GroupSelector
+          children:
+          - id: N14DirtyGauze10
+            weight: 0.12
+          - id: Bloodpack
+            weight: 0.11
+          - id: N14StimpakDirty
+            weight: 0.1
+          - id: N14SmellingSalts
+            weight: 0.095
+          - id: Brutepack
+            weight: 0.09
+          - id: N14Ointment10
+            weight: 0.09
+          - id: N14Antidote
+            weight: 0.085
+          - id: N14Ethanol
+            weight: 0.085
+          - id: N14RadAwayBloodbag
+            weight: 0.085
+          - !type:NoneSelector
+            weight: 0.21
+        - !type:GroupSelector
+          children:
+          - id: N14Stimpak
+            weight: 0.085
+          - id: N14ChemicalSyringeAntidote
+            weight: 0.045
+          - id: N14Traumapack
+            weight: 0.035
+          - id: N14SuperStimpak
+            weight: 0.022
+          - !type:NoneSelector
+            weight: 0.36
+        - !type:GroupSelector
+          children:
+          - id: N14RadXCanisterFilled
+            weight: 0.045
+          - id: N14FixerCanisterFilled
+            weight: 0.035
+          - id: N14MentatsCanisterFilled
+            weight: 0.035
+          - id: N14Med-X
+            weight: 0.032
+          - id: N14BuffoutCanisterFilled
+            weight: 0.03
+          - id: N14Jet
+            weight: 0.027
+          - id: N14CateyeCanisterFilled
+            weight: 0.022
+          - id: N14Psycho
+            weight: 0.018
+          - id: N14Turbo
+            weight: 0.01
+          - !type:NoneSelector
+            weight: 0.59
+        - !type:GroupSelector
+          children:
+          - id: MisfitsPillAnodyne
+            weight: 0.012
+          - id: MisfitsPillAntibiotics
+            weight: 0.012
+          - id: MisfitsPillBloodShield
+            weight: 0.012
+          - id: MisfitsPillClearhead
+            weight: 0.012
+          - id: MisfitsPillHerbalStimulant
+            weight: 0.012
+          - id: MisfitsPillPenicillin
+            weight: 0.012
+          - id: MisfitsPillPilgrimsRemedy
+            weight: 0.012
+          - id: MisfitsPillPrussianBlue
+            weight: 0.012
+          - id: MisfitsPillSomnoreguline
+            weight: 0.012
+          - id: MisfitsPillVigilazine
+            weight: 0.012
+          - id: MisfitsPillWakeguard
+            weight: 0.012
+          - id: MisfitsPillWillowbark
+            weight: 0.012
+          - id: MisfitsPillAnalgesine
+            weight: 0.006
+          - id: MisfitsPillAnesthezine
+            weight: 0.006
+          - id: MisfitsPillCalmex
+            weight: 0.006
+          - id: MisfitsPillChlorpromazine
+            weight: 0.006
+          - id: MisfitsPillClearwake
+            weight: 0.006
+          - id: MisfitsPillCrank
+            weight: 0.006
+          - id: MisfitsPillFieryPurgative
+            weight: 0.006
+          - id: MisfitsPillLucidine
+            weight: 0.006
+          - id: MisfitsPillNerveblock
+            weight: 0.006
+          - id: MisfitsPillNeuroblock
+            weight: 0.006
+          - id: MisfitsPillNeuroreguline
+            weight: 0.006
+          - id: MisfitsPillNeurostatic
+            weight: 0.006
+          - id: MisfitsPillPsychocline
+            weight: 0.006
+          - id: MisfitsPillRadShield
+            weight: 0.006
+          - id: MisfitsPillRushingWater
+            weight: 0.006
+          - id: MisfitsPillSkeetoSpit
+            weight: 0.006
+          - id: MisfitsPillTraumadol
+            weight: 0.006
+          - id: MisfitsPillWidowbane
+            weight: 0.006
+          - id: MisfitsPillCinderSerum
+            weight: 0.002
+          - id: MisfitsPillFury
+            weight: 0.002
+          - id: MisfitsPillGravesalt
+            weight: 0.002
+          - id: MisfitsPillLazarusCompound
+            weight: 0.002
+          - id: MisfitsPillOverdrive
+            weight: 0.002
+          - id: MisfitsPillRefreshingBeverage
+            weight: 0.002
+          - !type:NoneSelector
+            weight: 0.25
+        - !type:GroupSelector
+          children:
+          - id: MisfitsPillCanisterAnodyne
+            weight: 0.003
+          - id: MisfitsPillCanisterAntibiotics
+            weight: 0.003
+          - id: MisfitsPillCanisterBloodShield
+            weight: 0.003
+          - id: MisfitsPillCanisterClearhead
+            weight: 0.003
+          - id: MisfitsPillCanisterHerbalStimulant
+            weight: 0.003
+          - id: MisfitsPillCanisterPenicillin
+            weight: 0.003
+          - id: MisfitsPillCanisterPilgrimsRemedy
+            weight: 0.003
+          - id: MisfitsPillCanisterPrussianBlue
+            weight: 0.003
+          - id: MisfitsPillCanisterSomnoreguline
+            weight: 0.003
+          - id: MisfitsPillCanisterVigilazine
+            weight: 0.003
+          - id: MisfitsPillCanisterWakeguard
+            weight: 0.003
+          - id: MisfitsPillCanisterWillowbark
+            weight: 0.003
+          - id: MisfitsPillCanisterAnalgesine
+            weight: 0.002
+          - id: MisfitsPillCanisterAnesthezine
+            weight: 0.002
+          - id: MisfitsPillCanisterCalmex
+            weight: 0.002
+          - id: MisfitsPillCanisterChlorpromazine
+            weight: 0.002
+          - id: MisfitsPillCanisterClearwake
+            weight: 0.002
+          - id: MisfitsPillCanisterCrank
+            weight: 0.002
+          - id: MisfitsPillCanisterFieryPurgative
+            weight: 0.002
+          - id: MisfitsPillCanisterLucidine
+            weight: 0.002
+          - id: MisfitsPillCanisterNerveblock
+            weight: 0.002
+          - id: MisfitsPillCanisterNeuroblock
+            weight: 0.002
+          - id: MisfitsPillCanisterNeuroreguline
+            weight: 0.002
+          - id: MisfitsPillCanisterNeurostatic
+            weight: 0.002
+          - id: MisfitsPillCanisterPsychocline
+            weight: 0.002
+          - id: MisfitsPillCanisterRadShield
+            weight: 0.002
+          - id: MisfitsPillCanisterRushingWater
+            weight: 0.002
+          - id: MisfitsPillCanisterSkeetoSpit
+            weight: 0.002
+          - id: MisfitsPillCanisterTraumadol
+            weight: 0.002
+          - id: MisfitsPillCanisterWidowbane
+            weight: 0.002
+          - id: MisfitsPillCanisterCinderSerum
+            weight: 0.001
+          - id: MisfitsPillCanisterFury
+            weight: 0.001
+          - id: MisfitsPillCanisterGravesalt
+            weight: 0.001
+          - id: MisfitsPillCanisterLazarusCompound
+            weight: 0.001
+          - id: MisfitsPillCanisterOverdrive
+            weight: 0.001
+          - id: MisfitsPillCanisterRefreshingBeverage
+            weight: 0.001
+          - id: MisfitsPillCanisterX111Compound
+            weight: 0.001
+          - id: MisfitsPillCanisterXCell
+            weight: 0.001
+          - !type:NoneSelector
+            weight: 0.42
+        - !type:GroupSelector
+          children:
+          - id: MisfitsDaturaHide
+            weight: 0.017
+          - id: MisfitsHealingSalve
+            weight: 0.017
+          - id: MisfitsHerbalAnodyne
+            weight: 0.017
+          - id: MisfitsHerbalAntimicrobial
+            weight: 0.017
+          - id: MisfitsSnakebiteTourniquet
+            weight: 0.017
+          - id: MisfitsDaturaHide3
+            weight: 0.01
+          - id: MisfitsHealingSalve3
+            weight: 0.01
+          - id: MisfitsHerbalAnodyne3
+            weight: 0.01
+          - id: MisfitsHerbalAntimicrobial3
+            weight: 0.01
+          - id: MisfitsSnakebiteTourniquet3
+            weight: 0.01
+          - id: MisfitsDaturaHide5
+            weight: 0.007
+          - id: MisfitsHealingSalve5
+            weight: 0.007
+          - id: MisfitsHerbalAnodyne5
+            weight: 0.007
+          - id: MisfitsHerbalAntimicrobial5
+            weight: 0.007
+          - id: MisfitsSnakebiteTourniquet5
+            weight: 0.007
+          - id: MisfitsDaturaHide10
+            weight: 0.003
+          - id: MisfitsHealingSalve10
+            weight: 0.003
+          - id: MisfitsHerbalAnodyne10
+            weight: 0.003
+          - id: MisfitsHerbalAntimicrobial10
+            weight: 0.003
+          - id: MisfitsSnakebiteTourniquet10
+            weight: 0.003
+          - !type:NoneSelector
+            weight: 0.18
+        - !type:GroupSelector
+          children:
+          - id: MisfitsMedkitGeneralFilled
+            weight: 0.012
+          - id: MisfitsMedkitBurnFilled
+            weight: 0.004
+          - id: MisfitsMedkitFieldFilled
+            weight: 0.004
+          - id: MisfitsMedkitInfectionFilled
+            weight: 0.004
+          - id: MisfitsMedkitTraumaFilled
+            weight: 0.004
+          - id: MisfitsMedkitRadiationFilled
+            weight: 0.003
+          - id: MisfitsMedkitToxinFilled
+            weight: 0.003
+          - id: MisfitsMedkitNarcolepsyFilled
+            weight: 0.002
+          - id: MisfitsMedkitPainManagementFilled
+            weight: 0.002
+          - id: MisfitsMedkitPsychiatricFilled
+            weight: 0.002
+          - id: MisfitsMedkitCombatFilled
+            weight: 0.001
+          - id: MisfitsMedkitAdvancedEmergencyFilled
+            weight: 0.0007
+          - !type:NoneSelector
+            weight: 0.088
+        - !type:GroupSelector
+          children:
+          - id: MisfitsInsulationPatch
+            weight: 0.012
+          - id: MisfitsMakeshiftRepairPatch
+            weight: 0.012
+          - id: MisfitsReinforcedPlatingPatch
+            weight: 0.006
+          - id: MisfitsAdvancedRepairPatch
+            weight: 0.003
+          - id: MisfitsInsulationPatch5
+            weight: 0.003
+          - id: MisfitsMakeshiftRepairPatch5
+            weight: 0.003
+          - id: MisfitsReinforcedPlatingPatch5
+            weight: 0.002
+          - id: MisfitsAdvancedRepairPatch5
+            weight: 0.001
+          - id: MisfitsInsulationPatch8
+            weight: 0.001
+          - id: MisfitsMakeshiftRepairPatch8
+            weight: 0.001
+          - id: MisfitsReinforcedPlatingPatch8
+            weight: 0.0008
+          - id: MisfitsAdvancedRepairPatch8
+            weight: 0.0003
+          - !type:NoneSelector
+            weight: 0.12
+        - !type:GroupSelector
+          children:
+          - id: N14DoctorSyringe
+            weight: 0.1
+          - id: N14HemostatRusted
+            weight: 0.014
+          - id: N14ScalpelRusted
+            weight: 0.014
+          - id: N14RetractorRusted
+            weight: 0.01
+          - id: N14CauteryRust
+            weight: 0.009
+          - id: SurgicalSterileWipe
+            weight: 0.008
+          - id: N14BonesetterRusted
+            weight: 0.007
+          - id: N14Hemostat
+            weight: 0.005
+          - id: N14Scalpel
+            weight: 0.005
+          - id: N14Cautery
+            weight: 0.004
+          - id: N14DrillRusted
+            weight: 0.004
+          - id: N14Retractor
+            weight: 0.004
+          - id: N14BoneGel
+            weight: 0.003
+          - id: N14Bonesetter
+            weight: 0.003
+          - id: SurgicalSterilanSpray
+            weight: 0.003
+          - id: N14BioMedGel
+            weight: 0.002
+          - id: N14Drill
+            weight: 0.002
+          - id: N14SawElectricRusted
+            weight: 0.002
+          - id: N14SawElectric
+            weight: 0.001
+          - !type:NoneSelector
+            weight: 0.12
+        - !type:GroupSelector
+          children:
+          - id: N14FloraProduceWildCaveFungus
+            weight: 0.06
+          - id: N14FloraProduceWildCaveFungusRad
+            weight: 0.025
+          - !type:NoneSelector
+            weight: 0.48
+- type: entity
+  abstract: true
+  id: N14ClosetFridgeFill
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14DrinkNukaColaBroken
+            weight: 0.12
+          - id: DrinkWaterBottleFull
+            weight: 0.11
+          - id: N14DrinkNukaColaEmpty
+            weight: 0.11
+          - id: N14DrinkNukaCola
+            amount: !type:RangeNumberSelector
+              range: 1, 2
+            weight: 0.085
+          - id: N14DrinkNukaColaCherry
+            weight: 0.036
+          - id: N14DrinkNukaColaGrape
+            weight: 0.036
+          - id: N14DrinkNukaColaOrange
+            weight: 0.036
+          - id: N14DrinkNukaColaQuartz
+            weight: 0.036
+          - id: N14DrinkNukaColaWild
+            weight: 0.036
+          - id: N14DrinkNukaColaYellow
+            weight: 0.036
+          - id: N14DrinkVim
+            weight: 0.031
+          - id: N14DrinkVimQuartz
+            weight: 0.031
+          - id: N14DrinkVimRefresh
+            weight: 0.031
+          - id: N14DrinkGammagulpBeer
+            weight: 0.028
+          - id: N14DrinkRoentgenRum
+            weight: 0.028
+          - id: N14DrinkWhisky
+            weight: 0.028
+          - id: N14DrinkWine
+            weight: 0.028
+          - id: N14DrinkNukaColaVictory
+            weight: 0.014
+          - id: N14DrinkVimCaptainsBlend
+            weight: 0.014
+          - id: N14DrinkNukaColaQuantum
+            weight: 0.002
+          - !type:NoneSelector
+            weight: 0.76
+        - !type:GroupSelector
+          children:
+          - id: N14FoodMouldy
+            weight: 0.12
+          - id: N14FoodBlamcomaccheese
+            weight: 0.055
+          - id: N14FoodBlamcomaccheeseLarge
+            weight: 0.055
+          - id: N14FoodCram
+            weight: 0.055
+          - id: N14FoodPorkBeans
+            weight: 0.055
+          - id: N14FoodBubblegum
+            weight: 0.043
+          - id: N14FoodCrisps
+            weight: 0.043
+          - id: N14FoodDandyboyapples
+            weight: 0.043
+          - id: N14FoodDogfood
+            weight: 0.043
+          - id: N14FoodFancyladssnackcakes
+            weight: 0.043
+          - id: N14FoodInstamash
+            weight: 0.043
+          - id: N14FoodSalisburysteak
+            weight: 0.043
+          - id: N14FoodSugarbombs
+            weight: 0.043
+          - id: N14FoodYumyumdeviledeggs
+            weight: 0.043
+          - id: N14FoodDinki-Di
+            weight: 0.012
+          - !type:NoneSelector
+            weight: 0.49
+        - !type:GroupSelector
+          children:
+          - id: N14FoodBlamcomaccheeseLargeTrash
+            weight: 0.055
+          - id: N14FoodBlamcomaccheeseTrash
+            weight: 0.055
+          - id: N14FoodBubblegumTrash
+            weight: 0.055
+          - id: N14FoodCramTrash
+            weight: 0.055
+          - id: N14FoodCrispsTrash
+            weight: 0.055
+          - id: N14FoodDandyboyapplesTrash
+            weight: 0.055
+          - id: N14FoodFancyladssnackcakesTrash
+            weight: 0.055
+          - id: N14FoodInstamashTrash
+            weight: 0.055
+          - id: N14FoodPacketTrash
+            weight: 0.055
+          - id: N14FoodSalisburysteakTrash
+            weight: 0.055
+          - id: N14FoodSugarbombsTrash
+            weight: 0.055
+          - id: N14FoodTinCanTrash
+            weight: 0.055
+          - id: N14FoodYumyumdeviledeggsTrash
+            weight: 0.055
+          - !type:NoneSelector
+            weight: 0.35
+- type: entity
+  abstract: true
+  id: N14WastelandBotanyStorageFill
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14FloraWildBrocFlowerClippingSeed
+          prob: 0.48
+        - id: N14FloraWildCabbageClippingSeed
+          prob: 0.48
+        - id: N14FloraWildCarrotClippingSeed
+          prob: 0.8
+        - id: N14FloraWildMaizeClippingSeed
+          prob: 0.48
+        - id: N14FloraWildMutfruitClippingSeed
+          prob: 0.48
+        - id: N14FloraWildRazorgrainClippingSeed
+          prob: 0.48
+        - id: N14FloraWildTatoClippingSeed
+          prob: 0.8
+        - id: N14FloraWildAgaveClippingSeed
+          prob: 0.37
+        - id: N14FloraWildBananaYuccaClippingSeed
+          prob: 0.37
+        - id: N14FloraWildBarrelCactusClippingSeed
+          prob: 0.37
+        - id: N14FloraWildBlackberryClippingSeed
+          prob: 0.37
+        - id: N14FloraWildBuffaloGourdClippingSeed
+          prob: 0.37
+        - id: N14FloraWildCoyoteTobaccoClippingSeed
+          prob: 0.37
+        - id: N14FloraWildHoneyMesquiteClippingSeed
+          prob: 0.37
+        - id: N14FloraWildPinyonClippingSeed
+          prob: 0.37
+        - id: N14FloraWildPricklyPearClippingSeed
+          prob: 0.37
+        - id: N14FloraWildWhiteHorsenettleClippingSeed
+          prob: 0.37
+        - id: N14FloraWildXanderRootClippingSeed
+          prob: 0.37
+        - id: MisfitsKokoaSeeds
+          prob: 0.25
+        - id: N14FloraWildCannabisClippingSeed
+          prob: 0.25
+        - id: N14FloraWildGlowpepperClippingSeed
+          prob: 0.25
+        - id: N14FloraDaturaClippingSeed
+          prob: 0.13
+        - id: N14FloraWildStarlightBerryClippingSeed
+          prob: 0.13
+- type: entity
+  abstract: true
+  id: N14StorageFillCurrencyFill
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14CurrencyCap10
+            weight: 0.2
+          - id: N14CurrencyNCRDollar10
+            weight: 0.2
+          - id: N14CurrencyPrewarMoney10
+            weight: 0.2
+          - id: N14CurrencyCap50
+            weight: 0.08
+          - id: N14CurrencyNCRDollar50
+            weight: 0.08
+          - id: N14CurrencyPrewarMoney50
+            weight: 0.08
+          - id: N14CurrencyCap100
+            weight: 0.026
+          - id: N14CurrencyNCRDollar100
+            weight: 0.026
+          - id: N14CurrencyPrewarMoney100
+            weight: 0.026
+          - id: N14CurrencyCap500
+            weight: 0.002
+          - id: N14CurrencyNCRDollar500
+            weight: 0.002
+          - id: N14CurrencyPrewarMoney500
+            weight: 0.002
+- type: entity
+  abstract: true
+  id: N14StorageFillSafePrewarFill
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:GroupSelector
+          children:
+          - id: N14IDPassport
+            weight: 0.055
+          - id: N14IDDoctor
+            weight: 0.02
+        - !type:GroupSelector
+          children:
+          - id: N14CurrencyPrewarMoney10
+            weight: 0.21
+          - id: N14CurrencyPrewarMoney50
+            weight: 0.105
+          - id: N14CurrencyCap10
+            weight: 0.095
+          - id: N14CurrencyCap50
+            weight: 0.04
+          - id: N14CurrencyPrewarMoney100
+            weight: 0.04
+          - id: N14CurrencyCap100
+            weight: 0.01
+          - id: N14CurrencyCap500
+            weight: 0.001
+        - !type:GroupSelector
+          children:
+          - id: N14IngotGold5
+            weight: 0.006
+          - !type:NoneSelector
+            weight: 0.26

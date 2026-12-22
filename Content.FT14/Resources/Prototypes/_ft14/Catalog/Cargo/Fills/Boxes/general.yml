@@ -1,0 +1,21 @@
+#Raider boxes that have dirty bandages and drugs roundstart rather then just clean bandages, radx and flares.
+- type: entity
+  name: raider box
+  parent: N14BoxPlastic
+  id: N14BoxPlasticFilledRaider
+  components:
+    - type: EntityTableContainerFill
+      sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+      containers:
+        storagebase: !type:AllSelector
+          children:
+            - id: Flare
+              amount: 2
+            - id: N14RadXPill
+            - id: N14DirtyGauze10
+            - !type:GroupSelector
+              children:
+                - id: N14Jet
+                  weight: 0.7
+                - id: N14Med-XInjector
+                  weight: 0.3

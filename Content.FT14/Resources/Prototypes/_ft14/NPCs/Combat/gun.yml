@@ -1,0 +1,263 @@
+# Scrapped the entire system with the gun dropping because half of the time it didn't work anyways.
+# They will not pick up guns either, only use what is given to them
+
+- type: htnCompound
+  id: N14RangedCombatCompound
+  branches:
+    - preconditions:
+        - !type:GunAmmoPrecondition
+          minPercent: 0.001
+      tasks:
+        - !type:HTNCompoundTask
+          task: N14GunCombatCompound
+
+- type: htnCompound
+  id: N14OrderedRangedCombatCompound
+  branches:
+    - preconditions:
+        - !type:GunAmmoPrecondition
+          minPercent: 0.001
+      tasks:
+        - !type:HTNCompoundTask
+          task: N14OrderedGunCombatCompound
+
+- type: htnCompound
+  id: N14GunCombatCompound
+  branches:
+    - tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:JukeOperator
+            jukeType: Away
+
+        - !type:HTNPrimitiveTask
+          operator: !type:UtilityOperator
+            proto: N14NearbyGunTargets
+
+        # #Cythisiax Changed - the shooting and spacing now lives in its own compound so it can pick a branch by distance
+        - !type:HTNCompoundTask
+          task: N14GunEngageCompound
+
+# #Cythisiax Added - shooters keep their distance. Branch order matters since the planner swaps to an earlier branch when it becomes valid.
+# Needs Target already picked. The range keys have defaults and can be set per mob on the blackboard.
+- type: htnCompound
+  id: N14GunEngageCompound
+  branches:
+    # Too close so back off to the preferred range if there is room, the branch is skipped when cornered
+    - preconditions:
+        - !type:TargetInRangePrecondition
+          targetKey: Target
+          rangeKey: RangedMinRange
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:PickRetreatPointOperator
+            targetKey: Target
+            retreatKey: RetreatCoordinates
+            desiredRangeKey: RangedPreferredRange
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            shutdownState: PlanFinished
+            pathfindInPlanning: false
+            removeKeyOnFinish: true
+            targetKey: RetreatCoordinates
+            rangeKey: MovementRangeClose
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+          operator: !type:GunOperator
+            targetKey: Target
+          services:
+            - !type:UtilityService
+              id: RangedService
+              proto: N14NearbyGunTargets
+              key: Target
+    # Too far so close in until we have a line of sight at the preferred range
+    - preconditions:
+        - !type:TargetNotInRangePrecondition
+          targetKey: Target
+          rangeKey: RangedMaxRange
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            shutdownState: PlanFinished
+            pathfindInPlanning: false
+            removeKeyOnFinish: false
+            targetKey: TargetCoordinates
+            pathfindKey: TargetPathfind
+            stopOnLineOfSight: true
+            rangeKey: RangedPreferredRange
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+          operator: !type:GunOperator
+            targetKey: Target
+          services:
+            - !type:UtilityService
+              id: RangedService
+              proto: N14NearbyGunTargets
+              key: Target
+    # Good spot so stand still and shoot
+    - preconditions:
+        - !type:TargetInLOSPrecondition
+          targetKey: Target
+          opaqueKey: false # #Cythisiax Fixed - as live, windows and fences block this check
+          rangeKey: RangedMaxRange
+      tasks:
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+          operator: !type:GunOperator
+            targetKey: Target
+          services:
+            - !type:UtilityService
+              id: RangedService
+              proto: N14NearbyGunTargets
+              key: Target
+    # In range but cannot see them so move until we can
+    - tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            shutdownState: PlanFinished
+            pathfindInPlanning: false
+            removeKeyOnFinish: false
+            targetKey: TargetCoordinates
+            pathfindKey: TargetPathfind
+            stopOnLineOfSight: true
+            rangeKey: RangedPreferredRange
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+          operator: !type:GunOperator
+            targetKey: Target
+          services:
+            - !type:UtilityService
+              id: RangedService
+              proto: N14NearbyGunTargets
+              key: Target
+
+- type: htnCompound
+  id: N14OrderedGunCombatCompound
+  branches:
+    - tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:JukeOperator
+            jukeType: Away   #away was used so they would juke better
+            retreatDistance: 2.0
+
+        - !type:HTNPrimitiveTask
+          operator: !type:UtilityOperator
+            proto: OrderedTargets
+
+        # #Cythisiax Changed - same distance keeping as the normal gun compound
+        - !type:HTNCompoundTask
+          task: N14OrderedGunEngageCompound
+    - preconditions:
+        - !type:ActiveHandComponentPrecondition
+          components:
+            - type: Gun
+        - !type:GunAmmoPrecondition
+          maxPercent: 0.001
+      tasks:
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:ActiveHandEntityPrecondition
+          operator: !type:DropOperator
+
+# #Cythisiax Added - ordered version of the engage compound, same branches but it keeps to the ordered target
+- type: htnCompound
+  id: N14OrderedGunEngageCompound
+  branches:
+    - preconditions:
+        - !type:TargetInRangePrecondition
+          targetKey: Target
+          rangeKey: RangedMinRange
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:PickRetreatPointOperator
+            targetKey: Target
+            retreatKey: RetreatCoordinates
+            desiredRangeKey: RangedPreferredRange
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            shutdownState: PlanFinished
+            pathfindInPlanning: false
+            removeKeyOnFinish: true
+            targetKey: RetreatCoordinates
+            rangeKey: MovementRangeClose
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+          operator: !type:GunOperator
+            targetKey: Target
+          services:
+            - !type:UtilityService
+              id: RangedService
+              proto: OrderedTargets
+              key: Target
+    - preconditions:
+        - !type:TargetNotInRangePrecondition
+          targetKey: Target
+          rangeKey: RangedMaxRange
+      tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            shutdownState: PlanFinished
+            pathfindInPlanning: false
+            removeKeyOnFinish: false
+            targetKey: TargetCoordinates
+            pathfindKey: TargetPathfind
+            stopOnLineOfSight: true
+            rangeKey: RangedPreferredRange
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+          operator: !type:GunOperator
+            targetKey: Target
+          services:
+            - !type:UtilityService
+              id: RangedService
+              proto: OrderedTargets
+              key: Target
+    - preconditions:
+        - !type:TargetInLOSPrecondition
+          targetKey: Target
+          opaqueKey: false # #Cythisiax Fixed - as live, windows and fences block this check
+          rangeKey: RangedMaxRange
+      tasks:
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+          operator: !type:GunOperator
+            targetKey: Target
+          services:
+            - !type:UtilityService
+              id: RangedService
+              proto: OrderedTargets
+              key: Target
+    - tasks:
+        - !type:HTNPrimitiveTask
+          operator: !type:MoveToOperator
+            shutdownState: PlanFinished
+            pathfindInPlanning: false
+            removeKeyOnFinish: false
+            targetKey: TargetCoordinates
+            pathfindKey: TargetPathfind
+            stopOnLineOfSight: true
+            rangeKey: RangedPreferredRange
+        - !type:HTNPrimitiveTask
+          preconditions:
+            - !type:KeyExistsPrecondition
+              key: Target
+          operator: !type:GunOperator
+            targetKey: Target
+          services:
+            - !type:UtilityService
+              id: RangedService
+              proto: OrderedTargets
+              key: Target

@@ -1,0 +1,32 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_NF/Entities/Clothing/Head/headwear_punks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# Acid raincoat hoods
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatHoodAcidRaincoat
+  categories: [ HideSpawnMenu ]
+  name: acid raincoat hood
+  description: Mostly transparent raincoat hood made out of acid resistant polymers.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hoods/Coat/acid_raincoat_nf.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hoods/Coat/acid_raincoat_nf.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Caustic: 0.9
+  - type: HideLayerClothing
+    slots:
+    - Hair
+
+- type: entity
+  parent: ClothingHeadHatHoodAcidRaincoat
+  id: ClothingHeadHatHoodAcidRaincoatGreen
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hoods/Coat/acid_raincoat_green_nf.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hoods/Coat/acid_raincoat_green_nf.rsi

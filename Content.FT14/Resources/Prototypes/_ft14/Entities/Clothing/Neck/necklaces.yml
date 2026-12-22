@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Neck/necklaces.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckNecklaceGold
+  name: gold necklace
+  description: A piece of golden jewelry that goes around your neck.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Necklaces/gold_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Necklaces/gold_ee.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckNecklaceSilver
+  name: silver necklace
+  description: A piece of silver jewelry that goes around your neck.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Necklaces/silver_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Necklaces/silver_ee.rsi

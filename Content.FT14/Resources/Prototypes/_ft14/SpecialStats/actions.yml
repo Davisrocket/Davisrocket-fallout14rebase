@@ -1,0 +1,20 @@
+- type: entity
+  parent: ActionBase
+  id: ActionToggleSpecialMedicalHud
+  name: Toggle medical insight
+  description: Toggle the medical HUD granted by maximum Intelligence.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 0.25
+  - type: Sprite
+    layers:
+    - sprite: Clothing/Eyes/Hud/med.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+    - sprite: Clothing/Eyes/Hud/med.rsi
+      state: icon
+      map: [enum.ActionVisuals.IconToggled]
+      visible: false
+  - type: InstantAction
+    event: !type:SpecialMedicalHudToggleActionEvent

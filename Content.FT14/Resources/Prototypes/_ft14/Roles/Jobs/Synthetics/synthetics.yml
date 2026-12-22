@@ -1,0 +1,291 @@
+# Per-species synthetic robot jobs. #Misfits Change
+# Each robot species (Mr. Handy, Protectron, Mr. Gutsy, Assaultron) gets its own job,
+# locked to that species via CharacterSpeciesRequirement. The species restrictedJobs
+# field ensures only the matching species can see each job in the lobby.
+# #Cythisiax Edited - Mr. Handy and Protectron are open non-faction silicon roles; other synthetic jobs remain whitelisted.
+# #Cythisiax Note - the Police, Firefighter and Constructron chassis are open with the Protectron job itself: their species
+# no longer set whitelistRequired, so anyone who can pick a Protectron can pick those models too.
+
+# #Misfits Add - Empty gear prototype: triggers EquipIdCard in StationSpawningSystem
+# so the job's access tags are applied to the robot's nav card on spawn.
+- type: startingGear
+  id: SyntheticGear
+
+- type: job
+  id: SyntheticMrHandy
+  name: job-name-synthetic-mr-handy
+  description: job-description-synthetic-mr-handy
+  playTimeTracker: SyntheticMrHandy
+  icon: JobIconBorg
+  supervisors: job-supervisors-synthetic
+  canBeAntag: false
+  overwatchCategory: OverwatchRobotics
+  setPreference: true
+  overrideConsoleVisibility: true
+  whitelisted: false # #Cythisiax Edited - open the non-faction Mr. Handy role without a whitelist.
+  hideWithoutWhitelist: false # #Cythisiax Edited - keep the open Mr. Handy role visible to all players.
+  startingGear: SyntheticGear # #Misfits Fix - triggers EquipIdCard so vault access is applied to nav card
+  # #Cythisiax Removed - this is a wastelander robot now, the vault has its own robot slot
+  #access: # #Misfits Add - vault access for vault-assigned robot
+  #- VaultDweller
+  spawnLoadout: false
+  applyTraits: true # #Misfits Fix - robot accent perks: apply selected accents at spawn
+  requirements: # #Misfits Change: lock to species
+  - !type:SpeciesRequirement
+    species:
+    - RobotMrHandy
+  special: # #Misfits Add - register with PlayerRobot faction so Loremaster tab can detect this job
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - PlayerRobot
+      - Wastelander
+
+- type: job
+  id: SyntheticProtectron
+  name: job-name-synthetic-protectron
+  description: job-description-synthetic-protectron
+  playTimeTracker: SyntheticProtectron
+  icon: JobIconBorg
+  supervisors: job-supervisors-synthetic
+  canBeAntag: false
+  overwatchCategory: OverwatchRobotics
+  setPreference: true
+  overrideConsoleVisibility: true
+  whitelisted: false # #Cythisiax Edited - open the non-faction Protectron role without a whitelist.
+  hideWithoutWhitelist: false # #Cythisiax Edited - keep the open Protectron role visible to all players.
+  startingGear: SyntheticGear # #Misfits Fix - triggers EquipIdCard so vault access is applied to nav card
+  # #Cythisiax Removed - this is a wastelander robot now, the vault has its own robot slot
+  #access: # #Misfits Add - vault access for vault-assigned robot
+  #- VaultDweller
+  spawnLoadout: false
+  applyTraits: true # #Misfits Fix - robot accent perks: apply selected accents at spawn
+  requirements: # #Misfits Change: lock to species
+  - !type:SpeciesRequirement
+    species:
+    - RobotProtectron
+    - RobotProtectronPolice # #Misfits Add: model variant shares Protectron whitelist/job.
+    # #Cythisiax Fix - the Constructron (Builder) chassis must stay listed here or it is unspawnable: the player
+    # selects it via the whitelist-gated species, then needs this job to accept that species.
+    - RobotProtectronBuilder
+    - RobotProtectronFire # #Misfits Add: model variant shares Protectron whitelist/job.
+  special: # #Misfits Add - register with PlayerRobot faction so Loremaster tab can detect this job
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - PlayerRobot
+      - Wastelander
+
+- type: job
+  id: SyntheticMrGutsy
+  name: job-name-synthetic-mr-gutsy
+  description: job-description-synthetic-mr-gutsy
+  playTimeTracker: SyntheticMrGutsy
+  icon: JobIconBorg
+  supervisors: job-supervisors-synthetic
+  canBeAntag: false
+  overwatchCategory: OverwatchRobotics
+  setPreference: true
+  overrideConsoleVisibility: true
+  whitelisted: true # #Misfits Change
+  hideWithoutWhitelist: true # #Misfits Change
+  showBorder: true # #Misfits Change - moved from MrHandy; MrGutsy sorts first alphabetically so separator belongs here
+  startingGear: SyntheticGear # #Misfits Fix - triggers EquipIdCard so vault access is applied to nav card
+  # #Cythisiax Removed - this is a wastelander robot now, the vault has its own robot slot
+  #access: # #Misfits Add - vault access for vault-assigned robot
+  #- VaultDweller
+  spawnLoadout: false
+  applyTraits: true # #Misfits Fix - robot accent perks: apply selected accents at spawn
+  requirements: # #Misfits Change: lock to species
+  - !type:SpeciesRequirement
+    species:
+    - RobotMrGutsy
+  special: # #Misfits Add - register with PlayerRobot faction so Loremaster tab can detect this job
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - PlayerRobot
+      - Wastelander
+
+- type: job
+  id: SyntheticAssaultron
+  name: job-name-synthetic-assaultron
+  description: job-description-synthetic-assaultron
+  playTimeTracker: SyntheticAssaultron
+  icon: JobIconBorg
+  supervisors: job-supervisors-synthetic
+  canBeAntag: false
+  overwatchCategory: OverwatchRobotics
+  setPreference: true
+  overrideConsoleVisibility: true
+  whitelisted: true # #Misfits Change
+  hideWithoutWhitelist: true # #Misfits Change
+  startingGear: SyntheticGear # #Misfits Fix - triggers EquipIdCard so job access is applied to nav card
+  spawnLoadout: false
+  applyTraits: true # #Misfits Fix - robot accent perks: apply selected accents at spawn
+  requirements: # #Misfits Change: lock to species
+  - !type:SpeciesRequirement
+    species:
+    - RobotAssaultron
+    - RobotAssaultronTesla
+  special: # #Misfits Add - register with PlayerRobot faction so Loremaster tab can detect this job
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - PlayerRobot
+      - Wastelander
+
+# #Cythisiax Added - Securitron gets its own whitelisted job. It used to ride on the Protectron
+# whitelist, now each whitelist only unlocks its own robot
+- type: job
+  id: SyntheticSecuritron
+  name: job-name-synthetic-securitron
+  description: job-description-synthetic-securitron
+  playTimeTracker: SyntheticSecuritron
+  icon: JobIconBorg
+  supervisors: job-supervisors-synthetic
+  canBeAntag: false
+  overwatchCategory: OverwatchRobotics
+  setPreference: true
+  overrideConsoleVisibility: true
+  whitelisted: true
+  hideWithoutWhitelist: true
+  startingGear: SyntheticGear
+  spawnLoadout: false
+  applyTraits: true
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - RobotSecuritron
+    - RobotSecuritronBlue
+    - RobotSecuritronBrown
+    - RobotSecuritronRed
+    - RobotSecuritronYellow
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - PlayerRobot
+      - Wastelander
+
+- type: playTimeTracker
+  id: SyntheticMrHandy
+
+- type: playTimeTracker
+  id: SyntheticProtectron
+
+# #Cythisiax Added - playtime for the new Securitron job
+- type: playTimeTracker
+  id: SyntheticSecuritron
+
+- type: playTimeTracker
+  id: SyntheticMrGutsy
+
+- type: playTimeTracker
+  id: SyntheticAssaultron
+
+- type: job
+  id: SyntheticSentryBot
+  name: job-name-synthetic-sentrybot
+  description: job-description-synthetic-sentrybot
+  playTimeTracker: SyntheticSentryBot
+  icon: JobIconBorg
+  supervisors: job-supervisors-synthetic
+  canBeAntag: false
+  setPreference: true
+  overrideConsoleVisibility: true
+  whitelisted: true
+  hideWithoutWhitelist: true
+  startingGear: SyntheticGear # #Misfits Fix - triggers EquipIdCard so job access is applied to nav card
+  spawnLoadout: false
+  applyTraits: true # #Misfits Fix - robot accent perks: apply selected accents at spawn
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - RobotSentryBot
+    - RobotSentryBotLaser # model variant shares SentryBot whitelist/job.
+  special: # #Misfits Add - register with PlayerRobot faction so Loremaster tab can detect this job;
+         # PlayerSentryBot faction allies with all HostileRobot NPCs (bidirectional friendly)
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - PlayerRobot
+      - PlayerSentryBot
+      - Wastelander
+
+- type: job
+  id: SyntheticRobobrain
+  name: job-name-synthetic-robobrain
+  description: job-description-synthetic-robobrain
+  playTimeTracker: SyntheticRobobrain
+  icon: JobIconBorg
+  supervisors: job-supervisors-synthetic
+  canBeAntag: false
+  setPreference: true
+  overrideConsoleVisibility: true
+  whitelisted: true
+  hideWithoutWhitelist: true
+  startingGear: SyntheticGear # #Misfits Fix - triggers EquipIdCard so vault access is applied to nav card
+  # #Cythisiax Removed - this is a wastelander robot now, the vault has its own robot slot
+  #access: # #Misfits Add - vault access for vault-assigned robot
+  #- VaultDweller
+  spawnLoadout: false
+  applyTraits: true # #Misfits Fix - robot accent perks: apply selected accents at spawn
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - RobotRobobrain
+    - RobotRobobrainLaser # model variant shares Robobrain whitelist/job.
+  special: # #Misfits Add - register with PlayerRobot faction so Loremaster tab can detect this job
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - PlayerRobot
+      - Wastelander
+
+- type: playTimeTracker
+  id: SyntheticSentryBot
+
+- type: playTimeTracker
+  id: SyntheticRobobrain
+
+- type: job
+  id: SyntheticProtectronTribal
+  name: job-name-synthetic-protectron-tribal
+  description: job-description-synthetic-protectron-tribal
+  playTimeTracker: SyntheticProtectronTribal
+  icon: JobIconBorg
+  supervisors: job-supervisors-tribal
+  canBeAntag: false
+  setPreference: false # #Cythisiax Edited - faction robots go through the robot picker slot now, this old job is kept only so saved data still loads
+  overrideConsoleVisibility: true
+  whitelisted: true
+  hideWithoutWhitelist: true
+  showBorder: true
+  startingGear: SyntheticGear # triggers EquipIdCard so tribe access is applied to nav card
+  access: # tribe access for the tribal bot
+  - TribeMember
+  spawnLoadout: false
+  applyTraits: true # #Misfits Fix - robot accent perks: apply selected accents at spawn
+  requirements: # lock to species
+  - !type:SpeciesRequirement
+    species:
+    - RobotProtectronTribal
+  special: # register with PlayerRobot faction so Loremaster tab can detect this job
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - PlayerRobot
+      - Wastelander
+      - Tribal
+
+- type: playTimeTracker
+  id: SyntheticProtectronTribal

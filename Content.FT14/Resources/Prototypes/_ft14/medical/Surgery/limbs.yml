@@ -1,0 +1,260 @@
+# #Cythisiax Added - surgeries and steps for amputating limbs and attaching severed or prosthetic ones.
+
+- type: f14Surgery
+  id: F14SurgeryRemovePart
+  name: f14-surgery-remove-part
+  requirement: F14SurgeryOpenIncision
+  excludedParts:
+  - Torso
+  steps:
+  - F14SurgeryStepSawFeature
+  - F14SurgeryStepClampFeatureBleeders
+  - F14SurgeryStepRemoveFeature
+
+- type: f14Surgery
+  id: F14SurgeryAttachHead
+  name: f14-surgery-attach-head
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Torso
+  missingLimb: Head
+  steps:
+  - F14SurgeryStepInsertHead
+  - F14SurgeryStepSealWounds
+
+- type: f14Surgery
+  id: F14SurgeryAttachLeftArm
+  name: f14-surgery-attach-left-arm
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Torso
+  missingLimb: ArmLeft
+  steps:
+  - F14SurgeryStepInsertLeftArm
+  - F14SurgeryStepSealWounds
+
+- type: f14Surgery
+  id: F14SurgeryAttachRightArm
+  name: f14-surgery-attach-right-arm
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Torso
+  missingLimb: ArmRight
+  steps:
+  - F14SurgeryStepInsertRightArm
+  - F14SurgeryStepSealWounds
+
+- type: f14Surgery
+  id: F14SurgeryAttachLeftLeg
+  name: f14-surgery-attach-left-leg
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Torso
+  missingLimb: LegLeft
+  steps:
+  - F14SurgeryStepInsertLeftLeg
+  - F14SurgeryStepSealWounds
+
+- type: f14Surgery
+  id: F14SurgeryAttachRightLeg
+  name: f14-surgery-attach-right-leg
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Torso
+  missingLimb: LegRight
+  steps:
+  - F14SurgeryStepInsertRightLeg
+  - F14SurgeryStepSealWounds
+
+- type: f14Surgery
+  id: F14SurgeryAttachLeftHand
+  name: f14-surgery-attach-left-hand
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - ArmLeft
+  missingLimb: HandLeft
+  steps:
+  - F14SurgeryStepInsertLeftHand
+  - F14SurgeryStepSealWounds
+
+- type: f14Surgery
+  id: F14SurgeryAttachRightHand
+  name: f14-surgery-attach-right-hand
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - ArmRight
+  missingLimb: HandRight
+  steps:
+  - F14SurgeryStepInsertRightHand
+  - F14SurgeryStepSealWounds
+
+- type: f14Surgery
+  id: F14SurgeryAttachLeftFoot
+  name: f14-surgery-attach-left-foot
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - LegLeft
+  missingLimb: FootLeft
+  steps:
+  - F14SurgeryStepInsertLeftFoot
+  - F14SurgeryStepSealWounds
+
+- type: f14Surgery
+  id: F14SurgeryAttachRightFoot
+  name: f14-surgery-attach-right-foot
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - LegRight
+  missingLimb: FootRight
+  steps:
+  - F14SurgeryStepInsertRightFoot
+  - F14SurgeryStepSealWounds
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepSawFeature
+  name: f14-surgery-step-saw-feature
+  popup: f14-surgery-step-saw-feature-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
+    state: circular-saw
+  tool: BoneSaw
+  duration: 4
+  add: PartSawed
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepClampFeatureBleeders
+  name: f14-surgery-step-clamp-feature-bleeders
+  popup: f14-surgery-step-clamp-feature-bleeders-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Hemostat
+  duration: 2
+  add: InternalBleedersClamped
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRemoveFeature
+  name: f14-surgery-step-remove-feature
+  popup: f14-surgery-step-remove-feature-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
+    state: circular-saw
+  tool: BoneSaw
+  duration: 8
+  # everything has to be opened up again before the next cut
+  remove: SkinRetracted, BleedersClamped, InternalBleedersClamped, Incision
+  action: RemoveLimb
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertHead
+  name: f14-surgery-step-insert-head
+  popup: f14-surgery-step-insert-head-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Limb
+  duration: 6
+  action: AttachLimb
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertLeftArm
+  name: f14-surgery-step-insert-left-arm
+  popup: f14-surgery-step-insert-left-arm-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Limb
+  duration: 6
+  action: AttachLimb
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertRightArm
+  name: f14-surgery-step-insert-right-arm
+  popup: f14-surgery-step-insert-right-arm-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Limb
+  duration: 6
+  action: AttachLimb
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertLeftLeg
+  name: f14-surgery-step-insert-left-leg
+  popup: f14-surgery-step-insert-left-leg-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Limb
+  duration: 6
+  action: AttachLimb
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertRightLeg
+  name: f14-surgery-step-insert-right-leg
+  popup: f14-surgery-step-insert-right-leg-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Limb
+  duration: 6
+  action: AttachLimb
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertLeftHand
+  name: f14-surgery-step-insert-left-hand
+  popup: f14-surgery-step-insert-left-hand-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Limb
+  duration: 6
+  action: AttachLimb
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertRightHand
+  name: f14-surgery-step-insert-right-hand
+  popup: f14-surgery-step-insert-right-hand-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Limb
+  duration: 6
+  action: AttachLimb
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertLeftFoot
+  name: f14-surgery-step-insert-left-foot
+  popup: f14-surgery-step-insert-left-foot-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Limb
+  duration: 6
+  action: AttachLimb
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertRightFoot
+  name: f14-surgery-step-insert-right-foot
+  popup: f14-surgery-step-insert-right-foot-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Limb
+  duration: 6
+  action: AttachLimb
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepSealWounds
+  name: f14-surgery-step-seal-wounds
+  popup: f14-surgery-step-seal-wounds-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/cautery.rsi
+    state: cautery
+  tool: Cautery
+  duration: 2
+  remove: SkinRetracted, BleedersClamped, Incision, InternalBleedersClamped
+  action: SealLimb
+  scream: true

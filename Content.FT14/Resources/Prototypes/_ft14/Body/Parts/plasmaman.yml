@@ -1,0 +1,66 @@
+# #Cythisiax Added - nubody port of the fork plasmaman body (EE Body/Parts/plasmaman.yml). Same layout as Wizden's
+# human outer parts, drawn from the plasmaman parts sprite, in their own Plasmaman markings group (the fork's plasmaman
+# marking points were whitelist-only, so hair and human markings stay off). The fork's IgniteFromGasPart (parts catch
+# fire in oxygen) has no Wizden equivalent and was dropped; plasmaman is not playable (roundStart: false).
+- type: markingsGroup
+  id: Plasmaman
+  onlyGroupWhitelisted: true
+
+- type: entity
+  parent: [OrganBase, BaseSlicingRefinableButchering]
+  id: F14OrganPlasmamanExternal
+  abstract: true
+  suffix: plasmaman
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/Plasmaman/parts.rsi
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/Plasmaman/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Plasmaman
+  - type: ToolRefinable
+    refineResult:
+    - id: SheetPlasma1
+      amount: 1
+
+- type: entity
+  parent: [ OrganBaseTorsoSexed, OrganBaseTorso, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanTorso
+
+- type: entity
+  parent: [ OrganBaseHeadSexed, OrganBaseHead, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanHead
+
+- type: entity
+  parent: [ OrganBaseArmLeft, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanArmLeft
+
+- type: entity
+  parent: [ OrganBaseArmRight, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanArmRight
+
+- type: entity
+  parent: [ OrganBaseHandLeft, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanHandLeft
+
+- type: entity
+  parent: [ OrganBaseHandRight, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanHandRight
+
+- type: entity
+  parent: [ OrganBaseLegLeft, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanLegLeft
+
+- type: entity
+  parent: [ OrganBaseLegRight, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanLegRight
+
+- type: entity
+  parent: [ OrganBaseFootLeft, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanFootLeft
+
+- type: entity
+  parent: [ OrganBaseFootRight, F14OrganPlasmamanExternal ]
+  id: F14OrganPlasmamanFootRight

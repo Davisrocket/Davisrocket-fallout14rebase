@@ -1,0 +1,298 @@
+- type: trait
+  id: N14TribalAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14TribalAccent
+  description: trait-description-N14TribalAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: TribalAccent
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+  - !type:CharacterLogicOrRequirement
+    requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+      - LanguageTribal
+      - LanguageTribalGeneral
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - Tribe
+
+  - !type:CharacterLogicOrRequirement
+    requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+      - LanguageTribal
+      - LanguageTribalGeneral
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - Tribe
+
+  - !type:CharacterLogicOrRequirement
+    requirements:
+    - !type:CharacterTraitRequirement
+      traits:
+      - LanguageTribal
+      - LanguageTribalGeneral
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - Tribe
+
+- type: trait
+  id: LanguageTribalGeneral  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-LanguageTribalGeneral
+  description: trait-description-LanguageTribalGeneral
+  cost: -6
+
+  category: Speech
+  requirements:
+  - !type:CharacterDepartmentRequirement
+    inverted: true
+    departments:
+    - Tribe
+    - Rangers
+    - Vault
+    - FollowersOfTheApocalypse
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - LanguageTribal
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - LanguageTribal
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - LanguageTribal
+  specials:
+  - !type:TraitModifyLanguages
+    languagesSpoken:
+    - Tribal
+    languagesUnderstood:
+    - Tribal
+
+- type: trait
+  id: N14CowboyAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14CowboyAccent
+  description: trait-description-N14CowboyAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: ReplacementAccent
+      accent: cowboy
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14SouthernAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14SouthernAccent
+  description: trait-description-N14SouthernAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: SouthernAccent
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14MobsterAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14MobsterAccent
+  description: trait-description-N14MobsterAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: MobsterAccent
+      isBoss: false
+
+# Misfits - disabled for now, uncomment here and in CharacterItemGroups/speech.yml to re-enable.
+#- type: trait
+#  id: N14RussianAccent
+#  category: Speech
+#  points: 1
+#  requirements:
+#  - !type:CharacterItemGroupRequirement
+#    group: N14SpeechAccents
+#  functions:
+#  - !type:TraitAddComponent
+#    components:
+#    - type: RussianAccent
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14ItalianAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14ItalianAccent
+  description: trait-description-N14ItalianAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: ReplacementAccent
+      accent: italian
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14VaultDwellerAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14VaultDwellerAccent
+  description: trait-description-N14VaultDwellerAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: ReplacementAccent
+      accent: n14VaultDweller
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14RadioAnnouncerAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14RadioAnnouncerAccent
+  description: trait-description-N14RadioAnnouncerAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: ReplacementAccent
+      accent: n14RadioAnnouncer
+
+# Misfits - disabled for now, uncomment here and in CharacterItemGroups/speech.yml to re-enable.
+#- type: trait
+#  id: N14LegionLatinAccent
+#  category: Speech
+#  points: 1
+#  requirements:
+#  - !type:CharacterItemGroupRequirement
+#    group: N14SpeechAccents
+#  - !type:CharacterDepartmentRequirement
+#    departments:
+#    - CaesarLegion
+#  functions:
+#  - !type:TraitAddComponent
+#    components:
+#    - type: ReplacementAccent
+#      accent: n14LegionLatin
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14GhoulRaspAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14GhoulRaspAccent
+  description: trait-description-N14GhoulRaspAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: ReplacementAccent
+      accent: n14GhoulRasp
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+  - !type:CharacterSpeciesRequirement
+    species:
+    - Ghoul
+    - GhoulGlowing
+
+- type: trait
+  id: N14OldTimerAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14OldTimerAccent
+  description: trait-description-N14OldTimerAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: ReplacementAccent
+      accent: n14OldTimer
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+
+- type: trait
+  id: N14MisterHandyAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14MisterHandyAccent
+  description: trait-description-N14MisterHandyAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: ReplacementAccent
+      accent: n14MisterHandy
+
+    removeExisting: false
+  cost: 1
+
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+  - !type:CharacterLogicOrRequirement
+    requirements:
+    - !type:CharacterDepartmentRequirement
+      departments:
+      - Robots
+    - !type:CharacterJobRequirement
+      jobs:
+      - FollowerMrHandy
+
+- type: trait
+  id: N14GermanAccent  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14GermanAccent
+  description: trait-description-N14GermanAccent
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: GermanAccent
+    removeExisting: false
+  cost: 1
+  category: Speech
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents

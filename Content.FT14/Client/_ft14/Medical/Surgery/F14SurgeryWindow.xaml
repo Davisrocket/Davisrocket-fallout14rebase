@@ -1,0 +1,28 @@
+<!-- #Cythisiax Added - surgery window, reworked from the fork's Content.Client/_Shitmed/Medical/Surgery. AGPL-3.0, see Content.FT14/LICENSE-AGPLv3.txt. -->
+<controls:FancyWindow
+    xmlns="https://spacestation14.io"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="Content.Client._ft14.Medical.Surgery.F14SurgeryWindow"
+    xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+    Title="{Loc 'f14-surgery-ui-title'}"
+    MinSize="400 400">
+    <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True">
+        <BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 10">
+            <Button Name="PartsButton" Text="{Loc 'f14-surgery-ui-parts'}"
+                    HorizontalExpand="True" StyleClasses="OpenBoth" />
+            <Button Name="SurgeriesButton" Text="{Loc 'f14-surgery-ui-surgeries'}"
+                    HorizontalExpand="True" StyleClasses="OpenBoth" />
+            <Button Name="StepsButton" Text="{Loc 'f14-surgery-ui-steps'}"
+                    HorizontalExpand="True" StyleClasses="OpenBoth" />
+        </BoxContainer>
+        <controls:Separator StyleClasses="LowDivider" />
+        <ScrollContainer VScrollEnabled="True" HorizontalExpand="True" VerticalExpand="True">
+            <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+                <Label Name="NothingLabel" Text="{Loc 'f14-surgery-ui-nothing'}" Align="Center" Visible="False" />
+                <BoxContainer Name="Parts" Orientation="Vertical" Visible="False" />
+                <BoxContainer Name="Surgeries" Orientation="Vertical" Visible="False" />
+                <BoxContainer Name="Steps" Orientation="Vertical" Visible="False" />
+            </BoxContainer>
+        </ScrollContainer>
+    </BoxContainer>
+</controls:FancyWindow>

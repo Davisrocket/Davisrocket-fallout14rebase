@@ -1,0 +1,593 @@
+- type: entity
+  name: Basic Pet
+  id: N14MobPetBasic
+  parent: N14MobBaseHostileNoAccent
+  categories: [ HideSpawnMenu ]
+  description: Why are you even reading this?
+  components:
+  - type: NpcFactionMember
+    factions:
+      - SimpleNeutral
+  - type: NameIdentifier
+    group: GenericNumber
+  - type: Puller
+    needsHands: false
+  - type: Hands # #Misfits Add - allows player-controlled pets to drag items; pickup blocked by MisfitsPetNoPickup
+  - type: ItemPickupBlocker # #Cythisiax Changed - fork: replaces MisfitsPetNoPickup; pets drag but cannot pick up guns or melee
+    blacklist:
+      tags:
+      - Gun
+      - Melee
+  - type: Body
+  - type: InitialBody
+    organs:
+      Stomach: OrganAnimalStomach
+      Heart: OrganAnimalHeart
+  - type: MovementSpeedModifier
+    baseWalkSpeed : 2.75
+    baseSprintSpeed : 5.5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+            radius: 0.30
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: shepherd
+      sprite: _ft14/Mobs/Animals/dogsheperd.rsi
+  - type: MobState
+    allowedStates:
+      - Alive
+      - Critical
+      - Dead
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Critical
+      160: Dead
+    allowRevives: true # Misfits Fix - organic pets should be revivable by medicine like other tamed animals
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: shepherd
+      Critical:
+        Base: dead
+      Dead:
+        Base: dead
+  - type: MeleeWeapon
+    range: 1.25
+    altDisarm: false
+    hidden: true
+    soundHit:
+      collection: N14DogAttack #Misfits Change
+    angle: 60
+    animation: WeaponArcBite
+    wideAnimation: WeaponArcBite
+    damage:
+      types:
+        Blunt: 4
+        Slash: 8
+  - type: IdleSound #Misfits Change
+  - type: SpamEmitSound #Misfits Change
+    minInterval: 10
+    maxInterval: 60
+    sound:
+      collection: N14DogIdle
+      params:
+        volume: -10
+        maxDistance: 5
+  - type: Deathgasp
+  - type: PassiveDamage
+    allowedStates:
+    - Alive
+    - Critical
+    damageCap: 0 # #Misfits Tweak - was 75; 0 disables cap so pets regen naturally in all non-dead states including Critical
+    damage:
+      types:
+        Blunt: -0.17
+        Slash: -0.17
+        Piercing: -0.17
+        Heat: -0.12
+        Shock: -0.12
+        Cold: -0.12
+        Caustic: -0.12
+        Poison: -0.25
+        Radiation: -0.25
+        Asphyxiation: -1.5
+        Bloodloss: -1.5
+  - type: Satiation
+    satiations:
+      Hunger:
+        prototype: F14N14MobPetBasicHunger
+      Thirst:
+        prototype: F14N14MobPetBasicThirst
+# #Cythisiax Edited - fork: dogs now inherit the universal dog base (MisfitsMobDogBase, _ft14/Mobs/NPCs/dog_base.yml);
+# the old component list moved there with the sit and lay sprites, dog inventory, dog voice and night vision.
+- type: entity
+  name: Basic Mutt
+  id: N14MobPetDog
+  parent: MisfitsMobDogBase
+  description: A rather normal dog, seems to have a collar with a name on it.
+
+- type: entity
+  name: BoS Mutt
+  id: N14MobPetDogMBoS
+  parent: N14MobPetDog
+  description: A rather normal dog, seems to have a whole vest with a name on it.
+  components:
+  - type: MisfitsPoseSprites # #Cythisiax Added - sit and lay sprites
+    sitState: dog_sit
+    layState: dog_lay
+  - type: RadiationReceiver
+  - type: RandomMetadata
+    nameSegments: [names_N14pet_dog]
+  - type: NpcFactionMember
+    factions:
+      - BrotherhoodOfSteel
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: dog
+      sprite: _ft14/Mobs/Pets/dog_mbos.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Critical
+      160: Dead
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: dog
+      Critical:
+        Base: dead
+      Dead:
+        Base: dead
+  - type: Storage
+    clickInsert: false
+    grid:
+    - 0,0,3,2
+    maxItemSize: Normal
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+
+- type: entity
+  name: Washington BoS Mutt
+  id: N14MobPetDogWBoS
+  parent: N14MobPetDog
+  description: A butchered but overall not-too-rusted cybernetic dog with a name engraved into it.
+  components: #This dog is intentionally missing the RadiationReceiver due cybernetic shenanigans
+  - type: MisfitsPoseSprites # #Cythisiax Added - sit and lay sprites
+    sitState: dog_sit
+    layState: dog_lay
+  - type: RandomMetadata
+    nameSegments: [names_N14pet_dog]
+  - type: NpcFactionMember
+    factions:
+      - BrotherhoodOfSteel
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: dog
+      sprite: _ft14/Mobs/Pets/dog_wbos.rsi
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: dog
+      Critical:
+        Base: dead
+      Dead:
+        Base: dead
+  - type: LanguageKnowledge
+    speaks:
+    - N14Dog
+    - N14BrotherBeep
+    understands:
+    - N14Dog
+    - N14Insect
+    - English
+    - Chinese
+    - Latin
+    - Tribal
+    - N14Robot
+    - N14BrotherBeep
+    - Sign
+
+- type: entity
+  name: NCR Mutt
+  id: N14MobPetDogNCR
+  parent: N14MobPetDog
+  description: A rather big & charming dog, seems to have a collar with a name on it.
+  components:
+  - type: MisfitsPoseSprites # #Cythisiax Added - sit and lay sprites
+    sitState: rottweiler_sit
+    layState: rottweiler_lay
+  - type: RadiationReceiver
+  - type: RandomMetadata
+    nameSegments: [names_N14pet_dog]
+  - type: NpcFactionMember
+    factions:
+      - NCR
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: rottweiler
+      sprite: _ft14/Mobs/Animals/dogrottweiler.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Critical
+      160: Dead
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: rottweiler
+      Critical:
+        Base: rottweiler_sleep
+      Dead:
+        Base: dead
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+        path: /Audio/Effects/bite.ogg
+    angle: 60
+    animation: WeaponArcBite
+    wideAnimation: WeaponArcBite
+    damage:
+      types:
+        Blunt: 6
+        Slash: 10
+
+- type: entity
+  name: NCR Medical K9
+  id: N14MobPetDogNCRMedicK9
+  parent: N14MobPetDog
+  description: A rather normal dog, seems to have a whole vest with a name on it.
+  components:
+  - type: MisfitsPoseSprites # #Cythisiax Added - sit and lay sprites
+    sitState: k9_medic_sit
+    layState: k9_medic_lay
+  - type: RadiationReceiver
+  - type: RandomMetadata
+    nameSegments: [names_N14pet_dog]
+  - type: NpcFactionMember
+    factions:
+      - NCR
+  - type: Sprite
+    scale: 0.9, 0.9
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: k9_medic
+      sprite: _ft14/Mobs/Animals/dog_ncra_medic.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Critical
+      160: Dead
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: k9_medic
+      Critical:
+        Base: k9_medic_dead
+      Dead:
+        Base: k9_medic_dead
+  - type: Storage
+    grid:
+    - 0,0,4,3
+    maxItemSize: Small
+    clickInsert: false # Corvax-Change
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+
+- type: entity
+  name: CC Mutt
+  id: N14MobPetDogCC
+  parent: N14MobPetDog
+  description: A rather tiny dog, seems to have a collar with a name on it.
+  components:
+  - type: MisfitsPoseSprites # #Cythisiax Added - sit and lay sprites
+    sitState: labrador_sit
+    layState: labrador_lay
+  - type: RadiationReceiver
+  - type: RandomMetadata
+    nameSegments: [names_N14pet_dog]
+  - type: NpcFactionMember
+    factions:
+      - CaravanCompany
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: labrador
+      sprite: _ft14/Mobs/Animals/doglabrador.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      75: Critical
+      150: Dead
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: labrador
+      Critical:
+        Base: dead
+      Dead:
+        Base: dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed : 2.75
+    baseSprintSpeed : 6.5
+
+# Dogs end here.
+- type: entity
+  name: Pet Roach
+  id: N14MobPetRoach
+  parent: [N14MobPetBasic, BaseSlicingRefinableButchering]
+  description: A rather cultured radroach, seems to have a sticker with a name on it.
+  components:
+  - type: RandomMetadata
+    nameSegments: [names_N14pet_insect]
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: smileroach
+      scale: 0.8, 0.8
+      sprite: _ft14/Mobs/Pets/smileroach.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      50: Critical
+      100: Dead
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+            radius: 0.20
+        density: 20
+        mask:
+        - SmallMobMask
+        layer:
+        - SmallMobLayer
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: smileroach
+      Critical:
+        Base: dead
+      Dead:
+        Base: dead
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+        path: /Audio/Effects/bite.ogg
+    angle: 60
+    animation: WeaponArcBite
+    wideAnimation: WeaponArcBite
+    damage:
+      types:
+        Blunt: 2
+        Slash: 2
+        Radiation: 2
+  - type: MovementSpeedModifier
+    baseWalkSpeed : 2
+    baseSprintSpeed : 4
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatRadroachFillet
+      amount: 1
+  - type: InteractionPopup
+    interactSuccessString: petting-success-crab
+    interactFailureString: petting-failure-generic
+    interactSuccessSpawn: EffectHearts
+    interactSuccessSound:
+      path: /Audio/Animals/small_dog_bark_happy.ogg
+  - type: ReplacementAccent
+    accent: xeno
+  - type: NpcFactionMember # Corvax-Change
+    factions:
+    - Passive
+  - type: GhostRole
+    name: ghost-role-information-n14pet-roach-name
+    description: ghost-role-information-n14pet-generic-description
+    rules: ghost-role-component-default-rules
+    makeSentient: false
+    allowMovement: true
+  - type: GhostTakeoverAvailable
+  - type: LanguageKnowledge
+    speaks:
+    - N14Insect
+    understands:
+    - N14Dog
+    - N14Insect
+    - English
+    - Chinese
+    - Latin
+    - Tribal
+    - N14Robot
+    - N14BrotherBeep
+    - Sign
+
+- type: entity
+  name: Pet Ant
+  id: N14MobPetAnt
+  parent: [N14MobPetRoach, BaseSlicingRefinableButchering]
+  description: Giant ant pheromones can be used to confuse and control these massive insects, which can then be trained to be dutiful companions and workers as they acclimate to their new environment.
+  components:
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: muleant
+      sprite: _ft14/Mobs/Pets/muleant.rsi
+  - type: NpcFactionMember
+    factions:
+      - CaravanCompany
+      - Passive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: muleant
+      Critical:
+        Base: dead
+      Dead:
+        Base: dead
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+            radius: 0.3
+        density: 400
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      200: Dead
+  - type: Storage
+    clickInsert: false
+    grid:
+    - 0,0,1,3
+    - 3,0,6,3
+    - 8,0,9,3
+    maxItemSize: Large
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: ToolRefinable
+    refineResult:
+    - id: N14MaterialAntChitin1
+      amount: 2
+    - id: N14FoodMeatRadRaw
+      amount: 3
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+        path: /Audio/Weapons/Xeno/alien_claw_flesh3.ogg
+    angle: 60
+    animation: WeaponArcClaw
+    wideAnimation: WeaponArcClaw
+    damage:
+      types:
+        Blunt: 6
+        Slash: 6
+        Radiation: 2
+
+- type: entity
+  name: Pet Rat
+  id: N14MobPetPigrat
+  parent: [N14MobPetBasic, BaseSlicingRefinableButchering]
+  description: Their evolutionary instinct drives them to join larger rodent colonies instead of making their own nests, so they made for natural pets and were quickly domesticated. They tend to be fiercely loyal if treated well.
+  components:
+  - type: RandomMetadata
+    nameSegments: [names_N14pet_dog]
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+            radius: 0.30
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: Sprite
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: petrat
+      sprite: _ft14/Mobs/Pets/petrat.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      60: Critical
+      120: Dead
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: petrat
+      Critical:
+        Base: petrat
+      Dead:
+        Base: dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed : 3
+    baseSprintSpeed : 4.5
+  - type: MeleeWeapon
+    altDisarm: false
+    hidden: true
+    soundHit:
+        path: /Audio/Effects/bite.ogg
+    angle: 60
+    animation: WeaponArcBite
+    wideAnimation: WeaponArcBite
+    damage:
+      types:
+        Blunt: 4
+        Slash: 6
+        Radiation: 2
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatPigrat
+      amount: 3
+  - type: InteractionPopup
+    interactSuccessString: petting-success-crab
+    interactFailureString: petting-failure-generic
+    interactSuccessSpawn: EffectHearts
+    interactSuccessSound:
+      path: /Audio/Animals/small_dog_bark_happy.ogg
+  - type: ReplacementAccent
+    accent: xeno
+  - type: LanguageKnowledge # Misfits Fix - pigrat was missing language knowledge entirely; mirror other organic pets
+    speaks:
+    - N14Insect
+    understands:
+    - N14Dog
+    - N14Insect
+    - English
+    - Chinese
+    - Latin
+    - Tribal
+    - N14Robot
+    - N14BrotherBeep
+    - Sign
+  - type: NpcFactionMember # Corvax-Change
+    factions:
+    - Passive
+  - type: GhostRole
+    name: ghost-role-information-n14pet-pigrat-name
+    description: ghost-role-information-n14pet-generic-description
+    rules: ghost-role-component-default-rules
+    makeSentient: false
+    allowMovement: true
+  - type: GhostTakeoverAvailable

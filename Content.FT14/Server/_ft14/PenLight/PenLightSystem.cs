@@ -1,0 +1,156 @@
+// #Cythisiax Added - ported from fork Content.Server/Medical/PenLightSystem.cs
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
+using Content.Server.DoAfter;
+using Content.Server.Popups;
+using Content.Shared._ft14.PenLight;
+using Content.Shared._ft14.Special;
+using Content.Shared.Damage;
+using Content.Shared.DoAfter;
+using Content.Shared.Damage.Components;
+using Content.Shared.Drugs;
+using Content.Shared.Drunk;
+using Content.Shared.Eye.Blinding.Components;
+using Content.Shared.Interaction;
+using Content.Shared.Mobs.Components;
+using Content.Shared.PowerCell;
+using Content.Shared.StatusEffectNew;
+using Content.Shared.Traits.Assorted;
+using Robust.Server.GameObjects;
+
+namespace Content.Server._ft14.PenLight;
+
+/// <summary>
+///     This stores the eye exam system for <see cref="PenLightComponent"/>
+/// </summary>
+public sealed partial class PenLightSystem : EntitySystem
+{
+    [Dependency] private IEntityManager _entityManager = default!;
+    [Dependency] private DoAfterSystem _doAfter = default!;
+    [Dependency] private PowerCellSystem _powerCell = default!;
+    [Dependency] private PopupSystem _popup = default!;
+    [Dependency] private UserInterfaceSystem _uiSystem = default!;
+    [Dependency] private SharedSpecialSystem _special = default!;
+    [Dependency] private StatusEffectsSystem _status = default!;
+
+    /// <inheritdoc/>
+    public override void Initialize()
+    {
+        SubscribeLocalEvent<PenLightComponent, AfterInteractEvent>(OnAfterInteract);
+        SubscribeLocalEvent<PenLightComponent, PenLightDoAfterEvent>(OnDoAfter);
+    }
+
+    private void OnAfterInteract(EntityUid uid, PenLightComponent component, ref AfterInteractEvent args)
+    {
+        if (args.Handled
+            || args.Target is not { } target
+            || !args.CanReach
+            || !HasComp<MobStateComponent>(target)
+            || !_powerCell.HasDrawCharge(uid, user: args.User))
+            return;
+
+        args.Handled = TryStartExam(uid, target, args.User, component);
+    }
+
+    private void OnDoAfter(Entity<PenLightComponent> uid, ref PenLightDoAfterEvent args)
+    {
+        if (args.Handled
+            || args.Cancelled
+            || args.Target == null
+            || !_powerCell.HasDrawCharge(uid.Owner, user: args.User))
+            return;
+
+        OpenUserInterface(args.User, uid);
+        Diagnose(uid, args.Target.Value);
+        args.Handled = true;
+    }
+
+    /// <summary>
+    ///     Checks if the PointLight component is enabled.
+    /// </summary>
+    private bool IsLightEnabled(EntityUid uid)
+    {
+        return TryComp<PointLightComponent>(uid, out var pointLight) && pointLight.Enabled;
+    }
+
+    /// <summary>
+    ///     Actually handles the exam interaction.
+    /// </summary>
+    public bool TryStartExam(EntityUid uid, EntityUid target, EntityUid user, PenLightComponent? component = null)
+    {
+        if (!Resolve(uid, ref component))
+            return false;
+
+        if (!IsLightEnabled(uid))
+        {
+            _popup.PopupEntity(Loc.GetString("penlight-off"), uid, user);
+            return false;
+        }
+
+        // can't examine your own eyes, dingus
+        if (user == target)
+        {
+            _popup.PopupEntity(Loc.GetString("penlight-cannot-examine-self"), uid, user);
+            return false;
+        }
+
+        return _doAfter.TryStartDoAfter(new DoAfterArgs(EntityManager, user, _special.GetIntelligenceMedicalActionDelay(user, TimeSpan.FromSeconds(component.ExamSpeed)), new PenLightDoAfterEvent(),
+            uid, target, uid)
+        {
+            BlockDuplicate = true,
+            BreakOnMove = true,
+            BreakOnHandChange = true,
+            NeedHand = true
+        });
+    }
+
+    private void OpenUserInterface(EntityUid user, EntityUid penlight)
+    {
+        if (!_uiSystem.HasUi(penlight, PenLightUiKey.Key))
+            return;
+
+        _uiSystem.OpenUi(penlight, PenLightUiKey.Key, user);
+    }
+
+    /// <summary>
+    ///     Runs the checks for the different types of eye damage
+    /// </summary>
+    private void Diagnose(EntityUid penlight, EntityUid target)
+    {
+        if (!_uiSystem.HasUi(penlight, PenLightUiKey.Key)
+            || !HasComp<EyeComponent>(target)
+            || !HasComp<DamageableComponent>(target))
+            return;
+
+        // Blind
+        var blind = _entityManager.HasComponent<PermanentBlindnessComponent>(target);
+
+        // Drunk (Wizden: drunkenness is a status effect on the target, not a component)
+        var drunk = _status.HasStatusEffect(target, SharedDrunkSystem.Drunk);
+
+        // EyeDamage
+        var eyeDamage = false;
+        if (TryComp<BlindableComponent>(target, out var eyeDam))
+        {
+            eyeDamage = eyeDam.EyeDamage > 0 && eyeDam.EyeDamage < 6; //6 means perma-blind
+        }
+
+        // Hallucinating
+        var seeingRainbows = _status.HasEffectComp<SeeingRainbowsStatusEffectComponent>(target); // Wizden: a status effect
+
+        // Healthy
+        var healthy = !(blind || drunk || eyeDamage || seeingRainbows);
+
+        _uiSystem.ServerSendUiMessage(
+            penlight,
+            PenLightUiKey.Key,
+            new PenLightUserMessage(GetNetEntity(target),
+                blind,
+                drunk,
+                eyeDamage,
+                healthy,
+                seeingRainbows
+            )
+        );
+    }
+}

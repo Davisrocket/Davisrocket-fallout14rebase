@@ -1,0 +1,63 @@
+# Ported from fork Resources/Prototypes/Polymorphs/{ghoul,admin}.yml and Corvax/polymorph.yml.
+# All fields used exist in the port's PolymorphConfiguration; no fields dropped.
+- type: polymorph
+  id: GhoulFeralPolymorph
+  configuration:
+    entity: N14MobGhoulFeral
+    forced: true
+    inventory: None
+    transferName: true
+    transferDamage: true
+    allowRepeatedMorphs: false
+    revertOnCrit: false
+    revertOnDeath: false
+
+- type: polymorph
+  id: AdminGhoulSmite
+  configuration:
+    entity: N14MobGhoul
+    forced: true
+    transferName: true
+    transferHumanoidAppearance: true
+    inventory: Transfer
+    allowRepeatedMorphs: true
+
+- type: polymorph
+  id: N14FEV
+  configuration:
+    # Wizden's PolymorphConfiguration has no random list (fork "random:" with prob/orGroup), so pick the main ghoul outcome.
+    entity: N14MobGhoul
+    forced: true
+    transferName: true
+    transferHumanoidAppearance: false
+    inventory: Transfer
+    revertOnCrit: false
+    revertOnDeath: false
+    allowRepeatedMorphs: true
+
+# #Cythisiax Added - radiation death turns a human into the ghoul player mob (Wizden has no runtime species swap)
+- type: polymorph
+  id: RadiationGhoulPolymorph
+  configuration:
+    entity: N14MobGhoul
+    forced: true
+    transferName: true
+    transferHumanoidAppearance: true
+    inventory: Transfer
+    revertOnCrit: false
+    revertOnDeath: false
+    allowRepeatedMorphs: true
+
+# #Cythisiax Added - turns a ghoul into a human. Someone who ghoulified this round gets their old body back instead,
+# this one is for characters that were always a ghoul. The entity is swapped for the wanted species' player mob in code.
+- type: polymorph
+  id: GhoulReversalPolymorph
+  configuration:
+    entity: MobHuman
+    forced: true
+    transferName: true
+    transferHumanoidAppearance: true
+    inventory: Transfer
+    revertOnCrit: false
+    revertOnDeath: false
+    allowRepeatedMorphs: true

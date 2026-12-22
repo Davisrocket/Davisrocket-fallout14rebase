@@ -1,0 +1,10 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/SoundCollections/punching.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: soundCollection
+  id: FirePunch
+  files:
+    - /Audio/_ft14/Weapons/firepunch1.ogg
+    - /Audio/_ft14/Weapons/firepunch2.ogg
+    - /Audio/_ft14/Weapons/firepunch3.ogg
+    - /Audio/_ft14/Weapons/firepunch4.ogg

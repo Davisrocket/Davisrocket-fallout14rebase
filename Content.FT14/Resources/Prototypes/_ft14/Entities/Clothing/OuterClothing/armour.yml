@@ -1,0 +1,26 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Clothing/OuterClothing/armour.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: [ClothingOuterBaseMedium, AllowSuitStorageClothing, ClothingOuterStorageFoldableBase]
+  id: ClothingBlueshieldArmoredCoat
+  name: blueshield's armored coat
+  description: A coat for cold winter seasons with sewn in plates.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/blueshield_coat.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/blueshield_coat.rsi
+  - type: Item
+    size: Normal
+    shape: # #Cythisiax Fixed - a Wizden parent now sets a shape; the fork's Normal default
+    - 0,0,1,1
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.60
+        Slash: 0.60
+        Piercing: 0.65
+        Heat: 0.70
+  - type: TemperatureProtection
+    coefficient: 0.1

@@ -1,0 +1,23 @@
+# #Cythisiax Added - characterItemGroup ported from the fork (Misfits Resources/Prototypes/_Misfits/CharacterItemGroups/speech.yml).
+# Only one speech accent/quirk per character: CharacterItemGroupRequirement caps selections at maxItems.
+- type: characterItemGroup
+  id: N14SpeechAccents
+  maxItems: 1
+  items:
+    - N14Muted # a mute character has no accent to give points for
+    - N14Stutter
+    - N14FrontalLisp
+    - N14ScottishAccent
+    - N14FrenchieAccent
+    - N14TribalAccent
+    - N14Liar
+    - N14CowboyAccent
+    - N14SouthernAccent
+    - N14MobsterAccent
+    - N14ItalianAccent
+    - N14VaultDwellerAccent
+    - N14RadioAnnouncerAccent
+    - N14GhoulRaspAccent
+    - N14OldTimerAccent
+    - N14MisterHandyAccent
+    - N14GermanAccent

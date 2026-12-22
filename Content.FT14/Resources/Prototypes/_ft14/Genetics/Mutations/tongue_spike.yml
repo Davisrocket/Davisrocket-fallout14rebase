@@ -1,0 +1,88 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: BaseMutation
+  id: MutationTongueSpike
+  name: Tongue Spike
+  description: Allows a creature to voluntarily shoot their tongue out as a deadly weapon.
+  components:
+  - type: Mutation
+    instability: 5
+    conflicts:
+    - MutationChemSpike
+  - type: ActionMutation
+    action: ActionMutationTongueSpike
+
+- type: entity
+  parent: BaseMutationAction
+  id: ActionMutationTongueSpike
+  name: Launch spike
+  description: Shoot your tongue out in the direction you click, embedding it and dealing damage until they remove it.
+  components:
+  - type: Action
+    useDelay: 60
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Actions/mutations.rsi
+      state: spike
+      map: [enum.ActionVisuals.Icon]
+  - type: WorldTargetAction
+    event: !type:ShootOrganActionEvent
+  - type: TargetAction
+    range: 10
+  - type: ShootOrganAction
+    organ: Tongue
+    polymorph: TongueSpike
+    fallback: TongueSpike # bodies without tongue organs grow a fresh spike instead
+
+- type: entity
+  parent: MutationTongueSpike
+  id: MutationChemSpike
+  name: Chem Spike
+  description: Allows a creature to voluntarily shoot their tongue out as biomass, allowing a long range transfer of chemicals.
+  components:
+  - type: Mutation
+    instability: 10
+    conflicts: [] # uninherit
+  - type: RemovesMutation
+    removes:
+    - MutationTongueSpike
+  - type: ActionMutation
+    action: ActionMutationChemSpike
+  - type: ChemSpikeMutation
+    action: ActionMutationChemSpikeSend
+
+- type: entity
+  parent: ActionMutationTongueSpike
+  id: ActionMutationChemSpike
+  name: Launch chem spike
+  description: Shoot your tongue out in the direction you click, embedding it and dealing damage until they remove it. While the other person has the spike embedded, you can transfer your chemicals to them.
+  components:
+  - type: Action
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Actions/mutations.rsi
+      state: chemspike
+      map: [enum.ActionVisuals.Icon]
+  - type: WorldTargetAction
+  - type: TargetAction
+  - type: ShootOrganAction
+    polymorph: TongueSpikeChem
+    fallback: TongueSpikeChem # bodies without tongue organs grow a fresh spike instead
+
+# only added if the spike embeds in a mob
+- type: entity
+  parent: BaseMutationAction
+  id: ActionMutationChemSpikeSend
+  name: Transfer Chemicals
+  description: Send all of your reagents into whomever the chem spike is embedded in. One use.
+  components:
+  - type: Action
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Actions/mutations.rsi
+      state: chemspike_swap
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:ChemTransferActionEvent
+  - type: ChemTransferAction

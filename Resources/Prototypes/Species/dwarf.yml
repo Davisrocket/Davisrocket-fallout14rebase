@@ -1,0 +1,14 @@
+- type: species
+  id: Dwarf
+  name: species-name-dwarf
+  roundStart: false # #Cythisiax Edited - not a Fallout species; the fork never offered it
+  prototype: MobDwarf
+  dollPrototype: AppearanceDwarf
+  skinColoration: HumanToned
+  defaultSoundsBySex:
+  - UnisexDwarf
+  - FemaleDwarf
+  - UnisexDwarf
+  voices:
+  - UnisexDwarf
+  - FemaleDwarf

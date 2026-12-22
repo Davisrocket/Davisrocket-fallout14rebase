@@ -1,0 +1,58 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutFollowerResponderDuster
+  dummyEntity: MisfitsClothingOuterFollowersResponderDuster
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerGuard
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: FollowersOfTheApocalypse
+        time: 180000
+- type: f14LoadoutGear
+  id: MisfitsLoadoutFollowerResponderDuster
+  items:
+    - MisfitsClothingOuterFollowersResponderDuster
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutFollowerCasualtyTracker
+  dummyEntity: FollowersCasualtyTracker
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - FollowerDirector
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerGuard
+        - FollowerVolunteer
+- type: f14LoadoutGear
+  id: MisfitsLoadoutFollowerCasualtyTracker
+  items:
+    - FollowersCasualtyTracker
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: MisfitsLoadoutFollowerRechargerPistol
+  dummyEntity: N14WeaponLaserPistolRecharger
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - FollowerDirector
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerGuard
+        - FollowerVolunteer
+- type: f14LoadoutGear
+  id: MisfitsLoadoutFollowerRechargerPistol
+  items:
+    - N14WeaponLaserPistolRecharger

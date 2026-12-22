@@ -1,0 +1,32 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Objects/Devices/pda.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ERTLeaderPDA
+  id: BlueshieldPDA
+  name: Blueshield Officer PDA
+  description: The silver shield of the Blueshield is engraved on the front.
+  components:
+  - type: Pda
+    id: BlueshieldIDCard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType: !type:String pda-blueshield
+  - type: Icon
+    sprite: _ft14/Objects/Devices/pda_goob.rsi
+    state: pda-blueshield
+  - type: Sprite
+    sprite: _ft14/Objects/Devices/pda_goob.rsi
+    layers:
+    - map: [enum.PdaVisualLayers.Base]
+      state: pda-blueshield
+    - state: light_overlay
+      map: [enum.PdaVisualLayers.Flashlight]
+      shader: unshaded
+      visible: false
+    - state: id_overlay
+      map: [enum.PdaVisualLayers.IdLight]
+      shader: unshaded
+      visible: false
+  - type: PdaBorderColor
+    borderColor: "#3c94c5"

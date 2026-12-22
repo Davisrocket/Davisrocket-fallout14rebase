@@ -1,0 +1,73 @@
+# #Cythisiax Added - mid tier tribal hide armor, made from hunted hides, sits between basic tribal gear and the legendary set
+- type: entity
+  parent: N14ClothingOuterTribalArmor
+  id: TribalHuntHideVest
+  name: hunter's hide vest
+  description: A vest stitched from gecko and nightstalker hides. Lighter than heavy tribal armor but tougher than plain furs.
+  components:
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.74
+        Slash: 0.74
+        Piercing: 0.78
+        Heat: 0.8
+  - type: ExplosionResistance
+    damageCoefficient: 0.8
+
+- type: entity
+  parent: N14ClothingOuterTribalArmorHeavy
+  id: TribalHuntYaoguaiMantle
+  name: yao guai hide mantle
+  description: A thick mantle cut from the hide of a yao guai. Heavy and hot, but it turns away claws and teeth well.
+  components:
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.66
+        Slash: 0.66
+        Piercing: 0.7
+        Heat: 0.72
+        Radiation: 0.92
+  - type: ExplosionResistance
+    damageCoefficient: 0.72
+
+# Raw leather comes from any hide, a gecko hide is 600 and a nightstalker pelt is 300 and a yao guai hide is 600
+- type: latheRecipe
+  id: TribalHuntHideVestRecipe
+  name: recipe-tribal-hide-vest-name
+  description: recipe-tribal-hide-vest-desc
+  completetime: 30
+  materials:
+    RawLeather: 1200
+  result: TribalHuntHideVest
+
+- type: latheRecipe
+  id: TribalHuntYaoguaiMantleRecipe
+  name: recipe-tribal-yaoguai-mantle-name
+  description: recipe-tribal-yaoguai-mantle-desc
+  completetime: 45
+  materials:
+    RawLeather: 2400
+  result: TribalHuntYaoguaiMantle
+
+# Blueprint entities so the armor bench can unlock the recipes
+- type: entity
+  id: TribalHuntHideVestBlueprint
+  name: Blueprint - Hunter's Hide Vest
+  description: A crafting blueprint for a vest made from hunted hides.
+  parent: N14BlueprintBase
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - TribalHuntHideVestRecipe
+
+- type: entity
+  id: TribalHuntYaoguaiMantleBlueprint
+  name: Blueprint - Yao Guai Hide Mantle
+  description: A crafting blueprint for a mantle made from yao guai hide.
+  parent: N14BlueprintBase
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - TribalHuntYaoguaiMantleRecipe

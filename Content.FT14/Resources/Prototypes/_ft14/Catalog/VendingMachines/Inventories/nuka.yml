@@ -1,0 +1,35 @@
+- type: vendingMachineInventory
+  id: NukaRadInventory
+  categories:
+  - name: vending-machine-category-all
+    icon:
+      entity: N14DrinkIrradiatedNukaColaBottleFull
+    startingInventory:
+      N14DrinkIrradiatedNukaColaBottleFull: 8
+
+- type: vendingMachineInventory
+  id: NukaInventoryOld
+  categories:
+  - name: vending-machine-category-all
+    icon:
+      entity: N14DrinkNukaColaBottleFull
+    startingInventory:
+      N14DrinkNukaColaBottleFull: 8
+
+- type: vendingMachineInventory
+  id: NukaInventory
+  categories:
+  - name: vending-machine-category-all
+    icon:
+      entity: N14DrinkNukaCola
+    startingInventory:
+      N14DrinkNukaCola: 6
+      N14DrinkNukaColaCherry: 4
+      N14DrinkNukaColaGrape: 3
+      N14DrinkNukaColaOrange: 3
+      N14DrinkNukaColaQuantum: 2
+      N14DrinkNukaColaQuartz: 2
+      N14DrinkNukaColaVictory: 2
+      N14DrinkNukaColaWild: 2
+
+# higher number higher chances (also maximum amount)

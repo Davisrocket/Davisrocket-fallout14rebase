@@ -1,0 +1,51 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Consumable/Drinks/drinks-cartons.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: DrinkCartonVisualsOpenable
+  abstract: true
+  components:
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.OpenableVisuals.Opened:
+        enum.OpenableVisuals.Layer:
+          True: {state: "icon_open"}
+          False: {state: "icon"}
+  - type: Sprite
+    layers:
+      - state: icon
+        map: ["enum.OpenableVisuals.Layer"]
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: [DrinkCartonVisualsOpenable, DrinkCartonBaseFull]
+  id: DrinkMilkCartonMini
+  name: mini milk
+  description: An opaque white liquid produced by the mammary glands of mammals.
+  components:
+  - type: Solution
+    solution:
+        maxVol: 25
+        reagents:
+        - ReagentId: Milk
+          Quantity: 25
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Drinks/milkmini_ee.rsi
+    state: icon
+
+- type: entity
+  parent: [DrinkCartonVisualsOpenable, DrinkCartonBaseFull]
+  id: DrinkMilkCartonMiniChocolate
+  name: mini choco milk
+  description: A milk drink flavored with chocolate.
+  components:
+  - type: Solution
+    solution:
+        maxVol: 25
+        reagents:
+        - ReagentId: MilkChoco
+          Quantity: 25
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Drinks/milkminichoco_ee.rsi
+    state: icon

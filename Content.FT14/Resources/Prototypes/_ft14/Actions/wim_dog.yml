@@ -1,0 +1,20 @@
+- type: entity
+  id: ActionWimDogTranslator
+  name: Share Dog Understanding
+  description: Let someone understand Dog for the rest of the round. Has three uses.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: LimitedCharges
+    maxCharges: 3
+  - type: Action
+  - type: Sprite
+    layers:
+    - texture: _ft14/Interface/Emotes/bark.png
+      map: [enum.ActionVisuals.Icon]
+  - type: EntityTargetAction
+    canTargetSelf: false
+    event: !type:WimDogTranslatorActionEvent
+  - type: TargetAction
+    range: 2
+    checkCanAccess: false
+  parent: BaseAction

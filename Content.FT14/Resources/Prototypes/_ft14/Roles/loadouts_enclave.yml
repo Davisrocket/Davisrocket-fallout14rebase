@@ -1,0 +1,15 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   - type: loadout
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     id: MisfitsLoadoutEnclaveReformerHellfirePowerArmor
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     dummyEntity: N14ClothingOuterPowerArmorAdvanced2Hellfire
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     effects:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - !type:PointsCostLoadoutEffect
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):         cost: 1
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - !type:F14JobLoadoutEffect
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):         jobs:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):           - EnclaveReformer
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   - type: f14LoadoutGear
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     id: MisfitsLoadoutEnclaveReformerHellfirePowerArmor
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     items:
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):       - N14ClothingOuterPowerArmorAdvanced2Hellfire
+# #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     exclusive: true

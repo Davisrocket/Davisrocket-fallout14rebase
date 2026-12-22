@@ -1,0 +1,189 @@
+- type: blessing
+  id: Suffering
+  name: blessing-name-suffering
+  chant: blessing-chant-suffering
+  action: MisfitsActionBlessingSuffering
+  castTime: 10
+  duration: 600
+  range: 4
+  critThresholdBonus: 0.15
+  alert: MisfitsBlessingSuffering
+
+- type: blessing
+  id: Purification
+  name: blessing-name-purification
+  chant: blessing-chant-purification
+  action: MisfitsActionBlessingPurification
+  castTime: 2
+  duration: 20
+  healPerSecond:
+    Radiation: 1
+    Poison: 1
+  alert: MisfitsBlessingPurification
+
+- type: blessing
+  id: Solomon
+  name: blessing-name-solomon
+  chant: blessing-chant-solomon
+  action: MisfitsActionBlessingSolomon
+  castTime: 4
+  duration: 600
+  specialStat: Intelligence
+  specialModifier: 2
+  alert: MisfitsBlessingSolomon
+
+- type: blessing
+  id: Watchman
+  name: blessing-name-watchman
+  chant: blessing-chant-watchman
+  action: MisfitsActionBlessingWatchman
+  castTime: 3
+  duration: 600
+  specialStat: Perception
+  specialModifier: 2
+  alert: MisfitsBlessingWatchman
+
+- type: entity
+  id: MisfitsActionBlessingSuffering
+  name: Blessing of Suffering
+  description: Pray aloud over everyone around you. They can take more punishment before they fall.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 900
+    itemIconStyle: NoItem
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Misc/BlessingBooks/suffering.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:BlessingActionEvent
+      blessing: Suffering
+
+  parent: BaseAction
+
+- type: entity
+  id: MisfitsActionBlessingPurification
+  name: Blessing of Purification
+  description: Pray over someone next to you, cleansing radiation and poison from their body.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 30
+    itemIconStyle: NoItem
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Misc/BlessingBooks/purification.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: EntityTargetAction
+    canTargetSelf: false
+    whitelist:
+      components:
+      - MobState
+    event: !type:BlessingTargetActionEvent
+      blessing: Purification
+
+  - type: TargetAction
+    range: 1.5
+  parent: BaseAction
+
+- type: entity
+  id: MisfitsActionBlessingSolomon
+  name: Blessing of Solomon
+  description: Pray over someone next to you, sharpening their mind.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 60
+    itemIconStyle: NoItem
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Misc/BlessingBooks/solomon.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: EntityTargetAction
+    canTargetSelf: false
+    whitelist:
+      components:
+      - MobState
+    event: !type:BlessingTargetActionEvent
+      blessing: Solomon
+
+  - type: TargetAction
+    range: 1.5
+  parent: BaseAction
+
+- type: entity
+  id: MisfitsActionBlessingWatchman
+  name: Blessing of the Watchman
+  description: Pray over someone next to you, opening their eyes.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 120
+    itemIconStyle: NoItem
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Misc/BlessingBooks/watchman.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: EntityTargetAction
+    canTargetSelf: false
+    whitelist:
+      components:
+      - MobState
+    event: !type:BlessingTargetActionEvent
+      blessing: Watchman
+
+  - type: TargetAction
+    range: 1.5
+  parent: BaseAction
+
+- type: speechVerb
+  id: MisfitsNewCanaanPrayer
+  name: chat-speech-verb-name-new-canaan-prayer
+  speechVerbStrings:
+  - chat-speech-verb-new-canaan-prayer
+  bold: true
+  fontSize: 18
+
+- type: alertCategory
+  id: MisfitsBlessing
+
+- type: alert
+  id: MisfitsBlessingSuffering
+  category: MisfitsBlessing
+  icons:
+  - sprite: /Textures/_ft14/Objects/Misc/BlessingBooks/suffering.rsi
+    state: icon
+  name: alerts-blessing-suffering-name
+  description: alerts-blessing-suffering-desc
+
+- type: alert
+  id: MisfitsBlessingPurification
+  category: MisfitsBlessing
+  icons:
+  - sprite: /Textures/_ft14/Objects/Misc/BlessingBooks/purification.rsi
+    state: icon
+  name: alerts-blessing-purification-name
+  description: alerts-blessing-purification-desc
+
+- type: alert
+  id: MisfitsBlessingSolomon
+  category: MisfitsBlessing
+  icons:
+  - sprite: /Textures/_ft14/Objects/Misc/BlessingBooks/solomon.rsi
+    state: icon
+  name: alerts-blessing-solomon-name
+  description: alerts-blessing-solomon-desc
+
+- type: alert
+  id: MisfitsBlessingWatchman
+  category: MisfitsBlessing
+  icons:
+  - sprite: /Textures/_ft14/Objects/Misc/BlessingBooks/watchman.rsi
+    state: icon
+  name: alerts-blessing-watchman-name
+  description: alerts-blessing-watchman-desc

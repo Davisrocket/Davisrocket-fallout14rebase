@@ -1,0 +1,71 @@
+# #Misfits Add - NCR Heavy Trooper job: T4.5 heavy weapons specialist between Specialist and Sergeant.
+# Armed with the standard minigun and salvaged NCR T-45 power armor. # #Misfits Tweak - downgraded from Avenger to standard minigun
+# 25% innate speed penalty from the armor frame; no servo-lock if armor breaks.
+
+- type: job
+  id: NCRHeavyTrooper
+  tier: NCRANCO # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  weight: 45 # between Specialist (41) and Sergeant (50)
+  showBorder: false # #Misfits Tweak - Heavy Trooper Lead starts the heavy-trooper block
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-ncr-heavy-trooper
+  overwatchCategory: OverwatchNcrEnlisted
+  description: job-description-ncr-heavy-trooper
+  playTimeTracker: NCRHeavyTrooper
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # #Misfits Add - T4.5 faction timelock (14h NCR)
+    department: NCR
+    time: 14h
+  - !type:RoleTimeRequirement
+    role: NCRWeaponSpecialist
+    time: 4h
+  startingGear: NCRHeavyTrooperGear
+  icon: "JobIconNcrSpec" # closest fitting icon: specialist tier
+  supervisors: job-supervisors-ncr-sergeant
+  alwaysUseSpawner: true
+  access:
+  - NCR
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - NCR
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinNCRPrivate}
+    - {pin: ClothingNeckPinNCRPrivate1st, hours: 20}
+    - {pin: ClothingNeckPinNCRSpecialist, hours: 40}
+    - {pin: ClothingNeckPinNCRCorporal, hours: 60}
+
+- type: startingGear
+  id: NCRHeavyTrooperGear
+  equipment:
+    wallet: N14Wallet
+    ears: N14ClothingHeadsetNCR               # NCR radio earpiece
+    back: N14ClothingBackpackNCR                 # #Misfits Fix - Minigun moved to pocket1 so custom backpack selection no longer overwrites it
+    jumpsuit: N14ClothingOfficerUniformNCRDesert  # standard NCR officer uniform under the suit
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: MisfitsNCRHeavyTrooperSalvagedPowerArmorT45
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own boots and the old ones blocked that slot
+    belt: ClothingBeltNCR
+    pocket1: NCRHeavyTrooperLoadoutKits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away
+    pocket2: RadioHandheld
+    id: N14IDNCRDogtagWS                      # Specialist-tier dogtag
+  innerClothingSkirt: N14ClothingOfficerUniformNCRDesert
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage: # gave them plastic box with shite in it
+    back:
+    - N14BoxPlasticFilledMilitaryNCR
+
+- type: playTimeTracker
+  id: NCRHeavyTrooper

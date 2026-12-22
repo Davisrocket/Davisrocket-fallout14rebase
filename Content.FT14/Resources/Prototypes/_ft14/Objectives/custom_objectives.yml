@@ -1,0 +1,134 @@
+# #Misfits Add - Custom objective placeholder prototype for the Loremaster admin tab.
+# Title and description are overridden server-side from admin input (LoreMasterSystem).
+# The icon is a generic folder sprite; the entity name/description set in YAML act as fallbacks only.
+# unique: false — an admin may issue multiple standing orders to the same member.
+# #Cythisiax Edited - the issuer used to be set from code (ObjectiveComponent.Issuer is Access-restricted on Wizden), so
+# each faction now has its own prototype below with the issuer baked in; LoreMasterSystem picks by faction id.
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseObjective
+  id: LoreMasterCustomObjective
+  name: Custom Order
+  description: A special order has been issued.
+  components:
+  - type: Objective
+    # Generic briefcase icon — neutral, fits an "admin order" aesthetic.
+    icon:
+      sprite: Objects/Misc/folders.rsi
+      state: folder-white
+    difficulty: 0.0
+    # Per-faction prototypes below override the issuer; Unknown is the fallback.
+    issuer: Unknown
+    unique: false  # Admins can issue multiple distinct custom orders.
+  - type: CustomObjective
+
+# #Cythisiax Added - per-faction issuers and custom orders (the NCR Rangers share the NCR one)
+
+- type: objectiveIssuer
+  id: LoreNCR
+  name: objective-issuer-loremaster-ncr
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: LoreMasterCustomObjective
+  id: LoreMasterCustomObjectiveNCR
+  components:
+  - type: Objective
+    issuer: LoreNCR
+
+- type: objectiveIssuer
+  id: LoreBrotherhoodOfSteel
+  name: objective-issuer-loremaster-brotherhoodofsteel
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: LoreMasterCustomObjective
+  id: LoreMasterCustomObjectiveBrotherhoodOfSteel
+  components:
+  - type: Objective
+    issuer: LoreBrotherhoodOfSteel
+
+- type: objectiveIssuer
+  id: LoreCaesarLegion
+  name: objective-issuer-loremaster-caesarlegion
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: LoreMasterCustomObjective
+  id: LoreMasterCustomObjectiveCaesarLegion
+  components:
+  - type: Objective
+    issuer: LoreCaesarLegion
+
+- type: objectiveIssuer
+  id: LoreVault
+  name: objective-issuer-loremaster-vault
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: LoreMasterCustomObjective
+  id: LoreMasterCustomObjectiveVault
+  components:
+  - type: Objective
+    issuer: LoreVault
+
+- type: objectiveIssuer
+  id: LoreTownsfolk
+  name: objective-issuer-loremaster-townsfolk
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: LoreMasterCustomObjective
+  id: LoreMasterCustomObjectiveTownsfolk
+  components:
+  - type: Objective
+    issuer: LoreTownsfolk
+
+- type: objectiveIssuer
+  id: LorePlayerRobot
+  name: objective-issuer-loremaster-playerrobot
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: LoreMasterCustomObjective
+  id: LoreMasterCustomObjectivePlayerRobot
+  components:
+  - type: Objective
+    issuer: LorePlayerRobot
+
+- type: objectiveIssuer
+  id: LorePlayerSuperMutant
+  name: objective-issuer-loremaster-playersupermutant
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: LoreMasterCustomObjective
+  id: LoreMasterCustomObjectivePlayerSuperMutant
+  components:
+  - type: Objective
+    issuer: LorePlayerSuperMutant
+
+- type: objectiveIssuer
+  id: LorePlayerRaider
+  name: objective-issuer-loremaster-playerraider
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: LoreMasterCustomObjective
+  id: LoreMasterCustomObjectivePlayerRaider
+  components:
+  - type: Objective
+    issuer: LorePlayerRaider
+
+- type: objectiveIssuer
+  id: LoreEnclave
+  name: objective-issuer-loremaster-enclave
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: LoreMasterCustomObjective
+  id: LoreMasterCustomObjectiveEnclave
+  components:
+  - type: Objective
+    issuer: LoreEnclave

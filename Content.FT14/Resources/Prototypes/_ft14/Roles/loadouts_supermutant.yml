@@ -1,0 +1,831 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantGladiatorLoincloth
+    dummyEntity: ClothingSuperMutantGladiatorLoincloth
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantGladiatorLoincloth
+    items:
+      - ClothingSuperMutantGladiatorLoincloth
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: ClothingSuperMutantSkullHelmetTribal
+    dummyEntity: ClothingSuperMutantSkullHelmetTribal
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: ClothingSuperMutantSkullHelmetTribal
+    items:
+      - ClothingSuperMutantSkullHelmetTribal
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: ClothingSuperMutantTribalGloves
+    dummyEntity: ClothingSuperMutantTribalGloves
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: ClothingSuperMutantTribalGloves
+    items:
+      - ClothingSuperMutantTribalGloves
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: ClothingSuperMutantZootSuit
+    dummyEntity: ClothingSuperMutantZootSuit
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: ClothingSuperMutantZootSuit
+    items:
+      - ClothingSuperMutantZootSuit
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: ClothingSuperMutantZootHat
+    dummyEntity: ClothingSuperMutantZootHat
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: ClothingSuperMutantZootHat
+    items:
+      - ClothingSuperMutantZootHat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: ClothingSuperMutantZootBoot
+    dummyEntity: ClothingSuperMutantZootBoot
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: ClothingSuperMutantZootBoot
+    items:
+      - ClothingSuperMutantZootBoot
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantLeatherBoots
+    dummyEntity: ClothingSuperMutantLeatherBoots
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantLeatherBoots
+    items:
+      - ClothingSuperMutantLeatherBoots
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantVaultSuit
+    dummyEntity: ClothingSuperMutantVaultSuit
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantVaultSuit
+    items:
+      - ClothingSuperMutantVaultSuit
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantTribalLoincloth
+    dummyEntity: ClothingSuperMutantTribalLoincloth
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantTribalLoincloth
+    items:
+      - ClothingSuperMutantTribalLoincloth
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantGladiatorArmor
+    dummyEntity: ClothingSuperMutantGladiatorArmor
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantGladiatorArmor
+    items:
+      - ClothingSuperMutantGladiatorArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantRangerArmor
+    dummyEntity: ClothingSuperMutantRangerArmor
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantRanger
+          - SuperMutantNCRRanger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantRangerArmor
+    items:
+      - ClothingSuperMutantRangerArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantCustomizedCombatArmor
+    dummyEntity: ClothingSuperMutantCustomizedCombatArmor
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantRanger
+          - SuperMutantNCRRanger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantCustomizedCombatArmor
+    items:
+      - ClothingSuperMutantCustomizedCombatArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantCustomDuster
+    dummyEntity: ClothingSuperMutantCustomDuster
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantRanger
+          - SuperMutantNCRRanger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantCustomDuster
+    items:
+      - ClothingSuperMutantCustomDuster
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantRangerGasmaskAlt
+    dummyEntity: ClothingSuperMutantRangerGasmaskAlt
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantRanger
+          - SuperMutantNCRRanger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantRangerGasmaskAlt
+    items:
+      - ClothingSuperMutantRangerGasmaskAlt
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantRangerHatAlt
+    dummyEntity: ClothingSuperMutantRangerHatAlt
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantRanger
+          - SuperMutantNCRRanger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantRangerHatAlt
+    items:
+      - ClothingSuperMutantRangerHatAlt
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantTrooperArmor
+    dummyEntity: ClothingSuperMutantTrooperArmor
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantTrooper
+          - SuperMutantNCRTrooper
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantTrooperArmor
+    items:
+      - ClothingSuperMutantTrooperArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantOutfitC
+    dummyEntity: ClothingSuperMutantOutfitC
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantOutfitC
+    items:
+      - ClothingSuperMutantOutfitC
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantGladiatorBoots
+    dummyEntity: ClothingSuperMutantGladiatorBoots
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantGladiatorBoots
+    items:
+      - ClothingSuperMutantGladiatorBoots
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantGladiatorHelmet
+    dummyEntity: ClothingSuperMutantGladiatorHelmet
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantGladiatorHelmet
+    items:
+      - ClothingSuperMutantGladiatorHelmet
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantNeckGuard
+    dummyEntity: ClothingSuperMutantNeck
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantNeckGuard
+    items:
+      - ClothingSuperMutantNeck
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantNeckTrinket
+    dummyEntity: ClothingSuperMutantNeckTrinket
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantNeckTrinket
+    items:
+      - ClothingSuperMutantNeckTrinket
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantNeckCapeTribal
+    dummyEntity: ClothingSuperMutantNeckCapeTribal
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantNeckCapeTribal
+    items:
+      - ClothingSuperMutantNeckCapeTribal
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantScavengedGloves
+    dummyEntity: ClothingSuperMutantScavengedGloves
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantScavengedGloves
+    items:
+      - ClothingSuperMutantScavengedGloves
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantBlackGloves
+    dummyEntity: SupermutantBlackGloves
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantBlackGloves
+    items:
+      - SupermutantBlackGloves
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantScavengedArmor
+    dummyEntity: ClothingSuperMutantScavengedArmor
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantScavengedArmor
+    items:
+      - ClothingSuperMutantScavengedArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantScavengedHelmet
+    dummyEntity: ClothingSuperMutantScavengedHelmet
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantScavengedHelmet
+    items:
+      - ClothingSuperMutantScavengedHelmet
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantScavengedBoots
+    dummyEntity: ClothingSuperMutantScavengedBoots
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantScavengedBoots
+    items:
+      - ClothingSuperMutantScavengedBoots
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantJumpsuit
+    dummyEntity: ClothingSuperMutantJumpsuit
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantJumpsuit
+    items:
+      - ClothingSuperMutantJumpsuit
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantOuterClothing
+    dummyEntity: ClothingSuperMutantOuterClothing
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantOuterClothing
+    items:
+      - ClothingSuperMutantOuterClothing
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantGloves
+    dummyEntity: ClothingSuperMutantGloves
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantGloves
+    items:
+      - ClothingSuperMutantGloves
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantShoes
+    dummyEntity: ClothingSuperMutantShoes
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantShoes
+    items:
+      - ClothingSuperMutantShoes
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantHead
+    dummyEntity: ClothingSuperMutantHead
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantHead
+    items:
+      - ClothingSuperMutantHead
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantMask
+    dummyEntity: ClothingSuperMutantMask
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutant
+          - Nightkin
+          - SuperMutantGladiator
+          - SuperMutantRanger
+          - SuperMutantTrooper
+          - SuperMutantNCRRanger
+          - SuperMutantNCRTrooper
+          - SuperMutantTribal
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantMask
+    items:
+      - ClothingSuperMutantMask
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantRangerShirt
+    dummyEntity: ClothingSuperMutantRangerShirt
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantRanger
+          - SuperMutantNCRRanger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantRangerShirt
+    items:
+      - ClothingSuperMutantRangerShirt
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantRangerHat
+    dummyEntity: ClothingSuperMutantRangerHat
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantRanger
+          - SuperMutantNCRRanger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantRangerHat
+    items:
+      - ClothingSuperMutantRangerHat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantRangerHelmet
+    dummyEntity: ClothingSuperMutantRangerHelmet
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantRanger
+          - SuperMutantNCRRanger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantRangerHelmet
+    items:
+      - ClothingSuperMutantRangerHelmet
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantRangerGasmask
+    dummyEntity: ClothingSuperRangerGasmask
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantRanger
+          - SuperMutantNCRRanger
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantRangerGasmask
+    items:
+      - ClothingSuperRangerGasmask
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantTrooperHelmet
+    dummyEntity: ClothingSuperMutantTrooperHelmet
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantTrooper
+          - SuperMutantNCRTrooper
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantTrooperHelmet
+    items:
+      - ClothingSuperMutantTrooperHelmet
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantLabcoat
+    dummyEntity: ClothingSuperMutantLabcoat
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantLabcoat
+    items:
+      - ClothingSuperMutantLabcoat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantArmoredLabcoat
+    dummyEntity: MisfitsFOTASuperMutantArmoredLabcoat
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantArmoredLabcoat
+    items:
+      - MisfitsFOTASuperMutantArmoredLabcoat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantSterileMask
+    dummyEntity: ClothingSuperMutantSterileMask
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantSterileMask
+    items:
+      - ClothingSuperMutantSterileMask
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantDoctorBeret
+    dummyEntity: ClothingSuperMutantDoctorBeret
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantDoctorBeret
+    items:
+      - ClothingSuperMutantDoctorBeret
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutSuperMutantFollowerGloves
+    dummyEntity: SupermutantFollowerGloves
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - SuperMutantFollowerDoctor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutSuperMutantFollowerGloves
+    items:
+      - SupermutantFollowerGloves
+    exclusive: true
+    customColorTint: true

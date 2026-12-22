@@ -1,0 +1,106 @@
+- type: entity
+  id: N14Airlock
+  parent: Airlock
+  name: bunker door
+  description: It opens, it closes, it might crush you, and there might be only radiation and monsters behind it. Has to be manually activated.
+  abstract: true
+  components:
+  - type: Door
+    bumpOpen: false
+    crushDamage:
+      types:
+        Blunt: 30 #if the 2 ton vault door breaking every bone in your body doesn't kill you, the suffocation will
+    openSound:
+      path: /Audio/Machines/airlock_ext_open.ogg
+    closeSound:
+      path: /Audio/Machines/airlock_ext_close.ogg
+    denySound:
+      path: /Audio/Machines/airlock_deny.ogg
+  # #Cythisiax Added - keep Fallout bunker and vault doors on their own RSI overlays instead of Wizden airlock-effects.rsi
+  - type: Airlock
+    openUnlitVisible: false
+  - type: Sprite
+    layers:
+    - state: closed
+      map: ["enum.DoorVisualLayers.Base"]
+    - state: closed_unlit
+      shader: unshaded
+      map: ["enum.DoorVisualLayers.BaseUnlit"]
+      visible: true
+    - state: welded
+      map: ["enum.WeldableLayers.BaseWelded"]
+    - state: bolted_unlit
+      shader: unshaded
+      map: ["enum.DoorVisualLayers.BaseBolted"]
+    - state: emergency_unlit
+      shader: unshaded
+      map: ["enum.DoorVisualLayers.BaseEmergencyAccess"]
+    - state: panel_open
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+    - state: electrified_ai
+      sprite: Interface/Misc/ai_hud.rsi
+      shader: unshaded
+      visible: false
+      map: ["enum.ElectrifiedLayers.HUD"]
+    - state: electrified
+      sprite: Effects/electricity.rsi
+      shader: unshaded
+      visible: false
+      map: ["enum.ElectrifiedLayers.Sparks"]
+    - state: sparks
+      sprite: Structures/Doors/Airlocks/Effects/airlock-effects.rsi
+      map: ["enum.DoorVisualLayers.BaseEmagging"]
+      shader: unshaded
+      visible: false
+
+- type: entity
+  parent: N14Airlock
+  id: N14DoorBunkerVault
+  suffix: Vault
+  components:
+  - type: Door
+    bumpOpen: false
+    crushDamage:
+      types:
+        Blunt: 80 #if the 2 ton vault door breaking every bone in your body doesn't kill you, the suffocation will
+  - type: Sprite
+    sprite: _ft14/Structures/Doors/FalloutDoors/vaultdoor.rsi
+
+- type: entity
+  parent: N14Airlock
+  id: N14DoorBunker
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Doors/FalloutDoors/bunkerdoor.rsi
+  - type: Construction
+    graph: N14DoorBunker
+    node: bunker
+    containers:
+    - board
+
+- type: entity
+  parent: N14Airlock
+  id: N14DoorBunkerGlass
+  components:
+  - type: Door
+    occludes: false
+  - type: Occluder
+    enabled: false
+  - type: Sprite
+    sprite: _ft14/Structures/Doors/FalloutDoors/glassbunkerdoor.rsi
+  - type: Construction
+    graph: N14DoorBunker
+    node: glassBunker
+    containers:
+    - board
+
+- type: entity
+  parent: AirlockAssembly
+  id: N14DoorBunkerAssembly
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Doors/FalloutDoors/bunkerdoor.rsi
+    state: closed
+  - type: Construction
+    graph: N14DoorBunker
+    node: n14assembly

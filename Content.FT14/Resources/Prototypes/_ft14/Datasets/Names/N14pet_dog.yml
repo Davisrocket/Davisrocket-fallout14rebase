@@ -1,0 +1,8 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Datasets/Names/N14pet_dog.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: localizedDataset
+  id: names_N14pet_dog
+  values:
+    prefix: f14-dataset-names-n14pet-dog-
+    count: 28

@@ -1,0 +1,21 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Eyes/misc.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: [ClothingEyesEyepatch, BaseFoldable]
+  id: ClothingEyesEyepatchColor
+  name: eyepatch
+  description: Yarr.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Eyes/Misc/eyepatch_color.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Eyes/Misc/eyepatch_color.rsi
+  - type: EyeProtection
+    protectionTime: 5
+  - type: Foldable
+    canFoldInsideContainer: true
+    unfoldVerbText: fold-flip-verb
+    foldVerbText: fold-flip-verb
+  - type: FoldableClothing
+    foldedEquippedPrefix: flipped

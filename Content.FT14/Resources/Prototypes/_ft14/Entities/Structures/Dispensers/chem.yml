@@ -1,0 +1,27 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Dispensers/chem.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+# #Cythisiax Edited - Wizden dispensers hold jugs filled by EntityTableContainerFill, not an inventory pack:
+# the fork's ChemDispenserReducedInventory jugs are the fill now.
+
+- type: entity
+  id: ChemDispenserReduced
+  name: chemical dispenser
+  suffix: Filled, Reduced
+  parent: ChemDispenserEmpty
+  description: An industrial grade chemical dispenser.
+  components:
+  - type: ReagentDispenser
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: JugCarbon
+        - id: JugChlorine
+        - id: JugFluorine
+        - id: JugIodine
+        - id: JugLithium
+        - id: JugMercury
+        - id: JugNitrogen
+        - id: JugPotassium
+        - id: JugRadium
+        - id: JugSodium

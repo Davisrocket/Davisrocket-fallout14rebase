@@ -1,0 +1,457 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/OuterClothing/armor.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14ClothingOuterNCRCombatArmor
+  id: N14ClothingOuterRangerRedwood
+  name: ranger patrol armor set "Redwood"
+  description: A modified version of patrol combat armor with a dark brown leather jacket worn over it. Used by NCR rangers patrolling dense regions and mountain passes of California. The set provides good protection without restricting movement.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/RangerJacketArmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/RangerJacketArmor.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+        Heat: 0.7
+    priceMultiplier: 0.6
+  - type: ExplosionResistance
+    damageCoefficient: 0.7
+
+- type: entity
+  parent: N14ClothingOuterNCRCombatArmor
+  id: N14ClothingOuterRangerArmorOld
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/RangerStandartArmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/RangerStandartArmor.rsi
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterLegionnaireVexillariusArmor
+  name: vexillarius armor
+  description: "Reinforced armor worn by the Legion's Vexillarius standard bearer."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/vexillariusarmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/vexillariusarmor.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.05 # basically the same as veteran
+    sprintModifier: 1.05
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.75
+        Slash: 0.75
+        Piercing: 0.70
+        Heat: 0.75 #metal does not offer any extra protection against heat.
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: N14ClothingOuterMarsCultRobes
+  name: Cult of Mars armored robes
+  description: red robes worn by lower ranks among the cult of Mars, with forged armored plates over top.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/CaesarLegion/armoredrobes.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/CaesarLegion/armoredrobes.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.10
+    sprintModifier: 1.10
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.75
+        Slash: 0.75
+        Piercing: 0.75
+        Heat: 0.65 # yeah boo hoo the priestess of the fire god is resistant to fire
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: N14ClothingOuterPriestessMarsArmor
+  name: Priestess of Mars' armored robes
+  description: Armored robes, made with special care and skill, worn by the rankining Priestess of a Castrum, the pulsating cage of fire is said to contain a small piece of Mars' divide power.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/CaesarLegion/priestessarmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/CaesarLegion/priestessarmor.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.05
+    sprintModifier: 1.05
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.65
+        Slash: 0.65
+        Piercing: 0.65 #pom is meant to be at the level of a vet decanus, dont @ me
+        Heat: 0.55 # yeah boo hoo the priestess of the fire god is resistant to fire
+  - type: ExplosionResistance
+    damageCoefficient: 0.7
+
+- type: entity
+  parent: N14ClothingOuterLegionnairePraetorianArmor
+  id: N14ClothingOuterLegionnaireOptioArmor
+  name: Optio armor
+  description: A set of armor worn by a Legion Optio, modeled after the armor of the praetorian guard
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/oratorarmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/oratorarmor.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.05 #A little faster than the previous recon
+    sprintModifier: 1.05
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.60
+        Slash: 0.60
+        Piercing: 0.60 # wah wah, second in command should have good armor
+        Heat: 0.65
+  - type: ExplosionResistance
+    damageCoefficient: 0.82
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterLegionnairePraetorianArmor
+  name: praetorian armor
+  description: Set of armor worn by the Legion's praetorian guards, charged to defend the augustus.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/oratorarmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/oratorarmor.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.05 #A little faster than the previous recon
+    sprintModifier: 1.05
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.55 # buffed this up since its going to be admeme armor for legion praetorian bodyguards, shouldnt be obtainable normally
+        Slash: 0.55
+        Piercing: 0.55
+        Heat: 0.60
+  - type: ExplosionResistance
+    damageCoefficient: 0.82
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterLegionnaireVeteranArmor
+  name: armor of a legionnaire-veteran
+  description: "Good armor for combat, does not slow down the wearer and makes it easy to maneuver."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanprimearmorV2.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanprimearmorV2.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.05
+    sprintModifier: 1.05
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.7
+        Slash: 0.7
+        Piercing: 0.7
+        Heat: 0.75 #Legion weak to heat type damage
+  - type: ExplosionResistance
+    damageCoefficient: 0.8
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterLegionnaireRecruitArmor
+  name: light legionnaire armor
+  description: "Not very reliable, but very light legionnaire armor."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanrecruitarmorV2.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanrecruitarmorV2.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.10
+    sprintModifier: 1.10 # the little ones can enjoy the game too.
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85 # 10% is worse than some COATS btw. just want you to know that. gave them 15% -Bill
+        Heat: 0.9 # Legion is weak to heat
+  - type: ExplosionResistance
+    damageCoefficient: 0.95
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterLegateArmor
+  name: legate armor
+  description: "Armor with truly good protection, for important people."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/legatearmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/legatearmor.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.2
+        Slash: 0.2
+        Piercing: 0.2
+        Heat: 0.2
+  - type: ExplosionResistance
+    damageCoefficient: 0.3
+#  - type: ClothingSpecialModifier
+#    strengthModifier: 10
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingLegionReconArmor
+  name: light reconnaissance armor
+  description: "Incredibly light armor with not the best protection, but you feel faster."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/lightreconnaissancearmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/lightreconnaissancearmor.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.15 #A little faster than the previous recon
+    sprintModifier: 1.15
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.85
+        Piercing: 0.85 #20% was a bit too good for what it provided
+        Heat: 0.90 # weak to heat
+  - type: ExplosionResistance
+    damageCoefficient: 0.85
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterDeanLegionnairePrimeArmor
+  name: heavy legionary armor
+  description: "Though this heavy plate offers no added mobility, it stands as the Forgemaster's most protective suit of armor."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanprimearmorV2.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanprimearmorV2.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.70
+        Slash: 0.70
+        Piercing: 0.60 # prime is slightly above "recruit" so here is 5% extra resist. sprite does literally have more metal on it.
+        Heat: 0.70 # worse on heat
+  - type: ExplosionResistance
+    damageCoefficient: 0.65
+#  - type: ClothingSpecialModifier
+#    strengthModifier: 2
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterLegionnaireExplorerArmor
+  name: explorer armor
+  description: "Light layered armor worn by Legion scouts and explorers."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/explorerarmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/explorerarmor.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.10
+    sprintModifier: 1.10
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.80
+        Slash: 0.80
+        Piercing: 0.75
+        Heat: 0.70 #made entirely of leather, so it should offer better heat prot. also gives legion an actual option for heat armor
+  - type: ExplosionResistance
+    damageCoefficient: 0.80
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterLegionnaireBaseArmor
+  name: legionnaire armor
+  description: "The most standard and common armor."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanveteranarmorV2.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanveteranarmorV2.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.05 #A little faster than the previous recon
+    sprintModifier: 1.05
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.80
+        Slash: 0.80
+        Piercing: 0.75 # 20 fucking %? no. dogshit. here is 25%. You get nothing else. -Bill
+        Heat: 0.85 #Legion is weak to heat
+  - type: ExplosionResistance
+    damageCoefficient: 0.85
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterLegionnaireReconnaissanceArmor
+  name: reconnaissance armor
+  description: "Good durable armor that does not burden movement."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/reconnaissancearmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/reconnaissancearmor.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.10
+    sprintModifier: 1.10
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.75
+        Slash: 0.75
+        Piercing: 0.75
+        Heat: 0.80
+  - type: ExplosionResistance
+    damageCoefficient: 0.85
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterDeanLegionnaireRecruitArmor
+  name: heavy legionary armor
+  description: "Heavier Legion armor for Decanii."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanrecruitarmorV2.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanrecruitarmorV2.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1.05 # made a little faster since its just worse than combat mk2, also fits the role of "small pack lead"
+    sprintModifier: 1.05
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.70
+        Slash: 0.70
+        Piercing: 0.65 # liquid dogshit but you're the bitch decani. -Bill
+        Heat: 0.70
+  - type: ExplosionResistance
+    damageCoefficient: 0.65 # Heavy leather absorbs blasts and acts as padding
+#  - type: ClothingSpecialModifier
+#    strengthModifier: 2
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterDeanLegionnaireVeteranArmor
+  #Misfits Change /Fix:/ corrected malformed component list indentation.
+  name: heavy legionary armor
+  description: "The heavy version of legionary armor slows down the wearer, but gives good protection from external threats."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanveteranarmorV2.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/deanveteranarmorV2.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 0.95 # This should not be straight worse than Prime. Many picked Prime over Veteran because of this.
+    sprintModifier: 0.95
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.60
+        Slash: 0.60
+        Piercing: 0.55 # Billy again. This shit is for veteran decani. 35% with 10% slow? you fuckin kidding me? buff to 45%.
+        Heat: 0.60 # legion should not have heat protection over Blunt/slash. >:(
+                   # BUT WHAT IF IT DID ANYWAY? -tytos
+  - type: ExplosionResistance
+    damageCoefficient: 0.65
+#  - type: ClothingSpecialModifier
+#    strengthModifier: 2
+
+#Misfits Add — Paladin-Slayer Centurion: specialised for engaging Brotherhood of Steel forces.
+# High laser/energy resistance from looted pre-war power armor polymer plating. Stats from SS13 Big-Iron (melee=35,bullet=50,laser=55,energy=35,bomb=35).
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterPaladinSlayerCenturionArmor
+  name: paladin-slayer centurion armor
+  description: Centurion armor salvaged and modified specifically for engaging Brotherhood of Steel forces — layered with pre-war polymer plating to resist energy weapons. The face plate has BOS cross etchings scored out with a knife.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/paladinslayercent.rsi  # #Misfits Add - RSI extracted from Big-Iron DMI
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/paladinslayercent.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1
+    sprintModifier: 1
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.45
+        Slash: 0.45
+        Piercing: 0.45
+        Heat: 0.45
+  - type: ExplosionResistance
+    damageCoefficient: 0.60
+  - type: StaminaResistance
+    damageCoefficient: 0.85
+
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterHeavyCenturionArmor
+  name: centurion heavy armor
+  description: "Heavy armor assembled from captured pieces of power armor of defeated enemies."
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/centurionheavyarmor.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/centurionheavyarmor.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1
+    sprintModifier: 1
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.45
+        Slash: 0.45
+        Piercing: 0.45
+        Heat: 0.45
+  - type: ExplosionResistance
+    damageCoefficient: 0.60
+  - type: StaminaResistance
+    damageCoefficient: 0.85
+- type: entity
+  parent: N14FalloutArmorBase
+  id: N14ClothingOuterRangerHunterCenturionArmor
+  name: ranger-hunter centurion armor
+  description: Centurion armor field-modified to engage New California Republic Rangers — heavy ballistic inserts and fire-retardant lining fill the gaps that standard armor leaves exposed. The wearer has clearly studied NCR Ranger tactics.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/rangerhuntercent.rsi  # #Misfits Add - RSI extracted from Big-Iron DMI
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/rangerhuntercent.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 1
+    sprintModifier: 1
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.45
+        Slash: 0.45
+        Piercing: 0.45
+        Heat: 0.45
+  - type: ExplosionResistance
+    damageCoefficient: 0.60
+  - type: StaminaResistance
+    damageCoefficient: 0.85

@@ -1,0 +1,8 @@
+- type: damageContainer
+  id: MisfitsC27ZAXNoExternalRepair
+  supportedGroups:
+  - Brute
+  supportedTypes:
+  - Heat
+  - Shock
+  - Caustic

@@ -1,0 +1,74 @@
+- type: job
+  id: NCRExecutiveOfficer
+  tier: NCRAOfficer # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideWithoutJobWhitelist: false
+  hideIfPlaytimeRequirementsNotMet: false
+  jobWhitelistBypassesRoleTimers: true
+  overrideConsoleVisibility: false
+  canBeAntag: true
+  name: job-name-ncr-executive-officer
+  overwatchCategory: OverwatchNcrOfficers
+  description: job-description-ncr-executive-officer
+  playTimeTracker: NCRExecutiveOfficer
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # T6 faction timelock (20h NCR)
+    department: NCR
+    time: 20h
+  - !type:RoleTimeRequirement
+    role: NCRSquadLeader
+    time: 8h
+  weight: 110
+  startingGear: NCRExecutiveOfficerGear
+  icon: "JobIconNcrLeader"
+  supervisors: job-supervisors-ncr-commander
+  requireAdminNotify: true
+  alwaysUseSpawner: true
+  access:
+  - NCR
+  - NCRSGT
+  - NCRMedic
+  - NCRLT
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - NCR
+      # #Misfits Add - command voice: bigger chat text
+    - type: SpeechFontOverride
+      fontSizeBonus: 4
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinNCRFirstLieutenant}
+    - {pin: ClothingNeckPinNCRCaptain, hours: 20}
+
+- type: startingGear
+  id: NCRExecutiveOfficerGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatNCRBeretOfficer
+    ears: MisfitsClothingHeadsetNCRCommand # #Misfits Change - junior officer: command net without the senior OSI key
+    back: N14ClothingBackpackNCR
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: N14ClothingOuterNCRDressJacket
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    pocket1: NCRLTloadoutkits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away
+    pocket2: RadioHandheld
+    id: N14IDNCRDogtagOfficer
+  innerClothingSkirt: N14ClothingOfficerUniformNCRDesert
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryNCR
+
+- type: playTimeTracker
+  id: NCRExecutiveOfficer

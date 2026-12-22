@@ -1,0 +1,666 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownMonocle
+    dummyEntity: ClothingEyesGlassesMonocle
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownMonocle
+    items:
+      - ClothingEyesGlassesMonocle
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownPipe
+    dummyEntity: SmokingPipeFilledTobacco
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownPipe
+    items:
+      - SmokingPipeFilledTobacco
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownTophat
+    dummyEntity: ClothingHeadHatTophat
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownTophat
+    items:
+      - ClothingHeadHatTophat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownBowlerHat
+    dummyEntity: ClothingHeadHatBowlerHat
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownBowlerHat
+    items:
+      - ClothingHeadHatBowlerHat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownFedoraBrown
+    dummyEntity: ClothingHeadHatFedoraBrown
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownFedoraBrown
+    items:
+      - ClothingHeadHatFedoraBrown
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownFedoraGrey
+    dummyEntity: ClothingHeadHatFedoraGrey
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownFedoraGrey
+    items:
+      - ClothingHeadHatFedoraGrey
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitAristocratic
+    dummyEntity: ClothingUniformJumpsuitSuitAristocratic
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitAristocratic
+    items:
+      - ClothingUniformJumpsuitSuitAristocratic
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitAristocraticTuxedo
+    dummyEntity: ClothingUniformJumpsuitSuitAristocraticTuxedo
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitAristocraticTuxedo
+    items:
+      - ClothingUniformJumpsuitSuitAristocraticTuxedo
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitRegal
+    dummyEntity: ClothingUniformJumpsuitSuitRegal
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitRegal
+    items:
+      - ClothingUniformJumpsuitSuitRegal
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitRegalTuxedo
+    dummyEntity: ClothingUniformJumpsuitSuitRegalTuxedo
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitRegalTuxedo
+    items:
+      - ClothingUniformJumpsuitSuitRegalTuxedo
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitStriped
+    dummyEntity: ClothingUniformJumpsuitSuitStriped
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitStriped
+    items:
+      - ClothingUniformJumpsuitSuitStriped
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitVictorianVest
+    dummyEntity: ClothingUniformJumpsuitSuitVictorianVest
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitVictorianVest
+    items:
+      - ClothingUniformJumpsuitSuitVictorianVest
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitVictorianRedVest
+    dummyEntity: ClothingUniformJumpsuitSuitVictorianRedVest
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitVictorianRedVest
+    items:
+      - ClothingUniformJumpsuitSuitVictorianRedVest
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitBlueBlazer
+    dummyEntity: ClothingUniformJumpsuitSuitBlueBlazer
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitBlueBlazer
+    items:
+      - ClothingUniformJumpsuitSuitBlueBlazer
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitRolledSleeves
+    dummyEntity: ClothingUniformJumpsuitSuitRolledSleeves
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitRolledSleeves
+    items:
+      - ClothingUniformJumpsuitSuitRolledSleeves
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSkirtSuitBlueBlazer
+    dummyEntity: ClothingUniformJumpskirtSuitBlueBlazer
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSkirtSuitBlueBlazer
+    items:
+      - ClothingUniformJumpskirtSuitBlueBlazer
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSkirtDressEvening
+    dummyEntity: ClothingUniformJumpskirtDressEvening
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSkirtDressEvening
+    items:
+      - ClothingUniformJumpskirtDressEvening
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSkirtDressVictorianBlack
+    dummyEntity: ClothingUniformJumpskirtDressVictorianBlack
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSkirtDressVictorianBlack
+    items:
+      - ClothingUniformJumpskirtDressVictorianBlack
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSkirtDressVictorianRed
+    dummyEntity: ClothingUniformJumpskirtDressVictorianRed
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSkirtDressVictorianRed
+    items:
+      - ClothingUniformJumpskirtDressVictorianRed
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSkirtDressLacyGown
+    dummyEntity: ClothingUniformJumpskirtDressLacyGown
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSkirtDressLacyGown
+    items:
+      - ClothingUniformJumpskirtDressLacyGown
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSkirtDressFormalRed
+    dummyEntity: ClothingUniformJumpskirtDressFormalRed
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSkirtDressFormalRed
+    items:
+      - ClothingUniformJumpskirtDressFormalRed
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSkirtDressBlackAndGold
+    dummyEntity: ClothingUniformJumpskirtDressBlackAndGold
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSkirtDressBlackAndGold
+    items:
+      - ClothingUniformJumpskirtDressBlackAndGold
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSkirtDressTea
+    dummyEntity: ClothingUniformJumpskirtDressTea
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSkirtDressTea
+    items:
+      - ClothingUniformJumpskirtDressTea
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSkirtDressLong
+    dummyEntity: ClothingUniformJumpskirtDressLong
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSkirtDressLong
+    items:
+      - ClothingUniformJumpskirtDressLong
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownSuitJacket
+    dummyEntity: ClothingOuterSuitJacket
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownSuitJacket
+    items:
+      - ClothingOuterSuitJacket
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownCoatVictorian
+    dummyEntity: ClothingOuterCoatVictorian
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownCoatVictorian
+    items:
+      - ClothingOuterCoatVictorian
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownCoatVictorianRed
+    dummyEntity: ClothingOuterCoatVictorianRed
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownCoatVictorianRed
+    items:
+      - ClothingOuterCoatVictorianRed
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownVest
+    dummyEntity: ClothingOuterVest
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+          - TownSheriff
+          - TownShopkeeper
+          - WastelandBartender
+          - WastelandChaplain
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownVest
+    items:
+      - ClothingOuterVest
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutTownRobesJudge
+    dummyEntity: ClothingOuterRobesJudge
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - TownMayor
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutTownRobesJudge
+    items:
+      - ClothingOuterRobesJudge
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutChaplainNunRobe
+    dummyEntity: ClothingOuterNunRobe
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - WastelandChaplain
+          - NewCanaanitePriest # #Cythisiax Added - allow New Canaanite members to pick religious robes at round start
+          - NewCanaaniteCitizen
+          - NewCanaaniteConvert
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutChaplainNunRobe
+    items:
+      - ClothingOuterNunRobe
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutChaplainHoodieChaplain
+    dummyEntity: ClothingOuterHoodieChaplain
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 1
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - WastelandChaplain
+          - NewCanaanitePriest # #Cythisiax Added - allow New Canaanite members to pick religious robes at round start
+          - NewCanaaniteCitizen
+          - NewCanaaniteConvert
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutChaplainHoodieChaplain
+    items:
+      - ClothingOuterHoodieChaplain
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutChaplainChaplain
+    dummyEntity: ClothingUniformJumpsuitChaplain
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - WastelandChaplain
+          - NewCanaanitePriest # #Cythisiax Added - allow New Canaanite members to pick religious robes at round start
+          - NewCanaaniteCitizen
+          - NewCanaaniteConvert
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutChaplainChaplain
+    items:
+      - ClothingUniformJumpsuitChaplain
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutChaplainSkirtChaplain
+    dummyEntity: ClothingUniformJumpskirtChaplain
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - WastelandChaplain
+          - NewCanaanitePriest # #Cythisiax Added - allow New Canaanite members to pick religious robes at round start
+          - NewCanaaniteCitizen
+          - NewCanaaniteConvert
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutChaplainSkirtChaplain
+    items:
+      - ClothingUniformJumpskirtChaplain
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutChaplainMonasticRobeDark
+    dummyEntity: ClothingUniformJumpsuitMonasticRobeDark
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - WastelandChaplain
+          - NewCanaanitePriest # #Cythisiax Added - allow New Canaanite members to pick religious robes at round start
+          - NewCanaaniteCitizen
+          - NewCanaaniteConvert
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutChaplainMonasticRobeDark
+    items:
+      - ClothingUniformJumpsuitMonasticRobeDark
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutChaplainMonasticRobeLight
+    dummyEntity: ClothingUniformJumpsuitMonasticRobeLight
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - WastelandChaplain
+          - NewCanaanitePriest # #Cythisiax Added - allow New Canaanite members to pick religious robes at round start
+          - NewCanaaniteCitizen
+          - NewCanaaniteConvert
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutChaplainMonasticRobeLight
+    items:
+      - ClothingUniformJumpsuitMonasticRobeLight
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutChaplainStoleChaplain
+    dummyEntity: ClothingNeckStoleChaplain
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - WastelandChaplain
+          - NewCanaanitePriest # #Cythisiax Added - allow New Canaanite members to pick religious robes at round start
+          - NewCanaaniteCitizen
+          - NewCanaaniteConvert
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutChaplainStoleChaplain
+    items:
+      - ClothingNeckStoleChaplain
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutChaplainChaplainHood
+    dummyEntity: ClothingHeadHatHoodChaplainHood
+    effects:
+      - !type:F14JobLoadoutEffect
+        jobs:
+          - WastelandChaplain
+          - NewCanaanitePriest # #Cythisiax Added - allow New Canaanite members to pick religious robes at round start
+          - NewCanaaniteCitizen
+          - NewCanaaniteConvert
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutChaplainChaplainHood
+    items:
+      - ClothingHeadHatHoodChaplainHood
+    exclusive: true
+    customColorTint: true

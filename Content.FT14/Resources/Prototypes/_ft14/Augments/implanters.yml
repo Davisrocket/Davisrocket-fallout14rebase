@@ -1,0 +1,38 @@
+# Misfits Augments — Implanter Syringes
+# Admin-spawn only. Each contains a pre-loaded augment implant.
+
+- type: entity
+  id: MisfitsRetractableBladesImplanter
+  name: Vault-Tec Retractable Blades Implanter
+  description: A single-use surgical syringe loaded with Vault-Tec retractable arm blades.
+  parent: BaseImplantOnlyImplanter
+  components:
+  - type: Implanter
+    implant: MisfitsRetractableBladesImplant
+
+- type: entity
+  id: MisfitsReflexBoosterImplanter
+  name: Vault-Tec Reflex Booster Implanter # #Cythisiax Fixed - Wizden entity names are plain text (ent-<id> keys are generated)
+  description: A single-use surgical syringe loaded with a Vault-Tec reflex booster implant.
+  parent: BaseImplantOnlyImplanter
+  components:
+  - type: Implanter
+    implant: MisfitsReflexBoosterImplant
+
+- type: entity
+  id: MisfitsTargetingHudImplanter
+  name: Vault-Tec Targeting HUD Implanter
+  description: A single-use surgical syringe loaded with a Vault-Tec targeting HUD implant.
+  parent: BaseImplantOnlyImplanter
+  components:
+  - type: Implanter
+    implant: MisfitsTargetingHudImplant
+
+- type: entity
+  id: MisfitsCombatStimImplanter
+  name: Vault-Tec Combat Stim Implanter
+  description: A single-use surgical syringe loaded with a Vault-Tec combat stim injector implant.
+  parent: BaseImplantOnlyImplanter
+  components:
+  - type: Implanter
+    implant: MisfitsCombatStimImplant

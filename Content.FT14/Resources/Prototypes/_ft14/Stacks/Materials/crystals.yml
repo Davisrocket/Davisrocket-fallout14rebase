@@ -1,0 +1,10 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Stacks/Materials/crystals.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# pending-ref: - type: stack
+# pending-ref:   id: Bluespace
+# pending-ref:   name: f14-stack-bluespace-name
+# pending-ref:   icon: {sprite: _ft14/Overlay/Objects/Materials/materials.rsi, state: bluespace}
+# pending-ref:   spawn: MaterialBluespace1
+# pending-ref:   maxCount: 5
+# pending-ref:   itemSize: 1

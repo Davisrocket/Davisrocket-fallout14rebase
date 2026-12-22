@@ -1,0 +1,2325 @@
+# #Cythisiax Added - super mutant NPC ranks from across the Fallout games built on the real mutant body.
+# The older ranks that used the flat DesertRose sprites live here too now, same ids so maps and spawners still work.
+# These are not custom sprites. Each one is the playable mutant body with its own skin colour and size,
+# wearing real gear that the displacement maps stretch to fit, plus the weapon it carries drawn in its hand.
+# Like the War Zone soldiers the mob is its own gun or club, so the gun in hand is only a picture
+# and nothing it holds can be looted. The worn gear does drop like it does for the War Zone soldiers.
+# Every rank follows the same layout, gear, then the mob with its NpcLook, so adding a new one is a copy and tweak.
+# #Cythisiax Changed - the fork humanoidProfile look prototypes (skin, eyes, height) are the NpcLook component here, Wizden profiles have no height.
+
+# ------------------------------------------------------------------ base
+
+- type: entity
+  id: N14MobBaseHostileSuperMutantBody
+  parent: N14BaseMobSuperMutant
+  abstract: true
+  name: super mutant
+  description: A hulking post-human mutation, product of the FEV virus.
+  components:
+  # NPC damage rules, same as the other hostile mutants, and no starving to death
+  - type: Damageable
+    damageModifierSet: N14SuperMutant
+  - type: Injurable
+    damageContainer: MisfitsNPCBiological
+  - type: Satiation
+    satiations:
+      Hunger:
+        prototype: F14N14MobBaseHostileSuperMutantBodyHunger
+      Thirst:
+        prototype: F14N14MobBaseHostileSuperMutantBodyThirst
+  - type: NpcFactionMember
+    factions:
+    - SuperMutant
+  - type: MindContainer
+  - type: InputMover
+  - type: MobMover
+  - type: CombatMode
+  - type: ProximityNPC
+  - type: NPCRetaliation
+  - type: HTN
+    rootTask:
+      task: N14RangedHostileCompound
+    blackboard:
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.8
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      300: Dead
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      90: 0.85
+      150: 0.7
+  - type: LanguageKnowledge
+    speaks:
+    - English
+    understands:
+    - English
+  # fists for when the gun is reloading, a mutant punch is still a mutant punch
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 35
+    range: 1.8
+  - type: IdleSound
+  - type: SpamEmitSound
+    minInterval: 15
+    maxInterval: 60
+    sound:
+      collection: N14SuperMutantIdle
+      params:
+        volume: -6
+        maxDistance: 7
+  - type: AggroSound
+    sound:
+      collection: N14SuperMutantAlert
+      params:
+        volume: -3
+        maxDistance: 10
+
+# ------------------------------------------------------------------ gear
+
+- type: startingGear
+  id: N14MobSuperMutantNPCGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    gloves: ClothingSuperMutantGloves
+    shoes: ClothingSuperMutantShoes
+
+- type: startingGear
+  id: N14MobSuperMutantMeleeGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    neck: ClothingSuperMutantNeck
+    gloves: ClothingSuperMutantGloves
+    shoes: ClothingSuperMutantShoes
+
+- type: startingGear
+  id: N14MobSuperMutantRangedGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    head: ClothingSuperMutantHead
+    shoes: ClothingSuperMutantShoes
+
+- type: startingGear
+  id: N14MobNightkinGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    gloves: ClothingSuperMutantGloves
+    shoes: ClothingSuperMutantShoes
+
+- type: startingGear
+  id: N14MobNightkinVeteranGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    outerClothing: ClothingSuperMutantOuterClothing
+    gloves: ClothingSuperMutantGloves
+    shoes: ClothingSuperMutantShoes
+
+- type: startingGear
+  id: N14MobNightkinEliteGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    outerClothing: ClothingSuperMutantOuterClothing
+    neck: ClothingSuperMutantNeck
+    mask: ClothingSuperMutantMask
+    gloves: ClothingSuperMutantGloves
+    shoes: ClothingSuperMutantLeatherBoots
+
+- type: startingGear
+  id: N14MobSuperMutantSuiciderGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    belt: ClothingBeltBandolier
+    shoes: ClothingSuperMutantShoes
+
+- type: startingGear
+  id: N14MobSuperMutantArmoredGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    outerClothing: N14ClothingOuterMetalArmor
+    head: N14ClothingHeadHatCombatHelmet
+    gloves: ClothingSuperMutantGloves
+    shoes: ClothingSuperMutantShoes
+
+- type: startingGear
+  id: N14MobSuperMutantNCRGear
+  equipment:
+    jumpsuit: ClothingSuperMutantOutfitC
+    outerClothing: ClothingSuperMutantTrooperArmor
+    head: ClothingSuperMutantTrooperHelmet
+    shoes: ClothingSuperMutantLeatherBoots
+
+- type: startingGear
+  id: N14MobSuperMutantNCOGear
+  equipment:
+    jumpsuit: ClothingSuperMutantOutfitC
+    outerClothing: ClothingSuperMutantTrooperArmor
+    head: ClothingSuperMutantRangerHatAlt
+    neck: ClothingNeckPinNCRSergeant1st
+    shoes: ClothingSuperMutantLeatherBoots
+    gloves: SupermutantBlackGloves
+
+- type: startingGear
+  id: N14MobSuperMutantSkirmisherGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    head: ClothingSuperMutantHead
+    gloves: ClothingSuperMutantGloves
+    shoes: ClothingSuperMutantShoes
+
+- type: startingGear
+  id: N14MobSuperMutantEnforcerGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    outerClothing: N14ClothingOuterMetalArmor
+    head: N14ClothingHeadHatCombatHelmet
+    shoes: ClothingSuperMutantShoes
+    gloves: ClothingSuperMutantGloves
+
+- type: startingGear
+  id: N14MobSuperMutantButcherGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    outerClothing: N14ClothingOuterCombatPainspike
+    mask: ClothingSuperMutantMask
+    neck: ClothingSuperMutantNeckTrinket
+    shoes: ClothingSuperMutantShoes
+    gloves: ClothingSuperMutantGloves
+
+- type: startingGear
+  id: N14MobSuperMutantMasterGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    outerClothing: N14ClothingOuterMetalArmor
+    neck: ClothingSuperMutantNeck
+    head: ClothingSuperMutantHead
+    shoes: ClothingSuperMutantLeatherBoots
+    gloves: ClothingSuperMutantGloves
+
+- type: startingGear
+  id: N14MobSuperMutantOverlordGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    outerClothing: ClothingSuperMutantScavengedArmor
+    head: ClothingSuperMutantScavengedHelmet
+    shoes: ClothingSuperMutantScavengedBoots
+    gloves: ClothingSuperMutantScavengedGloves
+
+- type: startingGear
+  id: N14MobSuperMutantPrimusGear
+  equipment:
+    jumpsuit: ClothingSuperMutantTribalLoincloth
+    outerClothing: ClothingSuperMutantOuterClothing
+    neck: ClothingSuperMutantNeckCapeTribal
+    head: ClothingSuperMutantSkullHelmetTribal
+    shoes: ClothingSuperMutantLeatherBoots
+    gloves: ClothingSuperMutantTribalGloves
+
+- type: startingGear
+  id: N14MobSuperMutantWarlordGear
+  equipment:
+    jumpsuit: ClothingSuperMutantGladiatorLoincloth
+    outerClothing: ClothingSuperMutantGladiatorArmor
+    neck: ClothingSuperMutantNeckCapeTribal
+    head: ClothingSuperMutantGladiatorHelmet
+    shoes: ClothingSuperMutantGladiatorBoots
+    gloves: ClothingSuperMutantTribalGloves
+
+- type: startingGear
+  id: N14MobSuperMutantLieutenantGear
+  equipment:
+    jumpsuit: ClothingSuperMutantOutfitC
+    outerClothing: N14ClothingOuterCombatArmorMK2
+    head: N14ClothingHeadHatCombatHelmet
+    shoes: ClothingSuperMutantLeatherBoots
+    gloves: SupermutantBlackGloves
+
+- type: startingGear
+  id: N14MobNightkinMasterGear
+  equipment:
+    jumpsuit: ClothingSuperMutantJumpsuit
+    outerClothing: ClothingSuperMutantOuterClothing
+    gloves: ClothingSuperMutantGloves
+    shoes: ClothingSuperMutantShoes
+
+# #Cythisiax Added - the nightkin base. The fork gave nightkin their own Body prototype, on nubody that is the same organ set as N14BaseMobNightkin.
+- type: entity
+  id: N14MobBaseHostileNightkinBody
+  parent: N14MobBaseHostileSuperMutantBody
+  abstract: true
+  name: nightkin
+  components:
+  - type: HumanoidProfile
+    species: Nightkin
+  - type: InitialBody
+    organs:
+      Head: MisfitsHeadSuperMutant
+      Brain: MisfitsOrganSuperMutantBrain
+      Eyes: MisfitsOrganSuperMutantEyes
+      Torso: MisfitsTorsoSuperMutant
+      Heart: MisfitsOrganNightkinHeart
+      Lungs: MisfitsOrganSuperMutantLungs
+      Stomach: MisfitsOrganNightkinStomach
+      Liver: MisfitsOrganSuperMutantLiver
+      Kidneys: MisfitsOrganSuperMutantKidneys
+      ArmRight: MisfitsRightArmSuperMutant
+      ArmLeft: MisfitsLeftArmSuperMutant
+      HandRight: MisfitsRightHandSuperMutant
+      HandLeft: MisfitsLeftHandSuperMutant
+      LegRight: MisfitsRightLegSuperMutant
+      LegLeft: MisfitsLeftLegSuperMutant
+      FootRight: MisfitsRightFootSuperMutant
+      FootLeft: MisfitsLeftFootSuperMutant
+  - type: Icon
+    sprite: _ft14/Mobs/Species/Nightkin/parts.rsi
+    state: full
+  # nightkin keep their own sharper gun handling so they skip the mutant spread changes, same as the player nightkin
+  - type: MutantPhysiology
+    baseSpreadMultiplier: 1
+    spreadGrowthMultiplier: 1
+
+# ------------------------------------------------------------------ the ranks
+
+# the plain super mutant grunt
+- type: entity
+  id: N14MobSuperMutantNPC
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant
+  description: A massive green creature of bone and muscle, created by the FEV virus. Surprisingly articulate and infuriatingly durable.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantNPCLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#6b8e23"
+    eyeColor: "#c8b830"
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantNPCGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      200: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcSmash
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 35
+    range: 1.8
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Melee/baseball_bat.rsi
+        state: inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# the brute with a makeshift sledgehammer
+- type: entity
+  id: N14MobSuperMutantMelee
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Brute
+  description: A super mutant armed with a makeshift sledgehammer, hunting anything it can crush.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantMeleeLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#5f8022"
+    eyeColor: "#c8b830"
+    scale: 1.03, 1.03
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantMeleeGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      250: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: HTN
+    rootTask:
+      task: N14HostileCompound
+    blackboard:
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.8
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcSmash
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 50
+    range: 1.8
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Melee/sledgehammer.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# the hunter with a scavenged hunting rifle
+- type: entity
+  id: N14MobSuperMutantRanged
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Hunter
+  description: A super mutant armed with a scavenged hunting rifle. More dangerous from a distance.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantRangedLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#6b8e23"
+    eyeColor: "#c8b830"
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantRangedGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      220: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: Gun
+    minAngle: 5
+    maxAngle: 20
+    angleIncrease: 3
+    angleDecay: 14
+    fireRate: 1
+    soundGunshot:
+      collection: N14BattleRifleGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge762Rifle
+    capacity: 20
+    count: 20
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 30
+    range: 1.8
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Guns/Snipers/hunting.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# the plain nightkin, a cloaked blade fighter
+- type: entity
+  id: N14MobNightkin
+  parent: N14MobBaseHostileNightkinBody
+  name: Nightkin
+  description: A stealth-enhanced super mutant warrior, cloaked by a malfunctioning Stealth Boy device. Don't let it close the distance.
+  components:
+  - type: HumanoidProfile
+    species: Nightkin
+  # #Cythisiax Added - was the N14MobNightkinLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#4a5878"
+    eyeColor: "#c8b830"
+  - type: Icon
+    sprite: _ft14/Mobs/Species/Nightkin/parts.rsi
+    state: full
+  - type: Loadout
+    prototypes:
+    - N14MobNightkinGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      200: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: HTN
+    rootTask:
+      task: N14HostileCompound
+    blackboard:
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.8
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcSlash
+    attackRate: 1
+    damage:
+      types:
+        Slash: 50
+    range: 1.8
+  - type: Sprite
+    color: "#FFFFFF50" # half seen through a broken Stealth Boy like the other nightkin
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Melee/machete.rsi
+        state: inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# the nightkin veteran with a rifle
+- type: entity
+  id: N14MobNightkinVeteran
+  parent: N14MobBaseHostileNightkinBody
+  name: Nightkin Veteran
+  description: A battle-hardened Nightkin trained in ranged combat. Combines stealth with assault rifle suppression fire.
+  components:
+  - type: HumanoidProfile
+    species: Nightkin
+  # #Cythisiax Added - was the N14MobNightkinVeteranLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#4a5878"
+    eyeColor: "#c8b830"
+  - type: Icon
+    sprite: _ft14/Mobs/Species/Nightkin/parts.rsi
+    state: full
+  - type: Loadout
+    prototypes:
+    - N14MobNightkinVeteranGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      250: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: Gun
+    minAngle: 4
+    maxAngle: 15
+    angleIncrease: 3
+    angleDecay: 16
+    fireRate: 2
+    soundGunshot:
+      collection: N14CarbineGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge556Rifle
+    capacity: 20
+    count: 20
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 2
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 50
+    range: 1.8
+  - type: Sprite
+    color: "#FFFFFF50" # half seen through a broken Stealth Boy like the other nightkin
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Guns/Rifles/servicerifle.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# the nightkin elite with a plasma rifle
+- type: entity
+  id: N14MobNightkinElite
+  parent: N14MobBaseHostileNightkinBody
+  name: Nightkin Elite
+  description: An elite Nightkin commander carrying a plasma rifle. An existential threat to anyone not in power armor.
+  components:
+  - type: HumanoidProfile
+    species: Nightkin
+  # #Cythisiax Added - was the N14MobNightkinEliteLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#3e4a68"
+    eyeColor: "#c8b830"
+    scale: 1.03, 1.03
+  - type: Icon
+    sprite: _ft14/Mobs/Species/Nightkin/parts.rsi
+    state: full
+  - type: Loadout
+    prototypes:
+    - N14MobNightkinEliteGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      350: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: Gun
+    minAngle: 3
+    maxAngle: 9
+    angleIncrease: 2
+    angleDecay: 20
+    fireRate: 1.5
+    soundGunshot:
+      collection: N14PlasmaAutoRifleGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: BulletPlasma
+    capacity: 12
+    count: 12
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 50
+    range: 1.8
+  - type: Sprite
+    color: "#FFFFFF50" # half seen through a broken Stealth Boy like the other nightkin
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Guns/Battery/plasma_rifle.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# the suicider strapped with explosives
+- type: entity
+  id: N14MobSuperMutantSuicider
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Suicider
+  description: A crazed super mutant strapped with improvised explosives, charging headlong at anyone it can find. Run.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantSuiciderLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#8a9a2a"
+    eyeColor: "#c8b830"
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantSuiciderGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      180: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: HTN
+    rootTask:
+      task: N14HostileCompound
+    blackboard:
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.5
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 50
+    range: 1.5
+  # blows up when it drops, same blast as before it moved onto the mutant body
+  - type: Explosive
+    explosionType: N14DefaultStructural
+    maxIntensity: 10
+    intensitySlope: 3
+    totalIntensity: 100
+    canCreateVacuum: false
+    maxTileBreak: 1
+    tileBreakScale: 0.5
+  - type: Destructible
+    f14Thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 180
+      behaviors:
+      - !type:ExplodeBehavior
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+
+# the armored mutant, its old art was blank so it now shows its plate on the real body
+- type: entity
+  id: N14MobSuperMutantArmored
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Armored
+  description: A super mutant wearing scavenged metal plating over its thick hide. Extremely resistant to conventional weapons.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantArmoredLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#6b8e23"
+    eyeColor: "#c8b830"
+    scale: 1.03, 1.03
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantArmoredGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      300: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 50
+    range: 1.8
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+
+# the mutant in NCR surplus
+- type: entity
+  id: N14MobSuperMutantNCR
+  parent: N14MobBaseHostileSuperMutantBody
+  name: NCR Super Mutant
+  description: A super mutant wearing NCR military surplus. Whether conscript, prisoner, or mercenary is anyone's guess.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantNCRLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#6b8e23"
+    eyeColor: "#c8b830"
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantNCRGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      250: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 25
+    range: 1.8
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+
+# the mutant NCO who bosses the lesser mutants around
+- type: entity
+  id: N14MobSuperMutantNCO
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant NCO
+  description: A battle-scarred super mutant bearing the markings of a wasteland warlord. Commands lesser mutants in the field.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantNCOLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#5d7a2a"
+    eyeColor: "#c8b830"
+    scale: 1.03, 1.03
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantNCOGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      300: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.5
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcFist
+    attackRate: 1
+    damage:
+      types:
+        Blunt: 30
+    range: 1.8
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+
+# Fallout 4 skirmisher, the first step up from a grunt
+- type: entity
+  id: N14MobSuperMutantSkirmisher
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Skirmisher
+  description: A young super mutant in scrap and rags, eager to prove itself with a rusty pipe rifle.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantSkirmisherLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#7a9a2e"
+    eyeColor: "#c8b830"
+    scale: 0.97, 0.97
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantSkirmisherGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      260: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.7
+    baseSprintSpeed: 4.8
+  - type: Gun
+    minAngle: 6
+    maxAngle: 26
+    angleIncrease: 4
+    angleDecay: 12
+    fireRate: 1.5
+    soundGunshot:
+      collection: N14AutoRifleGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge556Rifle
+    capacity: 15
+    count: 15
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Guns/Rifles/pipeassaultrifle.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# Fallout 4 enforcer, heavier plate and a close range gun
+- type: entity
+  id: N14MobSuperMutantEnforcer
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Enforcer
+  description: A super mutant bolted into a suit of scrap metal plate, carrying a combat shotgun for clearing rooms.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantEnforcerLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#62842a"
+    eyeColor: "#c8b830"
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantEnforcerGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      380: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4.4
+  - type: Gun
+    minAngle: 4
+    maxAngle: 16
+    angleIncrease: 4
+    angleDecay: 12
+    fireRate: 1
+    soundGunshot:
+      collection: N14ShotgunGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14ShellShotgun12
+    capacity: 8
+    count: 8
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 4
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/shotgun_insert.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Guns/Shotguns/combat_shotgun.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# Fallout 4 butcher, a fast heavy melee rank
+- type: entity
+  id: N14MobSuperMutantButcher
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Butcher
+  description: Spiked raider plate, a necklace of trophies and a cleaver crusted with old blood. It runs at you.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantButcherLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#6e7f2a"
+    eyeColor: "#c8b830"
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantButcherGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      420: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.9
+    baseSprintSpeed: 5.0
+  - type: HTN
+    rootTask:
+      task: N14HostileCompound
+    blackboard:
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.8
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcSlash
+    attackRate: 0.8 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.25 seconds per attack
+    damage:
+      types:
+        Slash: 55
+    range: 1.8
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Melee/cleaver.rsi
+        state: inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# Fallout 3 and New Vegas master, the gunner who leads a war band
+- type: entity
+  id: N14MobSuperMutantMaster
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Master
+  description: A battle hardened super mutant in heavy plate, hosing the area with a light machine gun.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantMasterLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#4f6e1f"
+    eyeColor: "#c8b830"
+    scale: 1.03, 1.03
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantMasterGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      500: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.4
+    baseSprintSpeed: 4.2
+  - type: Gun
+    minAngle: 4
+    maxAngle: 22
+    angleIncrease: 3
+    angleDecay: 12
+    fireRate: 5
+    soundGunshot:
+      collection: N14AutoRifleGunshot
+    useKey: false
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge556Rifle
+    capacity: 40
+    count: 40
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 5
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Guns/LMGs/lmg.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# Fallout 3 Broken Steel overlord, grey skinned and carrying energy weapons
+- type: entity
+  id: N14MobSuperMutantOverlord
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Overlord
+  description: A grey skinned giant in salvaged power armour plates with a laser rifle that looks like a toy in its hands.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantOverlordLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#66705c"
+    eyeColor: "#c8b830"
+    scale: 1.07, 1.07
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantOverlordGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      650: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.3
+    baseSprintSpeed: 4.0
+  - type: Gun
+    minAngle: 2
+    maxAngle: 10
+    angleIncrease: 2
+    angleDecay: 16
+    fireRate: 2
+    soundGunshot:
+      collection: N14LaserAutoRifleGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: BatteryAmmoProvider
+    proto: RedLaser
+    fireCost: 100
+  - type: Battery
+    maxCharge: 2000
+    startingCharge: 2000
+  - type: BatterySelfRecharger
+    autoRechargeRate: 40
+  # FEV keeps knitting this one back together while it is still standing
+  - type: PassiveDamage
+    allowedStates:
+    - Alive
+    damageCap: 0
+    damage:
+      types:
+        Blunt: -0.3
+        Slash: -0.3
+        Piercing: -0.3
+        Heat: -0.3
+        Bloodloss: -0.5
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Guns/Battery/laser_rifle.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# Fallout 4 primus, the camp boss who wears its kills
+- type: entity
+  id: N14MobSuperMutantPrimus
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Primus
+  description: The boss of the camp, wrapped in deathclaw hide and trophies, spinning up a minigun.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantPrimusLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#3f5a26"
+    eyeColor: "#c8b830"
+    scale: 1.07, 1.07
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantPrimusGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      700: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.2
+    baseSprintSpeed: 3.8
+  - type: Gun
+    minAngle: 4
+    maxAngle: 20
+    angleIncrease: 4
+    angleDecay: 10
+    fireRate: 6
+    soundGunshot:
+      collection: N14MinigunGunshot
+    useKey: false
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Bullet5mm
+    capacity: 60
+    count: 60
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 6
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+  # FEV keeps knitting this one back together while it is still standing
+  - type: PassiveDamage
+    allowedStates:
+    - Alive
+    damageCap: 0
+    damage:
+      types:
+        Blunt: -0.4
+        Slash: -0.4
+        Piercing: -0.4
+        Heat: -0.4
+        Bloodloss: -0.5
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Guns/Heavy/minigun.rsi
+        state: inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# Fallout 4 warlord, the top of the rank ladder
+- type: entity
+  id: N14MobSuperMutantWarlord
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Super Mutant Warlord
+  description: Old, enormous and covered in scars. The warlord swings a super sledge like it weighs nothing.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantWarlordLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#2f4a1c"
+    eyeColor: "#c8b830"
+    scale: 1.10, 1.10
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantWarlordGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      900: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.2
+    baseSprintSpeed: 3.8
+  - type: HTN
+    rootTask:
+      task: N14HostileCompound
+    blackboard:
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.8
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcSmash
+    attackRate: 1.4286 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 0.7 seconds per attack
+    damage:
+      types:
+        Blunt: 80
+    range: 1.8
+  # FEV keeps knitting this one back together while it is still standing
+  - type: PassiveDamage
+    allowedStates:
+    - Alive
+    damageCap: 0
+    damage:
+      types:
+        Blunt: -0.5
+        Slash: -0.5
+        Piercing: -0.5
+        Heat: -0.5
+        Bloodloss: -0.5
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Melee/supersledge.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# Fallout 1 lieutenant, a smart officer of the old Unity army
+- type: entity
+  id: N14MobSuperMutantLieutenant
+  parent: N14MobBaseHostileSuperMutantBody
+  name: Mutant Lieutenant
+  description: Smarter than the rest and it knows it. An old Unity officer in pre war combat armour with an assault carbine.
+  components:
+  - type: HumanoidProfile
+    species: SuperMutant
+  # #Cythisiax Added - was the N14MobSuperMutantLieutenantLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#5d7a3a"
+    eyeColor: "#c8b830"
+    scale: 1.03, 1.03
+  - type: Loadout
+    prototypes:
+    - N14MobSuperMutantLieutenantGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      550: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.8
+    baseSprintSpeed: 4.8
+  - type: Gun
+    minAngle: 3
+    maxAngle: 18
+    angleIncrease: 3
+    angleDecay: 14
+    fireRate: 3
+    soundGunshot:
+      collection: N14AutoRifleGunshot
+    useKey: false
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+  - type: BasicEntityAmmoProvider
+    proto: N14Bullet5mm
+    capacity: 30
+    count: 30
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
+  # FEV keeps knitting this one back together while it is still standing
+  - type: PassiveDamage
+    allowedStates:
+    - Alive
+    damageCap: 0
+    damage:
+      types:
+        Blunt: -0.3
+        Slash: -0.3
+        Piercing: -0.3
+        Heat: -0.3
+        Bloodloss: -0.5
+  - type: Sprite
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Guns/Rifles/assaultcarbine.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# New Vegas nightkin master, the leader of a cloaked nightkin pack
+- type: entity
+  id: N14MobNightkinMaster
+  parent: N14MobBaseHostileNightkinBody
+  name: Nightkin Master
+  description: A Nightkin leader half lost in the shimmer of an old Stealth Boy. You hear the sledgehammer before you see it.
+  components:
+  - type: HumanoidProfile
+    species: Nightkin
+  # #Cythisiax Added - was the N14MobNightkinMasterLook profile prototype, see NpcLookComponent
+  - type: NpcLook
+    skinColor: "#4a5878"
+    eyeColor: "#c8b830"
+    scale: 1.03, 1.03
+  - type: Icon
+    sprite: _ft14/Mobs/Species/Nightkin/parts.rsi
+    state: full
+  - type: Loadout
+    prototypes:
+    - N14MobNightkinMasterGear
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      500: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.7
+    baseSprintSpeed: 4.8
+  - type: HTN
+    rootTask:
+      task: N14HostileCompound
+    blackboard:
+      NavSmash: !type:Bool true
+      MeleeRange: !type:Single 1.8
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 60
+    animation: WeaponArcSmash
+    attackRate: 1.1111 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 0.9 seconds per attack
+    damage:
+      types:
+        Blunt: 60
+    range: 1.8
+  - type: Sprite
+    color: "#FFFFFF60" # half seen through a broken Stealth Boy like the other nightkin
+    layers:
+      - map: [ "enum.HumanoidVisualLayers.Chest" ]
+      - map: [ "enum.HumanoidVisualLayers.Head" ]
+      - map: [ "enum.HumanoidVisualLayers.Snout" ]
+      - map: [ "enum.HumanoidVisualLayers.Eyes" ] # #Cythisiax Fixed - Wizden body visuals put the eye organ on this layer
+      - map: [ "enum.HumanoidVisualLayers.RArm" ]
+      - map: [ "enum.HumanoidVisualLayers.LArm" ]
+      - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+      - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+      - shader: StencilClear
+        sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+        state: l_leg
+      - shader: StencilMask
+        map: [ "enum.HumanoidVisualLayers.StencilMask" ]
+        sprite: Mobs/Customization/masking_helpers.rsi
+        state: female_full
+        visible: false
+      - map: [ "jumpsuit" ]
+      - map: [ "enum.HumanoidVisualLayers.LHand" ]
+      - map: [ "enum.HumanoidVisualLayers.RHand" ]
+      - map: [ "enum.HumanoidVisualLayers.LFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.RFoot" ]
+      - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+        color: "#ffffff"
+        sprite: Objects/Misc/handcuffs.rsi
+        state: body-overlay-2
+        visible: false
+      - map: [ "id" ]
+      - map: [ "gloves" ]
+      - map: [ "shoes" ]
+      - map: [ "ears" ]
+      - map: [ "outerClothing" ]
+      - map: [ "eyes" ]
+      - map: [ "belt" ]
+      - map: [ "neck" ]
+      - map: [ "back" ]
+      - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+      - map: [ "enum.HumanoidVisualLayers.Hair" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+      - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+      - map: [ "enum.HumanoidVisualLayers.Tail" ]
+      - map: [ "mask" ]
+      - map: [ "head" ]
+      - map: [ "pocket1" ]
+      - map: [ "pocket2" ]
+      - sprite: _ft14/Objects/Weapons/Melee/sledgehammer.rsi
+        state: wielded-inhand-right # only a picture of the weapon, the mob itself does the shooting or hitting
+
+# ------------------------------------------------------------------ creatures that run with mutants
+
+# Fallout 4 mutant hound, a feral dog the mutants keep as a guard animal. Same art as the feral hound, tinted sickly green
+- type: entity
+  id: N14MobSuperMutantHound
+  parent: N14MobDogFeral
+  name: Mutant Hound
+  description: A hairless, lumpy dog warped by FEV. Super mutants keep them as guard animals and they hunt in packs.
+  components:
+  - type: NpcFactionMember
+    factions:
+    - SuperMutant
+  - type: Sprite
+    drawdepth: Mobs
+    scale: 1.15, 1.15
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: dogferal-1
+      sprite: _ft14/Mobs/Animals/dogferal.rsi
+      color: "#a8d080"
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      110: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 5.8
+
+# Fallout 2 mean centaur, a bigger and nastier centaur. Same art as the centaur, darker and bigger
+- type: entity
+  id: N14MobCentaurMean
+  parent: N14MobCentaur
+  name: Mean Centaur
+  description: An older, bigger centaur with more heads than sense. Its spit burns worse and its tentacles hit harder.
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      150: Dead
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14CentaurAttack
+    angle: 60
+    animation: WeaponArcFist
+    damage:
+      types:
+        Slash: 18
+    range: 1.5
+  - type: Sprite
+    drawdepth: Mobs
+    scale: 1.25, 1.25
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: alive
+      sprite: _ft14/Mobs/Animals/centaur.rsi
+      color: "#c89080"
+
+# ------------------------------------------------------------------ spawners
+# one marker per rank so mappers can place them, the old mutant spawners also roll these now and then
+
+- type: entity
+  name: Super Mutant Skirmisher Spawner
+  id: N14SpawnMobSuperMutantSkirmisher
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/SuperMutants/supermutant.rsi
+        state: base
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobSuperMutantSkirmisher
+
+- type: entity
+  name: Super Mutant Enforcer Spawner
+  id: N14SpawnMobSuperMutantEnforcer
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/SuperMutants/supermutant.rsi
+        state: base
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobSuperMutantEnforcer
+
+- type: entity
+  name: Super Mutant Butcher Spawner
+  id: N14SpawnMobSuperMutantButcher
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/SuperMutants/supermutant.rsi
+        state: base
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobSuperMutantButcher
+
+- type: entity
+  name: Super Mutant Master Spawner
+  id: N14SpawnMobSuperMutantMaster
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/SuperMutants/supermutant.rsi
+        state: base
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobSuperMutantMaster
+
+- type: entity
+  name: Super Mutant Overlord Spawner
+  id: N14SpawnMobSuperMutantOverlord
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/SuperMutants/supermutant.rsi
+        state: base
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobSuperMutantOverlord
+
+- type: entity
+  name: Super Mutant Primus Spawner
+  id: N14SpawnMobSuperMutantPrimus
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/SuperMutants/supermutant.rsi
+        state: base
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobSuperMutantPrimus
+
+- type: entity
+  name: Super Mutant Warlord Spawner
+  id: N14SpawnMobSuperMutantWarlord
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/SuperMutants/supermutant.rsi
+        state: base
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobSuperMutantWarlord
+
+- type: entity
+  name: Mutant Lieutenant Spawner
+  id: N14SpawnMobSuperMutantLieutenant
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/SuperMutants/supermutant.rsi
+        state: base
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobSuperMutantLieutenant
+
+- type: entity
+  name: Nightkin Master Spawner
+  id: N14SpawnMobNightkinMaster
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/SuperMutants/supermutant.rsi
+        state: nightkin_boss
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobNightkinMaster
+
+- type: entity
+  name: Mutant Hound Spawner
+  id: N14SpawnMobSuperMutantHound
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/Animals/dogferal.rsi
+        state: dogferal-1
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobSuperMutantHound
+
+- type: entity
+  name: Mean Centaur Spawner
+  id: N14SpawnMobCentaurMean
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/Animals/centaur.rsi
+        state: alive
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobCentaurMean

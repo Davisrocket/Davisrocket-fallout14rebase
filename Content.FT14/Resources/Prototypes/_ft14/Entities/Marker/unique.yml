@@ -1,0 +1,44 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Marker/unique.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: blueshield locker unique marker
+  id: UniqueMarkerBlueshieldLocker
+  parent: MarkerBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    layers:
+      - state: red
+      - sprite: _ft14/Structures/Storage/closet_goob.rsi
+        state: bso
+  - type: UniqueEntityMarker
+    markerName: BlueshieldLocker
+
+- type: entity
+  name: nanorep locker unique marker
+  id: UniqueMarkerNanorepLocker
+  parent: MarkerBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    layers:
+      - state: red
+      - sprite: _ft14/Structures/Storage/closet_goob.rsi
+        state: ntr
+  - type: UniqueEntityMarker
+    markerName: NanorepLocker
+
+- type: entity
+  name: magistrate locker unique marker
+  id: UniqueMarkerMagistrateLocker
+  parent: MarkerBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    layers:
+      - state: red
+      - sprite: _ft14/Structures/Storage/closet_goob.rsi
+        state: mag
+  - type: UniqueEntityMarker
+    markerName: MagistrateLocker

@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Markers/Spawners/vehicles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: Motorbike Spawner
+  id: SpawnVehicleMotorbike
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: Objects/Vehicles/motorbike.rsi
+        state: keys
+  - type: ConditionalSpawner
+    prototypes:
+    #- N14VehicleBikeScrambler #it's brokey
+    - N14VehicleBikeFlamey
+    - N14VehicleBikeRustLight
+    - N14VehicleBikeGreen
+    - N14VehicleBikeClassic

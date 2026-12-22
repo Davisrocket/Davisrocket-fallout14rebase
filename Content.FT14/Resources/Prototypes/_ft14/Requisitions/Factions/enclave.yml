@@ -1,0 +1,2459 @@
+- type: entity
+  id: N14ASRSAccountEnclave
+  parent: N14ASRSAccount
+  name: Enclave requisitions account
+  categories: [HideSpawnMenu]
+  components:
+  - type: RequisitionsAccount
+    group: Enclave
+    startingBalance: 10000
+    gain: 30
+
+- type: entity
+  parent: N14BaseCargoElevator
+  id: N14CargoElevatorEnclave
+  suffix: Enclave, Lowered
+  components:
+  - type: RequisitionsElevator
+    group: Enclave
+    accountProto: N14ASRSAccountEnclave
+  - type: WarpPoint
+    location: f14-warp-the-enclave-asrs-pit
+
+- type: entity
+  parent: N14BaseRequisitionsConsole
+  id: N14ASRSConsoleEnclave
+  name: Enclave ASRS terminal
+  description: A hardened military logistics terminal. Automated Storage and Retrieval System, Enclave pattern.
+  suffix: Enclave
+  components:
+  - type: AccessReader
+    access: [["Enclave"]]
+  - type: RequisitionsComputer
+    group: Enclave
+    checkoutAccess: [["EnclaveNCO"]]
+    accountProto: N14ASRSAccountEnclave
+    acceptedCurrency: PrewarMoney
+#MARK:Sellables
+    sellEntries:
+    - item: N14ScrapElectronic
+      value: 10
+    - item: N14ScrapCopper
+      value: 5
+    - item: N14ScrapSteel
+      value: 3
+    # metals
+    - item: N14ScrapGold
+      value: 100
+    - item: N14IngotSilver1
+      value: 100
+    - item: N14IngotGold1
+      value: 200
+    # Farm produce. The Enclave's MegaSeed Servitor grows the vanilla Food* set;
+    # the N14Food* twins are what wasteland foraging turns up. Both are bought so
+    # neither source is dead weight.
+    - item: CottonBol
+      value: 8
+    - item: FoodAloe
+      value: 12
+    - item: FoodAmbrosiaVulgaris
+      value: 20
+    - item: FoodApple
+      value: 6
+    - item: FoodBanana
+      value: 8
+    - item: FoodBerries
+      value: 8
+    - item: FoodCabbage
+      value: 5
+    - item: FoodCarrot
+      value: 5
+    - item: FoodCherry
+      value: 9
+    - item: FoodChiliPepper
+      value: 11
+    - item: FoodCocoaPod
+      value: 20
+    - item: FoodCorn
+      value: 6
+    - item: FoodEgg
+      value: 8
+    - item: FoodEggplant
+      value: 6
+    - item: FoodGalaxythistle
+      value: 20
+    - item: FoodGarlic
+      value: 10
+    - item: FoodGrape
+      value: 10
+    - item: FoodLemon
+      value: 13
+    - item: FoodLime
+      value: 13
+    - item: FoodLingzhi
+      value: 20
+    - item: FoodMushroom
+      value: 9
+    - item: FoodOnion
+      value: 6
+    - item: FoodOnionRed
+      value: 7
+    - item: FoodOrange
+      value: 12
+    - item: FoodPeaPod
+      value: 6
+    - item: FoodPoppy
+      value: 20
+    - item: FoodPotato
+      value: 5
+    - item: FoodPumpkin
+      value: 7
+    - item: FoodSoybeans
+      value: 8
+    - item: FoodTomato
+      value: 7
+    - item: FoodWatermelon
+      value: 10
+    - item: Log
+      value: 12
+    - item: OatBushel
+      value: 16
+    - item: RiceBushel
+      value: 17
+    - item: Sugarcane
+      value: 18
+    - item: WheatBushel
+      value: 14
+    - item: N14CottonBol
+      value: 8
+    - item: N14FoodAloe
+      value: 12
+    - item: N14FoodAmbrosiaVulgaris
+      value: 20
+    - item: N14FoodApple
+      value: 6
+    - item: N14FoodBanana
+      value: 8
+    - item: N14FoodBerries
+      value: 8
+    - item: N14FoodCabbage
+      value: 5
+    - item: N14FoodCarrot
+      value: 5
+    - item: N14FoodCocoaPod
+      value: 20
+    - item: N14FoodCorn
+      value: 6
+    - item: N14FoodEggplant
+      value: 6
+    - item: N14FoodGalaxythistle
+      value: 20
+    - item: N14FoodGarlic
+      value: 10
+    - item: N14FoodGrape
+      value: 10
+    - item: N14FoodLemon
+      value: 13
+    - item: N14FoodLime
+      value: 13
+    - item: N14FoodLingzhi
+      value: 20
+    - item: N14FoodMushroom
+      value: 9
+    - item: N14FoodOnion
+      value: 6
+    - item: N14FoodOnionRed
+      value: 7
+    - item: N14FoodOrange
+      value: 12
+    - item: N14FoodPeaPod
+      value: 6
+    - item: N14FoodPoppy
+      value: 20
+    - item: N14FoodPotato
+      value: 5
+    - item: N14FoodPumpkin
+      value: 7
+    - item: N14FoodSoybeans
+      value: 8
+    - item: N14FoodTomato
+      value: 7
+    - item: N14FoodWatermelon
+      value: 10
+    - item: N14Log
+      value: 12
+    - item: N14OatBushel
+      value: 16
+    - item: N14RiceBushel
+      value: 17
+    - item: N14Sugarcane
+      value: 18
+    - item: N14WheatBushel
+      value: 14
+#MARK: Bounties
+    # R&D collection board. Every request is for researched genetics disks, gated on
+    # the rarity of the mutation encoded on them - blanks never count. Slots seed at
+    # round start and refill as they are handed in.
+    requestPool: EnclaveRequestPool
+    rewardPool: EnclaveRewardPool
+    randomRequestSlots: 4
+    randomRequestRerollDelay: 900
+    randomRequestMinTargets: 1
+    randomRequestMaxTargets: 2
+    # No hard slot: payouts track the per-disk rates exactly (Common 100, Rare 400,
+    # Mythical 1200), so a request is worth the same as handing the disks over would
+    # have been. A score multiplier here would break that parity.
+    hardRequestSlots: 0
+#MARK: Crate Prices
+    categories:
+    - name: n14-requisitions-category-detonable
+      entries:
+      - cost: 600
+        crate: N14CrateRequisitionsEnclaveSmoke
+      - cost: 600
+        crate: N14CrateRequisitionsEnclaveFlashbang
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclaveGrenades
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclaveAdvancedGrenades
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclaveDemolitions
+      - cost: 1200
+        stock: 3
+        crate: N14CrateRequisitionsEnclaveEMP
+# Organized by Kinetic, Recharger, Laser, Pulse, Plasma
+    - name: n14-requisitions-category-firearms
+      entries:
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclaveDeagle
+      - cost: 4000
+        stock: 1
+        crate: N14CrateRequisitionsEnclaveGaussRifle
+      - cost: 1000
+        crate: N14CrateRequisitionsEnclaveRechargerPistol
+      - cost: 1400
+        crate: N14CrateRequisitionsEnclaveRechargerRifle
+      - cost: 1000
+        crate: N14CrateRequisitionsEnclaveMagnetoPistol
+      - cost: 1600
+        crate: N14CrateRequisitionsEnclaveWattz2000
+      - cost: 2000
+        crate: N14CrateRequisitionsEnclaveAER9Auto
+      - cost: 2400
+        crate: N14CrateRequisitionsEnclaveTribeam
+      - cost: 2600
+        crate: N14CrateRequisitionsEnclaveAER12
+      - cost: 2600
+        crate: N14CrateRequisitionsEnclaveWattz3000
+      - cost: 2800
+        crate: N14CrateRequisitionsEnclaveRCW
+      - cost: 4000
+        crate: N14CrateRequisitionsEnclaveAER15
+      - cost: 6000
+        stock: 0
+        crate: N14CrateRequisitionsEnclaveLaserGatling
+      - cost: 1800
+        crate: N14CrateRequisitionsEnclavePulseCarbine
+      - cost: 2000
+        crate: N14CrateRequisitionsEnclavePulsePistol
+      - cost: 800
+        crate: N14CrateRequisitionsEnclaveSidearm
+      - cost: 1400
+        crate: N14CrateRequisitionsEnclaveDefender
+      - cost: 2000
+        crate: N14CrateRequisitionsEnclavePlasmaRifles
+      - cost: 2600
+        crate: N14CrateRequisitionsEnclavePlasmaUrban
+      - cost: 3200
+        crate: N14CrateRequisitionsEnclavePlasmaAuto
+      - cost: 8000
+        stock: 1
+        crate: N14CrateRequisitionsEnclavePlasmaCaster
+    - name: n14-requisitions-category-ammunition
+      entries:
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveECells
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveECP
+      - cost: 400
+        crate: N14CrateRequisitionsEnclave44Ammo
+      - cost: 400
+        crate: N14CrateRequisitionsEnclavePulseECells
+      - cost: 600
+        crate: N14CrateRequisitionsEnclaveMFCells
+      - cost: 600
+        crate: N14CrateRequisitionsEnclavePlasmaCells
+      - cost: 600
+        crate: N14CrateRequisitionsEnclavePulseMFCells
+      - cost: 800
+        crate: N14CrateRequisitionsEnclaveVertibirdGunBelt
+      - cost: 800
+        crate: N14CrateRequisitionsEnclave2mmEC
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclave40mmGrenades
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclavePlasmaShell
+      - cost: 1600
+        stock: 2
+        crate: N14CrateRequisitionsEnclaveFusionCore
+#Organized by Armor
+    - name: n14-requisitions-category-apparel
+      entries:
+      - cost: 200
+        crate: N14CrateRequisitionsEnclaveRecruit
+      - cost: 200
+        crate: N14CrateRequisitionsEnclaveUniforms
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveAccessories
+      - cost: 800
+        crate: N14CrateRequisitionsEnclaveCovert
+      - cost: 800
+        crate: N14CrateRequisitionsEnclaveRadSuit
+      - cost: 1000
+        crate: N14CrateRequisitionsEnclaveOfficerKit
+      - cost: 800
+        crate: N14CrateRequisitionsEnclaveSecurityPeacekeeper
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclaveCombatArmor
+      - cost: 2400
+        crate: N14CrateRequisitionsEnclaveCombatArmorMK2
+      - cost: 3200
+        stock: 3
+        crate: N14CrateRequisitionsEnclaveAdvancedArmor
+      - cost: 1600
+        crate: N14CrateRequisitionsEnclaveZuluGrunt
+      - cost: 2800
+        crate: N14CrateRequisitionsEnclaveZuluMK2
+      - cost: 4000
+        stock: 3
+        crate: N14CrateRequisitionsEnclaveZuluAdvancedArmor
+    - name: n14-requisitions-category-power-armor
+      entries:
+      - cost: 4000
+        stock: 6
+        crate: N14CrateRequisitionsEnclavePowerArmorAPAMK1
+      - cost: 6000
+        stock: 4
+        crate: N14CrateRequisitionsEnclavePowerArmorAPAMK2Tesla
+      - cost: 7500
+        stock: 2
+        crate: N14CrateRequisitionsEnclavePATraining
+    - name: n14-requisitions-category-equipment
+      entries:
+      - cost: 300
+        crate: N14CrateRequisitionsEnclaveComms
+      - cost: 300
+        crate: N14CrateRequisitionsEnclaveWelders
+      - cost: 300
+        crate: N14CrateRequisitionsEnclaveCables
+      - cost: 300
+        crate: N14CrateRequisitionsEnclaveGasGenerator
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveMining
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveRadiosIds
+      - cost: 400
+        crate: N14CrateRequisitionsEnclavePowerCells
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveTools
+      - cost: 500
+        stock: 3
+        crate: N14CrateRequisitionsEnclaveHatch
+      - cost: 600
+        crate: N14CrateRequisitionsEnclaveIndustrialWelders
+      - cost: 600
+        crate: N14CrateRequisitionsEnclaveMaintenanceChemicals
+      - cost: 1000
+        crate: N14CrateRequisitionsEnclaveAdvancedTools
+      - cost: 1000
+        crate: N14CrateRequisitionsEnclaveRechargerBoards
+      - cost: 1000
+        crate: N14CrateRequisitionsEnclaveSignals
+      - cost: 1200
+        stock: 0
+        crate: N14CrateRequisitionsEnclaveAdvancedMining
+      - cost: 2000
+        crate: N14CrateRequisitionsEnclaveChemWarfare
+      - cost: 2500
+        crate: N14CrateRequisitionsEnclavePipboyOfficer
+      - cost: 3800
+        crate: N14CrateRequisitionsEnclaveIngots
+      - cost: 4500
+        crate: N14CrateRequisitionsEnclavePipboy
+    - name: n14-requisitions-category-science
+      entries:
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveDisks
+      - cost: 600
+        crate: N14CrateRequisitionsEnclaveSeeds
+      - cost: 800
+        crate: N14CrateRequisitionsEnclaveChems
+      - cost: 1000
+        crate: N14CrateRequisitionsEnclaveMedkits
+      - cost: 1000
+        stock: 0
+        crate: N14CrateRequisitionsEnclaveConveyor
+      - cost: 1000
+        stock: 5
+        crate: N14CrateRequisitionsEnclaveCombatMedkit
+      - cost: 1000
+        crate: N14CrateRequisitionsEnclavePurge
+      - cost: 1000
+        stock: 0
+        crate: N14CrateRequisitionsEnclaveRobobrain
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclaveSurgical
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclaveMedicalBoards
+      - cost: 1200
+        crate: N14CrateRequisitionsEnclaveHydroponicBoards
+      - cost: 1600
+        crate: N14CrateRequisitionsEnclaveMedical
+      - cost: 1600
+        stock: 0
+        crate: N14CrateRequisitionsEnclaveAdvancedSurgical
+      - cost: 1600
+        crate: N14CrateRequisitionsEnclaveChemVend
+      - cost: 1600
+        stock: 0
+        crate: N14CrateRequisitionsEnclaveMMI
+      - cost: 2000
+        stock: 0
+        crate: N14CrateRequisitionsEnclaveExperimentalSurgical
+      - cost: 4000
+        stock: 0
+        crate: N14CrateRequisitionsEnclaveGhoulReversal
+      # #Cythisiax Added - Enclave Sentry Bot flatpack, building one opens the Sentry Bot job slot
+      - cost: 6000
+        stock: 2
+        crate: N14CrateRequisitionsEnclaveSentryBot
+    - name: n14-requisitions-category-provisions
+      entries:
+      - cost: 200
+        crate: N14CrateRequisitionsEnclaveRations1
+      - cost: 200
+        crate: N14CrateRequisitionsEnclaveRations2
+      - cost: 200
+        crate: N14CrateRequisitionsEnclaveBreakfast
+      - cost: 400
+        crate: N14CrateRequisitionsEnclavePizza
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveNukaCola
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveSmokes
+    - name: n14-requisitions-category-recreation
+      entries:
+      - cost: 200
+        crate: N14CrateRequisitionsEnclaveMagazines
+      - cost: 300
+        crate: N14CrateRequisitionsEnclaveBooks
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveBaseball
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveVinyl
+      - cost: 400
+        crate: N14CrateRequisitionsEnclaveWarGamesCrate
+      - cost: 1000
+        crate: N14CrateRequisitionsEnclaveRecreationBoards
+
+#MARK: Detonable
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveSmoke
+  name: Smoke Grenade Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: SmokeGrenade
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveFlashbang
+  name: Flashbang Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: GrenadeFlashBang
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveGrenades
+  name: Grenade Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: GrenadeShrapnel
+          amount: 4
+        - id: MisfitsGrenadeFragDefensive
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveAdvancedGrenades
+  name: Advanced Grenade Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14PlasmaGrenade
+          amount: 4
+        - id: N14CryoGrenade
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveEMP
+  name: EMP Grenade Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: EmpGrenade
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveDemolitions
+  name: Demolitions Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: C4
+          amount: 4
+        - id: N14LandMine
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveSidearm
+  name: Plasma Sidearm Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponPlasmaPistol
+          amount: 2
+        - id: N14PlasmaCartridge
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveDeagle
+  name: Enclave Desert Eagle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponEnclaveDesertEagle44
+          amount: 2
+        - id: N14MagazinePistol44
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveMagnetoPistol
+  name: Magneto Laser Pistol Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserMagnetoPistol
+          amount: 2
+        - id: N14MicrofusionCell
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveDefender
+  name: Plasma Defender Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponPlasmaDefender
+          amount: 2
+        - id: N14PlasmaCartridge
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRechargerPistol
+  name: Recharger Pistol Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserPistolRecharger
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveWattz2000
+  name: Wattz 2000 Laser Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserRifleWattz2000
+          amount: 2
+        - id: N14MicrofusionCell
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRechargerRifle
+  name: Recharger Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserRifleRecharger
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveAER9Auto
+  name: AER-9 Auto Laser Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserRifleAuto
+          amount: 2
+        - id: N14MicrofusionCell
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePlasmaRifles
+  name: Plasma Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponPlasmaRifle
+          amount: 2
+        - id: N14PlasmaCartridge
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePlasmaUrban
+  name: Urban Plasma Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponPlasmaRifleUrban
+          amount: 2
+        - id: N14PlasmaCartridge
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveAER12
+  name: AER-12 Laser Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserRifleAER12
+          amount: 2
+        - id: N14MicrofusionCell
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveTribeam
+  name: Tribeam Laser Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: MisfitsWeaponLaserRifleTribeam
+          amount: 2
+        - id: N14MicrofusionCell
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveWattz3000
+  name: Wattz 3000 Laser Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserRifleWattz3000
+          amount: 2
+        - id: N14MicrofusionCell
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePulsePistol
+  name: Pulse Pistol Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponPulsePistol
+          amount: 2
+        - id: N14PulseEnergyCell
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePlasmaAuto
+  name: Automatic Plasma Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponPlasmaRifleAuto
+          amount: 2
+        - id: N14PlasmaCartridge
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRCW
+  name: Laser RCW Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserRCW
+        - id: N14ElectronChargePack
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePulseCarbine
+  name: Pulse Carbine Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponPulseCarbine
+        - id: N14PulseMicrofusionCell
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveAER15
+  name: AER-15 Laser Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserRifleAER15
+        - id: N14MicrofusionCell
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveGaussRifle
+  name: M72 Gauss Rifle Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponGaussRifle
+        - id: N14Magazine2mmECRifle
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveLaserGatling
+  name: Laser Gatling Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponLaserGatling
+        - id: N14FusionCore
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePlasmaCaster
+  name: Plasma Caster Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WeaponPlasmaCaster
+        - id: N14PlasmaShell
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveECells
+  name: Energy Cell Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14PowerCellSmall
+          amount: 10
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveECP
+  name: Electron Charge Pack Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ElectronChargePack
+          amount: 10
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclave44Ammo
+  name: 44 Ammo Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14AmmoBox44Magnum
+          amount: 4
+        - id: N14MagazinePistol44
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePulseECells
+  name: Pulse Energy Cell Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14PulseEnergyCell
+          amount: 10
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveMFCells
+  name: Microfusion Cell Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14MicrofusionCell
+          amount: 10
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePlasmaCells
+  name: Plasma Cartridge Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14PlasmaCartridge
+          amount: 10
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePulseMFCells
+  name: Pulse Microfusion Cell Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14PulseMicrofusionCell
+          amount: 10
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveVertibirdGunBelt
+  name: Vertibird Gun Belt Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14VertibirdGunBelt
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclave2mmEC
+  name: 2mm EC Magazine Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14AmmoBox2mmEC
+          amount: 2
+        - id: N14Magazine2mmECPistol
+          amount: 2
+        - id: N14Magazine2mmECRifle
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclave40mmGrenades
+  name: 40mm Grenade Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14CartridgeGrenade40mm
+          amount: 1
+        - id: Misfits40mmGrenadeHEDP
+          amount: 1
+        - id: Misfits40mmGrenadeBuckshot
+          amount: 2
+        - id: Misfits40mmGrenadeSmoke
+          amount: 2
+        - id: Misfits40mmGrenadeTearGas
+          amount: 2
+        - id: Misfits40mmGrenadeWhitePhosphorus
+          amount: 1
+        - id: N14CartridgeGrenadeIncendiary40mm
+          amount: 1
+        - id: Misfits40mmGrenadeFlashbang
+          amount: 2
+
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePlasmaShell
+  name: Plasma Shell Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14PlasmaShell
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveFusionCore
+  name: Fusion Core Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14FusionCore
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRecruit
+  name: U.S. Army Recruit Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingUniformJumpsuitEnclave
+        - id: N14ClothingHeadsetEnclave
+        - id: ClothingBeltEnclave
+        - id: N14IDEnclaveTrooper
+        - id: RadioHandheld
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveUniforms
+  name: Enclave Uniform Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingUniformJumpsuitEnclave
+          amount: 5
+        - id: N14ClothingUniformJumpsuitEnclaveBlue
+          amount: 5
+        - id: N14ClothingUniformJumpsuitEnclaveGrey
+          amount: 5
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveAccessories
+  name: Enclave Accessories Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingBackpackDuffelMilitary
+          amount: 2
+        - id: ClothingBeltEnclave
+          amount: 2
+        - id: N14ClothingHeadsetEnclave
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveSecurityPeacekeeper
+  name: Enclave Security Peacekeeper Armor Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingOuterEnclavePeacekeeper
+        - id: N14ClothingHeadHatEnclavePeacekeeperCap
+        - id: N14ClothingHeadHatEnclaveSecurityHelmet
+        - id: N14ClothingUniformJumpsuitEnclaveSecurity
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRadSuit
+  name: Enclave Rad Suit Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingOuterRadSuitEnclave
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveCovert
+  name: Covert Operations Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingUniformJumpsuitSettlerRags
+        - id: N14ClothingUniformJumpsuitRags
+        - id: N14ClothingUniformJumpsuitMerc
+        - id: N14ClothingUniformJumpsuitTrader
+        - id: N14ClothingUniformJumpsuitCaravan
+        - id: N14ClothingOuterCombatArmor
+          amount: 2
+        - id: N14ClothingNeckDogtags
+          amount: 5
+        - id: MisfitsClothingHeadsetWastelandScrap
+          amount: 5
+        - id: BoxEncryptionKeyEnclave
+        - id: N14IDEnclaveTrooper
+          amount: 4
+        - id: N14IDEnclaveOfficer
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveOfficerKit
+  name: Enclave Officer Dress Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingOuterEnclaverOfficerCoat
+        - id: N14ClothingHeadHatEnclaveOfficer
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveCombatArmor
+  name: Enclave Combat Armor Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingOuterEnclaveCombatArmor
+        - id: N14ClothingHeadHatEnclaveHelmet
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveCombatArmorMK2
+  name: Enclave Combat Armor MK2 Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingOuterEnclaveCombatArmorMK2
+        - id: N14ClothingHeadHatEnclaveCombatHelmet
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveAdvancedArmor
+  name: Enclave Advanced Combat Armor Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingOuterEnclaveAdvancedCombatArmor
+        - id: N14ClothingHeadHatEnclaveHelmetAdvanced
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveZuluGrunt
+  name: Zulu Grunt Combat Armor Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingOuterEnclaveZuluGruntCombatArmor
+        - id: N14ClothingHeadHatEnclaveHelmetHood
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveZuluMK2
+  name: Zulu Combat Armor MK2 Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingOuterEnclaveZuluCombatArmorMK2
+        - id: N14ClothingHeadHatEnclaveZuluCombatHelmet
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveZuluAdvancedArmor
+  name: Zulu Advanced Combat Armor Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingOuterEnclaveZuluAdvancedCombatArmor
+        - id: N14ClothingHeadHatEnclaveZuluCombatHelmet
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePowerArmorAPAMK1
+  name: APA MK I Crate
+  description: Advanced Powered Combat Infantry Armor. Requisition strictly logged.
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: PowerArmorFrameAdvanced1Core # #Cythisiax Edited - was N14ClothingOuterPowerArmorAdvanced1, old PA suit retired for the PA frame (user, 2026-12-21)
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePowerArmorAPAMK2Tesla
+  name: APA MK II Tesla Crate
+  description: Advanced Powered Combat Infantry Armor. Requisition strictly logged.
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: PowerArmorFrameAdvanced2TeslaCore # #Cythisiax Edited - was N14ClothingOuterPowerArmorAdvanced2Tesla, old PA suit retired for the PA frame (user, 2026-12-21)
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePATraining
+  name: Power Armor Training Manual Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: TrainingManualEnclavePowerArmorOperation
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveComms
+  name: Enclave Comms Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: BoxHeadsetEnclave
+        - id: BoxEncryptionKeyEnclave
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveWelders
+  name: Welder Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14Welder
+          amount: 3
+        - id: N14ClothingEyesGlassesWelding
+          amount: 3
+        - id: N14FuelTankHandy
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveCables
+  name: Cables Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: CableApcStack
+          amount: 2
+        - id: CableMVStack
+          amount: 2
+        - id: CableHVStack
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveGasGenerator
+  name: Gas Generator Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: CableApcStack10
+        - id: CableApcStack1
+        - id: N14PortableGeneratorWeldingFuelMachineParts
+          amount: 2
+        - id: N14JunkComponentCapacitor1
+        - id: N14FuelTankHandy
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveMining
+  name: Mining Kit Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: MiningDrill
+          amount: 3
+        - id: OreBag
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRadiosIds
+  name: Radio and Holotag Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: RadioHandheld
+          amount: 4
+        - id: N14IDEnclaveTrooper
+          amount: 4
+        - id: N14IDEnclaveOfficer
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePowerCells
+  name: Power Cell Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: PowerCellHigh
+          amount: 6
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveTools
+  name: Maintenance Toolkit Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14Crowbar
+        - id: N14Wrench
+        - id: N14Screwdriver
+        - id: N14Wirecutter
+        - id: N14Multitool
+        - id: N14Welder
+        - id: N14ClothingEyesGlassesWelding
+        - id: N14Flashlight
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveHatch
+  name: Remote Digging System Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14Multitool
+        - id: EnclaveBunkerHatchFlatpack
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveIndustrialWelders
+  name: Industrial Welder Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14WelderIndustrial
+          amount: 3
+        - id: N14ClothingEyesGlassesWelding
+          amount: 3
+        - id: N14FuelTankHandy
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveMaintenanceChemicals
+  name: Maintenance Chemicals Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14JunkWonderglue
+          amount: 2
+        - id: N14JunkTurpentine
+          amount: 2
+        - id: N14JunkAbraxoCleaner
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveAdvancedTools
+  name: Advanced Tool Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14Crowbar
+        - id: N14PowerDrill
+        - id: N14Wirecutter
+        - id: N14Multitool
+# pending-ref:         - id: trayScanner
+        - id: GasAnalyzer
+        - id: N14WelderIndustrialAdvanced
+        - id: N14ClothingEyesGlassesWelding
+        - id: FlashlightSeclite
+        - id: PowerCellHyper
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveAdvancedMining
+  name: Advanced Mining Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: MiningDrillDiamond
+          amount: 3
+        - id: OreBag
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRechargerBoards
+  name: Recharger Machine Board Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: TurboItemRechargerCircuitboard
+        - id: WeaponCapacitorRechargerCircuitboard
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveSignals
+  name: Signals Kit Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: RadioJammer
+        - id: SignalTrigger
+          amount: 3
+        - id: RemoteSignallerAdvanced
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePipboyOfficer
+  name: Enclave Officer Pip-Boy Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14EnclaveOfficerPipboy
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveChemWarfare
+  name: Chemical Warfare Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: DoubleEmergencyOxygenTankFilled
+          amount: 4
+        - id: ClothingMaskGasExplorer
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveIngots
+  name: Material Ingot Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14IngotIron10
+        - id: N14IngotCopper10
+        - id: N14IngotLead10
+        - id: N14IngotAluminum10
+        - id: N14IngotBrass10
+        - id: N14IngotSilver10
+        - id: N14IngotGold10
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePipboy
+  name: Enclave Pip-Boy Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14EnclaveTrooperPipboy
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveDisks
+  name: Enclave Blank Disks Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: GeneticsDisk
+          amount: 10
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveSeeds
+  name: Seed Clipping Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14FloraWildBrocFlowerClippingSeed
+          amount: 3
+        - id: N14FloraWildXanderRootClippingSeed
+          amount: 3
+        - id: N14FloraWildWhiteHorsenettleClippingSeed
+          amount: 3
+        - id: N14FloraWildCaveFungusClippingSeed
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveChems
+  name: Enclave Chems Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14RadXPill
+          amount: 5
+        - id: N14Antidote
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveMedkits
+  name: Medkit Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14MedkitFilled
+        - id: N14MedkitBruteFilled
+        - id: N14MedkitRadiationFilled
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveConveyor
+  name: Conveyor Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: ConveyorBeltAssembly
+          amount: 12
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveCombatMedkit
+  name: Combat Medkit Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14MedkitCombatFilled
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePurge
+  name: Purge Injector Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: GeneticsMutatorPurge
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRobobrain
+  name: Enclave Robobrain Circuit Board Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14RobobrainMachineCircuitboard
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveSurgical
+  name: Surgical Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14Scalpel
+        - id: N14Retractor
+        - id: N14Cautery
+        - id: N14Drill
+        - id: N14SawElectric
+        - id: N14Hemostat
+        - id: N14BoneGel
+        - id: BoxLatexGloves
+        - id: BoxSterileMask
+        - id: SurgicalSterilanSpray
+          amount: 2
+        - id: SurgicalSterileWipe
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveMedicalBoards
+  name: Medical Machine Board Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: CentrifugeMachineCircuitboard
+        - id: ReagentGrinderMachineCircuitboard
+        - id: HotplateMachineCircuitboard
+        - id: ElectrolysisUnitMachineCircuitboard
+        - id: ChemDispenserMachineCircuitboard
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveHydroponicBoards
+  name: Hydroponics Machine Board Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: ReagentGrinderMachineCircuitboard
+        - id: HydroponicsTrayMachineCircuitboard
+          amount: 4
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveMedical
+  name: Enclave Medical Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/medicalcrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14Stimpak
+          amount: 5
+        - id: N14SuperStimpak
+          amount: 3
+        - id: N14RadAwayBloodbag
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveAdvancedSurgical
+  name: Advanced Surgical Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: AdvancedRetractor
+        - id: EnergyCautery
+        - id: EnergyScalpel
+        - id: N14BoneGel
+        - id: BoxLatexGloves
+        - id: BoxSterileMask
+        - id: SurgicalSterilanSpray
+          amount: 2
+        - id: Portafib
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveChemVend
+  name: ChemVend Restock Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: VendingMachineRestockChemVend
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveMMI
+  name: Enclave MMI Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14MMI
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveExperimentalSurgical
+  name: Experimental Surgical Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: OmnimedToolSyndie
+        - id: BoxLatexGloves
+        - id: BoxSterileMask
+        - id: SurgicalSterilanSpray
+          amount: 2
+        - id: Portafib
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveGhoulReversal
+  name: Ghoul Reversal Serum Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: GhoulReversalSyringe
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRations1
+  name: Enclave Field Rations Case A Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14FoodInstamash
+        - id: N14FoodCram
+        - id: N14FoodPorkBeans
+        - id: DrinkWaterBottleFull
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRations2
+  name: Enclave Field Rations Case B Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14FoodSalisburysteak
+        - id: N14FoodBlamcomaccheese
+        - id: N14FoodDandyboyapples
+        - id: DrinkWaterBottleFull
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveBreakfast
+  name: Enclave Field Rations Case C Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: FoodBowlBig
+        - id: N14FoodSugarbombs
+        - id: N14FoodFancyladssnackcakes
+        - id: DrinkMilkCarton
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclavePizza
+  name: Pizza Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: FoodPizzaMargherita
+          amount: 2
+        - id: FoodPizzaMeat
+          amount: 2
+        - id: FoodPizzaMushroom
+          amount: 2
+        - id: FoodPizzaVegetable
+          amount: 2
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveNukaCola
+  name: Ice Cold Nuka-Cola Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14DrinkNukaColaIceCold
+          amount: 3
+        - id: N14DrinkNukaColaCherryIceCold
+          amount: 3
+        - id: N14DrinkNukaColaGrapeIceCold
+          amount: 3
+        - id: N14DrinkNukaColaOrangeIceCold
+          amount: 3
+        - id: N14DrinkNukaColaQuantumIceCold
+          amount: 3
+        - id: N14DrinkNukaColaQuartzIceCold
+          amount: 3
+        - id: N14DrinkNukaColaVictoryIceCold
+          amount: 3
+        - id: N14DrinkNukaColaWildIceCold
+          amount: 3
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveSmokes
+  name: Lucky Strikes Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14CigarettePackLuckyStrike
+          amount: 7
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveMagazines
+  name: Magazines Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14MagazineAwesome
+        - id: N14MagazineCovert
+        - id: N14MagazineGrognak
+        - id: N14MagazineGuns
+        - id: N14MagazineMass
+        - id: N14MagazineTesla
+        - id: N14MagazineTumblers
+        - id: N14MagazineUnstoppables
+        - id: N14MagazineLive
+        - id: N14MagazineAstonishingTales
+        - id: N14MagazineHotRodder
+        - id: N14MagazinePicketFences
+        - id: N14MagazineRobCoFun
+        - id: N14MagazineScoutsLife
+        - id: N14MagazineTabooTattoos
+        - id: N14MagazineTotalHack
+        - id: N14MagazineEnclaveEntrenchmentManual
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveBooks
+  name: Books Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: FalloutBookRandomStoryPreWar
+          amount: 10
+        - id: BooksBag
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveBaseball
+  name: Baseball Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: N14ClothingHeadHatLightBaseballHelmet
+        - id: N14JunkBaseball
+        - id: N14BaseBallBat
+        - id: N14FoodBubblegum
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveVinyl
+  name: Enclave Vinyls Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: VinylSleeveNukeDisk
+        - id: VinylSleeveReactor
+        - id: VinylSleeveAI
+        - id: VinylSleeveNanoYork
+        - id: VinylSleeveBlack
+        - id: VinylDiskPatrioticAmerica
+        - id: VinylDiskPatrioticDixie
+        - id: VinylDiskPatrioticPresidential
+        - id: VinylDiskPatrioticMontezuma
+        - id: VinylDiskBattleHymn
+        - id: VinylDiskPatrioticStars
+        - id: VinylDiskPatrioticWashington
+        - id: VinylDiskPatrioticYankee
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveWarGamesCrate
+  name: War Games Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/armycrate.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: ChessBoard
+        - id: DiceBag
+        - id: ShipBattlemap
+        - id: SandBattlemap
+        - id: GrassBattlemap
+        - id: MoonBattlemap
+        - id: SnowBattlemap
+        - id: CardBoxBlack
+        - id: MysteryFigureBox
+          amount: 5
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveRecreationBoards
+  name: Recreation Machine Board Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: SpaceVillainArcadeComputerCircuitboard
+        - id: BlockGameArcadeComputerCircuitboard
+        - id: MicrowaveMachineCircuitboard
+        - id: JukeboxCircuitBoard
+        - id: VinylPlayerCircuitboard
+- type: entity
+  parent: N14CrateRequisitions
+  id: N14CrateRequisitionsEnclaveSentryBot
+  name: Sentry Bot Flatpack Crate
+  components:
+  - type: Icon
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: Sprite
+    sprite: _ft14/Structures/Storage/Crates/crateenclave.rsi
+  - type: RequisitionsCrate
+    reward: 50
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: MisfitsFlatpackEnclaveSentryBot

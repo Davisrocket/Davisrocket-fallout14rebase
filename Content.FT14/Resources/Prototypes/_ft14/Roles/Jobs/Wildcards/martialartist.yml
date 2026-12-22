@@ -1,0 +1,48 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Roles/Jobs/Wildcards/martialartist.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: job
+  id: MartialArtist
+  name: job-name-martialartist
+  description: job-description-martialartist
+  playTimeTracker: JobMartialArtist
+  startingGear: MartialArtistGear
+  icon: "JobIconMartialArtist"
+  supervisors: job-supervisors-hop
+  setPreference: false
+#  whitelistRequired: true
+  access:
+  - Maintenance
+  - Theatre # DeltaV - Add Theatre access
+  - Boxer # DeltaV - Add Boxer access
+  special: [] # #Cythisiax Edited - empty, see below
+  # #Cythisiax Commented - the fork never defined a MartialArtist trait, so this special never did anything
+  # - !type:AddTraitSpecial
+  #   traits:
+  #   - MartialArtist
+
+- type: startingGear
+  id: MartialArtistGear
+  subGear:
+  - MartialArtistPlasmamanGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: ClothingUniformMartialGi
+    belt: ClothingBeltMartialBlack
+    back: ClothingBackpackFilled
+    id: MartialArtistPDA
+    ears: ClothingHeadsetService
+    shoes: ClothingShoesGeta
+    gloves: ClothingHandsGlovesBoxingRed
+  satchel: ClothingBackpackSatchelFilled
+  duffelbag: ClothingBackpackDuffelFilled
+
+- type: startingGear
+  id: MartialArtistPlasmamanGear
+  parent: BasePlasmamanGear
+  equipment:
+    wallet: N14Wallet
+# pending-ref:     jumpsuit: ClothingUniformEnvirosuitMartialGi
+    head: ClothingHeadEnvirohelmMartialGi
+    # No envirogloves, use the boxing gloves instead
+    shoes: ClothingShoesColorBlack

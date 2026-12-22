@@ -1,0 +1,134 @@
+# #Cythisiax Added - fork PR #81 weather pack, converted from EE weather prototypes to Wizden weather status effect entities (same layout as ../weather.yml).
+# New dust and ash weather looks, none are in the random rotation yet so admins call them up by hand
+
+- type: entity
+  parent: WeatherBase
+  id: Haboob
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: sandstorm_heavy
+    sound:
+      path: /Audio/_ft14/Weather/sandstorm_loop.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 600
+    chance: 0
+    temperature: 380
+    visibilityClearRadius: 4
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-haboob
+  - type: SandstormLook
+    density: 0.9
+    grainSize: 1.2
+    wind: 5.0
+    gust: 3.0
+    haze: 0.8
+    wall: 0.35
+    front: 1.0
+    sandColor: "#C27A33"
+    hazeColor: "#6B3A16"
+
+- type: entity
+  parent: WeatherBase
+  id: DustDevils
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: sandstorm
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -12
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 340
+    message: weather-dust-devils
+  - type: SandstormLook
+    density: 0.05
+    grainSize: 1.0
+    wind: 0.6
+    gust: 0.3
+    haze: 0.14
+    devils: 0.75
+    sandColor: "#D2AE78"
+    hazeColor: "#A98B5E"
+
+- type: entity
+  parent: WeatherBase
+  id: NuclearAsh
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: fallout
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 600
+    chance: 0
+    temperature: 270
+    radioactive: true
+    visibilityClearRadius: 5
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-nuclear-ash
+  - type: ParticulateLook
+    motes: false
+    density: 0.75
+    size: 1.3
+    fallSpeed: 1.0
+    wind: 0.5
+    gust: 0.6
+    swirl: 0.2
+    haze: 0.45
+    glow: 0.3
+    flicker: 0.5
+    billow: 0.3
+    clump: 0.7
+    particleColor: "#C4C7C9"
+    glowColor: "#6FE04A"
+    hazeColor: "#4A5057"
+
+- type: entity
+  parent: WeatherBase
+  id: DustStorm
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: sandstorm
+    sound:
+      path: /Audio/_ft14/Weather/sandstorm_loop.ogg
+      params:
+        loop: true
+        volume: -9
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 330
+    visibilityClearRadius: 6
+    visibilityClearBuffer: 2
+    message: weather-dust-storm
+  - type: SandstormLook
+    density: 0.8
+    grainSize: 0.7
+    wind: 3.2
+    gust: 1.0
+    haze: 0.7
+    wall: 0.2
+    front: 0.3
+    sandColor: "#A89A86"
+    hazeColor: "#6E655A"

@@ -1,0 +1,155 @@
+# #Cythisiax Added - surgery steps, stage 1.
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepOpenIncisionScalpel
+  name: f14-surgery-step-open-incision-scalpel
+  popup: f14-surgery-step-open-incision-scalpel-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/scalpel.rsi
+    state: scalpel
+  tool: Scalpel
+  duration: 2
+  add: Incision
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepClampBleeders
+  name: f14-surgery-step-clamp-bleeders
+  popup: f14-surgery-step-clamp-bleeders-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Hemostat
+  duration: 2
+  add: BleedersClamped
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRetractSkin
+  name: f14-surgery-step-retract-skin
+  popup: f14-surgery-step-retract-skin-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/retractor.rsi
+    state: retractor
+  tool: Retractor
+  duration: 2
+  add: SkinRetracted
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepSawBones
+  name: f14-surgery-step-saw-bones
+  popup: f14-surgery-step-saw-bones-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
+    state: circular-saw
+  tool: BoneSaw
+  duration: 4
+  add: BonesSawed
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepPriseOpenBones
+  name: f14-surgery-step-prise-open-bones
+  popup: f14-surgery-step-prise-open-bones-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/retractor.rsi
+    state: retractor
+  tool: Retractor
+  duration: 2
+  add: RibcageOpen
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepCloseBones
+  name: f14-surgery-step-close-bones
+  popup: f14-surgery-step-close-bones-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/retractor.rsi
+    state: retractor
+  tool: Retractor
+  duration: 2
+  remove: RibcageOpen
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepMendRibcage
+  name: f14-surgery-step-mend-ribcage
+  popup: f14-surgery-step-mend-ribcage-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/bone-gel.rsi
+    state: bone-gel
+  tool: BoneGel
+  duration: 2
+  remove: BonesSawed
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepCloseIncision
+  name: f14-surgery-step-close-incision
+  popup: f14-surgery-step-close-incision-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/cautery.rsi
+    state: cautery
+  tool: Cautery
+  duration: 2
+  # also clears anything another surgery may have left behind
+  remove: SkinRetracted, BleedersClamped, Incision, PartReattached, InternalBleedersClamped
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepCarefulIncisionScalpel
+  name: f14-surgery-step-careful-incision-scalpel
+  popup: f14-surgery-step-careful-incision-scalpel-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/scalpel.rsi
+    state: scalpel
+  tool: Scalpel
+  duration: 3
+  add: Incision
+  scream: true
+
+# Healing per go: the group amount of 25 split over its damage types.
+- type: f14SurgeryStep
+  id: F14SurgeryStepRepairBruteTissue
+  name: f14-surgery-step-repair-brute-tissue
+  popup: f14-surgery-step-repair-brute-tissue-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Tending
+  duration: 2
+  action: TendWounds
+  repeat: true
+  tendGroup: Brute
+  tendDamage:
+    types:
+      Blunt: -8.33
+      Slash: -8.33
+      Piercing: -8.34
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRepairBurnTissue
+  name: f14-surgery-step-repair-burn-tissue
+  popup: f14-surgery-step-repair-burn-tissue-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Tending
+  duration: 2
+  action: TendWounds
+  repeat: true
+  tendGroup: Burn
+  tendDamage:
+    types:
+      Heat: -6.25
+      Shock: -6.25
+      Cold: -6.25
+      Caustic: -6.25
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepSealTendWound
+  name: f14-surgery-step-seal-tend-wound
+  popup: f14-surgery-step-seal-tend-wound-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/cautery.rsi
+    state: cautery
+  tool: Cautery
+  duration: 2
+  remove: Incision
+  scream: true

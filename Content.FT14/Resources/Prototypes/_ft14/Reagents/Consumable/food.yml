@@ -1,0 +1,308 @@
+- type: reagent
+  id: N14UncookedAnimalProteinsRad
+  name: reagent-name-uncooked-animal-proteins-rad
+  desc: reagent-desc-uncooked-animal-proteins-rad
+  physicalDesc: reagent-physical-desc-clumpy
+  color: "#FFFFE5"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Human]
+        damage:
+          types:
+            Poison: 2
+            Radiation: 1
+      - !type:AdjustReagent
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Animal]
+        reagent: Protein
+        amount: 0.5
+      - !type:AdjustReagent # Misfits Change: super mutants digest raw meat properly
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [SuperMutant]
+        reagent: Protein
+        amount: 0.5
+      # #Misfits Add - the rads in raw wasteland meat feed a Nightkin rather than hurt them.
+      # Deliberately weaker than a uranium sheet; a meal is a top-up, not a medkit.
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Nightkin]
+        damage:
+          types:
+            Blunt: -0.5
+            Slash: -0.5
+            Piercing: -0.5
+            Heat: -0.5
+
+- type: reagent
+  id: N14RadParticleFood
+  name: reagent-name-rad-particle-food
+  desc: reagent-desc-rad-particle-food
+  physicalDesc: reagent-physical-desc-metallic
+  color: "#FFFFE5"
+  parent: Uranium
+
+- type: reagent
+  id: ScorpionTail
+  name: reagent-name-scorpiontail
+  desc: reagent-desc-scorpiontail
+  physicalDesc: reagent-physical-desc-clumpy
+  color: "#FFFFE5"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Human]
+        damage:
+          types:
+            Poison: 2
+
+- type: reagent
+  id: N14FireAntNectar
+  name: reagent-name-fireantnectar
+  desc: reagent-desc-fireantnectar
+  physicalDesc: reagent-physical-desc-clumpy
+  color: "#cc4814"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Heat: -0.25
+            Shock: -0.25
+            Cold: -0.25
+            Caustic: -0.25
+    Digestion:
+      effects:
+      - !type:Satiate #Misfits Fix: food reagent was adjusting Sugar but never satiating hunger
+        satiationType: Hunger
+        factor: 3
+      - !type:AdjustReagent
+        reagent: Sugar
+        amount: 0.4
+
+- type: reagent
+  id: N14BloatflyAcid
+  name: reagent-name-bloatflyacid
+  desc: reagent-desc-bloatflyacid
+  physicalDesc: reagent-physical-desc-clumpy
+  color: "#9ceb4d"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Human]
+        damage:
+          types:
+            Poison: 1
+
+- type: reagent
+  id: N14BloatflyMilk
+  name: reagent-name-bloatflymilk
+  desc: reagent-desc-bloatflymilk
+  physicalDesc: reagent-physical-desc-thick-and-grainy
+  color: "#CBFF00"
+  recognizable: true
+  flavor: pilk
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 4
+
+- type: reagent
+  id: N14CazadorAcid
+  name: reagent-name-cazadoracid
+  desc: reagent-desc-cazadoracid
+  physicalDesc: reagent-physical-desc-clumpy
+  color: "#9ceb4d"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Human]
+        damage:
+          types:
+            Poison: 2
+
+## Sweets liquid
+- type: reagent
+  id: MisfitsBaseSweetDrink
+  group: Drinks
+  abstract: true
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 3
+      - !type:AdjustReagent
+        reagent: Sugar
+        amount: 2
+      - !type:HealthChange # Misfits Add
+        damage:
+          types:
+            Dehydration: -0.3
+  footstepSound:
+    collection: FootstepSticky
+  reactiveEffects:
+    Extinguish:
+      methods: [Touch]
+      effects:
+      - !type:Extinguish {}
+  plantMetabolism:
+  - !type:PlantAdjustWater
+    amount: 1
+  tileReactions:
+  - !type:ExtinguishTileReaction {}
+  - !type:SpillIfPuddlePresentTileReaction {}
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: AgaveJam
+  name: reagent-name-agavejam
+  desc: reagent-desc-agavejam
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#e9f2ed"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: BlackberryJam
+  name: reagent-name-blackberryjam
+  desc: reagent-desc-blackberryjam
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#1c0029"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: CactusJam
+  name: reagent-name-cactusjam
+  desc: reagent-desc-cactusjam
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#a7bb20"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: BrocJam
+  name: reagent-name-brocjam
+  desc: reagent-desc-brocjam
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#d79e1c"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: MultifruitJam
+  name: reagent-name-multifruitjam
+  desc: reagent-desc-multifruitjam
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#7640dc"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: PickledCabbage
+  name: reagent-name-pickledcabbage
+  desc: reagent-desc-pickledcabbage
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#6e7e33"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: PickledCarrots
+  name: reagent-name-pickledcarrots
+  desc: reagent-desc-pickledcarrots
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#984607"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: PickledCorn
+  name: reagent-name-pickledcorn
+  desc: reagent-desc-pickledcorn
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#c69d0b"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: PickledJalapenos
+  name: reagent-name-pickledjalapenos
+  desc: reagent-desc-pickledjalapenos
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#36420d"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: PickledOnions
+  name: reagent-name-pickledonions
+  desc: reagent-desc-pickledonions
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#772130"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: PricklyPearJam
+  name: reagent-name-pricklypearjam
+  desc: reagent-desc-pricklypearjam
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#a01e79"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: StarlightJam
+  name: reagent-name-starlightjam
+  desc: reagent-desc-starlightjam
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+  color: "#d77bba"
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: TarberryJam
+  name: reagent-name-tarberryjam
+  desc: reagent-desc-tarberryjam
+  physicalDesc: reagent-physical-desc-sugary
+  flavor: sweet
+
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: BuffaloGourdJam
+  name: reagent-name-extract-buffalo-gourd
+  desc: reagent-desc-extract-buffalo-gourd
+  physicalDesc: reagent-physical-desc-cloudy
+  flavor: watermelon
+  color: "#f0ff8c"
+
+
+- type: reagent
+  parent: MisfitsBaseSweetDrink
+  id: Butterscotch
+  name: reagent-name-butterscotch
+  desc: reagent-desc-butterscotch
+  physicalDesc: reagent-physical-butterscotch
+  flavor: sweet
+  color: "#d77bba"

@@ -1,0 +1,16 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Recipes/Crafting/Construction/Graphs/medical/bandage.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: constructionGraph
+  id: Bandage
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: bandage
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 1
+  - node: bandage
+    entity: N14Bandage1

@@ -1,0 +1,83 @@
+# #Cythisiax Added - what players build. The map versions have no Construction component, so the game
+# deleted the finished wall, and giving them one would let anybody pry apart walls already on the map.
+
+- type: entity
+  parent: N14WallConcreteLight
+  id: N14WallConcreteLightBuilt
+  suffix: Built
+  components:
+  - type: Construction
+    graph: N14ConcreteWall
+    node: ConcreteWallLight
+
+- type: entity
+  parent: N14WallConcreteDark
+  id: N14WallConcreteDarkBuilt
+  suffix: Built
+  components:
+  - type: Construction
+    graph: N14ConcreteWall
+    node: ConcreteWallDark
+
+- type: entity
+  parent: N14WallBrick
+  id: N14WallBrickBuilt
+  suffix: Built
+  components:
+  - type: Construction
+    graph: N14BrickWall
+    node: BrickWall
+
+- type: entity
+  parent: N14TentLeatherWall
+  id: N14TentLeatherWallBuilt
+  suffix: Built
+  components:
+  - type: Construction
+    graph: N14TentWall
+    node: LeatherTentWall
+
+- type: entity
+  parent: N14TentClothWall
+  id: N14TentClothWallBuilt
+  suffix: Built
+  components:
+  - type: Construction
+    graph: N14TentWall
+    node: ClothTentWall
+
+- type: entity
+  parent: N14TentLeatherCorner
+  id: N14TentLeatherCornerBuilt
+  suffix: Built
+  components:
+  - type: Construction
+    graph: N14TentWall
+    node: LeatherTentCorner
+
+- type: entity
+  parent: N14TentClothCorner
+  id: N14TentClothCornerBuilt
+  suffix: Built
+  components:
+  - type: Construction
+    graph: N14TentWall
+    node: ClothTentCorner
+
+- type: entity
+  parent: N14DoorTentLeatherflap
+  id: N14DoorTentLeatherflapBuilt
+  suffix: Built
+  components:
+  - type: Construction
+    graph: N14TentWall
+    node: LeatherTentFlap
+
+- type: entity
+  parent: N14DoorTentClothflap
+  id: N14DoorTentClothflapBuilt
+  suffix: Built
+  components:
+  - type: Construction
+    graph: N14TentWall
+    node: ClothTentFlap

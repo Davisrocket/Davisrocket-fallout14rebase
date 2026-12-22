@@ -1,0 +1,79 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Recipes/Lathes/security.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: latheRecipe
+  id: CartridgeSpecialIncendiary
+  result: CartridgeSpecialIncendiary
+  category: Ammo
+  completetime: 2
+  materials:
+    Plastic: 20
+
+- type: latheRecipe
+  id: CartridgeSpecialUranium
+  result: CartridgeSpecialUranium
+  category: Ammo
+  completetime: 2
+  materials:
+    Plastic: 20
+    Uranium: 10
+
+- type: latheRecipe
+  id: MagazineBoxSpecial
+  result: MagazineBoxSpecial
+  category: Ammo
+  completetime: 5
+  materials:
+    Steel: 1250
+
+- type: latheRecipe
+  id: MagazineBoxSpecialPractice
+  result: MagazineBoxSpecialPractice
+  category: Ammo
+  completetime: 5
+  materials:
+    Plastic: 1200
+
+- type: latheRecipe
+  id: MagazineBoxSpecialRubber
+  result: MagazineBoxSpecialRubber
+  category: Ammo
+  completetime: 5
+  materials:
+    Steel: 350
+    Plastic: 300
+
+- type: latheRecipe
+  id: MagazineBoxSpecialIncendiary
+  result: MagazineBoxSpecialIncendiary
+  category: Ammo
+  completetime: 5
+  materials:
+    Plastic: 1250
+
+- type: latheRecipe
+  id: MagazineBoxSpecialUranium
+  result: MagazineBoxSpecialUranium
+  category: Ammo
+  completetime: 5
+  materials:
+    Plastic: 1250
+    Uranium: 125
+
+- type: latheRecipe
+  id: MagazineBoxSpecialMindbreaker
+  result: MagazineBoxSpecialMindbreaker
+  category: Ammo
+  completetime: 5
+  materials:
+    Plastic: 1250
+    Steel: 75
+# pending-ref:     Bluespace: 75
+
+- type: latheRecipe
+  id: ClothingOuterArmorDuraVest
+  result: ClothingOuterArmorDuraVest
+  completetime: 10
+  materials:
+    Steel: 500
+    Plastic: 1000

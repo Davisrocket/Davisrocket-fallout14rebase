@@ -1,0 +1,40 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Structures/Misc/radio.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14RadioTable
+  id: N14RadioTableBazaar
+  suffix: Bazaar
+  components:
+  - type: RadioMicrophone
+    # #Cythisiax Edited - frequency dropped: Wizden radios broadcast on channels (PBS from the parent), not frequencies
+  - type: DeviceNetwork
+    receiveFrequency: 6996
+    transmitFrequency: 6996
+
+- type: entity
+  parent: N14RadioTable
+  id: N14RadioTableWasteland
+  suffix: Wasteland
+  components:
+  - type: RadioMicrophone
+    # #Cythisiax Edited - frequency dropped: Wizden radios broadcast on channels (PBS from the parent), not frequencies
+  - type: DeviceNetwork
+    receiveFrequency: 1728
+    transmitFrequency: 1728
+
+- type: entity
+  parent: RadioDJMicrophone
+  id: RadioDJMicrophoneBazaar
+  suffix: Bazaar
+  components:
+  - type: RadioMicrophone
+    # #Cythisiax Edited - frequency dropped: Wizden radios broadcast on channels (PBS from the parent), not frequencies
+
+- type: entity
+  parent: RadioDJMicrophone
+  id: RadioDJMicrophoneWasteland
+  suffix: Wasteland
+  components:
+  - type: RadioMicrophone
+    # #Cythisiax Edited - frequency dropped: Wizden radios broadcast on channels (PBS from the parent), not frequencies

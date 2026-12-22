@@ -1,0 +1,14 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Roles/Jobs/Fun/plasmaman_startinggear.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# Base Plasmaman starting gear that all plasmaman starting gears should inherit from
+- type: startingGear
+  abstract: true
+  id: BasePlasmamanGear
+  requirements:
+  - !type:CharacterSpeciesRequirement
+    species: [ Plasmaman ]
+  equipment:
+    wallet: N14Wallet
+    mask: ClothingMaskBreath
+    pocket2: DoubleEmergencyPlasmaTankFilled

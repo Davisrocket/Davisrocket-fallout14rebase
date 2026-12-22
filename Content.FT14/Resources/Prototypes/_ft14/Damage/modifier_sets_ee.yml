@@ -1,0 +1,19 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Damage/modifier_sets.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: damageModifierSet
+  id: Motorbike
+  coefficients:
+    Piercing: 1.1
+
+- type: damageModifierSet
+  id: Plasmaman
+  coefficients:
+    Blunt: 1.5
+    Slash: 0.85
+    Piercing: 0.75
+    Cold: 0
+    Heat: 1.5
+    Poison: 0.8
+    Radiation: 0
+    Bloodloss: 0.0 # Immune to weapons that directly deal bloodloss damage

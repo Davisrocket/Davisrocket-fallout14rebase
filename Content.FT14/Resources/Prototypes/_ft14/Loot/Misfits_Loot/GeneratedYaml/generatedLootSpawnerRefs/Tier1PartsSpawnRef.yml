@@ -1,0 +1,12 @@
+- type: entity
+  abstract: true
+  id: M14Tier1Spawner_RefParts
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: mono
+      color: lightGray
+    - sprite: _ft14/Objects/Misc/materials.rsi
+      state: scrap_parts_3
+    sprite: _ft14/Overlay/Markers/cross.rsi

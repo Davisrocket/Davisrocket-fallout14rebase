@@ -1,0 +1,19 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Markers/Spawners/mobs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: Jackal Spawner
+  id: N14SpawnMobJackal
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _ft14/Mobs/Animals/jackal_corvax.rsi
+        state: jackal
+      - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+      - N14MobJackal
+
+# Ice

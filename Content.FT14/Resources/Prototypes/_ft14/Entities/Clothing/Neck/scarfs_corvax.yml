@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/Neck/scarfs.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckBlackScarf
+  name: black scarf
+  description: A short black scarf.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Bandanas/blackscarf.rsi
+  - type: ToggleableClothing
+    clothingPrototype: N14ClothingMaskBlackMask
+    requiredSlot:
+    - neck
+    slot: mask
+  - type: ContainerContainer # #Cythisiax Fixed - Wizden's UninitializedSaveTest: declare what spawning sets
+    containers:
+      toggleable-clothing: !type:ContainerSlot
+

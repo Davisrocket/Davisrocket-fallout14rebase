@@ -1,0 +1,31 @@
+# #Cythisiax Added - manual fallback only. The Fallout14 server's builder posts new changelog entries to Discord
+# after every publish, so there is no schedule.
+name: Discord Changelog
+
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: Commit to compare against (empty = the last successful run of this workflow, so fill it in the first time)
+        required: false
+        type: string
+
+jobs:
+  publish_changelog:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read # finds the last successful run
+    steps:
+    - name: checkout
+      uses: actions/checkout@v7
+      with:
+        ref: master
+
+    - name: Publish changelog
+      run: python3 Tools/actions_changelogs_since_last_run.py
+      env:
+        CHANGELOG_DIR: Content.FT14/Resources/Changelog/Fallout14.yml
+        DISCORD_WEBHOOK_URL: ${{ secrets.CHANGELOG_WEBHOOK }}
+        GITHUB_TOKEN: ${{ github.token }}
+        LAST_PUBLISH_SHA: ${{ inputs.since }}

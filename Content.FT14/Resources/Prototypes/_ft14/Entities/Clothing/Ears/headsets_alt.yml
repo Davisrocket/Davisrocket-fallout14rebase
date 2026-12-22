@@ -1,0 +1,410 @@
+- type: entity
+  abstract: true
+  parent: Clothing
+  id: N14ClothingHeadsetAlt
+  name: headset
+  description: An earpiece with a built-in intercom, it takes encryption keys and is your main method of communication long distance.
+  components:
+  - type: Headset
+    # #Misfits Add - all N14 headsets passively receive PBS (Broadcast) without a key; transmit requires EncryptionKeyPBS
+    passiveChannels:
+    - PBS
+  - type: ContainerContainer
+    containers:
+      key_slots: !type:Container
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyCommon  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder
+    keySlots: 4
+  - type: Sprite
+    scale: 0.75, 0.75
+    state: icon
+  - type: Clothing
+    # equippedPrefix: alt
+    slots:
+    - ears
+  - type: Item
+    size: Small
+
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetVaulttec #No longer used, all Vault dwellers got the same headset now
+  name: Vault-Tec headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, issued to generations of vault dwellers and re-used by their descendants.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyStationMaster  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/centcom.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/centcom.rsi
+
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetVaultCommand #No longer used, all Vault dwellers got the same headset now
+  name: Vault-Tec command headset
+  description: A pre-war over-head headset manufactured by Vault-Tec, for use by heads of staff and overseers. Only issued to the most trusted of vault residents.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyStationMaster  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/command.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/command.rsi
+
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetVaultDweller
+  name: Vault-Tec headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, issued to generations of vault dwellers and re-used by their descendants.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyVault  # #Cythisiax Changed - back to the regular key, UR keys removed
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+  - type: Sprite
+    sprite: _ft14/Clothing/Ears/Headsets/vault.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Ears/Headsets/vault.rsi
+
+# #Cythisiax Added - vault security headset with their own channel on top of the vault one
+- type: entity
+  parent: N14ClothingHeadsetVaultDweller
+  id: N14ClothingHeadsetVaultDwellerSecurity
+  name: Vault-Tec security headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, tuned to the vault security frequency as well as the regular vault one.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyVault
+      - EncryptionKeyVaultSecurity
+
+# #Cythisiax Added - overseer and management headset with command and security channels on top of the vault one
+- type: entity
+  parent: N14ClothingHeadsetVaultDweller
+  id: N14ClothingHeadsetVaultDwellerCommand
+  name: Vault-Tec command headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, tuned to the vault command and security frequencies as well as the regular vault one.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyVault
+      - EncryptionKeyVaultCommand
+      - EncryptionKeyVaultSecurity
+
+# #Cythisiax Added - doctors and researchers headset with the medical and science channels on top of the vault one
+- type: entity
+  parent: N14ClothingHeadsetVaultDweller
+  id: N14ClothingHeadsetVaultDwellerMedical
+  name: Vault-Tec medical headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, tuned to the vault medical and science frequencies as well as the regular vault one.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyVault
+      - EncryptionKeyVaultMedical
+      - EncryptionKeyVaultScience
+
+# #Cythisiax Added - engineers headset with the engineering channel on top of the vault one
+- type: entity
+  parent: N14ClothingHeadsetVaultDweller
+  id: N14ClothingHeadsetVaultDwellerEngineering
+  name: Vault-Tec engineering headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, tuned to the vault engineering frequency as well as the regular vault one.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyVault
+      - EncryptionKeyVaultEngineering
+
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetVaultMedical #No longer used, all Vault dwellers got the same headset now
+  name: Vault-Tec medical headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, used by vault doctors to communicate discrete medical information to prevent possible panic.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyMedical  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyCommon  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/medical.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/medical.rsi
+
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetVaultSecurity #No longer used, all Vault dwellers got the same headset now
+  name: Vault-Tec security headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, used by vault security personnel to coordinate their operations and maintain order in the vault.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeySecurity  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyCommon  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/security.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/security.rsi
+
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetVaultEngineering #No longer used, all Vault dwellers got the same headset now
+  name: Vault-Tec engineering headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, used by vault engineers to prevent any reactor meltdowns and hunt down any other technical abnormalities.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyEngineering  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyCommon  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/engineering.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/engineering.rsi
+
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetVaultScience #No longer used, all Vault dwellers got the same headset now
+  name: Vault-Tec science headset
+  description: A pre-war over-ear headset manufactured by Vault-Tec, used by vault scientists to discover new things about the strange outside world and help their community survive the unknown.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyScience  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyCommon  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+  - type: Sprite
+    sprite: Clothing/Ears/Headsets/science.rsi
+  - type: Clothing
+    sprite: Clothing/Ears/Headsets/science.rsi
+
+#Misfits Change /Comment-out/: Duplicate BoS headsets removed — consolidated into _Misfits/Entities/Clothing/Ears/bos_headsets.yml.
+#- type: entity
+#  parent: N14ClothingHeadsetAlt
+#  id: N14ClothingHeadsetBOSMidwest
+#  name: Brotherhood radio earpiece
+#  components:
+#  - type: ContainerFill
+#    containers:
+#      key_slots:
+#      - EncryptionKeyBrotherhoodOfSteel
+#      - EncryptionKeyWastelandGlobal
+#  - type: Sprite
+#    sprite: Clothing/Ears/Headsets/command.rsi
+#  - type: Clothing
+#    sprite: Clothing/Ears/Headsets/command.rsi
+#
+#- type: entity
+#  parent: N14ClothingHeadsetAlt
+#  id: N14ClothingHeadsetBOSWashington
+#  name: Brotherhood radio earpiece
+#  components:
+#  - type: ContainerFill
+#    containers:
+#      key_slots:
+#      - EncryptionKeyBrotherhoodOfSteel
+#      - EncryptionKeyWastelandGlobal
+#  - type: Sprite
+#    sprite: Clothing/Ears/Headsets/security.rsi
+#  - type: Clothing
+#    sprite: Clothing/Ears/Headsets/security.rsi
+#  - type: Item
+#    sprite: Clothing/Ears/Headsets/security.rsi
+
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetEnclave
+  name: Enclave radio earpiece
+  description: A pre-war headset manufactured by the United States Government, used now by the Enclave for secure communication in a hostile wasteland.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyEnclave  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+  - type: Sprite
+    sprite: _ft14/Clothing/Ears/Headsets/enclave_headset.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Ears/Headsets/enclave_headset.rsi
+
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetNCR
+  name: NCR radio earpiece
+  description: A headset manufactured by the New California Republic in the Boneyard's factories, used by the military to stay coordinated and receive orders.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyNCR  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+  - type: Sprite
+    sprite: _ft14/Clothing/Ears/Headsets/ncr.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Ears/Headsets/ncr.rsi
+
+- type: entity
+  parent: N14ClothingHeadsetNCR
+  id: MisfitsClothingHeadsetOSI
+  name: OSI radio earpiece
+  description: A headset manufactured by the New California Republic in the Boneyard's factories, used by the Office of Science and Industry to conduct government operations.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyNCR  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyOSI  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+
+- type: entity
+  parent: N14ClothingHeadsetNCR
+  id: MisfitsClothingHeadsetNCRRanger
+  name: NCR Ranger radio earpiece
+  description: A headset manufactured by the New California Republic in the Boneyard's factories, used by the NCR rangers to maintain operational security and report scouting details.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      # #Misfits Removed - NCRA channel dropped; Rangers only carry Ranger field encryption
+      #- EncryptionKeyNCR # #Cythisiax Changed - UR keys removed
+      - EncryptionKeyNCRRangers  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+
+- type: entity
+  parent: N14ClothingHeadsetNCR
+  id: MisfitsClothingHeadsetNCRMaster
+  name: NCR command radio earpiece
+  description: A headset manufactured by the New California Republic in the Boneyard's factories, used by NCR command staff to order around the soldiers and filter through reports from the field.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyNCRMaster  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyNCRCommand # #Misfits Add - command net # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+
+- type: entity
+  parent: N14ClothingHeadsetNCR
+  id: MisfitsClothingHeadsetNCRCommand
+  name: NCR command radio earpiece
+  description: An NCR headset fitted with the command net. # #Misfits Add
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyNCR  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyNCRCommand  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+
+- type: entity
+  parent: MisfitsClothingHeadsetNCRRanger
+  id: MisfitsClothingHeadsetNCRRangerCommand
+  name: NCR Ranger command radio earpiece
+  description: A Ranger headset carrying both Ranger field encryption and the NCR command net. # #Misfits Add
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyNCRRangers  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyNCRCommand  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+
+# #Misfits Change - Legion headset
+- type: entity
+  parent: N14ClothingHeadsetAlt
+  id: N14ClothingHeadsetLegion
+  name: Legion radio earpiece
+  description: A headset scrounged up from the Grand Canyon, once used by park rangers and now given new purpose by Caesar's Legion. These are a limited commodity, and issued only in critical frontline territories.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyLegion  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+  - type: Sprite
+    sprite: _ft14/Clothing/Ears/Headsets/legion.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Ears/Headsets/legion.rsi
+
+# #Misfits Add — Followers of the Apocalypse headset; grants both faction and wasteland channels
+- type: entity
+  parent: N14ClothingHeadsetLightScribe
+  id: N14ClothingHeadsetFollowers
+  name: Followers radio headset
+  description: A headset manufactured in the Boneyard's factories, used by the Followers of the Apocalypse to coordinate their paramedics in the field and manage their charitable efforts with local communities.
+  components:
+  - type: Item
+    heldPrefix: off
+    size: Small
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyFollowers  # #Cythisiax Changed - back to the regular key, UR keys removed
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder # #Cythisiax Changed - keys locked in again, like before the UR keys
+    keysUnlocked: false
+  - type: Sprite
+    sprite: _ft14/Clothing/Ears/Headsets/followerslight.rsi
+
+# #Cythisiax Added - the Followers Mr Handy's headset. Same as the Followers one plus the PBS key every robot starts with,
+# since the robot's own keys get swapped for this headset's keys on spawn
+- type: entity
+  parent: N14ClothingHeadsetFollowers
+  id: N14ClothingHeadsetFollowersHandy
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyFollowers
+      - EncryptionKeyWastelandGlobal
+      - EncryptionKeyPBS
+    layers:
+    - state: icon
+    - state: light-icon
+      shader: unshaded
+      visible: false
+      map: [ "light" ]
+  - type: Clothing
+    sprite: _ft14/Clothing/Ears/Headsets/followerslight.rsi
+    equippedPrefix: off

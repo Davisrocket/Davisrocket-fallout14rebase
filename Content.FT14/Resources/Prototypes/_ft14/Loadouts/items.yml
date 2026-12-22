@@ -1,0 +1,475 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentBanjo
+  dummyEntity: N14InstrumentBanjo
+- type: f14LoadoutGear
+  id: N14InstrumentBanjo
+  items:
+    - N14InstrumentBanjo
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentClarinet
+  dummyEntity: N14InstrumentClarinet
+- type: f14LoadoutGear
+  id: N14InstrumentClarinet
+  items:
+    - N14InstrumentClarinet
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentFlute
+  dummyEntity: N14InstrumentFlute
+- type: f14LoadoutGear
+  id: N14InstrumentFlute
+  items:
+    - N14InstrumentFlute
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentGuitar
+  dummyEntity: N14InstrumentGuitar
+- type: f14LoadoutGear
+  id: N14InstrumentGuitar
+  items:
+    - N14InstrumentGuitar
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentHarmonica
+  dummyEntity: N14InstrumentHarmonica
+- type: f14LoadoutGear
+  id: N14InstrumentHarmonica
+  items:
+    - N14InstrumentHarmonica
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentPanflute
+  dummyEntity: N14InstrumentPanflute
+- type: f14LoadoutGear
+  id: N14InstrumentPanflute
+  items:
+    - N14InstrumentPanflute
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentSaxaphone
+  dummyEntity: N14InstrumentSaxaphone
+- type: f14LoadoutGear
+  id: N14InstrumentSaxaphone
+  items:
+    - N14InstrumentSaxaphone
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentTrombone
+  dummyEntity: N14InstrumentTrombone
+- type: f14LoadoutGear
+  id: N14InstrumentTrombone
+  items:
+    - N14InstrumentTrombone
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentTrumpet
+  dummyEntity: N14InstrumentTrumpet
+- type: f14LoadoutGear
+  id: N14InstrumentTrumpet
+  items:
+    - N14InstrumentTrumpet
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentViolin
+  dummyEntity: N14InstrumentViolin
+- type: f14LoadoutGear
+  id: N14InstrumentViolin
+  items:
+    - N14InstrumentViolin
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemCigsSalem
+  dummyEntity: N14CigarettePackSalem
+- type: f14LoadoutGear
+  id: N14LoadoutItemCigsSalem
+  items:
+    - N14CigarettePackSalem
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemCigsKool
+  dummyEntity: N14CigarettePackKool
+- type: f14LoadoutGear
+  id: N14LoadoutItemCigsKool
+  items:
+    - N14CigarettePackKool
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemCigsMarlboro
+  dummyEntity: N14CigarettePackMarlboro
+- type: f14LoadoutGear
+  id: N14LoadoutItemCigsMarlboro
+  items:
+    - N14CigarettePackMarlboro
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemCigsWinston
+  dummyEntity: N14CigarettePackWinston
+- type: f14LoadoutGear
+  id: N14LoadoutItemCigsWinston
+  items:
+    - N14CigarettePackWinston
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemCigsCustom
+  dummyEntity: N14CigarettePackCustom
+- type: f14LoadoutGear
+  id: N14LoadoutItemCigsCustom
+  items:
+    - N14CigarettePackCustom
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemCigsRepublics
+  dummyEntity: N14CigarettePackRepublics
+- type: f14LoadoutGear
+  id: N14LoadoutItemCigsRepublics
+  items:
+    - N14CigarettePackRepublics
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemCigsLuckyStrike
+  dummyEntity: N14CigarettePackLuckyStrike
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - EnclaveEnlisted
+        - EnclaveNCO
+        - EnclaveJuniorOfficer
+        - EnclaveVertibirdPilot
+        - EnclaveSeniorOfficer
+        - EnclaveCommander
+        - EnclaveReformer
+        - EnclaveJuniorScientist
+        - EnclaveScientist
+        - EnclaveHeadScientist
+- type: f14LoadoutGear
+  id: N14LoadoutItemCigsLuckyStrike
+  items:
+    - N14CigarettePackLuckyStrike
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemLighter
+  dummyEntity: Lighter
+- type: f14LoadoutGear
+  id: N14LoadoutItemLighter
+  items:
+    - Lighter
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemLighterCheap
+  dummyEntity: CheapLighter
+- type: f14LoadoutGear
+  id: N14LoadoutItemLighterCheap
+  items:
+    - CheapLighter
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemMatches
+  dummyEntity: Matchbox
+- type: f14LoadoutGear
+  id: N14LoadoutItemMatches
+  items:
+    - Matchbox
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemWallet
+  dummyEntity: N14Wallet
+- type: f14LoadoutGear
+  id: N14LoadoutItemWallet
+  items:
+    - N14Wallet
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: d6Dice
+  dummyEntity: d6Dice
+- type: f14LoadoutGear
+  id: d6Dice
+  items:
+    - d6Dice
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemCanteen
+  dummyEntity: N14JunkVaultCanteen
+- type: f14LoadoutGear
+  id: N14LoadoutItemCanteen
+  items:
+    - N14JunkVaultCanteen
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemFlask
+  dummyEntity: N14JunkCeramicFlask
+- type: f14LoadoutGear
+  id: N14LoadoutItemFlask
+  items:
+    - N14JunkCeramicFlask
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutItemCig
+  dummyEntity: N14Cigarette
+- type: f14LoadoutGear
+  id: N14LoadoutItemCig
+  items:
+    - N14Cigarette
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutBeltUtility
+  dummyEntity: N14ClothingBeltUtilityFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:OverallPlaytimeRequirement
+        time: 3600
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidSerf
+        - CaesarLegionSlave
+        - NCRPrisoner
+      inverted: true
+- type: f14LoadoutGear
+  id: N14LoadoutBeltUtility
+  items:
+    - N14ClothingBeltUtilityFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBarberScissors
+  dummyEntity: BarberScissors
+- type: f14LoadoutGear
+  id: LoadoutItemBarberScissors
+  items:
+    - BarberScissors
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14LoadoutFoodPorkBeans
+  dummyEntity: N14FoodPorkBeans
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: N14LoadoutFoodPorkBeans
+  items:
+    - N14FoodPorkBeans
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentElectricGuitar
+  dummyEntity: N14InstrumentElectricGuitar
+- type: f14LoadoutGear
+  id: N14InstrumentElectricGuitar
+  items:
+    - N14InstrumentElectricGuitar
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentBassGuitar
+  dummyEntity: N14InstrumentBassGuitar
+- type: f14LoadoutGear
+  id: N14InstrumentBassGuitar
+  items:
+    - N14InstrumentBassGuitar
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14InstrumentRockGuitar
+  dummyEntity: N14InstrumentRockGuitar
+- type: f14LoadoutGear
+  id: N14InstrumentRockGuitar
+  items:
+    - N14InstrumentRockGuitar
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: N14ReagentContainerOliveoil
+  dummyEntity: N14ReagentContainerOliveoil
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: N14ReagentContainerOliveoil
+  items:
+    - N14ReagentContainerOliveoil
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: FlippoLighter
+  dummyEntity: FlippoLighter
+- type: f14LoadoutGear
+  id: FlippoLighter
+  items:
+    - FlippoLighter
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: FlippoEngravedLighter
+  dummyEntity: FlippoEngravedLighter
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: FlippoEngravedLighter
+  items:
+    - FlippoEngravedLighter
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutJet
+  dummyEntity: N14Jet
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Eighties
+        - GreatKhans
+- type: f14LoadoutGear
+  id: LoadoutJet
+  items:
+    - N14Jet
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutTurbo
+  dummyEntity: N14Turbo
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Eighties
+        - GreatKhans
+- type: f14LoadoutGear
+  id: LoadoutTurbo
+  items:
+    - N14Turbo
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutPsycho
+  dummyEntity: N14Psycho
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Eighties
+        - GreatKhans
+- type: f14LoadoutGear
+  id: LoadoutPsycho
+  items:
+    - N14Psycho
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHealingPowder
+  dummyEntity: N14HealingPowder
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutHealingPowder
+  items:
+    - N14HealingPowder
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHealingPoutltice
+  dummyEntity: N14HealingPoultice
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: LoadoutHealingPoutltice
+  items:
+    - N14HealingPoultice
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutStimpakDirty
+  dummyEntity: N14StimpakDirty
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutStimpakDirty
+  items:
+    - N14StimpakDirty
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutStimpak
+  dummyEntity: N14Stimpak
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+- type: f14LoadoutGear
+  id: LoadoutStimpak
+  items:
+    - N14Stimpak
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSprayPaint
+  dummyEntity: N14SprayPaintGeneric
+- type: f14LoadoutGear
+  id: LoadoutSprayPaint
+  items:
+    - N14SprayPaintGeneric
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSprayPaintBlue
+  dummyEntity: SprayPaintBlue
+- type: f14LoadoutGear
+  id: LoadoutSprayPaintBlue
+  items:
+    - SprayPaintBlue
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSprayPaintRed
+  dummyEntity: SprayPaintRed
+- type: f14LoadoutGear
+  id: LoadoutSprayPaintRed
+  items:
+    - SprayPaintRed
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSprayPaintBlack
+  dummyEntity: SprayPaintBlack
+- type: f14LoadoutGear
+  id: LoadoutSprayPaintBlack
+  items:
+    - SprayPaintBlack
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSprayPaintOrange
+  dummyEntity: SprayPaintOrange
+- type: f14LoadoutGear
+  id: LoadoutSprayPaintOrange
+  items:
+    - SprayPaintOrange
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSprayPaintPurple
+  dummyEntity: SprayPaintPurple
+- type: f14LoadoutGear
+  id: LoadoutSprayPaintPurple
+  items:
+    - SprayPaintPurple
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSprayPaintWhite
+  dummyEntity: SprayPaintWhite
+- type: f14LoadoutGear
+  id: LoadoutSprayPaintWhite
+  items:
+    - SprayPaintWhite
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSprayPaintGreen
+  dummyEntity: SprayPaintGreen
+- type: f14LoadoutGear
+  id: LoadoutSprayPaintGreen
+  items:
+    - SprayPaintGreen
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSprayPaintDesertTan
+  dummyEntity: SprayPaintDesertTan
+- type: f14LoadoutGear
+  id: LoadoutSprayPaintDesertTan
+  items:
+    - SprayPaintDesertTan
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutLuxuryPen
+  dummyEntity: LuxuryPen
+- type: f14LoadoutGear
+  id: LoadoutLuxuryPen
+  items:
+    - LuxuryPen

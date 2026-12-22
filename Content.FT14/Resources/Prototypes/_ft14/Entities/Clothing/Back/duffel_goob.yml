@@ -1,0 +1,11 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Entities/Clothing/Back/duffel.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingBackpackDuffel
+  id: ClothingBackpackDuffelBlueshield
+  name: blueshield duffel bag
+  description: A very protective duffel bag, smells like energy gun.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Back/Duffels/blueshield_goob.rsi

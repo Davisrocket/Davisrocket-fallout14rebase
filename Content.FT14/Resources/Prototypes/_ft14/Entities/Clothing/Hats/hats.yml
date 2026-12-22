@@ -1,0 +1,11 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Clothing/Hats/hats.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingHeadBase
+  id: N14ClothingHeadHatNCRMPCap
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/FalloutHats/ncrsidecap.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/FalloutHats/ncrsidecap.rsi

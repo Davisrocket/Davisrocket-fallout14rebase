@@ -1,0 +1,11 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Roles/play_time_trackers.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: playTimeTracker
+  id: JobBlueshieldOfficer
+
+- type: playTimeTracker
+  id: JobNanotrasenRepresentative
+
+- type: playTimeTracker
+  id: JobMagistrate

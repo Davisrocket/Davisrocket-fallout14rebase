@@ -1,0 +1,39 @@
+- type: job
+  id: CentralCommandOfficial
+  name: job-name-centcommoff
+  description: job-description-centcommoff
+  playTimeTracker: JobCentralCommandOfficial
+  setPreference: false
+  startingGear: CentcommGear
+  icon: "JobIconNanotrasen"
+  supervisors: job-supervisors-nanotrasen
+  accessGroups:
+  - AllAccess
+  access:
+  - CentralCommand
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
+
+- type: startingGear
+  id: CentcommGear
+  equipment:
+    head: ClothingHeadHatCentcom
+    eyes: ClothingEyesGlassesCommand
+    ears: ClothingHeadsetAltCentCom
+    back: ClothingBackpackCentComm
+    belt: WeaponPistolN1984
+    jumpsuit: ClothingUniformJumpsuitCentcomOfficial
+    outerClothing: ClothingOuterArmorCentcommCarapace
+    gloves: ClothingHandsGlovesCombat
+    shoes: ClothingShoesBootsJackFilled
+    id: CentcomPDA
+    pocket1: BoxFolderCentComClipboardThreePapers
+
+- type: chameleonOutfit
+  id: CentralCommandOfficialOutfit
+  job: CentralCommandOfficial
+  hasMindShield: true
+  equipment:
+    mask: ClothingMaskGasCentcom
+    neck: ClothingNeckScarfStripedCentcom

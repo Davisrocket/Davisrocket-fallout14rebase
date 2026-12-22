@@ -1,0 +1,126 @@
+# #Cythisiax Added - Side maps that load on their own next to a game map at round start.
+# They are not part of the station. The train and warps reach them, and they pause while nobody is there.
+# The world runs west to east. The Glowing Sea, then Wendover, then the War Zone. The random towns hang off
+# Wendover on a branch line of their own.
+# Each has its own sky stacked on top. Fly a vertibird far enough west or east out of Wendover's sky
+# and you come out over the side map that way. Fly back out the far side to come home.
+
+- type: sideMap
+  id: GlowingSea
+  loadInBackground: true # #Cythisiax Added - keeps round start quick, like Mohave Valley
+  path: /Maps/_ft14/GlowingSea.yml
+  gameMaps:
+  - Wendover
+  - Mohave # #Cythisiax Added - Mohave Valley has its own depot and edge tunnel on the same route
+  mapsAbove:
+  - /Maps/_ft14/GlowingSeaSky.yml
+  side: West
+  skyCrossDistance: 30 # #Cythisiax Edited - the long flight happens over the open wastes now
+  region: train-region-glowing-sea
+  returnRegion: train-region-wendover
+
+- type: sideMap
+  id: WarZone
+  loadInBackground: true # #Cythisiax Added - keeps round start quick, like Mohave Valley
+  path: /Maps/_ft14/WarZone.yml
+  gameMaps:
+  - Wendover
+  - Mohave # #Cythisiax Added - Mohave Valley has its own depot and edge tunnel on the same route
+  mapsAbove:
+  - /Maps/_ft14/WarZoneSky.yml
+  side: East
+  skyCrossDistance: 30 # #Cythisiax Edited - the long flight happens over the open wastes now
+  region: train-region-end-of-round
+  returnRegion: train-region-wendover
+
+# #Cythisiax Added - Mohave Valley, the stop past the Glowing Sea. The train rides on west from the Glowing Sea's
+# station, pops out at Mohave's east edge and rolls west into the Needles depot. Two storeys and a sky above,
+# sewers and caves below. Made by Tools/_Misfits/MapGen/organic/mohave/build_mohave.py
+- type: sideMap
+  id: Mohave
+  # #Cythisiax Fixed - Mohave is a 93 MB map plus four levels, loading it all at once made round start freeze past the watchdog's 60 second limit and the server got killed. It loads in the background now
+  loadInBackground: true
+  path: /Maps/_ft14/Mohave/MohaveValley.yml
+  gameMaps:
+  - Wendover
+  # #Cythisiax Removed - upper floors, sky and underground, only the main valley loads for now
+  # #Cythisiax Added - by vertibird it sits south of Wendover, past the open wastes
+  # #Cythisiax Fixed - a plain sky again so south flights can actually reach it, the background loader reads mapsAbove too
+  mapsAbove:
+  - /Maps/_ft14/EmptySky.yml
+  side: South
+  skyCrossDistance: 30
+  region: train-region-mohave
+  returnRegion: train-region-wendover
+
+# #Cythisiax Added - A random town, a branch line off Wendover. Nothing loads at round start. Each time an admin
+# sends the train to a random town, one of these that hasn't been used yet this round loads, and the last one
+# is packed away once the train has left it. Remake them with Tools/_Misfits/MapGen/organic/random_towns.py
+- type: sideMap
+  id: RandomTown
+  onDemand: true
+  # #Cythisiax Fixed - the YAML check needs a real path here, pickFrom below is what actually gets used
+  path: /Maps/_ft14/RandomTowns/RandomTown01.yml
+  gameMaps:
+  - Wendover
+  - Mohave # #Cythisiax Added - Mohave Valley has its own depot and edge tunnel on the same route
+  # #Cythisiax Added - by vertibird a town sits north of Wendover, past the open wastes. Gets a plain sky to fly in.
+  mapsAbove:
+  - /Maps/_ft14/EmptySky.yml
+  side: North
+  skyCrossDistance: 30
+  region: train-region-random-town
+  returnRegion: train-region-wendover
+  pickFrom:
+  - /Maps/_ft14/RandomTowns/RandomTown01.yml
+  - /Maps/_ft14/RandomTowns/RandomTown02.yml
+  - /Maps/_ft14/RandomTowns/RandomTown03.yml
+  - /Maps/_ft14/RandomTowns/RandomTown04.yml
+  - /Maps/_ft14/RandomTowns/RandomTown05.yml
+  - /Maps/_ft14/RandomTowns/RandomTown06.yml
+  - /Maps/_ft14/RandomTowns/RandomTown07.yml
+  - /Maps/_ft14/RandomTowns/RandomTown08.yml
+  - /Maps/_ft14/RandomTowns/RandomTown09.yml
+  - /Maps/_ft14/RandomTowns/RandomTown10.yml
+  - /Maps/_ft14/RandomTowns/RandomTown11.yml
+  - /Maps/_ft14/RandomTowns/RandomTown12.yml
+  - /Maps/_ft14/RandomTowns/RandomTown13.yml
+  - /Maps/_ft14/RandomTowns/RandomTown14.yml
+  - /Maps/_ft14/RandomTowns/RandomTown15.yml
+  - /Maps/_ft14/RandomTowns/RandomTown16.yml
+  - /Maps/_ft14/RandomTowns/RandomTown17.yml
+  - /Maps/_ft14/RandomTowns/RandomTown18.yml
+  - /Maps/_ft14/RandomTowns/RandomTown19.yml
+  - /Maps/_ft14/RandomTowns/RandomTown20.yml
+  - /Maps/_ft14/RandomTowns/RandomTown21.yml
+  - /Maps/_ft14/RandomTowns/RandomTown22.yml
+  - /Maps/_ft14/RandomTowns/RandomTown23.yml
+  - /Maps/_ft14/RandomTowns/RandomTown24.yml
+  - /Maps/_ft14/RandomTowns/RandomTown25.yml
+  - /Maps/_ft14/RandomTowns/RandomTown26.yml
+  - /Maps/_ft14/RandomTowns/RandomTown27.yml
+  - /Maps/_ft14/RandomTowns/RandomTown28.yml
+  - /Maps/_ft14/RandomTowns/RandomTown29.yml
+  - /Maps/_ft14/RandomTowns/RandomTown30.yml
+
+# #Cythisiax Added - The open wastes, empty wasteland a vertibird flies over for a minute or so between Wendover
+# and a side map. It wraps round at the edges so the flight can be longer than the map.
+# Remake it with Tools/_Misfits/MapGen/flight_wastes/flight_wastes.py
+- type: sideMap
+  id: FlightWastes
+  loadInBackground: true # #Cythisiax Added - every side map loads in the background now
+  path: /Maps/_ft14/FlightWastes.yml
+  gameMaps:
+  - Wendover
+  - Mohave
+  mapsAbove:
+  - /Maps/_ft14/EmptySky.yml
+
+# The long stretch of track the train rides between regions. No sky, vertibirds just fly straight across.
+- type: sideMap
+  id: TrainRide
+  loadInBackground: true # #Cythisiax Added - every side map loads in the background now
+  path: /Maps/_ft14/TrainRide.yml
+  gameMaps:
+  - Wendover
+  - Mohave # #Cythisiax Added - Mohave Valley has its own depot and edge tunnel on the same route

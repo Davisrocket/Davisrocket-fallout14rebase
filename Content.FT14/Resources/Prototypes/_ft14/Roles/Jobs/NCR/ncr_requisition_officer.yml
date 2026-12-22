@@ -1,0 +1,74 @@
+- type: job
+  id: NCRRO
+  tier: NCRAOfficer # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideWithoutJobWhitelist: false
+  hideIfPlaytimeRequirementsNotMet: false
+  jobWhitelistBypassesRoleTimers: true
+  overrideConsoleVisibility: false
+  canBeAntag: true
+  name: job-name-ncr-requisition-officer
+  overwatchCategory: OverwatchNcrOfficers
+  description: job-description-ncr-requisition-officer
+  playTimeTracker: NCRRO
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - Ghoul
+  - !type:DepartmentTimeRequirement # T6 faction timelock (20h NCR)
+    department: NCR
+    time: 20h
+  - !type:RoleTimeRequirement
+    role: NCRSquadLeader
+    time: 8h
+  weight: 106 # #Misfits Tweak - requisition officer stays above aviation
+  startingGear: NCRRequisitionOfficerGear
+  icon: "JobIconNcrLeader"
+  supervisors: job-supervisors-ncr-commander
+  requireAdminNotify: true
+  alwaysUseSpawner: true
+  access:
+  - NCR
+  - NCRSGT
+  - NCRMedic
+  - NCRLT
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Wastelander
+      - NCR
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - {pin: ClothingNeckPinNCRSecondLieutenant}
+    - {pin: ClothingNeckPinNCRFirstLieutenant, hours: 20}
+    - {pin: ClothingNeckPinNCRCaptain, hours: 40}
+
+- type: startingGear
+  id: NCRRequisitionOfficerGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatNCRBeretOfficer
+    ears: MisfitsClothingHeadsetNCRCommand
+    back: N14ClothingBackpackNCR
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: N14ClothingOuterNCRDressJacket
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    pocket1: NCRLTloadoutkits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away
+    pocket2: RadioHandheld
+    id: N14IDNCRDogtagNCRRO
+  innerClothingSkirt: N14ClothingOfficerUniformNCRDesert
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitaryNCR
+    - SprayPaintDesertTan
+    - SprayPaintDesertTan
+
+- type: playTimeTracker
+  id: NCRRO

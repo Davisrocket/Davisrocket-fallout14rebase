@@ -1,0 +1,45 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Mobs/Species/Oni.yml
+# and Nyanotrasen/Entities/Mobs/Player/Oni.yml (shared EE-layer folder) by Tools/f14port/extract.py.
+# #Cythisiax Edited - ported to nubody: the body, profile and sprite scale come from F14AppearanceOni; the EE player
+# components are already on Wizden's BaseSpeciesMobOrganic. Dropped (no Wizden equivalent): the Oni speech verb,
+# LanguageKnowledge (Nekomimetic/TauCetiBasic), PotentiaModifier (psionics), Stamina critThreshold/decay fields.
+
+- type: entity
+  parent: [F14AppearanceOni, BaseSpeciesMobOrganic, BaseSlicingRefinableButchering]
+  name: Urist McOni
+  id: MobOniBase
+  abstract: true
+  components:
+  - type: Speech
+    speechSounds: Baritone
+  - type: Oni # melee hits with fists and held weapons get these modifiers, see Content.FT14/Server/_ft14/Oni
+    modifiers:
+      coefficients:
+        Blunt: 1.35
+        Slash: 1.2
+        Piercing: 1.2
+        Asphyxiation: 1.35
+  - type: Damageable
+    damageModifierSet: Oni
+  - type: Fixtures
+    fixtures: # TODO: This needs a second fixture just for mob collisions.
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.35
+        density: 220
+        restitution: 0.0
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: ToolRefinable
+    refineResult:
+    - id: FoodMeatHuman
+      amount: 5
+
+- type: entity
+  save: false
+  name: Urist McOni
+  parent: MobOniBase
+  id: MobOni
+  categories: [ HideSpawnMenu ]

@@ -1,0 +1,47 @@
+- type: job
+  id: BoSOffDuty
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true
+  weight: 10
+  displayWeight: 5 # #Cythisiax Added - sits at the very bottom of the Brotherhood, under the Initiate row
+  overrideConsoleVisibility: true
+  canBeAntag: false
+  name: job-name-bos-off-duty
+  description: job-description-bos-off-duty
+  playTimeTracker: BoSOffDuty
+  requirements:
+  - !type:SpeciesRequirement # BoS does not accept Ghouls or Glowing Ghouls
+    species:
+    - Human
+  startingGear: BoSOffDutyGear
+  alwaysUseSpawner: true
+  icon: "JobIconRabMBos"
+  supervisors: job-supervisors-bos-west
+  accessGroups:
+  - BOSOffDuty
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - BrotherhoodOfSteel
+      - Wastelander
+
+- type: startingGear
+  id: BoSOffDutyGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: M14ClothingUniformBrotherhoodCasual
+    back: N14ClothingBackpackSatchelMilitary
+    shoes: N14ClothingBootsLeatherFilled
+    head: N14ClothingHeadHatBrotherhoodFieldCap
+    ears: MisfitsClothingHeadsetWastelandScrap # Turned in your headset to avoid easy loss of comms.
+    belt: ClothingBeltMilitary
+    id: MisfitsIDBOSOffDuty
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: BoSOffDuty

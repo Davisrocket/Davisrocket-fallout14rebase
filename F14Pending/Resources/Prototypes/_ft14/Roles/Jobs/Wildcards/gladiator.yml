@@ -1,0 +1,50 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Roles/Jobs/Wildcards/gladiator.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: job
+  id: Gladiator
+  name: job-name-gladiator
+  description: job-description-gladiator
+  playTimeTracker: JobGladiator
+  startingGear: NyanoGladiatorGear
+  alwaysUseSpawner: true
+  canBeAntag: false
+  icon: "JobIconGladiator"
+  supervisors: job-supervisors-security
+  setPreference: false
+#  whitelistRequired: true
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: Security
+    time: 6h
+  special:
+  - !type:AddTraitSpecial
+    traits:
+    - MartialArtist
+  afterLoadoutSpecial:
+  - !type:ModifyEnvirosuitSpecial
+    charges: 3
+  - !type:ModifyEnvirohelmSpecial
+    powerCell: PowerCellPotato
+
+- type: startingGear
+  id: NyanoGladiatorGear
+  subGear:
+  - GladiatorPlasmamanGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: ClothingUniformJumpsuitGladiator
+    outerClothing: ClothingOuterArmorGladiator
+    id: GladiatorPDA
+    ears: ClothingHeadsetGrey
+  innerClothingSkirt: UniformShortsRedWithTop
+  #any other possessions, spawn in cell
+
+- type: startingGear
+  id: GladiatorPlasmamanGear
+  parent: BasePlasmamanGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: ClothingUniformEnvirosuitGladiator
+    head: ClothingHeadEnvirohelmGladiator
+    gloves: ClothingHandsGlovesEnviroglovesGladiator

@@ -1,0 +1,606 @@
+# Biological and conditioning traits
+- type: trait
+  id: N14PillowKnuckles  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PillowKnuckles
+  description: trait-description-N14PillowKnuckles
+  cost: 1
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14IronFist
+        - N14RadClaws
+  specials:
+    - !type:TraitModifyUnarmed
+      flatDamageIncrease:
+        types:
+          Blunt: -1
+
+- type: trait
+  id: N14IronFist  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14IronFist
+  description: trait-description-N14IronFist
+  cost: -2
+
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerVolunteer
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14PillowKnuckles
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Human
+  specials:
+    - !type:TraitModifyUnarmed
+      flatDamageIncrease:
+        types:
+          Blunt: 15
+      swingAngle: 60
+
+- type: trait
+  id: N14RadClaws  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14RadClaws
+  description: trait-description-N14RadClaws
+  cost: -2
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14PillowKnuckles
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Ghoul
+        - GhoulGlowing
+  specials:
+    - !type:TraitModifyUnarmed
+      flatDamageIncrease:
+        types:
+          Slash: 10
+          Radiation: 5
+
+- type: trait
+  id: N14WeakLiquor  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14WeakLiquor
+  description: trait-description-N14WeakLiquor
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: LightweightDrunk
+          boozeStrengthMultiplier: 2
+
+      removeExisting: false
+  cost: 0
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14PartyAnimal
+
+- type: trait
+  id: N14PartyAnimal  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PartyAnimal
+  description: trait-description-N14PartyAnimal
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: LightweightDrunk
+          boozeStrengthMultiplier: 0.5
+
+  cost: -1
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14WeakLiquor
+
+- type: trait
+  id: N14ShortArms  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14ShortArms
+  description: trait-description-N14ShortArms
+  cost: 1
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14Blitz
+  specials:
+    - !type:TraitModifyUnarmed
+      rangeModifier: 0.9
+
+- type: trait
+  id: N14Blitz  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Blitz
+  description: trait-description-N14Blitz
+  cost: -2
+
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerVolunteer
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14ShortArms
+  specials:
+    - !type:TraitModifyUnarmed
+      rangeModifier: 1.15
+
+- type: trait
+  id: N14ScriptedDeath  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14ScriptedDeath
+  description: trait-description-N14ScriptedDeath
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: DeadModifier
+          deadThresholdModifier: -100
+
+  cost: 6
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14LifeTaker
+        - N14LifeGiver
+
+- type: trait
+  id: N14LifeTaker  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14LifeTaker
+  description: trait-description-N14LifeTaker
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: CritModifier
+          critThresholdModifier: -10
+    - !type:AddComponentSpecial
+      components:
+        - type: DeadModifier
+          deadThresholdModifier: -20
+
+  cost: 2
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14ScriptedDeath
+        - N14LifeGiver
+
+- type: trait
+  id: N14LifeGiver  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14LifeGiver
+  description: trait-description-N14LifeGiver
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: CritModifier
+          critThresholdModifier: 25 # subject to change
+    - !type:AddComponentSpecial
+      components:
+        - type: DeadModifier
+          deadThresholdModifier: 50 # subject to change
+
+  cost: -3
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14ScriptedDeath
+        - N14LifeTaker
+
+- type: trait
+  id: N14BadReflexes  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14BadReflexes
+  description: trait-description-N14BadReflexes
+  cost: 1
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14LightningHands
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Human
+        - Ghoul
+        - GhoulGlowing
+        - SuperMutant
+  specials:
+    - !type:TraitModifyUnarmed
+      attackRateModifier: 1.1
+
+- type: trait
+  id: N14LightningHands  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14LightningHands
+  description: trait-description-N14LightningHands
+  cost: -2
+
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerVolunteer
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14BadReflexes
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Human
+        - Ghoul
+        - GhoulGlowing
+        - SuperMutant
+  specials:
+    - !type:TraitModifyUnarmed
+      attackRateModifier: 0.75
+
+- type: trait
+  id: N14Poisoned  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Poisoned
+  description: trait-description-N14Poisoned
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: PassiveDamage
+          allowedStates:
+          - Alive
+          - Critical
+          damageCap: 200
+          damage:
+            types:
+              Poison: 0.07
+
+  cost: 3
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14UnnaturalReg
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Human
+
+- type: trait
+  id: N14UnnaturalReg  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14UnnaturalReg
+  description: trait-description-N14UnnaturalReg
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: PassiveDamage
+          allowedStates:
+          - Alive # Forge-Change
+          - Critical # takes a bit to get out of crit, but if no one kills you and you don't lose all your blood, you live!
+          damageCap: 300 # makes it works with life giver
+          damage:
+            types:
+              # #Misfits Fix - PassiveDamage group healing is split across member types; direct types make burn regeneration visible. 1 Hp for every 4 seconds
+              Blunt: -0.20
+              Slash: -0.20
+              Piercing: -0.20
+              Heat: -0.20
+              Cold: -0.20
+              Shock: -0.20
+              Caustic: -0.20
+              Asphyxiation: -0.35 # Last longer in crit, takes a WHIIILE to get back up.
+              Bloodloss: -0.10
+              Poison: -0.10
+              Radiation: -0.10
+
+  cost: -7
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14Poisoned
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Human
+
+- type: trait
+  id: N14WorldChampion  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14WorldChampion
+  description: trait-description-N14WorldChampion
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        # #Cythisiax Edited - 16a: Wizden throws the target a distance (tiles) at a speed instead of for a lifetime. The fork's
+        # 0.025 s lifetime at speed 10 would be a quarter tile; 1.5 tiles is a visible knockback.
+        - type: MeleeThrowOnHit
+          speed: 10
+          distance: 1.5
+
+      removeExisting: false
+  cost: -6
+
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerVolunteer
+
+- type: trait
+  id: N14SittingDuck  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14SittingDuck
+  description: trait-description-N14SittingDuck
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: TraitSpeedModifier
+          sprintModifier: 0.9
+          walkModifier: 0.9
+          requiredTriggeredSpeedModifier: 0.9
+
+      removeExisting: false
+  cost: 4
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14MovingAsset
+
+- type: trait
+  id: N14MovingAsset  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14MovingAsset
+  description: trait-description-N14MovingAsset
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: TraitSpeedModifier
+          sprintModifier: 1.05
+          walkModifier: 1.05
+          requiredTriggeredSpeedModifier: 1.05
+
+      removeExisting: false
+  cost: -2
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14SittingDuck
+
+- type: trait
+  id: N14StiffJoints  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14StiffJoints
+  description: trait-description-N14StiffJoints
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: ClimbDelayModifier
+          climbDelayMultiplier: 1.25
+        - type: SlippableModifier
+          paralyzeTimeMultiplier: 1.25
+
+  cost: 2
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14DeskNinja
+
+- type: trait
+  id: N14DeskNinja  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14DeskNinja
+  description: trait-description-N14DeskNinja
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: ClimbDelayModifier
+          climbDelayMultiplier: 0.5
+        - type: SlippableModifier
+          paralyzeTimeMultiplier: 0.5
+
+  cost: -4
+
+  category: Physical
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14StiffJoints
+
+- type: trait
+  id: N14SilentTakedown  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14SilentTakedown
+  description: trait-description-N14SilentTakedown
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: StaminaDamageOnHit
+          damage: 8
+
+      removeExisting: false
+  cost: -3
+
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerVolunteer
+        - CaesarLegionSlave
+        - NCRPrisoner
+
+- type: trait
+  id: N14GammaShield  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14GammaShield
+  description: trait-description-N14GammaShield
+  cost: -4
+  category: Physical
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Ghoul
+  specials:
+    - !type:TraitAddArmor
+      damageModifierSets:
+        - N14GammaShield
+- type: trait
+  id: N14HandyTools  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14HandyTools
+  description: trait-description-N14HandyTools
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: Prying
+          speedModifier: 0.75
+
+      removeExisting: false
+  cost: -5
+
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - CaesarLegionSlave
+        - NCRPrisoner
+
+- type: trait
+  id: N14DermalArmorWaster  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14DermalArmorWaster
+  description: trait-description-N14DermalArmorWaster
+  cost: -8
+
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      inverted: true
+      jobs:
+        - BoSMidPaladinCommander
+        - BoSMidPaladin
+        - BoSMidKnight
+        - BoSLancerKnight
+        - VaultDoctor
+        - VaultDweller
+        - VaultEngineer
+        - TribalElder
+        - Tribal
+        - TribalFarmer
+        - TribalShaman
+        - TribalGreatShaman
+        - BoSWestElderCommander
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerVolunteer
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14DermalArmor
+        - N14PhoenixArmor
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Human
+  specials:
+    - !type:TraitAddArmor
+      damageModifierSets:
+        - N14DermalArmor
+
+- type: trait
+  id: N14DermalArmor  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14DermalArmor
+  description: trait-description-N14DermalArmor
+  cost: -6
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - BoSMidPaladinCommander
+        - BoSMidPaladin
+        - BoSMidKnight
+        - BoSHeadKnight
+        - BoSWestElderCommander
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14DermalArmorWaster
+        - N14PhoenixArmor
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Human
+  specials:
+    - !type:TraitAddArmor
+      damageModifierSets:
+        - N14DermalArmor
+- type: trait
+  id: N14PhoenixArmor  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14PhoenixArmor
+  description: trait-description-N14PhoenixArmor
+  cost: -6
+  category: Physical
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - BoSMidPaladinCommander
+        - BoSMidPaladin
+        - BoSMidKnight
+        - BoSHeadKnight
+        - BoSLancerKnight
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14DermalArmorWaster
+        - N14DermalArmor
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Human
+  specials:
+    - !type:TraitAddArmor
+      damageModifierSets:
+        - N14PhoenixArmor
+- type: trait
+  id: N14FanTheHammer  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14FanTheHammer
+  description: trait-description-N14FanTheHammer
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: FanTheHammer
+      removeExisting: false
+  cost: -4
+  category: Physical

@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Datasets/Names/oni_female.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: dataset
+  id: names_oni_female
+  values:
+  - Akari #星
+  - Kira
+  - Kirameki
+  - Aki #陽
+  - Akiho
+  - Akimi
+  - Akashi #明
+  - Saya
+  - Aporo #月
+  - Arute
+  - Meguru
+  - Tiara #天
+  - Suisei
+  - Io #水
+  - Aoi
+  - Mizu
+  - Shuten #epic references
+  - Suika

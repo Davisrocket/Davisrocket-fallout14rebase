@@ -1,0 +1,5 @@
+# #Cythisiax Added - screen tint shader for the Hydra drug overlay (Wizden has no ColorTint shader)
+- type: shader
+  id: DrugTint
+  kind: source
+  path: "/Textures/_ft14/Shaders/drug_tint.swsl"

@@ -1,0 +1,10 @@
+- type: construction
+  id: NCRPrisonerBracelet
+  description: construction-recipe-ft14-ncrprisonerbracelet-desc # #Cythisiax Added - the menu text the fork shows
+  graph: NCRPrisonerBracelet
+  startNode: start
+  targetNode: bracelet
+  category: construction-category-clothing
+  icon: { sprite: _ft14/Clothing/Bandage/bandageNCRPrisonner.rsi, state: icon }
+  objectType: Item
+  hide: false

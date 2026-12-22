@@ -1,0 +1,46 @@
+- type: accessLevel
+  id: HeadOfSecurity
+  name: id-card-access-level-head-of-security
+
+- type: accessLevel
+  id: Security
+  name: id-card-access-level-security
+
+- type: accessLevel
+  id: Armory
+  name: id-card-access-level-armory
+
+- type: accessLevel
+  id: Brig
+  name: id-card-access-level-brig
+
+- type: accessLevel
+  id: Detective
+  name: id-card-access-level-detective
+
+- type: accessLevel
+  id: GenpopEnter
+  name: id-card-access-level-genpop-enter
+
+- type: accessLevel
+  id: GenpopLeave
+  name: id-card-access-level-genpop-leave
+
+- type: accessGroup
+  id: Security
+  name: id-card-access-group-security
+  tags:
+  - HeadOfSecurity
+  - Security
+  - Armory
+  - Brig
+  - Detective
+  - Cryogenics
+
+- type: accessGroup
+  id: Armory
+  name: id-card-access-group-armory
+  tags:
+  - Security
+  - Armory
+  - Brig

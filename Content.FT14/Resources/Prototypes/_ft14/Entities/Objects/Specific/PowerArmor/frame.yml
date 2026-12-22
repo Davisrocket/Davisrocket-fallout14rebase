@@ -1,0 +1,193 @@
+# #Cythisiax Added - Modular power armour frame (a Wizden Mech with six part slots and a fusion core slot).
+# Not parented to BaseMech on purpose: BaseMech brings a WiresPanel (blocks the core slot), a mech HandheldLight with an
+# always-granted light action, Repairable and Destructible thresholds. Everything the frame needs is copied here instead.
+
+- type: entity
+  abstract: true
+  id: BasePowerArmorFrame
+  name: power armor frame
+  description: A bare power armor frame. Dock it at a power armor station to fit plating, then climb in.
+  components:
+  - type: MobMover
+  - type: InputMover
+  - type: Mech
+    brokenSound: !type:SoundPathSpecifier
+      path: /Audio/Mecha/critdestr.ogg
+    maxEquipmentAmount: 0
+    baseState: frame-torso # the frame torso region; the limbs are their own layers
+    openState: frame-torso # the frame torso region; the limbs are their own layers
+    brokenState: frame-torso # the frame torso region; the limbs are their own layers
+  - type: Vehicle
+    canAttack: true
+    transferDamage: false
+    entrySuccessSound: !type:SoundPathSpecifier
+      path: /Audio/Mecha/nominal.ogg
+    operatorWhitelist:
+      components:
+      - HumanoidProfile
+  - type: ContainerVehicle
+    containerId: "mech-pilot-slot"
+  - type: ContainerVehicleEntry
+    entryDelay: 3
+    exitDelay: 2
+  # Airtight is off by default; agent B's climate system seals it while climate control is on.
+  - type: ContainerAir
+    airVolume: 70
+    air:
+      volume: 70
+    airtight: false
+  - type: AirFilter
+    # everything except oxygen and nitrogen
+    gases:
+    - CarbonDioxide
+    - Plasma
+    - Tritium
+    - WaterVapor
+    - Ammonia
+    - NitrousOxide
+    - Frezon
+    # remove everything except oxygen to maintain oxygen ratio
+    overflowGases:
+    - Nitrogen
+    - CarbonDioxide
+    - Plasma
+    - Tritium
+    - WaterVapor
+    - Ammonia
+    - NitrousOxide
+    - Frezon
+  - type: AirIntake
+  # for intake and filter to work
+  - type: AtmosDevice
+    requireAnchored: false
+    joinSystem: true
+  - type: DoAfter
+  - type: MeleeWeapon
+    hidden: true
+    attackRate: 1
+    # The default thrust and slash effects draw the weapon's own sprite, here the whole frame. A fist arc does not.
+    animation: WeaponArcFist
+    wideAnimation: WeaponArcFist
+    damage:
+      types:
+        Blunt: 20
+        Structural: 25
+  - type: Puller
+    needsHands: false
+  - type: Pullable
+  - type: Physics
+    bodyType: KinematicController
+  - type: GravityAffected
+  - type: Clickable
+  - type: InteractionOutline
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          # Keep the frame visually larger, but close enough to a human collider to fit standard doors/walkways.
+          radius: 0.40
+        density: 21390
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: Appearance
+  - type: UserInterface
+    interfaces:
+      enum.PowerArmorFrameUiKey.Key:
+        type: PowerArmorFrameBoundUserInterface
+  - type: ActionGrant
+    actions:
+    - ActionMechEject
+  - type: ContainerContainer
+    containers:
+      mech-pilot-slot: !type:ContainerSlot
+        occludes: false # held flashlights and muzzle flashes light the area around the frame
+      mech-equipment-container: !type:Container
+      pa-part-helmet: !type:ContainerSlot
+        occludes: false
+        showEnts: false
+      pa-part-torso: !type:ContainerSlot
+        occludes: false
+        showEnts: false
+      pa-part-arm-left: !type:ContainerSlot
+        occludes: false
+        showEnts: false
+      pa-part-arm-right: !type:ContainerSlot
+        occludes: false
+        showEnts: false
+      pa-part-leg-left: !type:ContainerSlot
+        occludes: false
+        showEnts: false
+      pa-part-leg-right: !type:ContainerSlot
+        occludes: false
+        showEnts: false
+  - type: PowerCellSlot
+    cellSlotId: mech-battery-slot
+    fitsInCharger: false
+  - type: ItemSlots
+    slots:
+      mech-battery-slot:
+        name: pa-frame-core-slot-name
+        swap: false
+        disableEject: false
+        whitelist:
+          tags:
+          - N14FusionCore
+  - type: Damageable # the frame takes no damage itself, the frame system routes hits to parts and the pilot
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: N14FootstepPowerArmor
+  - type: Tag
+    tags:
+    - DoorBumpOpener
+    - FootstepSound
+  - type: StaticPrice
+    price: 2000
+  - type: PowerArmorFrame
+    bareModifiers:
+      coefficients:
+        Blunt: 0.9
+        Slash: 0.9
+        Piercing: 0.9
+  # Agent B: extra frame-level components (energy / climate) go here, or on the part prototypes.
+  - type: Sprite
+    drawdepth: Mobs
+    noRot: true
+    scale: 1.2, 1.2
+    sprite: _ft14/Objects/Specific/PowerArmor/frame.rsi
+    layers:
+    # The base layer is both the Wizden mech base layer (ClientMechSystem sets its state) and the frame's torso.
+    # The bare frame is cut into regions; each hides while its part is fitted.
+    - map: [ "enum.MechVisualLayers.Base", "enum.PowerArmorFrameVisualLayers.Frame" ]
+      state: frame-torso
+    - map: [ "enum.PowerArmorFrameVisualLayers.FrameLegLeft" ]
+      state: frame-leg-left
+    - map: [ "enum.PowerArmorFrameVisualLayers.FrameLegRight" ]
+      state: frame-leg-right
+    - map: [ "enum.PowerArmorFrameVisualLayers.FrameArmLeft" ]
+      state: frame-arm-left
+    - map: [ "enum.PowerArmorFrameVisualLayers.FrameArmRight" ]
+      state: frame-arm-right
+    # Part layers, filled in by PowerArmorFrameVisualizerSystem. Draw order matters.
+    - map: [ "enum.PowerArmorFrameVisualLayers.LegLeft" ]
+      visible: false
+    - map: [ "enum.PowerArmorFrameVisualLayers.LegRight" ]
+      visible: false
+    - map: [ "enum.PowerArmorFrameVisualLayers.Torso" ]
+      visible: false
+    - map: [ "enum.PowerArmorFrameVisualLayers.ArmLeft" ]
+      visible: false
+    - map: [ "enum.PowerArmorFrameVisualLayers.ArmRight" ]
+      visible: false
+    - map: [ "enum.PowerArmorFrameVisualLayers.Helmet" ]
+      visible: false
+
+- type: entity
+  id: PowerArmorFrame
+  parent: BasePowerArmorFrame
+  suffix: Empty
+  components: []

@@ -1,0 +1,32 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Actions/types.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: ToggleThermalVision
+  name: Switch Thermal vision
+  description: Switches Thermal vision.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    itemIconStyle: BigAction
+    priority: -20
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Clothing/Eyes/Goggles/thermal_ee.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:ToggleThermalVisionEvent
+
+  parent: BaseAction
+
+- type: entity
+  id: PulseThermalVision
+  parent: ToggleThermalVision
+  name: Pulse Thermal Vision
+  description: Activate thermal vision temporarily.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 4
+  - type: InstantAction

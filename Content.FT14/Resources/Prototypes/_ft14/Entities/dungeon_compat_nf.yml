@@ -1,0 +1,82 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_NF/Entities/dungeon_compat.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# Frontier/NF dungeon compatibility aliases for legacy atlas maps.
+- type: entity
+  abstract: true
+  id: NFDungeonCompatMarker
+  parent: MarkerBase
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  parent: N14ComputerTerminalRustedBroken
+  id: ComputerTabletopBroken
+
+- type: entity
+  parent: N14ComputerTerminalRustedBroken
+  id: ComputerTabletopCrewMonitoring
+
+- type: entity
+  parent: N14ComputerTerminalRustedBroken
+  id: ComputerTabletopMedicalRecords
+
+- type: entity
+  parent: N14ComputerTerminalRustedBroken
+  id: ComputerTabletopSurveillanceCameraMonitor
+
+- type: entity
+  parent: Grille
+  id: GrilleDungeon
+
+- type: entity
+  parent: N14HydroponicsPlanter
+  id: PlantBox
+
+- type: entity
+  parent: N14PortableGeneratorWeldingFuel
+  id: PortableGeneratorDK
+
+- type: entity
+  parent: N14PortableGeneratorWeldingFuel
+  id: PortableGeneratorJrPacmanShuttle
+
+- type: entity
+  parent: RadioHandheld
+  id: RadioHandheldNF
+
+- type: entity
+  parent: ReinforcedWindow
+  id: ReinforcedWindowDungeon
+
+- type: entity
+  parent: NFDungeonCompatMarker
+  id: SpawnDungeonLootBriefcase
+
+- type: entity
+  parent: NFDungeonCompatMarker
+  id: SpawnDungeonLootClutterKitchen
+
+- type: entity
+  parent: NFDungeonCompatMarker
+  id: SpawnDungeonLootHardsuitsSalvage
+
+- type: entity
+  parent: NFDungeonCompatMarker
+  id: SpawnDungeonLootToolsSurgeryCrude
+
+- type: entity
+  parent: WindoorSecure
+  id: WindoorSecureDungeon
+
+- type: entity
+  parent: WindowDirectional
+  id: WindowDirectionalDungeon
+
+- type: entity
+  parent: WindowReinforcedDirectional
+  id: WindowReinforcedDirectionalDungeon
+
+# #Cythisiax Added - Wendover uses this marker; it was missed by the extract
+- type: entity
+  parent: NFDungeonCompatMarker
+  id: SpawnDungeonLootArmoryClutter

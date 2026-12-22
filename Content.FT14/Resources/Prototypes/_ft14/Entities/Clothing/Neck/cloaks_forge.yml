@@ -1,0 +1,36 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Forge/Entities/Clothing/Neck/cloaks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: N14ClothingNeckCloakLegionWhite
+  name: Legion white cloak
+  description: A comfy cloak with a Legion.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/cloaklegionwhite.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/cloaklegionwhite.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: N14ClothingNeckCloakLegionBlack
+  name: Legion black cloak
+  description: A comfy cloak with a Legion.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/cloaklegionblack.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/cloaklegionblack.rsi
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  parent: ClothingNeckBase
+  id: N14ClothingNeckCloakLegionRed
+  name: Legion red cloak
+  description: A comfy cloak with a Legion.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/cloaklegionred_corvax.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/cloaklegionred_corvax.rsi

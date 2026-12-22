@@ -1,0 +1,123 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/tags.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: Tag
+  id: Wall
+
+- type: Tag
+  id: ClothingHeadHelmetBasic
+
+- type: Tag
+  id: HarpyEmotes
+
+- type: Tag
+  id: MysteryFigureBox
+
+- type: Tag
+  id: HidesBeard # for full coverage helmet / masks where beard shouldn't show
+
+- type: Tag
+  id: Cable
+
+- type: Tag
+  id: Ash
+
+- type: Tag
+  id: ThrowingKnife # Storage whitelist: ClothingBeltMedical, SyndicateThrowingKnivesKit
+
+- type: Tag
+  id: DrinkGlass
+
+- type: Tag
+  id: NoPaint
+
+- type: Tag
+  id: Lighter
+
+- type: Tag
+  id: Machete
+
+- type: Tag
+  id: Shovel
+
+- type: Tag
+  id: CapacitorStockPart
+
+- type: Tag
+  id: Mustard
+
+- type: Tag
+  id: PlantSampleTaker
+
+- type: Tag
+  id: VulpEmotes
+
+- type: Tag
+  id: PrizeTicket
+
+- type: Tag
+  id: BulletRubber
+
+- type: Tag
+  id: MagazineMagnumSubMachineGun
+
+- type: Tag
+  id: MagazineCaselessRifle
+
+- type: Tag
+  id: MailCapsule
+
+- type: Tag
+  id: Mail
+
+- type: Tag
+  id: WeaponDisabler
+
+- type: Tag
+  id: FelinidEmotes
+
+- type: Tag
+  id: RadCube #new tag for replacing recipes later
+
+- type: Tag
+  id: PlasmamanSafe
+
+- type: Tag
+  id: Envirohelm
+
+- type: Tag
+  id: ShadowkinEmotes
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: Tag
+  id: BorgMiningHead
+
+- type: Tag
+  id: BorgMiningLLeg
+
+- type: Tag
+  id: BorgMiningRArm
+
+- type: Tag
+  id: BorgMiningTorso
+
+- type: Tag
+  id: CarpetBlack
+
+- type: Tag
+  id: CarpetBlue
+
+- type: Tag
+  id: CarpetGreen
+
+- type: Tag
+  id: CarpetSBlue
+
+- type: Tag
+  id: Debug
+
+- type: Tag
+  id: Katana
+
+- type: Tag
+  id: SpeedLoaderRifle

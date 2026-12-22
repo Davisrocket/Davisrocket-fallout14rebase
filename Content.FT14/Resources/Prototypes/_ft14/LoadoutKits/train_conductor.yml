@@ -1,0 +1,19 @@
+# #Cythisiax Added - Train Conductor loadout sheet, a rail looking cap, outfit, gloves and a pocket item
+- type: loadoutKit
+  id: TrainConductor
+  jobTiers:
+    N14TrainConductor: 1
+  parent: Default
+  sections:
+  - name: Rail gear
+    entries:
+    - { id: N14ClothingHeadHatCaravan, slot: Helmet, tier: 1 }
+    - { id: N14ClothingHeadHatBaseball, slot: Helmet, tier: 1 }
+    - { id: N14ClothingUniformJumpsuitCaravanSuit, slot: Uniform, tier: 1 }
+    - { id: N14ClothingUniformJumpsuitCaravanOveralls, slot: Uniform, tier: 1 }
+    - { id: N14ClothingUniformJumpsuitMechanic, slot: Uniform, tier: 1 }
+    - { id: N14ClothingHandsGlovesDriver, slot: Gloves, tier: 1 }
+    - { id: N14ClothingHandsGlovesLeather, slot: Gloves, tier: 1 }
+    - { id: RadioHandheld, slot: Misc, tier: 1 }
+    - { id: FlashlightLantern, slot: Misc, tier: 1 }
+    - { id: Whistle, slot: Misc, tier: 1 }

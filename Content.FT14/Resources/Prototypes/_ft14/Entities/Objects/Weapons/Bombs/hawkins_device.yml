@@ -1,0 +1,69 @@
+# #Misfits Add - dual-purpose Hawkins demolition charge / heavy pressure mine.
+# #Cythisiax Edited - ported onto Wizden's land mine: arming is ItemToggle/Armable (works loose or in hand, so the
+# fork's allowUnanchoredArming is implicit); the heavy-target filter is HawkinsShapedCharge.heavyTargetsOnly;
+# StepTrigger.triggerGroups does not exist in Wizden and is dropped.
+- type: entity
+  parent: BaseLandMine
+  id: MisfitsHawkinsDevice
+  name: Hawkins device
+  description: A compact anti-vehicle demolition charge. It can be linked to a remote signaller, stuck to a structure, or armed and placed as a pressure mine for vehicles and power armor.
+  components:
+  - type: Sprite
+    drawdepth: Items
+    sprite: _ft14/Objects/Devices/hawkins_device.rsi
+    layers:
+    - state: icon
+    # Shown while armed (BaseLandMine's GenericVisualizer toggles this layer): a red unshaded wash over the icon.
+    - state: icon
+      color: "#FF303066"
+      shader: unshaded
+      visible: false
+      map: [ "enum.ToggleableVisuals.Layer" ]
+  - type: Item
+    size: Normal
+    sprite: _ft14/Objects/Devices/hawkins_device.rsi
+  - type: LandMine
+    sound:
+      path: /Audio/Effects/beep_landmine.ogg
+      params:
+        maxDistance: 10
+  # Trigger immediately when a valid heavy target enters the pressure plate (steps "off" fires at once with stepOn false).
+  - type: StepTrigger
+    stepOn: false
+    requiredTriggeredSpeed: 0
+  - type: Sticky
+    stickDelay: 5
+    unstickDelay: 5
+    stickPopupStart: comp-sticky-start-stick-bomb
+    stickPopupSuccess: comp-sticky-success-stick-bomb
+    unstickPopupStart: comp-sticky-start-unstick-bomb
+    unstickPopupSuccess: comp-sticky-success-unstick-bomb
+    blacklist:
+      components:
+      - Item
+  - type: StickyVisualizer
+  # No timer trigger: a planted charge must be initiated through a linked signalling device.
+  - type: TriggerOnSignal
+  - type: DeviceLinkSink
+    ports:
+    - Trigger
+  - type: Explosive
+    explosionType: DemolitionCharge
+    # The shaped-charge systems below handle PA, vehicles, and planted structures.
+    # Keep the exposed rider blast dangerous (~72 raw personal damage at center)
+    # without making a bike crossing a guaranteed full-body delimbing event.
+    totalIntensity: 24
+    intensitySlope: 20
+    maxIntensity: 8
+    canCreateVacuum: false
+  - type: ExplodeOnTrigger
+  - type: DestroyStuckTargetOnTrigger
+  # Adds the focused anti-materiel hit independently of the ordinary blast. Because it
+  # runs from TriggerEvent, it also works when remotely fired while airborne.
+  - type: HawkinsShapedCharge
+    range: 1.25
+    armorDamage: 150
+    vehicleDamage: 150
+    heavyTargetsOnly: true
+  - type: StaticPrice
+    price: 150

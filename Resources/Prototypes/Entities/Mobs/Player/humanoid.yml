@@ -1,0 +1,663 @@
+## Base randomHumanoidSettings
+
+- type: randomHumanoidSettings
+  id: EventHumanoid
+  components:
+  - type: RandomHumanoidAppearance
+    randomizeName: false # So that if there's an existing profile / base layer, it uses the name defined there instead of randomizing it.
+  - type: GhostTakeoverAvailable # this means do NOT parent from EventHumanoid if the role is not intended to be a ghostrole!
+  - type: IdBind
+
+- type: randomHumanoidSettings
+  parent: EventHumanoid
+  id: EventHumanoidMindShielded
+  components:
+  - type: AutoImplant
+    implants:
+    - MindShieldImplant
+  - type: AntagImmune
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidMindShielded
+  id: EventHumanoidCentcomm
+  components:
+  - type: AutoImplant
+    implants:
+    - MindShieldImplant
+    - DeathRattleImplantCentcomm
+
+## Death Squad
+
+- type: entity
+  id: RandomHumanoidSpawnerDeathSquad
+  name: death squad commando spawner
+  suffix: Task Force
+  components:
+  - type: Sprite
+    sprite: Clothing/OuterClothing/Hardsuits/deathsquad.rsi
+    state: icon
+  - type: RandomHumanoidSpawner
+    settings: DeathSquad
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidCentcomm
+  id: DeathSquad
+  components:
+  - type: GhostRole
+    name: ghost-role-information-Death-Squad-name
+    description: ghost-role-information-Death-Squad-description
+    rules: ghost-role-information-Death-Squad-rules
+    raffle:
+      settings: short
+    mindRoles:
+    - MindRoleGhostRoleFamiliar
+    job: DeathSquad
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-deathsquad
+  - type: Loadout
+    prototypes: [ DeathSquadGear ]
+    roleLoadout: [ RoleSurvivalEVA ]
+
+## ERT Leader
+
+- type: entity
+  id: RandomHumanoidSpawnerERTLeader
+  name: ERT leader spawner
+  suffix: Task Force, Basic
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertleader
+  - type: RandomHumanoidSpawner
+    settings: ERTLeader
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidCentcomm
+  id: ERTLeader
+  components:
+  - type: GhostRole
+    name: ghost-role-information-ert-leader-name
+    description: ghost-role-information-ert-leader-description
+    rules: ghost-role-information-nonantagonist-rules
+    raffle:
+      settings: short
+    job: ERTLeader
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-leader
+  - type: Loadout
+    prototypes: [ ERTLeaderGear ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTLeader
+  id: RandomHumanoidSpawnerERTLeaderEVA
+  suffix: Task Force, EVA
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertleadereva
+  - type: RandomHumanoidSpawner
+    settings: ERTLeaderEVA
+
+- type: randomHumanoidSettings
+  parent: ERTLeader
+  id: ERTLeaderEVA
+  components:
+  - type: Loadout
+    prototypes: [ ERTLeaderGearEVA ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTLeaderEVA
+  id: RandomHumanoidSpawnerERTLeaderArmed
+  suffix: Task Force, EVA, Armed
+  components:
+  - type: RandomHumanoidSpawner
+    settings: ERTLeaderArmed
+
+- type: randomHumanoidSettings
+  parent: ERTLeaderEVA
+  id: ERTLeaderArmed
+  components:
+  - type: Loadout
+    prototypes: [ ERTLeaderGearArmed ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+## ERT Chaplain
+
+- type: entity
+  id: RandomHumanoidSpawnerERTChaplain
+  name: ERT chaplain spawner
+  suffix: Task Force, Basic
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertchaplain
+  - type: RandomHumanoidSpawner
+    settings: ERTChaplain
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidCentcomm
+  id: ERTChaplain
+  components:
+  - type: GhostRole
+    name: ghost-role-information-ert-chaplain-name
+    description: ghost-role-information-ert-chaplain-description
+    rules: ghost-role-information-nonantagonist-rules
+    raffle:
+      settings: short
+    job: ERTChaplain
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-specialist
+  - type: Loadout
+    prototypes: [ ERTChaplainGear ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+  - type: BibleUser
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTChaplain
+  id: RandomHumanoidSpawnerERTChaplainEVA
+  suffix: Task Force, EVA
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertchaplaineva
+  - type: RandomHumanoidSpawner
+    settings: ERTChaplainEVA
+
+- type: randomHumanoidSettings
+  parent: ERTChaplain
+  id: ERTChaplainEVA
+  components:
+  - type: Loadout
+    prototypes: [ ERTChaplainGearEVA ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+## ERT Janitor
+
+- type: entity
+  id: RandomHumanoidSpawnerERTJanitor
+  name: ERT janitor spawner
+  suffix: Task Force, Basic
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertjanitor
+  - type: RandomHumanoidSpawner
+    settings: ERTJanitor
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidCentcomm
+  id: ERTJanitor
+  components:
+  - type: GhostRole
+    name: ghost-role-information-ert-janitor-name
+    description: ghost-role-information-ert-janitor-description
+    rules: ghost-role-information-nonantagonist-rules
+    raffle:
+      settings: short
+    job: ERTJanitor
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-specialist
+  - type: Loadout
+    prototypes: [ ERTJanitorGear ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTJanitor
+  id: RandomHumanoidSpawnerERTJanitorEVA
+  suffix: Task Force, EVA
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertjanitoreva
+  - type: RandomHumanoidSpawner
+    settings: ERTJanitorEVA
+
+- type: randomHumanoidSettings
+  parent: ERTJanitor
+  id: ERTJanitorEVA
+  components:
+  - type: Loadout
+    prototypes: [ ERTJanitorGearEVA ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+## ERT Engineer
+
+- type: entity
+  id: RandomHumanoidSpawnerERTEngineer
+  name: ERT engineer spawner
+  suffix: Task Force, Basic
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertengineer
+  - type: RandomHumanoidSpawner
+    settings: ERTEngineer
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidCentcomm
+  id: ERTEngineer
+  components:
+  - type: GhostRole
+    name: ghost-role-information-ert-engineer-name
+    description: ghost-role-information-ert-engineer-description
+    rules: ghost-role-information-nonantagonist-rules
+    raffle:
+      settings: short
+    job: ERTEngineer
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-specialist
+  - type: Loadout
+    prototypes: [ ERTEngineerGear ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTEngineer
+  id: RandomHumanoidSpawnerERTEngineerEVA
+  suffix: Task Force, EVA
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertengineereva
+  - type: RandomHumanoidSpawner
+    settings: ERTEngineerEVA
+
+- type: randomHumanoidSettings
+  parent: ERTEngineer
+  id: ERTEngineerEVA
+  components:
+  - type: Loadout
+    prototypes: [ ERTEngineerGearEVA ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTEngineerEVA
+  id: RandomHumanoidSpawnerERTEngineerArmed
+  suffix: Task Force, EVA, Armed
+  components:
+  - type: RandomHumanoidSpawner
+    settings: ERTEngineerArmed
+
+- type: randomHumanoidSettings
+  parent: ERTEngineer
+  id: ERTEngineerArmed
+  components:
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-pointman
+  - type: Loadout
+    prototypes: [ ERTEngineerGearArmed ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+## ERT Security
+
+- type: entity
+  id: RandomHumanoidSpawnerERTSecurity
+  name: ERT security spawner
+  suffix: Task Force, Basic
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertsecurity
+  - type: RandomHumanoidSpawner
+    settings: ERTSecurity
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidCentcomm
+  id: ERTSecurity
+  components:
+  - type: GhostRole
+    name: ghost-role-information-ert-security-name
+    description: ghost-role-information-ert-security-description
+    rules: ghost-role-information-nonantagonist-rules
+    raffle:
+      settings: short
+    job: ERTSecurity
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-officer
+  - type: Loadout
+    prototypes: [ ERTSecurityGear ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTSecurity
+  id: RandomHumanoidSpawnerERTSecurityEVA
+  suffix: Task Force, EVA
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertsecurityeva
+  - type: RandomHumanoidSpawner
+    settings: ERTSecurityEVA
+
+- type: randomHumanoidSettings
+  parent: ERTSecurity
+  id: ERTSecurityEVA
+  components:
+  - type: Loadout
+    prototypes: [ ERTSecurityGearEVA ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTSecurityEVA
+  id: RandomHumanoidSpawnerERTSecurityArmedRifle
+  suffix: Task Force, EVA, Armed, Rifleman
+  components:
+  - type: RandomHumanoidSpawner
+    settings: ERTSecurityArmedRifle
+
+- type: randomHumanoidSettings
+  parent: ERTSecurityEVA
+  id: ERTSecurityArmedRifle
+  components:
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-rifle
+  - type: Loadout
+    prototypes: [ ERTSecurityGearArmedRifle ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTSecurityEVA
+  id: RandomHumanoidSpawnerERTSecurityArmedGrenade
+  suffix: Task Force, EVA, Armed, Grenadier
+  components:
+  - type: RandomHumanoidSpawner
+    settings: ERTSecurityArmedGrenade
+
+- type: randomHumanoidSettings
+  parent: ERTSecurityEVA
+  id: ERTSecurityArmedGrenade
+  components:
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-grenade
+  - type: Loadout
+    prototypes: [ ERTSecurityGearArmedGrenade ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTSecurityEVA
+  id: RandomHumanoidSpawnerERTSecurityArmedVanguard
+  suffix: Task Force, EVA, Armed, Vanguard
+  components:
+  - type: RandomHumanoidSpawner
+    settings: ERTSecurityArmedVanguard
+
+- type: randomHumanoidSettings
+  parent: ERTSecurityEVA
+  id: ERTSecurityArmedVanguard
+  components:
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-vanguard
+  - type: Loadout
+    prototypes: [ ERTSecurityGearArmedVanguard ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTSecurityEVA
+  id: RandomHumanoidSpawnerERTSecurityArmedShotgun
+  suffix: Task Force, EVA, Armed, Breacher
+  components:
+  - type: RandomHumanoidSpawner
+    settings: ERTSecurityArmedShotgun
+
+- type: randomHumanoidSettings
+  parent: ERTSecurityEVA
+  id: ERTSecurityArmedShotgun
+  components:
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-pointman
+  - type: Loadout
+    prototypes: [ ERTSecurityGearArmedShotgun ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+## ERT Medic
+
+- type: entity
+  id: RandomHumanoidSpawnerERTMedical
+  name: ERT medic spawner
+  suffix: Task Force, Basic
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertmedical
+  - type: RandomHumanoidSpawner
+    settings: ERTMedical
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidCentcomm
+  id: ERTMedical
+  components:
+  - type: GhostRole
+    name: ghost-role-information-ert-medical-name
+    description: ghost-role-information-ert-medical-description
+    rules: ghost-role-information-nonantagonist-rules
+    raffle:
+      settings: short
+    job: ERTMedical
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-doctor
+  - type: Loadout
+    prototypes: [ ERTMedicalGear ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTMedical
+  id: RandomHumanoidSpawnerERTMedicalEVA
+  suffix: Task Force, EVA
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: ertmedicaleva
+  - type: RandomHumanoidSpawner
+    settings: ERTMedicalEVA
+
+- type: randomHumanoidSettings
+  parent: ERTMedical
+  id: ERTMedicalEVA
+  components:
+  - type: Loadout
+    prototypes: [ ERTMedicalGearEVA ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+- type: entity
+  parent: RandomHumanoidSpawnerERTMedicalEVA
+  id: RandomHumanoidSpawnerERTMedicalArmed
+  suffix: Task Force, EVA, Armed
+  components:
+  - type: RandomHumanoidSpawner
+    settings: ERTMedicalArmed
+
+- type: randomHumanoidSettings
+  parent: ERTMedicalEVA
+  id: ERTMedicalArmed
+  components:
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-ert-corpsman
+  - type: Loadout
+    prototypes: [ ERTMedicalGearArmed ]
+    roleLoadout: [ RoleSurvivalMilitaryDouble ]
+
+## CBURN
+
+- type: entity
+  id: RandomHumanoidSpawnerCBURNUnit
+  name: CBURN officer spawner
+  suffix: Task Force
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: cburn
+  - type: RandomHumanoidSpawner
+    settings: CBURNAgent
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidCentcomm
+  id: CBURNAgent
+  components:
+  - type: GhostRole
+    name: ghost-role-information-cburn-agent-name
+    description: ghost-role-information-cburn-agent-description
+    rules: ghost-role-information-nonantagonist-rules
+    raffle:
+      settings: short
+    job: CBURN
+  - type: RandomMetadata
+    nameSegments:
+    - NamesMilitaryLast
+    nameFormat: name-format-cburn
+  - type: Loadout
+    prototypes: [CBURNGear]
+    roleLoadout: [ RoleSurvivalEVA ]
+
+## Central Command
+
+- type: entity
+  id: RandomHumanoidSpawnerCentcomOfficial
+  name: CentComm official spawner
+  suffix: Ghost role
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: centcom
+  - type: RandomHumanoidSpawner
+    settings: CentcomOfficial
+
+- type: randomHumanoidSettings
+  parent: EventHumanoidCentcomm
+  id: CentcomOfficial
+  components:
+  - type: GhostRole
+    name: ghost-role-information-centcom-official-name
+    description: ghost-role-information-centcom-official-description
+    rules: ghost-role-information-nonantagonist-rules
+    raffle:
+      settings: default
+    job: CentralCommandOfficial
+  - type: RandomMetadata
+    nameSegments:
+    - NamesOfficial
+    nameFormat: name-format-official
+  - type: Loadout
+    prototypes: [ CentcommGear ]
+    roleLoadout: [ RoleSurvivalStandard ]
+
+## Syndicate
+
+- type: entity
+  id: RandomHumanoidSpawnerSyndicateAgent
+  name: syndicate agent spawner
+  components:
+  - type: Sprite
+    sprite: Mobs/Species/Human/parts.rsi
+    state: full
+  - type: RandomHumanoidSpawner
+    settings: SyndicateAgent
+
+- type: randomHumanoidSettings
+  id: SyndicateAgent # does NOT parent from EventHumanoid since this is not a ghostrole
+  components:
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: RandomMetadata
+    nameSegments:
+    - NamesDeathCommandoFirst
+    - NamesDeathCommandoLast
+    nameFormat: name-format-standard
+  - type: Loadout
+    prototypes: [SyndicateOperativeGearExtremelyBasic]
+    roleLoadout: [ RoleSurvivalSyndicate ]
+
+- type: entity
+  id: RandomHumanoidSpawnerNukeOp
+  name: nuclear operative spawner
+  components:
+  - type: Sprite
+    sprite: Mobs/Species/Human/parts.rsi
+    state: full
+  - type: RandomHumanoidSpawner
+    settings: NukeOp
+
+- type: randomHumanoidSettings
+  id: NukeOp # does NOT parent from EventHumanoid since this is not a ghostrole
+  components:
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+  - type: NukeOperative
+
+## Misc.
+
+- type: entity
+  id: RandomHumanoidSpawnerCluwne
+  name: cluwne spawner
+  suffix: Ghost role
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: cluwne
+  - type: RandomHumanoidSpawner
+    settings: Cluwne
+
+- type: randomHumanoidSettings
+  parent: EventHumanoid
+  id: Cluwne
+  components:
+  - type: GhostRole
+    name: ghost-role-information-cluwne-name
+    description: ghost-role-information-cluwne-description
+    rules: ghost-role-information-nonantagonist-rules
+    raffle:
+      settings: default
+  - type: Cluwne # :o(
+
+- type: entity
+  id: RandomHumanoidSpawnerGreytider
+  name: greytider spawner
+  suffix: Ghost role
+  components:
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    state: greytider
+  - type: RandomHumanoidSpawner
+    settings: Greytider
+
+- type: randomHumanoidSettings
+  parent: EventHumanoid
+  id: Greytider
+  components:
+  - type: GhostRole
+    name: ghost-role-information-greytider-name
+    description: ghost-role-information-greytider-description
+    rules: ghost-role-information-freeagent-rules
+    mindRoles:
+    - MindRoleGhostRoleFreeAgent
+    raffle:
+      settings: default
+  - type: Loadout
+    prototypes: [ GreytiderPassengerGear ]
+    roleLoadout: [ RoleSurvivalStandard ]

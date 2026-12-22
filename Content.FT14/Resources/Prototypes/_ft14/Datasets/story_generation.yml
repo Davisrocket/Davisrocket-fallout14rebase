@@ -1,0 +1,107 @@
+- type: localizedDataset
+  id: falloutbook_type
+  values:
+    prefix: story-gen-falloutbook-type
+    count: 14
+
+- type: localizedDataset
+  id: falloutbook_genre
+  values:
+    prefix: story-gen-falloutbook-genre
+    count: 16
+
+- type: localizedDataset
+  id: falloutbook_hint_appearanceintact
+  values:
+    prefix: f14-dataset-falloutbook-hint-appearanceintact-
+    count: 18
+
+- type: localizedDataset
+  id: falloutbook_hint_appearanceburned
+  values:
+    prefix: story-gen-falloutbook-appearanceburned
+    count: 14
+
+- type: localizedDataset
+  id: falloutbook_hint_appearancedamaged
+  values:
+    prefix: story-gen-falloutbook-appearancedamaged
+    count: 17
+
+- type: localizedDataset
+  id: falloutbook_characterprewar
+  values:
+    prefix: story-gen-falloutbook-characterprewar
+    count: 31
+
+- type: localizedDataset
+  id: falloutbook_characterpostwar
+  values:
+    prefix: story-gen-falloutbook-characterpostwar
+    count: 44
+
+- type: localizedDataset
+  id: falloutbook_character_prewartrait
+  values:
+    prefix: story-gen-falloutbook-character-prewartrait
+    count: 25
+
+- type: localizedDataset
+  id: falloutbook_character_postwartrait
+  values:
+    prefix: story-gen-falloutbook-character-postwartrait
+    count: 39
+
+- type: localizedDataset
+  id: falloutbook_prewarevent
+  values:
+    prefix: story-gen-falloutbook-prewarevent
+    count: 27
+
+- type: localizedDataset
+  id: falloutbook_postwarevent
+  values:
+    prefix: story-gen-falloutbook-postwarevent
+    count: 27
+
+- type: localizedDataset
+  id: falloutbook_action
+  values:
+    prefix: story-gen-falloutbook-action
+    count: 13
+
+- type: localizedDataset
+  id: falloutbook_action_trait
+  values:
+    prefix: story-gen-falloutbook-action-trait
+    count: 7
+
+- type: localizedDataset
+  id: falloutbook_prewarlocation
+  values:
+    prefix: story-gen-falloutbook-prewarlocation
+    count: 18
+
+- type: localizedDataset
+  id: falloutbook_postwarlocation
+  values:
+    prefix: story-gen-falloutbook-postwarlocation
+    count: 26
+
+- type: localizedDataset
+  id: falloutbook_element
+  values:
+    prefix: story-gen-falloutbook-element
+    count: 7
+
+- type: localizedDataset
+  id: falloutbook_element_trait
+  values:
+    prefix: story-gen-falloutbook-element-trait
+    count: 14
+
+- type: localizedDataset
+  id: falloutbook_eventdamaged
+  values:
+    prefix: story-gen-falloutbook-eventdamaged
+    count: 4

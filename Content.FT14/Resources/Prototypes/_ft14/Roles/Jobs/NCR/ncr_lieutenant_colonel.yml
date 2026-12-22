@@ -1,0 +1,77 @@
+# #Misfits Add - lieutenant colonel: admin-only NCR leadership role.
+
+- type: job
+  id: NCRLTCol
+# #Cythisiax Added - faction leader, needs a linked Discord
+  requiresDiscordLink: true
+  tier: NCRAOfficer # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  whitelisted: true
+  hideWithoutJobWhitelist: true
+  jobWhitelistBypassesRoleTimers: true # bypass faction timelocks — admin-only
+  alwaysUseSpawner: true
+  weight: 135
+  showBorder: true
+  canBeAntag: false
+  name: job-name-lieutenant-colonel
+  overwatchCategory: OverwatchNcrOfficers
+  description: job-description-ltcol
+  playTimeTracker: NCRLTCol
+  startingGear: NCRLTColGear
+  icon: "JobIconNcrLeader"
+  supervisors: job-supervisors-ncr-ltcol
+  requireAdminNotify: true
+  hideIfPlaytimeRequirementsNotMet: false
+  accessGroups:
+    - NCR
+    - NCRSGT
+    - NCRMedic
+    - NCRLT
+    - NCRCaptain
+    - NCRMajor
+    - NCRRanger
+  requirements:
+    - !type:SpeciesRequirement
+      species:
+        - Human
+        - Ghoul
+    - !type:DepartmentTimeRequirement
+      department: NCR
+      time: 70h
+  special:
+    - !type:AddComponentSpecial
+      components:
+        - type: FactionRoster # #Cythisiax Added - roster GUI: top NCR command, manages everyone incl. the Commander
+          roster: NCR
+          action: ActionOpenFactionRosterNCR
+        - type: NpcFactionMember
+          factions:
+            - NCR
+      # #Misfits Add - command voice: bigger chat text
+        - type: SpeechFontOverride
+          fontSizeBonus: 4
+
+- type: startingGear
+  id: NCRLTColGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatNCRBeretOfficer
+    neck: ClothingNeckPinNCRLtColonel
+    ears: MisfitsClothingHeadsetNCRMaster
+    back: N14ClothingBackpackNCR
+    jumpsuit: N14ClothingOfficerUniformNCRDesert
+    outerClothing: MisfitsClothingOuterNCRTrenchCoat
+    shoes: N14ClothingBootsCombatFilled
+    belt: ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    id: N14NCRLieutenantColonelPipboy
+    pocket1: NCRcaptainloadoutkits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away
+    pocket2: BoxFolderClipboard
+  innerClothingSkirt: N14ClothingOfficerUniformNCRDesert
+  satchel: N14ClothingBackpackSatchelNCRFilled
+  storage:
+    back:
+      - N14BoxPlasticFilledMilitaryNCR
+      - RadioHandheld
+- type: playTimeTracker
+  id: NCRLTCol

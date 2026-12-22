@@ -1,0 +1,789 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCig
+  dummyEntity: Cigarette
+- type: f14LoadoutGear
+  id: LoadoutItemCig
+  items:
+    - Cigarette
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCigsGreen
+  dummyEntity: CigPackGreen
+- type: f14LoadoutGear
+  id: LoadoutItemCigsGreen
+  items:
+    - CigPackGreen
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCigsRed
+  dummyEntity: CigPackRed
+- type: f14LoadoutGear
+  id: LoadoutItemCigsRed
+  items:
+    - CigPackRed
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCigsBlue
+  dummyEntity: CigPackBlue
+- type: f14LoadoutGear
+  id: LoadoutItemCigsBlue
+  items:
+    - CigPackBlue
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCigsBlack
+  dummyEntity: CigPackBlack
+- type: f14LoadoutGear
+  id: LoadoutItemCigsBlack
+  items:
+    - CigPackBlack
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCigsMixed
+  dummyEntity: CigPackMixed
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutItemCigsMixed
+  items:
+    - CigPackMixed
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCigsSyndicate
+  dummyEntity: CigPackSyndicate
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+- type: f14LoadoutGear
+  id: LoadoutItemCigsSyndicate
+  items:
+    - CigPackSyndicate
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBlunt
+  dummyEntity: Blunt
+- type: f14LoadoutGear
+  id: LoadoutItemBlunt
+  items:
+    - Blunt
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemJoint
+  dummyEntity: Joint
+- type: f14LoadoutGear
+  id: LoadoutItemJoint
+  items:
+    - Joint
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemMicrophoneInstrument
+  dummyEntity: MicrophoneInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemMicrophoneInstrument
+  items:
+    - MicrophoneInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemKalimbaInstrument
+  dummyEntity: KalimbaInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemKalimbaInstrument
+  items:
+    - KalimbaInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemTrumpetInstrument
+  dummyEntity: TrumpetInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemTrumpetInstrument
+  items:
+    - TrumpetInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemElectricGuitar
+  dummyEntity: ElectricGuitarInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemElectricGuitar
+  items:
+    - ElectricGuitarInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBassGuitar
+  dummyEntity: BassGuitarInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemBassGuitar
+  items:
+    - BassGuitarInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemRockGuitar
+  dummyEntity: RockGuitarInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemRockGuitar
+  items:
+    - RockGuitarInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemAcousticGuitar
+  dummyEntity: AcousticGuitarInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 5
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemAcousticGuitar
+  items:
+    - AcousticGuitarInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemViolin
+  dummyEntity: ViolinInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemViolin
+  items:
+    - ViolinInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemHarmonica
+  dummyEntity: HarmonicaInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemHarmonica
+  items:
+    - HarmonicaInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemAccordion
+  dummyEntity: AccordionInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemAccordion
+  items:
+    - AccordionInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemFlute
+  dummyEntity: FluteInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemFlute
+  items:
+    - FluteInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemOcarina
+  dummyEntity: OcarinaInstrument
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Musician
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemOcarina
+  items:
+    - OcarinaInstrument
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsEmergencyOxygenTank
+  dummyEntity: EmergencyOxygenTankFilled
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - Plasmaman
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsEmergencyOxygenTank
+  items:
+    - EmergencyOxygenTankFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsExtendedEmergencyOxygenTank
+  dummyEntity: ExtendedEmergencyOxygenTankFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - Plasmaman
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsExtendedEmergencyOxygenTank
+  items:
+    - ExtendedEmergencyOxygenTankFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsDoubleEmergencyOxygenTank
+  dummyEntity: DoubleEmergencyOxygenTankFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - Plasmaman
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemsDoubleEmergencyOxygenTank
+  items:
+    - DoubleEmergencyOxygenTankFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemClothingMaskBreath
+  dummyEntity: ClothingMaskBreath
+  effects:
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemClothingMaskBreath
+  items:
+    - ClothingMaskBreath
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemsEmergencyCrowbar
+  dummyEntity: CrowbarRed
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: LoadoutItemsEmergencyCrowbar
+  items:
+    - CrowbarRed
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemFireExtinguisher
+  dummyEntity: FireExtinguisher
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: LoadoutItemFireExtinguisher
+  items:
+    - FireExtinguisher
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemFlashlightLantern
+  dummyEntity: FlashlightLantern
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+- type: f14LoadoutGear
+  id: LoadoutItemFlashlightLantern
+  items:
+    - FlashlightLantern
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemFlare
+  dummyEntity: Flare
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutItemFlare
+  items:
+    - Flare
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEmergencyMedipen
+  dummyEntity: EmergencyMedipen
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutEmergencyMedipen
+  items:
+    - EmergencyMedipen
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutSpaceMedipen
+  dummyEntity: SpaceMedipen
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutSpaceMedipen
+  items:
+    - SpaceMedipen
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemPapers
+  dummyEntity: Paper
+- type: f14LoadoutGear
+  id: LoadoutItemPapers
+  items:
+    - Paper
+    - Paper
+    - Paper
+    - Paper
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBoxFolderGrey
+  dummyEntity: BoxFolderGrey
+- type: f14LoadoutGear
+  id: LoadoutItemBoxFolderGrey
+  items:
+    - BoxFolderGrey
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutBookRandom
+  dummyEntity: BookRandom
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutBookRandom
+  items:
+    - BookRandom
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutPen
+  dummyEntity: Pen
+- type: f14LoadoutGear
+  id: LoadoutPen
+  items:
+    - Pen
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutDrinkWaterBottleFull
+  dummyEntity: DrinkWaterBottleFull
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - Plasmaman
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutDrinkWaterBottleFull
+  items:
+    - DrinkWaterBottleFull
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemLunchboxGenericFilledRandom
+  dummyEntity: LunchboxGenericFilledRandom
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - Plasmaman
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemLunchboxGenericFilledRandom
+  items:
+    - LunchboxGenericFilledRandom
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemDrinkMREFlask
+  dummyEntity: DrinkMREFlask
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - Plasmaman
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemDrinkMREFlask
+  items:
+    - DrinkMREFlask
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBoxSurvival
+  dummyEntity: BoxSurvival
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+        - Medical
+        - Engineering
+      inverted: true
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Clown
+      inverted: true
+- type: f14LoadoutGear
+  id: LoadoutItemBoxSurvival
+  items:
+    - BoxSurvival
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBoxSurvivalEngineering
+  dummyEntity: BoxSurvivalEngineering
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Engineering
+- type: f14LoadoutGear
+  id: LoadoutItemBoxSurvivalEngineering
+  items:
+    - BoxSurvivalEngineering
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBoxSurvivalSecurity
+  dummyEntity: BoxSurvivalSecurity
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+- type: f14LoadoutGear
+  id: LoadoutItemBoxSurvivalSecurity
+  items:
+    - BoxSurvivalSecurity
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBoxSurvivalMedical
+  dummyEntity: BoxSurvivalMedical
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Medical
+- type: f14LoadoutGear
+  id: LoadoutItemBoxSurvivalMedical
+  items:
+    - BoxSurvivalMedical
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBoxHug
+  dummyEntity: BoxHug
+  effects:
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - Clown
+- type: f14LoadoutGear
+  id: LoadoutItemBoxHug
+  items:
+    - BoxHug
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMedkitFilled
+  dummyEntity: MedkitFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+- type: f14LoadoutGear
+  id: LoadoutMedkitFilled
+  items:
+    - MedkitFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMedkitBruteFilled
+  dummyEntity: MedkitBruteFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - MedicalDoctor
+        - Paramedic
+        - ChiefMedicalOfficer
+        - MedicalIntern
+- type: f14LoadoutGear
+  id: LoadoutMedkitBruteFilled
+  items:
+    - MedkitBruteFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMedkitBurnFilled
+  dummyEntity: MedkitBurnFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - MedicalDoctor
+        - Paramedic
+        - ChiefMedicalOfficer
+        - MedicalIntern
+- type: f14LoadoutGear
+  id: LoadoutMedkitBurnFilled
+  items:
+    - MedkitBurnFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMedkitToxinFilled
+  dummyEntity: MedkitToxinFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - MedicalDoctor
+        - Paramedic
+        - ChiefMedicalOfficer
+        - MedicalIntern
+- type: f14LoadoutGear
+  id: LoadoutMedkitToxinFilled
+  items:
+    - MedkitToxinFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMedkitOxygenFilled
+  dummyEntity: MedkitOxygenFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - MedicalDoctor
+        - Paramedic
+        - ChiefMedicalOfficer
+        - MedicalIntern
+- type: f14LoadoutGear
+  id: LoadoutMedkitOxygenFilled
+  items:
+    - MedkitOxygenFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMedkitRadiationFilled
+  dummyEntity: MedkitRadiationFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - MedicalDoctor
+        - Paramedic
+        - ChiefMedicalOfficer
+        - MedicalIntern
+- type: f14LoadoutGear
+  id: LoadoutMedkitRadiationFilled
+  items:
+    - MedkitRadiationFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMedkitAdvancedFilled
+  dummyEntity: MedkitAdvancedFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - MedicalDoctor
+        - Paramedic
+        - ChiefMedicalOfficer
+        - MedicalIntern
+- type: f14LoadoutGear
+  id: LoadoutMedkitAdvancedFilled
+  items:
+    - MedkitAdvancedFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutMedkitCombatFilled
+  dummyEntity: MedkitCombatFilled
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - ChiefMedicalOfficer
+- type: f14LoadoutGear
+  id: LoadoutMedkitCombatFilled
+  items:
+    - MedkitCombatFilled
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemFlash
+  dummyEntity: Flash
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - Security
+- type: f14LoadoutGear
+  id: LoadoutItemFlash
+  items:
+    - Flash
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemPAI
+  dummyEntity: PersonalAI
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: LoadoutItemPAI
+  items:
+    - PersonalAI
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCrayonBox
+  dummyEntity: CrayonBox
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+- type: f14LoadoutGear
+  id: LoadoutItemCrayonBox
+  items:
+    - CrayonBox
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutHandLabeler
+  dummyEntity: HandLabeler
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: LoadoutHandLabeler
+  items:
+    - HandLabeler
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemHandheldStationMap
+  dummyEntity: HandheldStationMap
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+- type: f14LoadoutGear
+  id: LoadoutItemHandheldStationMap
+  items:
+    - HandheldStationMap
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemLantern
+  dummyEntity: Lantern
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+- type: f14LoadoutGear
+  id: LoadoutItemLantern
+  items:
+    - Lantern
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemDrinkShinyFlask
+  dummyEntity: DrinkShinyFlask
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutItemDrinkShinyFlask
+  items:
+    - DrinkShinyFlask
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemDrinkLithiumFlask
+  dummyEntity: DrinkLithiumFlask
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutItemDrinkLithiumFlask
+  items:
+    - DrinkLithiumFlask
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemDrinkVacuumFlask
+  dummyEntity: DrinkVacuumFlask
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutItemDrinkVacuumFlask
+  items:
+    - DrinkVacuumFlask
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCaneBlind
+  dummyEntity: WhiteCane
+- type: f14LoadoutGear
+  id: LoadoutItemCaneBlind
+  items:
+    - WhiteCane
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemBlackDeck
+  dummyEntity: CardBoxBlack
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: LoadoutItemBlackDeck
+  items:
+    - CardBoxBlack
+  canBeHeirloom: false

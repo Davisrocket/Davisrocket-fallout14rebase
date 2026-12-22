@@ -1,0 +1,258 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Objects/Weapons/Guns/Rifles/rifles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: M7 Spear Rifle Scope
+  parent: N14WeaponRifleBase
+  id: N14WeaponRifleM7SpearScope
+  description: A experimental next generation rifle developed by the gun runners and currently undergoing field testing by NCR special forces such as Rangers and Army irregulars. A rare weapon with even rarer ammunition, integral suppressor, and optics based off of pre-war counterparts.
+  suffix: DO NOT SPAWN
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spearscope_corvax.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spearscope_corvax.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Gun
+    minAngle: 24
+    maxAngle: 45
+    angleIncrease: 4
+    angleDecay: 12
+    fireRate: 4
+    projectileSpeed: 40
+    soundGunshot:
+      collection: N14PistolSpyGunshot
+    selectedMode: Fullauto
+    availableModes:
+    - Fullauto
+    - SemiAuto
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: Magazine68Rifle
+        insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - N14Magazine68Rifle
+      gun_chamber:
+        name: Chamber
+        startingItem: N14Cartridge68Rifle
+        priority: 1
+        whitelist:
+          tags:
+            - N14Cartridge68Rifle
+  - type: StaticPrice
+    price: 100
+
+- type: entity
+  name: M7 Spear Rifle
+  parent: N14WeaponRifleM7SpearScope
+  id: N14WeaponRifleM7Spear
+  description: A experimental next generation rifle developed by the gun runners and currently undergoing field testing by NCR special forces such as Rangers and Army irregulars. A rare weapon with even rarer ammunition, integral suppressor, and optics based off of pre-war counterparts.
+  suffix: DO NOT SPAWN
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spear_corvax.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spear_corvax.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Gun
+    minAngle: 24
+    maxAngle: 45
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 4
+    soundGunshot:
+      collection: N14PistolSpyGunshot
+  # #Misfits Add - built-in optic (plain YAML Scope component)
+  - type: Scope
+    requireWielding: true
+    requiredPerception: 8
+    zoomLevels:
+    - name: 5x
+      zoom: 1.14
+      offset: 15
+      allowMovement: false
+      doAfter: 0.70
+
+- type: entity
+  name: Ak-112
+  parent: N14WeaponRifleBase
+  id: N14WeaponRifleAk112
+  description: AK-112 assault rifle. An old military model that has not been used since the war. It fires in single-shot and automatic modes. It has gained popularity among the Western Brotherhood of Steel. It uses 5.45mm cartridges.
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/ak112_corvax.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/ak112_corvax.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Gun
+    minAngle: 24
+    maxAngle: 45
+    angleIncrease: 4
+    angleDecay: 12
+    fireRate: 4.5
+    projectileSpeed: 40
+    soundGunshot:
+      collection: N14RifleR91Gunshot
+    selectedMode: Fullauto
+    availableModes:
+    - Fullauto
+    - SemiAuto
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: Magazine545Rifle
+        insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - Magazine545Rifle
+      gun_chamber:
+        name: Chamber
+        startingItem: N14Cartridge545Rifle
+        priority: 1
+        whitelist:
+          tags:
+            - N14Cartridge545Rifle
+  - type: StaticPrice
+    price: 100
+
+- type: entity
+  name: AK-112LMG
+  parent: N14WeaponRifleBase
+  id: N14WeaponRifleAk112pn
+  description: This Ak-112 rifle is equipped with an extended army-style magazine, making it even more enjoyable to spray everyone with fire than ever before. It uses the same 5.45 ammunition
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/ak112pn_corvax.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/ak112pn_corvax.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Gun
+    minAngle: 24
+    maxAngle: 60
+    angleIncrease: 4
+    angleDecay: 12
+    fireRate: 4.5
+    projectileSpeed: 35
+    soundGunshot:
+      collection: N14RifleR91Gunshot
+    selectedMode: Fullauto
+    availableModes:
+    - Fullauto
+    - SemiAuto
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: MagazineDrum545Rifle
+        insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - MagazineDrum545Rifle
+      gun_chamber:
+        name: Chamber
+        startingItem: N14Cartridge545Rifle
+        priority: 1
+        whitelist:
+          tags:
+            - N14Cartridge545Rifle
+  - type: StaticPrice
+    price: 100
+
+- type: entity
+  name: Bozar
+  parent: N14WeaponRifleBase
+  id: N14WeaponRifleBozarGRA
+  components:
+  - type: Clothing
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/bozar_gra_corvax.rsi
+    quickEquip: false
+    slots:
+    - Back
+    - suitStorage
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/bozar_gra_corvax.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Wieldable
+  - type: SpeedModifiedOnWield
+    walkModifier: 0.75
+    sprintModifier: 0.75
+  - type: Gun
+    minAngle: 21
+    maxAngle: 46
+    angleIncrease: 2
+    angleDecay: 8
+    fireRate: 6
+    soundGunshot:
+      collection: N14CarbineGunshot
+    selectedMode: Fullauto
+    availableModes:
+    - Fullauto
+    - SemiAuto
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: LMGMagazine556Rifle
+        insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - N14LMGMagazine556Rifle
+      gun_chamber:
+        name: Chamber
+        startingItem: N14Cartridge556Rifle
+        priority: 1
+        whitelist:
+          tags:
+            - N14Cartridge556Rifle
+  - type: FollowDistance
+    backStrength: 2
+  - type: StaticPrice
+    price: 500

@@ -1,0 +1,91 @@
+- type: entity
+  parent: SurveillanceCameraBase
+  id: N14SurveillanceCameraBrotherhoodWashington
+  name: camera
+  suffix: BrotherhoodWashington
+  components:
+  - type: DeviceNetwork
+    deviceNetId: Wired
+    receiveFrequencyId: SurveillanceCameraBrotherhoodWashington # #Cythisiax Fixed - Wizden cameras hear their router on the subnet frequency and answer on the base one (was reversed)
+    transmitFrequencyId: SurveillanceCamera
+  - type: SurveillanceCamera
+    networkSet: true
+  - type: Sprite
+    drawdepth: Overdoors
+
+- type: entity
+  parent: SurveillanceCameraBase
+  id: N14SurveillanceCameraBrotherhoodMidwest
+  name: camera
+  suffix: BrotherhoodMidwest
+  components:
+  - type: DeviceNetwork
+    deviceNetId: Wired
+    receiveFrequencyId: SurveillanceCameraBrotherhoodMidwest # #Cythisiax Fixed - Wizden cameras hear their router on the subnet frequency and answer on the base one (was reversed)
+    transmitFrequencyId: SurveillanceCamera
+  - type: SurveillanceCamera
+    networkSet: true
+  - type: Sprite
+    drawdepth: Overdoors
+
+- type: entity
+  parent: SurveillanceCameraBase
+  id: N14SurveillanceCameraNCR
+  name: camera
+  suffix: NCR
+  components:
+  - type: DeviceNetwork
+    deviceNetId: Wired
+    receiveFrequencyId: SurveillanceCameraNCR # #Cythisiax Fixed - Wizden cameras hear their router on the subnet frequency and answer on the base one (was reversed)
+    transmitFrequencyId: SurveillanceCamera
+  - type: SurveillanceCamera
+    networkSet: true
+  - type: Sprite
+    drawdepth: Overdoors
+
+- type: entity
+  parent: SurveillanceCameraBase
+  id: N14SurveillanceCameraTown
+  name: camera
+  suffix: Town
+  components:
+  - type: DeviceNetwork
+    deviceNetId: Wired
+    receiveFrequencyId: SurveillanceCameraTown # #Cythisiax Fixed - Wizden cameras hear their router on the subnet frequency and answer on the base one (was reversed)
+    transmitFrequencyId: SurveillanceCamera
+  - type: SurveillanceCamera
+    networkSet: true
+  - type: Sprite
+    drawdepth: Overdoors
+
+- type: entity
+  parent: SurveillanceCameraBase
+  id: N14SurveillanceCameraVault
+  name: camera
+  suffix: Vault
+  components:
+  - type: DeviceNetwork
+    deviceNetId: Wired
+    receiveFrequencyId: SurveillanceCameraVault # #Cythisiax Fixed - Wizden cameras hear their router on the subnet frequency and answer on the base one (was reversed)
+    transmitFrequencyId: SurveillanceCamera
+  - type: SurveillanceCamera
+    networkSet: true
+  - type: Sprite
+    drawdepth: Overdoors
+
+- type: entity
+  parent: SurveillanceCameraBase
+  id: N14SurveillanceCameraZAX
+  name: camera
+  suffix: ZAX
+  components:
+  - type: DeviceNetwork
+    deviceNetId: Wired
+    receiveFrequencyId: SurveillanceCameraZAX # #Cythisiax Fixed - Wizden cameras hear their router on the subnet frequency and answer on the base one (was reversed)
+    transmitFrequencyId: SurveillanceCamera
+  - type: SurveillanceCamera
+    networkSet: true
+  - type: StationAiVision
+  - type: StationAiWhitelist
+  - type: Sprite
+    drawdepth: Overdoors

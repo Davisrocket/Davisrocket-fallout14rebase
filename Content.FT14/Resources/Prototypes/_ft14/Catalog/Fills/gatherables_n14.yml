@@ -1,0 +1,373 @@
+# #Cythisiax Fixed - one item per gather table, like live: the fork's gathering only ever spawned the first item of a
+# roll, so its maxAmount never counted. The extra item from the plant's own OreVein comes on top, same as live.
+# Alphabetical
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildAgave
+  table: !type:EntSelector
+    id: N14FloraProduceWildAgave
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildAgaveAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildAgave
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildAgaveClippers
+  table: !type:EntSelector
+    id: N14FloraWildAgaveClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBananaYuccaAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildBananaYucca
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBananaYuccaClippers
+  table: !type:EntSelector
+    id: N14FloraWildBananaYuccaClippingSeed
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBarrelCactusAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildBarrelCactusFruit
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBarrelCactusClippers
+  table: !type:EntSelector
+    id: N14FloraWildBarrelCactusClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBlackberriesAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildBlackberries
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBlackberriesClippers
+  table: !type:EntSelector
+    id: N14FloraWildBlackberryClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBuffaloGourdAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildBuffaloGourd
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBuffaloGourdClippers
+  table: !type:EntSelector
+    id: N14FloraWildBuffaloGourdClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBrocFlowerAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildBrocFlower
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildBrocFlowerClippers
+  table: !type:EntSelector
+    id: N14FloraWildBrocFlowerClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCarrotAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildCarrot
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCarrotClippers
+  table: !type:EntSelector
+    id: N14FloraWildCarrotClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCabbageAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildCabbage
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCabbageClippers
+  table: !type:EntSelector
+    id: N14FloraWildCabbageClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCaveFungusAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildCaveFungus
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCaveFungusClippers
+  table: !type:EntSelector
+    id: N14FloraWildCaveFungusClippingSeed
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCaveFungusRadAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildCaveFungusRad
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCaveFungusRadClippers
+  table: !type:EntSelector
+    id: N14FloraWildCaveFungusRadClippingSeed
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCottonAll
+  table: !type:EntSelector
+    id: CottonBol
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: CottonSeeds
+  table: !type:EntSelector
+    id: CottonSeeds
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCoyoteTobaccoAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildCoyoteTobacco
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCoyoteTobaccoClippers
+  table: !type:EntSelector
+    id: N14FloraWildCoyoteTobaccoClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCannabisAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildCannabis
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildCannabisClippers
+  table: !type:EntSelector
+    id: N14FloraWildCannabisClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildDaturaAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildDaturaFlower
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildDaturaClippers
+  table: !type:EntSelector
+    id: N14FloraDaturaClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildGlowpepperAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildGlowpepper
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildGlowpepperClippers
+  table: !type:EntSelector
+    id: N14FloraWildGlowpepperClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildMaizeAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildMaize
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildMaizeClippers
+  table: !type:EntSelector
+    id: N14FloraWildMaizeClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildMesquiteAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildMesquitePods
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildMesquiteClippers
+  table: !type:EntSelector
+    id: N14FloraWildHoneyMesquiteClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildMutfruitAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildMutfruit
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildMutfruitClippers
+  table: !type:EntSelector
+    id: N14FloraWildMutfruitClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildNettleAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildNettle
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildNettleClippers
+  table: !type:EntSelector
+    id: N14FloraWildNettleClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildOnionAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildOnion
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildOnionClippers
+  table: !type:EntSelector
+    id: N14FloraWildOnionClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildPinyonAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildPinyonNuts
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildPinyonClippers
+  table: !type:EntSelector
+    id: N14FloraWildPinyonClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildPricklyPearAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildPricklyPearFruit
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildPricklyPearClippers
+  table: !type:EntSelector
+    id: N14FloraWildPricklyPearClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildRazorgrainAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildRazorgrain
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildRazorgrainClippers
+  table: !type:EntSelector
+    id: N14FloraWildRazorgrainClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildStarlightBerriesAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildStarlightBerries
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildStarlightBerriesClippers
+  table: !type:EntSelector
+    id: N14FloraWildStarlightBerryClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildTarberriesAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildTarberries
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildTarberriesClippers
+  table: !type:EntSelector
+    id: N14FloraWildTarberryClippingSeed
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: N14FloraWildTarberryClippingSeed
+  table: !type:EntSelector
+    id: SpaceCash
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildTatoAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildTato
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildTatoClippers
+  table: !type:EntSelector
+    id: N14FloraWildTatoClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildWhiteHorsenettleAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildWhiteHorsenettle
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildWhiteHorsenettleClippers
+  table: !type:EntSelector
+    id: N14FloraWildWhiteHorsenettleClippingSeed
+    prob: 0.75
+
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildXanderAll
+  table: !type:EntSelector
+    id: N14FloraProduceWildXander
+    prob: 0.75
+
+- type: entityTable # #Cythisiax Edited - EE entityLootTable (id/prob/amount/maxAmount)
+  id: WildXanderClippers
+  table: !type:EntSelector
+    id: N14FloraWildXanderRootClippingSeed
+    prob: 0.75

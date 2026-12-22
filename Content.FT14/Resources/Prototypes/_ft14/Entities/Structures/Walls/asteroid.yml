@@ -1,0 +1,125 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Structures/Walls/asteroid.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: WallRockBasaltPlasma
+  parent: WallRockBasalt
+  description: An ore vein rich with plasma.
+  suffix: Plasma
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OrePlasma
+    - type: Sprite
+      layers:
+        - state: rock_wall
+        - state: rock_phoron
+
+# Basalt variants
+- type: entity
+  id: WallRockBasalt
+  name: basalt
+  parent: WallRock
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: IconSmooth # #Cythisiax Added - Wizden's WallRock smooths corners from stone0..7 states this fork RSI lacks
+      enabled: false
+      states: []
+    - type: Icon
+      sprite: _ft14/Structures/Walls/rock.rsi
+      state: rock_wall
+    - type: Sprite
+      sprite: _ft14/Structures/Walls/rock.rsi
+      layers:
+        - state: rock_wall
+
+- type: entity
+  id: WallRockBasaltArtifactFragment
+  parent: WallRockBasalt
+  description: A rock wall. What's that sticking out of it?
+  suffix: Artifact Fragment
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreArtifactFragment
+    - type: Sprite
+      layers:
+        - state: rock_wall
+        - state: rock_artifact_fragment
+
+- type: entity
+  id: WallRockBasaltGold
+  parent: WallRockBasalt
+  description: An ore vein rich with gold.
+  suffix: Gold
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreGold
+    - type: Sprite
+      layers:
+        - state: rock_wall
+        - state: rock_gold
+
+- type: entity
+  id: WallRockBasaltUranium
+  parent: WallRockBasalt
+  description: An ore vein rich with uranium.
+  suffix: Uranium
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreUranium
+    - type: Sprite
+      layers:
+        - state: rock_wall
+        - state: rock_uranium
+
+- type: entity
+  id: WallRockBasaltTin
+  parent: WallRockBasalt
+  description: An ore vein rich with iron.
+  suffix: Iron
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreSteel
+    - type: Sprite
+      layers:
+        - state: rock_wall
+        - state: rock_tin
+
+- type: entity
+  id: WallRockBasaltQuartz
+  parent: WallRockBasalt
+  description: An ore vein rich with quartz.
+  suffix: Quartz
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreSpaceQuartz
+    - type: Sprite
+      layers:
+        - state: rock_wall
+        - state: rock_quartz
+
+- type: entity
+  id: WallRockBasaltSilver
+  parent: WallRockBasalt
+  description: An ore vein rich with silver.
+  suffix: Silver
+  categories: [ HideSpawnMenu ]
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreSilver
+    - type: Sprite
+      layers:
+        - state: rock_wall
+        - state: rock_silver

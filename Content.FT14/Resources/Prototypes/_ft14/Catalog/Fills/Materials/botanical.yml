@@ -1,0 +1,133 @@
+- type: entity
+  id: MisfitsSackBotanySeedsCulinary
+  suffix: Filled, Botany, Seeds, Culinary
+  parent: N14Sack4
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MisfitsKokoaSeeds
+        - id: N14FloraWildTarberryClippingSeed
+        - id: N14FloraWildCabbageClippingSeed
+        - id: N14FloraWildWhiteHorsenettleClippingSeed
+        - id: N14FloraWildBananaYuccaClippingSeed
+        - id: N14FloraWildBarrelCactusClippingSeed
+        - id: N14FloraWildOnionClippingSeed
+        - id: N14FloraWildTatoClippingSeed
+        - id: N14FloraWildRazorgrainClippingSeed
+        - id: N14FloraWildCarrotClippingSeed
+        - id: N14FloraWildGlowpepperClippingSeed
+        - id: N14FloraWildCoyoteTobaccoClippingSeed
+        - id: N14FloraWildCannabisClippingSeed
+        - id: N14FloraWildBlackberryClippingSeed
+        - id: N14FloraWildBuffaloGourdClippingSeed
+        - id: N14FloraWildMaizeClippingSeed
+        - id: N14FloraWildHoneyMesquiteClippingSeed
+        - id: N14FloraWildMutfruitClippingSeed
+        - id: N14FloraWildPinyonClippingSeed
+        - id: N14FloraWildPricklyPearClippingSeed
+- type: entity
+  id: MisfitsSackBotanySeedsCulinaryRandom
+  suffix: Filled, Botany, Seeds, Culinary, Random
+  parent: N14Sack4
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: MisfitsKokoaSeeds
+        - id: N14FloraWildTarberryClippingSeed
+        - id: N14FloraWildCabbageClippingSeed
+        - id: N14FloraWildWhiteHorsenettleClippingSeed
+          prob: 0.5
+        - id: N14FloraWildBananaYuccaClippingSeed
+          prob: 0.5
+        - id: N14FloraWildBarrelCactusClippingSeed
+          prob: 0.5
+        - id: N14FloraWildOnionClippingSeed
+        - id: N14FloraWildTatoClippingSeed
+        - id: N14FloraWildRazorgrainClippingSeed
+        - id: N14FloraWildCarrotClippingSeed
+        - id: N14FloraWildGlowpepperClippingSeed
+          prob: 0.5
+        - id: N14FloraWildCoyoteTobaccoClippingSeed
+          prob: 0.5
+        - id: N14FloraWildCannabisClippingSeed
+          prob: 0.5
+        - id: N14FloraWildBlackberryClippingSeed
+          prob: 0.5
+        - id: N14FloraWildBuffaloGourdClippingSeed
+          prob: 0.5
+        - id: N14FloraWildMaizeClippingSeed
+        - id: N14FloraWildHoneyMesquiteClippingSeed
+          prob: 0.5
+        - id: N14FloraWildMutfruitClippingSeed
+          prob: 0.5
+        - id: N14FloraWildPinyonClippingSeed
+          prob: 0.5
+        - id: N14FloraWildPricklyPearClippingSeed
+          prob: 0.5
+- type: entity
+  id: MisfitsSackBotanySeedsMedical
+  suffix: Filled, Botany, Seeds, Medical
+  parent: N14Sack4
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14FloraWildBrocFlowerClippingSeed
+          amount: 2
+        - id: N14FloraWildXanderRootClippingSeed
+          amount: 2
+        - id: N14FloraWildAgaveClippingSeed
+          amount: 2
+        - id: N14FloraWildWhiteHorsenettleClippingSeed
+          amount: 2
+        - id: N14FloraWildTarberryClippingSeed
+          amount: 2
+        - id: N14FloraWildGlowpepperClippingSeed
+          amount: 2
+        - id: N14FloraDaturaClippingSeed
+          amount: 2
+        - id: N14FloraWildNettleClippingSeed
+          amount: 2
+        - id: N14FloraWildBarrelCactusClippingSeed
+        - id: N14FloraWildBuffaloGourdClippingSeed
+        - id: CottonSeeds
+          amount: 2
+        - id: PoppySeeds
+        - id: GalaxythistleSeeds
+- type: entity
+  id: MisfitsCrateBreakPlainDamagedBotanyTools
+  suffix: Filled, Botany, Tools
+  parent: N14CrateBreakPlainDamaged
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: N14SackFertilizerFull
+        - id: N14HydroponicsToolHoe
+        - id: N14HydroponicsToolShovel
+        - id: N14HydroponicsToolClippers
+        - id: BoxMouthSwab
+        - id: N14HydroponicsToolHatchet
+- type: entity
+  id: MisfitsClothingOuterApronBotanistFilled
+  suffix: Filled, Botany, Clothing
+  parent: ClothingOuterApronBotanist
+  components:
+  - type: EntityTableContainerFill
+    sort: true # #Cythisiax Added - EE StorageFill inserted biggest items first
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: ClothingHeadHatStrawHat
+        - id: ClothingHandsGlovesLeather
+        - id: Dropper

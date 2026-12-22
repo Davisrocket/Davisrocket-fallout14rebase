@@ -1,0 +1,2034 @@
+# #Cythisiax Changed - took every dog tag, medal and the commander pipboy off the living soldiers so nobody can loot a faction ID from them.
+# #Cythisiax Fixed - the gladius and centurion sword used loadout names, not real items, so they point at the real weapons now
+# #Cythisiax Added - Legion AI soldiers for the War Zone so the legion actually fights the NCR.
+# They copy the raider AI setup (N14BaseMobRaider) which fights, flees when hurt and heals itself.
+# Only the faction is swapped to CaesarLegion, and that faction already hates NCR (and NCR hates Legion back).
+# #Cythisiax Edited - every soldier now gets a random weapon like the Locust raiders do.
+# Melee ranks have a few outfit copies that only differ in the weapon in hand, and one gets picked each spawn.
+# Gun ranks make the gun part of the mob itself because the AI cannot reload a held gun.
+# Gear is trimmed down from the real jobs, no radios, wallets, packs or kits.
+
+# ------------------------------------------------------------------ what they wear (melee, one copy per weapon)
+
+- type: startingGear
+  id: WarZoneLegionAIRecruitGear1
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireRecruitArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14TribalMachete
+
+- type: startingGear
+  id: WarZoneLegionAIRecruitGear2
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireRecruitArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Machete
+
+- type: startingGear
+  id: WarZoneLegionAIRecruitGear3
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireRecruitArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14ScrapMachete
+
+- type: startingGear
+  id: WarZoneLegionAIRecruitGear4
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireRecruitArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14TribalClub
+
+- type: startingGear
+  id: WarZoneLegionAIRecruitGear5
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireRecruitArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14WastelandSpear
+
+- type: startingGear
+  id: WarZoneLegionAIRecruitGear6
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireRecruitArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14TribalHatchet
+
+- type: startingGear
+  id: WarZoneLegionAIWarriorGear1
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLightBaseballHelmet
+    outerClothing: MisfitsLegionWarriorArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14PilumSpear
+
+- type: startingGear
+  id: WarZoneLegionAIWarriorGear2
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLightBaseballHelmet
+    outerClothing: MisfitsLegionWarriorArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Machete
+
+- type: startingGear
+  id: WarZoneLegionAIWarriorGear3
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLightBaseballHelmet
+    outerClothing: MisfitsLegionWarriorArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14TribalSword
+
+- type: startingGear
+  id: WarZoneLegionAIWarriorGear4
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLightBaseballHelmet
+    outerClothing: MisfitsLegionWarriorArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14TrenchClub
+
+- type: startingGear
+  id: WarZoneLegionAIWarriorGear5
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLightBaseballHelmet
+    outerClothing: MisfitsLegionWarriorArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14WastelandTribalSpear
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranGear1
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsBlack
+    head: N14ClothingHeadHatBaseballHelmet
+    outerClothing: N14ClothingOuterLegionnaireVeteranArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14TribalBigClub
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranGear2
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsBlack
+    head: N14ClothingHeadHatBaseballHelmet
+    outerClothing: N14ClothingOuterLegionnaireVeteranArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Gladius
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranGear3
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsBlack
+    head: N14ClothingHeadHatBaseballHelmet
+    outerClothing: N14ClothingOuterLegionnaireVeteranArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14LongSword
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranGear4
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsBlack
+    head: N14ClothingHeadHatBaseballHelmet
+    outerClothing: N14ClothingOuterLegionnaireVeteranArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14MeleeHandsSpikedBrassKnuckle
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranGear5
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsBlack
+    head: N14ClothingHeadHatBaseballHelmet
+    outerClothing: N14ClothingOuterLegionnaireVeteranArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14PilumSpear
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranGear6
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsBlack
+    head: N14ClothingHeadHatBaseballHelmet
+    outerClothing: N14ClothingOuterLegionnaireVeteranArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14TribalBigClubDecorated
+
+- type: startingGear
+  id: WarZoneLegionAIExplorerGear1
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionBlack
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireExplorerArmor
+    gloves: N14ClothingHandsGlovesTribal
+    belt: N14Gladius
+  inhand:
+  - N14PilumSpear
+
+- type: startingGear
+  id: WarZoneLegionAIExplorerGear2
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionBlack
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireExplorerArmor
+    gloves: N14ClothingHandsGlovesTribal
+    belt: N14Gladius
+  inhand:
+  - N14Machete
+
+- type: startingGear
+  id: WarZoneLegionAIExplorerGear3
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionBlack
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireExplorerArmor
+    gloves: N14ClothingHandsGlovesTribal
+    belt: N14Gladius
+  inhand:
+  - N14ChineseSword
+
+- type: startingGear
+  id: WarZoneLegionAIExplorerGear4
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionBlack
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireExplorerArmor
+    gloves: N14ClothingHandsGlovesTribal
+    belt: N14Gladius
+  inhand:
+  - N14WasterKatanaT1
+
+- type: startingGear
+  id: WarZoneLegionAIExplorerGear5
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionBlack
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireExplorerArmor
+    gloves: N14ClothingHandsGlovesTribal
+    belt: N14Gladius
+  inhand:
+  - N14TribalSword
+
+- type: startingGear
+  id: WarZoneLegionAIVexillariusGear1
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionWhite
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireVexillariusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14PilumSpear
+
+- type: startingGear
+  id: WarZoneLegionAIVexillariusGear2
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionWhite
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireVexillariusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Gladius
+
+- type: startingGear
+  id: WarZoneLegionAIVexillariusGear3
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionWhite
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireVexillariusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14LongSword
+
+- type: startingGear
+  id: WarZoneLegionAIVexillariusGear4
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionWhite
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireVexillariusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14WastelandTribalSpear
+
+- type: startingGear
+  id: WarZoneLegionAIVexillariusGear5
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionWhite
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireVexillariusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14ChineseSword
+
+- type: startingGear
+  id: WarZoneLegionAIDecanusGear1
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanRecruitHelmet
+    outerClothing: N14ClothingOuterDeanLegionnairePrimeArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Gladius
+
+- type: startingGear
+  id: WarZoneLegionAIDecanusGear2
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanRecruitHelmet
+    outerClothing: N14ClothingOuterDeanLegionnairePrimeArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Gladius
+
+- type: startingGear
+  id: WarZoneLegionAIDecanusGear3
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanRecruitHelmet
+    outerClothing: N14ClothingOuterDeanLegionnairePrimeArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14LongSword
+
+- type: startingGear
+  id: WarZoneLegionAIDecanusGear4
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanRecruitHelmet
+    outerClothing: N14ClothingOuterDeanLegionnairePrimeArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14SledgeHammer
+
+- type: startingGear
+  id: WarZoneLegionAIDecanusGear5
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanRecruitHelmet
+    outerClothing: N14ClothingOuterDeanLegionnairePrimeArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Hatchet
+
+- type: startingGear
+  id: WarZoneLegionAIPrimeDecanusGear1
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanPrimeHelmet
+    outerClothing: MisfitsLegionPrimeDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Gladius
+
+- type: startingGear
+  id: WarZoneLegionAIPrimeDecanusGear2
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanPrimeHelmet
+    outerClothing: MisfitsLegionPrimeDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14LongSword
+
+- type: startingGear
+  id: WarZoneLegionAIPrimeDecanusGear3
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanPrimeHelmet
+    outerClothing: MisfitsLegionPrimeDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14CeremonialSword
+
+- type: startingGear
+  id: WarZoneLegionAIPrimeDecanusGear4
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanPrimeHelmet
+    outerClothing: MisfitsLegionPrimeDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14SledgeHammer
+
+- type: startingGear
+  id: WarZoneLegionAIPrimeDecanusGear5
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanPrimeHelmet
+    outerClothing: MisfitsLegionPrimeDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14ChineseSword
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranDecanusGear1
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Gladius
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranDecanusGear2
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14LongSword
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranDecanusGear3
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14rippersword
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranDecanusGear4
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14SledgeHammer
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranDecanusGear5
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14WasterKatanaT1
+
+- type: startingGear
+  id: WarZoneLegionAIOptioGear1
+  equipment:
+    jumpsuit: MisfitsOptioTunic
+    neck: MisfitsOptioScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireOptioArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14Gladius
+
+- type: startingGear
+  id: WarZoneLegionAIOptioGear2
+  equipment:
+    jumpsuit: MisfitsOptioTunic
+    neck: MisfitsOptioScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireOptioArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14CeremonialSword
+
+- type: startingGear
+  id: WarZoneLegionAIOptioGear3
+  equipment:
+    jumpsuit: MisfitsOptioTunic
+    neck: MisfitsOptioScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireOptioArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14rippersword
+
+- type: startingGear
+  id: WarZoneLegionAIOptioGear4
+  equipment:
+    jumpsuit: MisfitsOptioTunic
+    neck: MisfitsOptioScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireOptioArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14LongSword
+
+- type: startingGear
+  id: WarZoneLegionAIOptioGear5
+  equipment:
+    jumpsuit: MisfitsOptioTunic
+    neck: MisfitsOptioScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireOptioArmor
+    gloves: N14ClothingHandsGlovesTribal
+  inhand:
+  - N14WeaponThermospear
+
+- type: startingGear
+  id: WarZoneLegionAICenturionGear1
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckBlackScarf
+    shoes: N14ClothingBootsCenturion
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesCenturion
+  inhand:
+  - N14Gladius
+
+- type: startingGear
+  id: WarZoneLegionAICenturionGear2
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckBlackScarf
+    shoes: N14ClothingBootsCenturion
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesCenturion
+  inhand:
+  - N14rippersword
+
+- type: startingGear
+  id: WarZoneLegionAICenturionGear3
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckBlackScarf
+    shoes: N14ClothingBootsCenturion
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesCenturion
+  inhand:
+  - N14WeaponThermospear
+
+- type: startingGear
+  id: WarZoneLegionAICenturionGear4
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckBlackScarf
+    shoes: N14ClothingBootsCenturion
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesCenturion
+  inhand:
+  - N14SuperSledgeHammer
+
+- type: startingGear
+  id: WarZoneLegionAICenturionGear5
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckBlackScarf
+    shoes: N14ClothingBootsCenturion
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesCenturion
+  inhand:
+  - N14CeremonialSword
+
+- type: startingGear
+  id: WarZoneLegionAICenturionGear6
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckBlackScarf
+    shoes: N14ClothingBootsCenturion
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesCenturion
+  inhand:
+  - N14WasterKatanaT1
+
+# ------------------------------------------------------------------ what gun soldiers wear (same outfit, empty hands)
+
+- type: startingGear
+  id: WarZoneLegionAIRecruitRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireRecruitArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+- type: startingGear
+  id: WarZoneLegionAIWarriorRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLightBaseballHelmet
+    outerClothing: MisfitsLegionWarriorArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsBlack
+    head: N14ClothingHeadHatBaseballHelmet
+    outerClothing: N14ClothingOuterLegionnaireVeteranArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+- type: startingGear
+  id: WarZoneLegionAIExplorerRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionBlack
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatTribalOutcastHood
+    outerClothing: N14ClothingOuterLegionnaireExplorerArmor
+    gloves: N14ClothingHandsGlovesTribal
+    belt: N14Gladius
+
+- type: startingGear
+  id: WarZoneLegionAIVexillariusRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: N14ClothingNeckCloakLegionWhite
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireVexillariusArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+- type: startingGear
+  id: WarZoneLegionAIDecanusRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanRecruitHelmet
+    outerClothing: N14ClothingOuterDeanLegionnairePrimeArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+- type: startingGear
+  id: WarZoneLegionAIPrimeDecanusRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanPrimeHelmet
+    outerClothing: MisfitsLegionPrimeDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+- type: startingGear
+  id: WarZoneLegionAIVeteranDecanusRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    neck: ClothingNeckRedScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatDeanVeteranHelmet
+    outerClothing: MisfitsLegionVeteranDecanusArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+- type: startingGear
+  id: WarZoneLegionAIOptioRangedGear
+  equipment:
+    jumpsuit: MisfitsOptioTunic
+    neck: MisfitsOptioScarf
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingHeadHatLegionHood
+    outerClothing: N14ClothingOuterLegionnaireOptioArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+- type: startingGear
+  id: WarZoneLegionAIFrumentariiRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    mask: N14ClothingMaskBrownMask
+    shoes: N14ClothingShoesKaligi
+    outerClothing: N14ClothingLegionReconArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+- type: startingGear
+  id: WarZoneLegionAISpeculatoreRangedGear
+  equipment:
+    jumpsuit: N14ClothingUniformJumpsuitLegionnaire
+    shoes: N14ClothingShoesKaligi
+    outerClothing: N14ClothingLegionReconArmor
+    gloves: N14ClothingHandsGlovesTribal
+
+# ------------------------------------------------------------------ the base all of them share
+
+- type: entity
+  parent: N14BaseMobRaider
+  id: MobWarZoneLegionAIBase
+  abstract: true
+  name: legion soldier
+  suffix: AI, Legion, War Zone
+  components:
+  - type: NpcFactionMember
+    factions:
+    - CaesarLegion
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+
+# ------------------------------------------------------------------ the melee ranks
+# The old ids still work, they just roll one of the weapon outfits above now.
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-Recruit
+  name: legion recruit
+  components:
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAIRecruitGear1
+    - WarZoneLegionAIRecruitGear2
+    - WarZoneLegionAIRecruitGear3
+    - WarZoneLegionAIRecruitGear4
+    - WarZoneLegionAIRecruitGear5
+    - WarZoneLegionAIRecruitGear6
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-Warrior
+  name: legion warrior
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAIWarriorGear1
+    - WarZoneLegionAIWarriorGear2
+    - WarZoneLegionAIWarriorGear3
+    - WarZoneLegionAIWarriorGear4
+    - WarZoneLegionAIWarriorGear5
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-Veteran
+  name: legion veteran
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Critical
+      160: Dead
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAIVeteranGear1
+    - WarZoneLegionAIVeteranGear2
+    - WarZoneLegionAIVeteranGear3
+    - WarZoneLegionAIVeteranGear4
+    - WarZoneLegionAIVeteranGear5
+    - WarZoneLegionAIVeteranGear6
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-Explorer
+  name: legion explorer
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAIExplorerGear1
+    - WarZoneLegionAIExplorerGear2
+    - WarZoneLegionAIExplorerGear3
+    - WarZoneLegionAIExplorerGear4
+    - WarZoneLegionAIExplorerGear5
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-Vexillarius
+  name: legion vexillarius
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      90: Critical
+      180: Dead
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAIVexillariusGear1
+    - WarZoneLegionAIVexillariusGear2
+    - WarZoneLegionAIVexillariusGear3
+    - WarZoneLegionAIVexillariusGear4
+    - WarZoneLegionAIVexillariusGear5
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-Decanus
+  name: legion decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      200: Dead
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAIDecanusGear1
+    - WarZoneLegionAIDecanusGear2
+    - WarZoneLegionAIDecanusGear3
+    - WarZoneLegionAIDecanusGear4
+    - WarZoneLegionAIDecanusGear5
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-PrimeDecanus
+  name: legion prime decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      120: Critical
+      240: Dead
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAIPrimeDecanusGear1
+    - WarZoneLegionAIPrimeDecanusGear2
+    - WarZoneLegionAIPrimeDecanusGear3
+    - WarZoneLegionAIPrimeDecanusGear4
+    - WarZoneLegionAIPrimeDecanusGear5
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-VeteranDecanus
+  name: legion veteran decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      280: Dead
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAIVeteranDecanusGear1
+    - WarZoneLegionAIVeteranDecanusGear2
+    - WarZoneLegionAIVeteranDecanusGear3
+    - WarZoneLegionAIVeteranDecanusGear4
+    - WarZoneLegionAIVeteranDecanusGear5
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-Optio
+  name: legion optio
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Critical
+      260: Dead
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAIOptioGear1
+    - WarZoneLegionAIOptioGear2
+    - WarZoneLegionAIOptioGear3
+    - WarZoneLegionAIOptioGear4
+    - WarZoneLegionAIOptioGear5
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAI-Centurion
+  name: legion centurion
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      175: Critical
+      350: Dead
+  - type: Loadout
+    prototypes:
+    - WarZoneLegionAICenturionGear1
+    - WarZoneLegionAICenturionGear2
+    - WarZoneLegionAICenturionGear3
+    - WarZoneLegionAICenturionGear4
+    - WarZoneLegionAICenturionGear5
+    - WarZoneLegionAICenturionGear6
+
+# ------------------------------------------------------------------ the gun bases
+# Mobs cannot work a gun bolt, so the gun lives on the mob itself like the ranged raiders do.
+# Only the last sprite layer (the gun in the right hand) changes between them.
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAIGunPistol9
+  abstract: true
+  suffix: AI, Legion, War Zone, 9mm pistol
+  components:
+  - type: Gun
+    minAngle: 10
+    maxAngle: 20
+    angleIncrease: 4
+    angleDecay: 4
+    fireRate: 1.9
+    soundGunshot:
+      collection: N14Pistol9mmGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: CombatMode
+  - type: BasicEntityAmmoProvider
+    proto: N14CartridgePistol9
+    capacity: 12
+    count: 12
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/_ft14/Weapons/Effects/Reload/Pistols/pistol_magin.ogg
+  - type: Sprite
+    layers:
+    - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    - map: [ "enum.HumanoidVisualLayers.Head" ]
+    - map: [ "enum.HumanoidVisualLayers.Snout" ]
+    - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+    - map: [ "enum.HumanoidVisualLayers.RArm" ]
+    - map: [ "enum.HumanoidVisualLayers.LArm" ]
+    - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+    - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+    - shader: StencilClear
+      sprite: Mobs/Species/Human/parts.rsi
+    - shader: StencilMask
+      map: ["enum.HumanoidVisualLayers.StencilMask"]
+      sprite: Mobs/Customization/masking_helpers.rsi
+      state: unisex_full
+      visible: false
+    - map: ["jumpsuit"]
+    - map: ["enum.HumanoidVisualLayers.LFoot"]
+    - map: ["enum.HumanoidVisualLayers.RFoot"]
+    - map: ["enum.HumanoidVisualLayers.LHand"]
+    - map: ["enum.HumanoidVisualLayers.RHand"]
+    - map: [ "gloves" ]
+    - map: [ "shoes" ]
+    - map: [ "ears" ]
+    - map: [ "innerBelt" ]
+    - map: [ "innerNeck" ]
+    - map: [ "outerClothing" ]
+    - map: [ "eyes" ]
+    - map: [ "belt" ]
+    - map: [ "id" ]
+    - map: [ "neck" ]
+    - map: [ "back" ]
+    - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+    - map: [ "enum.HumanoidVisualLayers.Hair" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+    - map: [ "enum.HumanoidVisualLayers.Tail" ]
+    - map: [ "mask" ]
+    - map: [ "head" ]
+    - map: [ "pocket1" ]
+    - map: [ "pocket2" ]
+    - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+      color: "#ffffff"
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      visible: false
+    - sprite: _ft14/Objects/Weapons/Guns/Pistols/9mm.rsi
+      state: inhand-right
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAIGunPistol10
+  abstract: true
+  suffix: AI, Legion, War Zone, 10mm pistol
+  components:
+  - type: Gun
+    minAngle: 12
+    maxAngle: 28
+    angleIncrease: 4
+    angleDecay: 4
+    fireRate: 1.6
+    soundGunshot:
+      collection: N14Pistol10mmGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: CombatMode
+  - type: BasicEntityAmmoProvider
+    proto: N14CartridgePistol10
+    capacity: 12
+    count: 12
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/_ft14/Weapons/Effects/Reload/Pistols/pistol_magin.ogg
+  - type: Sprite
+    layers:
+    - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    - map: [ "enum.HumanoidVisualLayers.Head" ]
+    - map: [ "enum.HumanoidVisualLayers.Snout" ]
+    - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+    - map: [ "enum.HumanoidVisualLayers.RArm" ]
+    - map: [ "enum.HumanoidVisualLayers.LArm" ]
+    - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+    - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+    - shader: StencilClear
+      sprite: Mobs/Species/Human/parts.rsi
+    - shader: StencilMask
+      map: ["enum.HumanoidVisualLayers.StencilMask"]
+      sprite: Mobs/Customization/masking_helpers.rsi
+      state: unisex_full
+      visible: false
+    - map: ["jumpsuit"]
+    - map: ["enum.HumanoidVisualLayers.LFoot"]
+    - map: ["enum.HumanoidVisualLayers.RFoot"]
+    - map: ["enum.HumanoidVisualLayers.LHand"]
+    - map: ["enum.HumanoidVisualLayers.RHand"]
+    - map: [ "gloves" ]
+    - map: [ "shoes" ]
+    - map: [ "ears" ]
+    - map: [ "innerBelt" ]
+    - map: [ "innerNeck" ]
+    - map: [ "outerClothing" ]
+    - map: [ "eyes" ]
+    - map: [ "belt" ]
+    - map: [ "id" ]
+    - map: [ "neck" ]
+    - map: [ "back" ]
+    - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+    - map: [ "enum.HumanoidVisualLayers.Hair" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+    - map: [ "enum.HumanoidVisualLayers.Tail" ]
+    - map: [ "mask" ]
+    - map: [ "head" ]
+    - map: [ "pocket1" ]
+    - map: [ "pocket2" ]
+    - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+      color: "#ffffff"
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      visible: false
+    - sprite: _ft14/Objects/Weapons/Guns/Pistols/10mm.rsi
+      state: inhand-right
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAIGunRevolver
+  abstract: true
+  suffix: AI, Legion, War Zone, .357 revolver
+  components:
+  - type: Gun
+    minAngle: 4
+    maxAngle: 18
+    angleIncrease: 2
+    angleDecay: 4
+    fireRate: 1.9
+    soundGunshot:
+      collection: N14RevolverMagnunGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: CombatMode
+  - type: BasicEntityAmmoProvider
+    proto: N14Bullet357
+    capacity: 6
+    count: 6
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/revolver_magin.ogg
+  - type: Sprite
+    layers:
+    - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    - map: [ "enum.HumanoidVisualLayers.Head" ]
+    - map: [ "enum.HumanoidVisualLayers.Snout" ]
+    - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+    - map: [ "enum.HumanoidVisualLayers.RArm" ]
+    - map: [ "enum.HumanoidVisualLayers.LArm" ]
+    - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+    - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+    - shader: StencilClear
+      sprite: Mobs/Species/Human/parts.rsi
+    - shader: StencilMask
+      map: ["enum.HumanoidVisualLayers.StencilMask"]
+      sprite: Mobs/Customization/masking_helpers.rsi
+      state: unisex_full
+      visible: false
+    - map: ["jumpsuit"]
+    - map: ["enum.HumanoidVisualLayers.LFoot"]
+    - map: ["enum.HumanoidVisualLayers.RFoot"]
+    - map: ["enum.HumanoidVisualLayers.LHand"]
+    - map: ["enum.HumanoidVisualLayers.RHand"]
+    - map: [ "gloves" ]
+    - map: [ "shoes" ]
+    - map: [ "ears" ]
+    - map: [ "innerBelt" ]
+    - map: [ "innerNeck" ]
+    - map: [ "outerClothing" ]
+    - map: [ "eyes" ]
+    - map: [ "belt" ]
+    - map: [ "id" ]
+    - map: [ "neck" ]
+    - map: [ "back" ]
+    - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+    - map: [ "enum.HumanoidVisualLayers.Hair" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+    - map: [ "enum.HumanoidVisualLayers.Tail" ]
+    - map: [ "mask" ]
+    - map: [ "head" ]
+    - map: [ "pocket1" ]
+    - map: [ "pocket2" ]
+    - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+      color: "#ffffff"
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      visible: false
+    - sprite: _ft14/Objects/Weapons/Guns/Revolvers/detective.rsi
+      state: inhand-right
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAIGunVarmint
+  abstract: true
+  suffix: AI, Legion, War Zone, varmint rifle
+  components:
+  - type: Gun
+    minAngle: 4
+    maxAngle: 28
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 0.8
+    soundGunshot:
+      collection: N14SniperVarmintGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: CombatMode
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge556Rifle
+    capacity: 10
+    count: 10
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/bullet_insert.ogg
+  - type: Sprite
+    layers:
+    - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    - map: [ "enum.HumanoidVisualLayers.Head" ]
+    - map: [ "enum.HumanoidVisualLayers.Snout" ]
+    - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+    - map: [ "enum.HumanoidVisualLayers.RArm" ]
+    - map: [ "enum.HumanoidVisualLayers.LArm" ]
+    - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+    - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+    - shader: StencilClear
+      sprite: Mobs/Species/Human/parts.rsi
+    - shader: StencilMask
+      map: ["enum.HumanoidVisualLayers.StencilMask"]
+      sprite: Mobs/Customization/masking_helpers.rsi
+      state: unisex_full
+      visible: false
+    - map: ["jumpsuit"]
+    - map: ["enum.HumanoidVisualLayers.LFoot"]
+    - map: ["enum.HumanoidVisualLayers.RFoot"]
+    - map: ["enum.HumanoidVisualLayers.LHand"]
+    - map: ["enum.HumanoidVisualLayers.RHand"]
+    - map: [ "gloves" ]
+    - map: [ "shoes" ]
+    - map: [ "ears" ]
+    - map: [ "innerBelt" ]
+    - map: [ "innerNeck" ]
+    - map: [ "outerClothing" ]
+    - map: [ "eyes" ]
+    - map: [ "belt" ]
+    - map: [ "id" ]
+    - map: [ "neck" ]
+    - map: [ "back" ]
+    - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+    - map: [ "enum.HumanoidVisualLayers.Hair" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+    - map: [ "enum.HumanoidVisualLayers.Tail" ]
+    - map: [ "mask" ]
+    - map: [ "head" ]
+    - map: [ "pocket1" ]
+    - map: [ "pocket2" ]
+    - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+      color: "#ffffff"
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      visible: false
+    - sprite: _ft14/Objects/Weapons/Guns/Snipers/varmint.rsi
+      state: inhand-right
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAIGunHuntingRifle
+  abstract: true
+  suffix: AI, Legion, War Zone, hunting rifle
+  components:
+  - type: Gun
+    minAngle: 4
+    maxAngle: 28
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 0.6
+    soundGunshot:
+      collection: N14SniperHuntingGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: CombatMode
+  - type: BasicEntityAmmoProvider
+    proto: N14Cartridge308Rifle
+    capacity: 8
+    count: 8
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/bullet_insert.ogg
+  - type: Sprite
+    layers:
+    - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    - map: [ "enum.HumanoidVisualLayers.Head" ]
+    - map: [ "enum.HumanoidVisualLayers.Snout" ]
+    - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+    - map: [ "enum.HumanoidVisualLayers.RArm" ]
+    - map: [ "enum.HumanoidVisualLayers.LArm" ]
+    - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+    - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+    - shader: StencilClear
+      sprite: Mobs/Species/Human/parts.rsi
+    - shader: StencilMask
+      map: ["enum.HumanoidVisualLayers.StencilMask"]
+      sprite: Mobs/Customization/masking_helpers.rsi
+      state: unisex_full
+      visible: false
+    - map: ["jumpsuit"]
+    - map: ["enum.HumanoidVisualLayers.LFoot"]
+    - map: ["enum.HumanoidVisualLayers.RFoot"]
+    - map: ["enum.HumanoidVisualLayers.LHand"]
+    - map: ["enum.HumanoidVisualLayers.RHand"]
+    - map: [ "gloves" ]
+    - map: [ "shoes" ]
+    - map: [ "ears" ]
+    - map: [ "innerBelt" ]
+    - map: [ "innerNeck" ]
+    - map: [ "outerClothing" ]
+    - map: [ "eyes" ]
+    - map: [ "belt" ]
+    - map: [ "id" ]
+    - map: [ "neck" ]
+    - map: [ "back" ]
+    - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+    - map: [ "enum.HumanoidVisualLayers.Hair" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+    - map: [ "enum.HumanoidVisualLayers.Tail" ]
+    - map: [ "mask" ]
+    - map: [ "head" ]
+    - map: [ "pocket1" ]
+    - map: [ "pocket2" ]
+    - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+      color: "#ffffff"
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      visible: false
+    - sprite: _ft14/Objects/Weapons/Guns/Snipers/hunting.rsi
+      state: inhand-right
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAIGunCowboy
+  abstract: true
+  suffix: AI, Legion, War Zone, cowboy repeater
+  components:
+  - type: Gun
+    minAngle: 6
+    maxAngle: 26
+    angleIncrease: 4
+    angleDecay: 16
+    fireRate: 1.2
+    soundGunshot:
+      collection: N14LeverCarbineGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: CombatMode
+  - type: BasicEntityAmmoProvider
+    proto: N14CartridgePistol357
+    capacity: 10
+    count: 10
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/Weapons/Guns/MagIn/bullet_insert.ogg
+  - type: Sprite
+    layers:
+    - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    - map: [ "enum.HumanoidVisualLayers.Head" ]
+    - map: [ "enum.HumanoidVisualLayers.Snout" ]
+    - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+    - map: [ "enum.HumanoidVisualLayers.RArm" ]
+    - map: [ "enum.HumanoidVisualLayers.LArm" ]
+    - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+    - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+    - shader: StencilClear
+      sprite: Mobs/Species/Human/parts.rsi
+    - shader: StencilMask
+      map: ["enum.HumanoidVisualLayers.StencilMask"]
+      sprite: Mobs/Customization/masking_helpers.rsi
+      state: unisex_full
+      visible: false
+    - map: ["jumpsuit"]
+    - map: ["enum.HumanoidVisualLayers.LFoot"]
+    - map: ["enum.HumanoidVisualLayers.RFoot"]
+    - map: ["enum.HumanoidVisualLayers.LHand"]
+    - map: ["enum.HumanoidVisualLayers.RHand"]
+    - map: [ "gloves" ]
+    - map: [ "shoes" ]
+    - map: [ "ears" ]
+    - map: [ "innerBelt" ]
+    - map: [ "innerNeck" ]
+    - map: [ "outerClothing" ]
+    - map: [ "eyes" ]
+    - map: [ "belt" ]
+    - map: [ "id" ]
+    - map: [ "neck" ]
+    - map: [ "back" ]
+    - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+    - map: [ "enum.HumanoidVisualLayers.Hair" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+    - map: [ "enum.HumanoidVisualLayers.Tail" ]
+    - map: [ "mask" ]
+    - map: [ "head" ]
+    - map: [ "pocket1" ]
+    - map: [ "pocket2" ]
+    - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+      color: "#ffffff"
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      visible: false
+    - sprite: _ft14/Objects/Weapons/Guns/Snipers/cowboyrepeater.rsi
+      state: inhand-right
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAIGunLeverShotgun
+  abstract: true
+  suffix: AI, Legion, War Zone, lever action shotgun
+  components:
+  - type: Gun
+    minAngle: 23
+    maxAngle: 104
+    angleIncrease: 8
+    angleDecay: 4
+    fireRate: 0.7
+    soundGunshot:
+      collection: N14LeverShotgunGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: CombatMode
+  - type: BasicEntityAmmoProvider
+    proto: N14ShellShotgun20
+    capacity: 6
+    count: 6
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/_ft14/Weapons/Effects/Reload/Shotguns/shotgun_insert.ogg
+  - type: Sprite
+    layers:
+    - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    - map: [ "enum.HumanoidVisualLayers.Head" ]
+    - map: [ "enum.HumanoidVisualLayers.Snout" ]
+    - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+    - map: [ "enum.HumanoidVisualLayers.RArm" ]
+    - map: [ "enum.HumanoidVisualLayers.LArm" ]
+    - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+    - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+    - shader: StencilClear
+      sprite: Mobs/Species/Human/parts.rsi
+    - shader: StencilMask
+      map: ["enum.HumanoidVisualLayers.StencilMask"]
+      sprite: Mobs/Customization/masking_helpers.rsi
+      state: unisex_full
+      visible: false
+    - map: ["jumpsuit"]
+    - map: ["enum.HumanoidVisualLayers.LFoot"]
+    - map: ["enum.HumanoidVisualLayers.RFoot"]
+    - map: ["enum.HumanoidVisualLayers.LHand"]
+    - map: ["enum.HumanoidVisualLayers.RHand"]
+    - map: [ "gloves" ]
+    - map: [ "shoes" ]
+    - map: [ "ears" ]
+    - map: [ "innerBelt" ]
+    - map: [ "innerNeck" ]
+    - map: [ "outerClothing" ]
+    - map: [ "eyes" ]
+    - map: [ "belt" ]
+    - map: [ "id" ]
+    - map: [ "neck" ]
+    - map: [ "back" ]
+    - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+    - map: [ "enum.HumanoidVisualLayers.Hair" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+    - map: [ "enum.HumanoidVisualLayers.Tail" ]
+    - map: [ "mask" ]
+    - map: [ "head" ]
+    - map: [ "pocket1" ]
+    - map: [ "pocket2" ]
+    - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+      color: "#ffffff"
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      visible: false
+    - sprite: _ft14/Objects/Weapons/Guns/Shotguns/lever_shotgun.rsi
+      state: inhand-right
+
+- type: entity
+  parent: MobWarZoneLegionAIBase
+  id: MobWarZoneLegionAIGunShotgun
+  abstract: true
+  suffix: AI, Legion, War Zone, single shotgun
+  components:
+  - type: Gun
+    minAngle: 23
+    maxAngle: 104
+    angleIncrease: 8
+    angleDecay: 4
+    fireRate: 0.8
+    soundGunshot:
+      collection: N14ShotgunGunshot
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: CombatMode
+  - type: BasicEntityAmmoProvider
+    proto: N14ShellShotgun12
+    capacity: 6
+    count: 6
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 3
+    rechargeSound:
+      path: /Audio/_ft14/Weapons/Effects/Reload/Shotguns/shotgun_insert.ogg
+  - type: Sprite
+    layers:
+    - map: [ "enum.HumanoidVisualLayers.Chest" ]
+    - map: [ "enum.HumanoidVisualLayers.Head" ]
+    - map: [ "enum.HumanoidVisualLayers.Snout" ]
+    - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+    - map: [ "enum.HumanoidVisualLayers.RArm" ]
+    - map: [ "enum.HumanoidVisualLayers.LArm" ]
+    - map: [ "enum.HumanoidVisualLayers.RLeg" ]
+    - map: [ "enum.HumanoidVisualLayers.LLeg" ]
+    - shader: StencilClear
+      sprite: Mobs/Species/Human/parts.rsi
+    - shader: StencilMask
+      map: ["enum.HumanoidVisualLayers.StencilMask"]
+      sprite: Mobs/Customization/masking_helpers.rsi
+      state: unisex_full
+      visible: false
+    - map: ["jumpsuit"]
+    - map: ["enum.HumanoidVisualLayers.LFoot"]
+    - map: ["enum.HumanoidVisualLayers.RFoot"]
+    - map: ["enum.HumanoidVisualLayers.LHand"]
+    - map: ["enum.HumanoidVisualLayers.RHand"]
+    - map: [ "gloves" ]
+    - map: [ "shoes" ]
+    - map: [ "ears" ]
+    - map: [ "innerBelt" ]
+    - map: [ "innerNeck" ]
+    - map: [ "outerClothing" ]
+    - map: [ "eyes" ]
+    - map: [ "belt" ]
+    - map: [ "id" ]
+    - map: [ "neck" ]
+    - map: [ "back" ]
+    - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
+    - map: [ "enum.HumanoidVisualLayers.Hair" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
+    - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
+    - map: [ "enum.HumanoidVisualLayers.Tail" ]
+    - map: [ "mask" ]
+    - map: [ "head" ]
+    - map: [ "pocket1" ]
+    - map: [ "pocket2" ]
+    - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+      color: "#ffffff"
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      visible: false
+    - sprite: _ft14/Objects/Weapons/Guns/Shotguns/pump.rsi
+      state: inhand-right
+
+# ------------------------------------------------------------------ the gun soldiers
+# Same armor as the melee ranks, each one carries a different gun.
+
+- type: entity
+  parent: MobWarZoneLegionAIGunPistol9
+  id: MobWarZoneLegionAI-RecruitPistol9
+  name: legion recruit
+  components:
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIRecruitRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunPistol10
+  id: MobWarZoneLegionAI-RecruitPistol10
+  name: legion recruit
+  components:
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIRecruitRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunVarmint
+  id: MobWarZoneLegionAI-WarriorVarmint
+  name: legion warrior
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIWarriorRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunCowboy
+  id: MobWarZoneLegionAI-WarriorCowboy
+  name: legion warrior
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIWarriorRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunPistol10
+  id: MobWarZoneLegionAI-WarriorPistol10
+  name: legion warrior
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIWarriorRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunRevolver
+  id: MobWarZoneLegionAI-VeteranRevolver
+  name: legion veteran
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Critical
+      160: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIVeteranRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunLeverShotgun
+  id: MobWarZoneLegionAI-VeteranLeverShotgun
+  name: legion veteran
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Critical
+      160: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIVeteranRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunCowboy
+  id: MobWarZoneLegionAI-VeteranCowboy
+  name: legion veteran
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Critical
+      160: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIVeteranRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunHuntingRifle
+  id: MobWarZoneLegionAI-ExplorerHuntingRifle
+  name: legion explorer
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIExplorerRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunVarmint
+  id: MobWarZoneLegionAI-ExplorerVarmint
+  name: legion explorer
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIExplorerRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunRevolver
+  id: MobWarZoneLegionAI-ExplorerRevolver
+  name: legion explorer
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIExplorerRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunCowboy
+  id: MobWarZoneLegionAI-VexillariusCowboy
+  name: legion vexillarius
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      90: Critical
+      180: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIVexillariusRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunRevolver
+  id: MobWarZoneLegionAI-VexillariusRevolver
+  name: legion vexillarius
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      90: Critical
+      180: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIVexillariusRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunShotgun
+  id: MobWarZoneLegionAI-DecanusShotgun
+  name: legion decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      200: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIDecanusRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunLeverShotgun
+  id: MobWarZoneLegionAI-DecanusLeverShotgun
+  name: legion decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      200: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIDecanusRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunRevolver
+  id: MobWarZoneLegionAI-DecanusRevolver
+  name: legion decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      200: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIDecanusRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunHuntingRifle
+  id: MobWarZoneLegionAI-PrimeDecanusHuntingRifle
+  name: legion prime decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      120: Critical
+      240: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIPrimeDecanusRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunShotgun
+  id: MobWarZoneLegionAI-PrimeDecanusShotgun
+  name: legion prime decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      120: Critical
+      240: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIPrimeDecanusRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunRevolver
+  id: MobWarZoneLegionAI-VeteranDecanusRevolver
+  name: legion veteran decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      280: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIVeteranDecanusRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunHuntingRifle
+  id: MobWarZoneLegionAI-VeteranDecanusHuntingRifle
+  name: legion veteran decanus
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Critical
+      280: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIVeteranDecanusRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunHuntingRifle
+  id: MobWarZoneLegionAI-OptioHuntingRifle
+  name: legion optio
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Critical
+      260: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIOptioRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunLeverShotgun
+  id: MobWarZoneLegionAI-OptioLeverShotgun
+  name: legion optio
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      130: Critical
+      260: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIOptioRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunPistol10
+  id: MobWarZoneLegionAI-FrumentariiPistol10
+  name: legion frumentarius
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIFrumentariiRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunHuntingRifle
+  id: MobWarZoneLegionAI-FrumentariiHuntingRifle
+  name: legion frumentarius
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIFrumentariiRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunVarmint
+  id: MobWarZoneLegionAI-FrumentariiVarmint
+  name: legion frumentarius
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIFrumentariiRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunPistol10
+  id: MobWarZoneLegionAI-SpeculatorePistol10
+  name: legion speculator
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAISpeculatoreRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunHuntingRifle
+  id: MobWarZoneLegionAI-SpeculatoreHuntingRifle
+  name: legion speculator
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAISpeculatoreRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunVarmint
+  id: MobWarZoneLegionAI-SpeculatoreVarmint
+  name: legion speculator
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAISpeculatoreRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunPistol9
+  id: MobWarZoneLegionAI-Frumentarii
+  name: legion frumentarius
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAIFrumentariiRangedGear ]
+
+- type: entity
+  parent: MobWarZoneLegionAIGunPistol9
+  id: MobWarZoneLegionAI-Speculatore
+  name: legion speculator
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Critical
+      140: Dead
+  - type: Loadout
+    prototypes: [ WarZoneLegionAISpeculatoreRangedGear ]
+
+# ------------------------------------------------------------------ the random spawner
+# Drop this on the map and one legion soldier shows up. Names listed more often turn up more often.
+# Roughly 60 percent melee and 40 percent gun, mostly low ranks, a centurion is rare.
+
+- type: entity
+  name: War Zone Legion AI spawner
+  id: SpawnerWarZoneLegionAI
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: _ft14/Mobs/RaidersSimpleMob/Raiders.rsi
+      state: raider_ranged
+    - state: ai
+  - type: ConditionalSpawner
+    prototypes:
+    - MobWarZoneLegionAI-Recruit
+    - MobWarZoneLegionAI-Recruit
+    - MobWarZoneLegionAI-Recruit
+    - MobWarZoneLegionAI-Recruit
+    - MobWarZoneLegionAI-Recruit
+    - MobWarZoneLegionAI-Recruit
+    - MobWarZoneLegionAI-Recruit
+    - MobWarZoneLegionAI-Recruit
+    - MobWarZoneLegionAI-Warrior
+    - MobWarZoneLegionAI-Warrior
+    - MobWarZoneLegionAI-Warrior
+    - MobWarZoneLegionAI-Warrior
+    - MobWarZoneLegionAI-Warrior
+    - MobWarZoneLegionAI-Warrior
+    - MobWarZoneLegionAI-Veteran
+    - MobWarZoneLegionAI-Veteran
+    - MobWarZoneLegionAI-Veteran
+    - MobWarZoneLegionAI-Explorer
+    - MobWarZoneLegionAI-Explorer
+    - MobWarZoneLegionAI-Vexillarius
+    - MobWarZoneLegionAI-Decanus
+    - MobWarZoneLegionAI-Decanus
+    - MobWarZoneLegionAI-PrimeDecanus
+    - MobWarZoneLegionAI-VeteranDecanus
+    - MobWarZoneLegionAI-Optio
+    - MobWarZoneLegionAI-Centurion
+    - MobWarZoneLegionAI-RecruitPistol9
+    - MobWarZoneLegionAI-RecruitPistol10
+    - MobWarZoneLegionAI-RecruitPistol9
+    - MobWarZoneLegionAI-RecruitPistol10
+    - MobWarZoneLegionAI-RecruitPistol9
+    - MobWarZoneLegionAI-WarriorVarmint
+    - MobWarZoneLegionAI-WarriorCowboy
+    - MobWarZoneLegionAI-WarriorPistol10
+    - MobWarZoneLegionAI-WarriorVarmint
+    - MobWarZoneLegionAI-VeteranRevolver
+    - MobWarZoneLegionAI-VeteranLeverShotgun
+    - MobWarZoneLegionAI-ExplorerHuntingRifle
+    - MobWarZoneLegionAI-ExplorerVarmint
+    - MobWarZoneLegionAI-VexillariusCowboy
+    - MobWarZoneLegionAI-DecanusShotgun
+    - MobWarZoneLegionAI-FrumentariiPistol10
+    - MobWarZoneLegionAI-SpeculatorePistol10

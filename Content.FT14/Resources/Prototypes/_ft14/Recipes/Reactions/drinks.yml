@@ -1,0 +1,93 @@
+# extra recipes so Brahmin milk works too I guess
+- type: reaction
+  id: MisfitsCafeLatte
+  reactants:
+    Coffee:
+      amount: 1
+    N14MilkBrahmin:
+      amount: 1
+  products:
+    CafeLatte: 2
+
+- type: reaction
+  id: MisfitsCreamOfCoconut
+  reactants:
+    CoconutWater:
+      amount: 1
+    Sugar:
+      amount: 1
+    N14MilkBrahmin:
+      amount: 1
+  products:
+    CreamOfCoconut: 3
+
+- type: reaction
+  id: MisfitsWhiteGilgamesh
+  reactants:
+    Beer:
+      amount: 2
+    N14MilkBrahmin:
+      amount: 1
+  products:
+    WhiteGilgamesh: 3
+
+- type: reaction
+  id: MisfitsEggnog
+  requiredMixerCategories:
+  - Shake
+  reactants:
+    Egg:
+      amount: 1
+    N14MilkBrahmin:
+      amount: 4
+    Rum:
+      amount: 5
+  products:
+    Eggnog: 10
+
+# #Cythisiax Added - issue 23 cream had no reaction at all so it could never be made, shaking milk now gives cream
+- type: reaction
+  id: MisfitsCreamFromMilk
+  priority: -1 # #Cythisiax Added - runs after eggnog so shaking eggnog doesnt turn the milk into cream first
+  requiredMixerCategories:
+  - Shake
+  reactants:
+    Milk:
+      amount: 2
+  products:
+    Cream: 1
+
+# #Cythisiax Added - issue 23 same as above but for brahmin milk
+- type: reaction
+  id: MisfitsCreamFromBrahminMilk
+  priority: -1 # #Cythisiax Added - runs after eggnog so shaking eggnog doesnt turn the milk into cream first
+  requiredMixerCategories:
+  - Shake
+  reactants:
+    N14MilkBrahmin:
+      amount: 2
+  products:
+    Cream: 1
+
+
+- type: reaction
+  id: MisfitsClamato
+  reactants:
+    JuiceTomato:
+      amount: 3
+    N14UncookedAnimalProteinsRad:
+      amount: 1
+  products:
+    MisfitsClamato: 4
+
+- type: reaction
+  id: MisfitsCaesar
+  reactants:
+    Vodka:
+      amount: 1
+    MisfitsClamato:
+      amount: 3
+    Hotsauce:
+      amount: 1
+  products:
+    MisfitsCaesar: 5

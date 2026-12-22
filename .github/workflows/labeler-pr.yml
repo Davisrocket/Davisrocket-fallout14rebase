@@ -1,0 +1,16 @@
+name: "Labels: PR"
+
+# #Cythisiax Edited - pull_request instead of pull_request_target (blocked on public repos), so only PRs from
+# branches in this repo get labelled
+on: [ pull_request ]
+
+jobs:
+  label:
+    if: github.event.pull_request.head.repo.full_name == github.repository # #Cythisiax Added - fork PRs get a read only token
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read # #Cythisiax Added - reads labeler.yml
+      pull-requests: write
+      issues: write # #Cythisiax Added - creates the labels the first time
+    steps:
+      - uses: actions/labeler@v5

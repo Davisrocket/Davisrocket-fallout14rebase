@@ -1,0 +1,193 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Tiles/floors.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# #Misfits Fix: these Corvax wasteland tile names are localized at runtime, so they must use locale keys rather than raw English labels.
+- type: tile
+  id: ForgeFloorWasteland # Forge-Tiles
+  name: tiles-forge-wasteland-floor
+  sprite: /Textures/_ft14/Tiles/wasteland_corvax.png
+  variants: 4
+  placementVariants: [0, 1, 2, 3]
+  # #Misfits Tweak: Wendover uses Forge wasteland variants, so opt them into the same terrain blend group.
+  # blendGroup: terrain  # #Cythisiax Commented - tile blending is not in Wizden's ContentTileDefinition
+  # blendPriority: 0  # #Cythisiax Commented - tile blending is not in Wizden's ContentTileDefinition
+  # blendMaskSet: soft-terrain  # #Cythisiax Commented - tile blending is not in Wizden's ContentTileDefinition
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorSwamplandBottom # Forge-Tiles
+  name: tiles-forge-swampland-bottom-floor
+  sprite: /Textures/_ft14/Tiles/wasteswampbottom_corvax.png
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorSwamplandTop # Forge-Tiles
+  name: tiles-forge-swampland-top-floor
+  sprite: /Textures/_ft14/Tiles/wasteswamptop_corvax.png
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorSwamplandLeft # Forge-Tiles
+  name: tiles-forge-swampland-left-floor
+  sprite: /Textures/_ft14/Tiles/wasteswampleft_corvax.png
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorSwamplandTopLeft # Forge-Tiles
+  name: tiles-forge-swampland-top-left-floor
+  sprite: /Textures/_ft14/Tiles/wasteswamptopleft_corvax.png
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorSwamplandTopLeftCorner # Forge-Tiles
+  name: tiles-forge-swampland-top-left-corner-floor
+  sprite: /Textures/_ft14/Tiles/wasteswamptopleftcorner_corvax.png
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorSwamplandBottomRight # Forge-Tiles
+  name: tiles-forge-swampland-bottom-right-floor
+  sprite: /Textures/_ft14/Tiles/wasteswampbottomright_corvax.png
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorSwamplandBottomLeft # Forge-Tiles
+  name: tiles-forge-swampland-bottom-left-floor
+  sprite: /Textures/_ft14/Tiles/wasteswampbottomleft_corvax.png
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorWastelandDesertVariative # Forge-Tiles
+  name: tiles-forge-dry-desert-floor
+  sprite: /Textures/_ft14/Tiles/wastelanddesertvariative_corvax.png
+  variants: 3
+  placementVariants: [0, 1, 2]
+  # blendGroup: terrain  # #Cythisiax Commented - tile blending is not in Wizden's ContentTileDefinition
+  # blendPriority: 0  # #Cythisiax Commented - tile blending is not in Wizden's ContentTileDefinition
+  # blendMaskSet: soft-terrain  # #Cythisiax Commented - tile blending is not in Wizden's ContentTileDefinition
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorCaveDesert # Forge-Tiles
+  name: tiles-forge-desert-cave-floor
+  sprite: /Textures/_ft14/Tiles/cavedesert_corvax.png
+  baseTurf: FloorWasteland
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+
+- type: tile
+  id: ForgeFloorWastelandDesert # Forge-Tiles
+  name: tiles-forge-desert-floor
+  sprite: /Textures/_ft14/Tiles/wastelanddesert_corvax.png
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true
+
+- type: tile
+  id: ForgeFloorGroundDesert # Forge-Tiles
+  name: tiles-forge-desert-ground-floor
+  sprite: /Textures/_ft14/Tiles/grounddesert_corvax.png
+  baseTurf: FloorWasteland # #Cythisiax Edited - no tile "space" in Wizden; these planet floors pry up to wasteland like floors.yml
+  isSubfloor: true
+  footstepSounds:
+    collection: N14FootstepDirt
+  friction: 0.30
+  mobFriction: 1 # fork: tile friction never slowed mobs, only items
+  thermalConductivity: 0.04
+  heatCapacity: 10000
+  weather: true
+  indestructible: true

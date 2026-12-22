@@ -1,0 +1,289 @@
+# #Cythisiax Added - Wendover train route markers.
+#
+# Drop these on the track tile where the middle of the train car should stop.
+# Number them west to east with Order. The train works its way marker by marker toward whatever stop
+# it is heading for, going east or west as needed, and only stops at that stop. Markers on the way it rolls past.
+# If the next marker is on another map the train pops straight over there with everyone on board.
+# Copy a marker and change its order or dwell in the map editor to add more.
+#
+# The world runs west to east. The Glowing Sea, then Wendover, then the War Zone. The random towns sit on
+# a branch line off Wendover, marked with branch, which the train only uses on the way to or from a town.
+# Going to or from Wendover the train first rides the train ride map, a quick blast of track and scenery,
+# and keeps rolling through every jump.
+# Wendover has the west tunnel, the station in the middle and the east tunnel.
+# Admins run the train from the train panel in the Staff tab, or with starttrain and train go.
+# It loads in the west tunnel and rolls east to the Wendover station to park.
+# Sent to the Glowing Sea it heads west over the bridge, rides, and comes out on the Glowing Sea's east edge,
+# then rolls west to its station and parks. Sent to the War Zone it heads east into the tunnel, rides, comes out
+# on the War Zone's west edge and rolls into its station. Wherever it parks it stays until it's sent on.
+# Parked at Wendover near the round end it rolls east into the tunnel, timed to get there as the round ends.
+# When the round end screen shows, any train pops straight to the War Zone's west edge, skipping the ride,
+# then rolls into the War Zone station.
+
+- type: entity
+  parent: MarkerBase
+  id: N14TrainWaypoint
+  name: train waypoint
+  suffix: train passes through
+  description: The train rolls past this spot without stopping.
+  components:
+  - type: Sprite
+    state: blue
+  - type: TrainWaypoint
+    route: Wendover
+    order: 10
+
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainStation
+  name: train station stop
+  suffix: train stops here
+  description: The train's home at Wendover. It parks here until an admin sends it somewhere.
+  components:
+  - type: Sprite
+    state: green
+  - type: TrainWaypoint
+    route: Wendover
+    order: 20
+    holdOnReturn: true
+    arriveSound:
+      path: /Audio/Items/airhorn.ogg
+      params:
+        volume: -4
+
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainTunnel
+  name: train east tunnel
+  suffix: train leaves for the war zone here
+  description: The east end of the line. At round end the train rolls in here and pops over to the War Zone.
+  components:
+  - type: Sprite
+    state: red
+  - type: TrainWaypoint
+    route: Wendover
+    order: 30
+    region: train-region-wendover
+    roundEndLaunch: true
+
+# The Glowing Sea markers. Both sit on the same east to west track row.
+# The train comes out at the east edge, rolls west to the station and waits, then rolls back east and pops home.
+# Kept under its old id so the marker already placed on the Glowing Sea keeps working.
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainArrival
+  name: train glowing sea station
+  suffix: train stops here
+  description: The train's stop on the Glowing Sea. It parks here until an admin sends it somewhere.
+  components:
+  - type: Sprite
+    state: green
+  - type: TrainWaypoint
+    route: Wendover
+    order: -20
+    trip: true
+    arriveSound:
+      path: /Audio/Items/airhorn.ogg
+      params:
+        volume: -4
+
+# Kept under its old id since the Glowing Sea already has it on its east edge.
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainSeaExit
+  name: train glowing sea east edge
+  suffix: train comes and goes here
+  description: The train pops out here coming from Wendover, and pops back to Wendover from here.
+  components:
+  - type: Sprite
+    state: red
+  - type: TrainWaypoint
+    route: Wendover
+    order: -10
+    region: train-region-glowing-sea
+
+# #Cythisiax Added - Mohave Valley, past the Glowing Sea. Both sit on the track row across the south of Mohave.
+# Going there the train rolls through the Glowing Sea's station, pops out at Mohave's east edge and rolls west
+# into the Needles depot, where it parks. Sent back east it pops out on the Glowing Sea and carries on home.
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainMohaveEdge
+  name: train mohave east edge
+  suffix: train comes and goes here
+  description: The train pops out here coming from the Glowing Sea, and pops back to it from here.
+  components:
+  - type: Sprite
+    state: red
+  - type: TrainWaypoint
+    route: Wendover
+    order: -30
+    region: train-region-mohave
+
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainMohaveStation
+  name: train needles depot
+  suffix: train stops here
+  description: The train's stop in Mohave Valley, the Needles depot. It parks here until an admin sends it somewhere.
+  components:
+  - type: Sprite
+    state: green
+  - type: TrainWaypoint
+    route: Wendover
+    order: -40
+    place: Mohave
+    arriveSound:
+      path: /Audio/Items/airhorn.ogg
+      params:
+        volume: -4
+
+# #Cythisiax Added - the random town markers, on a branch line off Wendover's west tunnel.
+# Both sit on the same east to west track row, laid by the organic map kit's station step.
+# A new town loads each time the train is sent to one. The train heads west over the bridge, rides, pops out at
+# the town's east edge and rolls west into its station, where it parks. Sent back it rolls east and rides home.
+# The orders sit between the Glowing Sea and the bridge, and branch keeps trips to the Glowing Sea from using them.
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainRandomTownEdge
+  name: train random town east edge
+  suffix: train comes and goes here
+  description: The train pops out here coming from Wendover, and pops back toward it from here.
+  components:
+  - type: Sprite
+    state: red
+  - type: TrainWaypoint
+    route: Wendover
+    order: -5
+    branch: true
+    region: train-region-random-town
+
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainRandomTownStation
+  name: train random town station
+  suffix: train stops here
+  description: The train's stop in the random town. It parks here until an admin sends it somewhere.
+  components:
+  - type: Sprite
+    state: green
+  - type: TrainWaypoint
+    route: Wendover
+    order: -6
+    branch: true
+    place: RandomTown
+    arriveSound:
+      path: /Audio/Items/airhorn.ogg
+      params:
+        volume: -4
+
+# Not used any more, the train comes and goes on the east edge now. Left as a plain marker
+# so maps that still have it load fine. Safe to delete from the map.
+- type: entity
+  parent: MarkerBase
+  id: N14TrainSeaEntry
+  name: old train glowing sea entry
+  suffix: unused, safe to delete
+  description: Not used any more. The train comes and goes on the Glowing Sea's east edge.
+  components:
+  - type: Sprite
+    state: blue
+
+# #Cythisiax Edited - moved into the tunnel at the west map edge
+# The first marker of the route, in the west tunnel. The train car gets loaded here when an admin
+# asks for it, and comes back through here from the Glowing Sea.
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainSpawner
+  name: train spawner
+  suffix: train starts here
+  description: The train car is loaded here by admins. This is the west tunnel, the way to the Glowing Sea.
+  components:
+  - type: Sprite
+    state: red
+  - type: TrainWaypoint
+    route: Wendover
+    order: 0
+    dwell: 30
+    region: train-region-wendover
+  - type: TrainSpawner
+    gridPath: /Maps/_ft14/Train/wendover_train.yml
+    # #Cythisiax Added - the car is 30 long plus a 2 tile nose each end. It grows west so the body's east end sits where the old 20 tile car's did
+    anchorTile: 22,2
+    speed: 10 # twice a normal brahdo
+    acceleration: 1
+    brakeDistance: 50
+    departSound:
+      path: /Audio/Items/airhorn.ogg
+      params:
+        volume: -2
+    # #Cythisiax Added - steel wheels on the track while it rolls, loud enough to hear it coming
+    movingSound:
+      path: /Audio/Ambience/ambitrain1.ogg
+      params:
+        volume: 2
+        maxDistance: 25
+
+# The War Zone markers, east of Wendover. Both sit on the same west to east track row.
+# When the round end screen shows the train pops out at the west edge with everyone on board and rolls east
+# into the station, where it parks. An admin can send it on from the train panel, then it rolls back
+# west out of the War Zone and rides home.
+- type: entity
+  parent: N14TrainWaypoint
+  id: N14TrainWarZoneEdge
+  name: train war zone west edge
+  suffix: train comes and goes here
+  description: The train pops out here coming from Wendover, and pops back toward Wendover from here.
+  components:
+  - type: Sprite
+    state: red
+  - type: TrainWaypoint
+    route: Wendover
+    order: 40
+    region: train-region-end-of-round
+
+- type: entity
+  parent: MarkerBase
+  id: N14TrainRoundEndStation
+  name: train end of round station
+  suffix: train docks here after the round
+  description: The train's stop in the War Zone. Where it ends up once the round is over, and where admins can send it.
+  components:
+  - type: Sprite
+    state: pink
+  - type: TrainWaypoint
+    route: Wendover
+    order: 50
+    arriveSound:
+      path: /Audio/Items/airhorn.ogg
+      params:
+        volume: -4
+  - type: TrainRoundEndDestination
+    route: Wendover
+    region: train-region-end-of-round
+
+# The two ends of the train ride map, the long stretch of track the train rides between regions.
+# Heading east the train comes out at the west end and rolls to the east end, heading west the other way round.
+- type: entity
+  parent: MarkerBase
+  id: N14TrainRideWest
+  name: train ride west end
+  suffix: train ride map only
+  description: Where the train comes out on the train ride when it's heading east.
+  components:
+  - type: Sprite
+    state: blue
+  - type: TrainRideEnd
+    route: Wendover
+
+- type: entity
+  parent: MarkerBase
+  id: N14TrainRideEast
+  name: train ride east end
+  suffix: train ride map only
+  description: Where the train comes out on the train ride when it's heading west.
+  components:
+  - type: Sprite
+    state: blue
+  - type: TrainRideEnd
+    route: Wendover
+    east: true

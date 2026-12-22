@@ -1,0 +1,15 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Clothing/Neck/misc.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingNeckProsecutorbadge
+  name: prosecutor badge
+  description: A badge to show that the owner is a 'legitimate' prosecutor who passed the NT bar exam required to practice law.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/Misc/prosecutorbadge.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/Misc/prosecutorbadge.rsi
+  - type: TypingIndicatorClothing
+    proto: lawyer

@@ -1,0 +1,121 @@
+# #Cythisiax Added - closed and already filled prize crates the dungeon plan places by id
+
+- type: entity
+  parent: N14CrateVaultBigRusted
+  id: M14ExpeditionPrizeCrateVaultT1
+  name: sealed Vault-Tec strongbox
+  description: "A sealed Vault-Tec strongbox, scuffed but intact."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionPrizeTableT1
+
+- type: entity
+  parent: N14CrateVaultBigRusted
+  id: M14ExpeditionPrizeCrateVaultT2
+  name: reinforced Vault-Tec strongbox
+  description: "A reinforced Vault-Tec strongbox. Someone cared a lot about what is inside."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionPrizeTableT2
+
+- type: entity
+  parent: N14CrateVaultBigRusted
+  id: M14ExpeditionPrizeCrateVaultT3
+  name: heavy Vault-Tec strongbox
+  description: "A heavy Vault-Tec strongbox with a wax seal over the latch. Whatever is in here was worth locking away."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionPrizeTableT3
+
+- type: entity
+  parent: N14CrateWooden
+  id: M14ExpeditionPrizeCrateSewerT1
+  name: patched sewer crate
+  description: "A patched together crate stashed in the muck. Scuffed and damp."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionPrizeTableT1
+
+- type: entity
+  parent: N14CrateWooden
+  id: M14ExpeditionPrizeCrateSewerT2
+  name: reinforced sewer crate
+  description: "A reinforced crate with fresh nails. Someone wanted this kept safe."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionPrizeTableT2
+
+- type: entity
+  parent: N14CrateWooden
+  id: M14ExpeditionPrizeCrateSewerT3
+  name: heavy sewer crate
+  description: "A heavy crate strapped shut and sealed with wax. It barely moves when you nudge it."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionPrizeTableT3
+
+- type: entity
+  parent: N14CrateMilitary
+  id: M14ExpeditionPrizeCrateMetroT1
+  name: scuffed metro supply crate
+  description: "A scuffed old supply crate left in the tunnels."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionPrizeTableT1
+
+- type: entity
+  parent: N14CrateMilitary
+  id: M14ExpeditionPrizeCrateMetroT2
+  name: reinforced metro supply crate
+  description: "A reinforced supply crate with the lid banded shut."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionPrizeTableT2
+
+- type: entity
+  parent: N14CrateMilitary
+  id: M14ExpeditionPrizeCrateMetroT3
+  name: heavy metro supply crate
+  description: "A heavy supply crate banded shut with a wax seal. Whoever left it did not plan on coming back."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionPrizeTableT3
+
+- type: entity
+  parent: N14CrateFootlocker
+  id: M14ExpeditionSupplyStash
+  name: supply stash
+  description: "A small footlocker someone stuffed with ammo, bandages and food."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: M14ExpeditionSupplyTable

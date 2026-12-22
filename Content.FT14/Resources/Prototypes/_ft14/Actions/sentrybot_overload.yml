@@ -1,0 +1,20 @@
+# #Cythisiax Added - last stand action for the player sentry bot, starts the core countdown early
+# Granted by SentryBotLastStandSystem when the SentryBotLastStand component starts up.
+
+- type: entity
+  id: ActionSentryBotLastStand
+  name: Last Stand Overload
+  description: Start the fusion core countdown early and charge the enemy. Only works when badly damaged and cannot be stopped.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    useDelay: 2
+    itemIconStyle: BigAction
+  - type: Sprite
+    layers:
+    - sprite: Objects/Weapons/Bombs/ied.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:SentryBotLastStandEvent
+  parent: BaseAction

@@ -1,0 +1,40 @@
+- type: radioChannel
+  id: NewCanaan
+  name: chat-radio-new-canaan
+  keycode: 'j' # #Cythisiax Edited - the fork gave it 'k', which the port's Vault Command channel uses
+  frequency: 1777
+  color: "#6a9fd8"
+  longRange: true
+
+- type: entity
+  parent: EncryptionKey
+  id: MisfitsEncryptionKeyNewCanaan
+  name: New Canaan encryption key
+  description: An encryption key tuned to the private frequency of New Canaan.
+  components:
+  - type: EncryptionKey
+    channels:
+    - NewCanaan
+    defaultChannel: NewCanaan
+  - type: Sprite
+    layers:
+    - state: crypt_gray
+    - state: com_label
+
+- type: entity
+  parent: MisfitsClothingHeadsetWastelandScrap
+  id: MisfitsClothingHeadsetNewCanaan
+  name: New Canaan headset
+  description: A headset tuned to the wasteland frequency and New Canaan's private channel.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - MisfitsEncryptionKeyNewCanaan
+      - EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder
+    keysUnlocked: false
+  - type: Sprite
+    sprite: _ft14/Clothing/Ears/Headsets/newcanaan.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Ears/Headsets/newcanaan.rsi

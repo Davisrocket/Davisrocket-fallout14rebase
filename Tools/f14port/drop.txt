@@ -1,0 +1,52 @@
+# Fork files that are dropped from the port, not merely held: unify.py deletes them
+# before merging the origin folders (convert.py also applies this list), so a re-sync
+# never brings them back. Paths are in the FORK'S OWN layout (_Misfits, Vendored/...),
+# the layout a re-sync copies in: never rewrite them to _ft14. One repo-relative path
+# per line; `#` starts a comment.
+
+# Surgery is not ported (decision 2026-12-13): body and medical go onto Wizden's
+# body system and Wizden has no surgery.
+F14Pending/Shared/_Misfits/Surgery
+F14Pending/Client/_Misfits/Surgery
+F14Pending/Resources/Prototypes/_ft14/Vendored/_Shitmed/Entities/Structures/Machines/autodoc.yml
+F14Pending/Resources/Prototypes/_ft14/Vendored/_Shitmed/Recipes/Lathes/electronics.yml
+Content.FT14/Resources/Prototypes/_ft14/Vendored/_Shitmed/Entities/Objects/Devices/Circuitboards/Machine/production.yml
+Content.FT14/Resources/Prototypes/_Misfits/Guidebooks/medical.yml
+Content.FT14/Resources/ServerInfo/_Misfits/Guidebooks/Medical
+
+# EE body/species bases vendored for the fork: Tools/f14port/nubody.py moves every fork body, part, organ
+# and species mob onto Wizden's (OrganBase*, BaseSpeciesMob*, BaseSpeciesAppearance), so nothing uses them.
+# Vendored/Body/Parts/skeleton.yml stays: maps place its skeleton parts.
+F14Pending/Resources/Prototypes/_ft14/Vendored/Body/Parts/animal.yml
+F14Pending/Resources/Prototypes/_ft14/Vendored/Body/Parts/base.yml
+F14Pending/Resources/Prototypes/_ft14/Vendored/Body/Parts/human.yml
+F14Pending/Resources/Prototypes/_ft14/Vendored/Body/Organs/human.yml
+F14Pending/Resources/Prototypes/_ft14/Vendored/Entities/Mobs/Species/base.yml
+F14Pending/Resources/Prototypes/_ft14/Vendored/Entities/Mobs/Species/human.yml
+
+# Batch 4: fork reagent effects rewritten on Wizden's effect systems in
+# Content.FT14/Shared/_Misfits/EntityEffects/DrugEffects.cs; Nocturine night vision is Wizden's
+# StatusEffectNightVision (convert.py rewrites the YAML).
+F14Pending/Shared/_NC/Chemistry/NocturineNightVision.cs
+F14Pending/Shared/_NC/Chemistry/NocturineNightVisionStatusEffectComponent.cs
+F14Pending/Shared/_NC/Chemistry/NocturineNightVisionStatusEffectSystem.cs
+F14Pending/Shared/_Misfits/ChronicPain/ChemicalEffects/SuppressChronicPainReagent.cs
+F14Pending/Server/_Misfits/EntityEffects/Effects/Addiction
+F14Pending/Server/_Misfits/EntityEffects/Effects/OverdoseScaledDamage.cs
+F14Pending/Server/_Misfits/EntityEffects/Effects/DrugAmbience
+Content.FT14/Resources/Prototypes/_ft14/Vendored/_Forge/status_effects.yml
+
+# Batch 4: fork accents rebuilt on Wizden's shared RelayAccentSystem in
+# Content.FT14/Shared/_Misfits/Speech/FalloutAccents.cs; GermanAccent is Wizden's own.
+F14Pending/Shared/_Misfits/Speech/BritishAccentComponent.cs
+F14Pending/Shared/_Misfits/Speech/MedievalAccentComponent.cs
+F14Pending/Shared/_Misfits/Speech/PigLatinAccentComponent.cs
+F14Pending/Shared/_Misfits/Speech/CharactersAccentComponent.cs
+F14Pending/Server/_Misfits/Speech/BritishAccentSystem.cs
+F14Pending/Server/_Misfits/Speech/MedievalAccentSystem.cs
+F14Pending/Server/_Misfits/Speech/CharactersAccentSystem.cs
+F14Pending/Server/_Misfits/Speech/PigLatinAccentSystem.cs
+F14Pending/Server/_Misfits/Speech/Components/GermanAccentComponent.cs
+F14Pending/Server/_Misfits/Speech/Components/TribalAccentComponent.cs
+F14Pending/Server/_Misfits/Speech/EntitySystems/GermanAccentSystem.cs
+F14Pending/Server/_Misfits/Speech/EntitySystems/TribalAccentSystem.cs

@@ -1,0 +1,12 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Recipes/Construction/tools.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: construction
+  id: Torch # Forge-Change
+  graph: LightTorch
+  startNode: start
+  targetNode: torch
+  category: construction-category-tools
+  icon: { sprite: Objects/Misc/torch.rsi, state: icon }
+  objectType: Item
+  hide: false

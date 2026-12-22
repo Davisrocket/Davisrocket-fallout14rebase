@@ -1,0 +1,16 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Structures/Decoration/flags.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14DecorationFlagFlammable
+  id: N14DecorationFlagLegion
+  name: Flag of Caesar's Legion
+  description: The banner of Caesar's Legion, a slave army under the mighty warlord Caesar, whose monumental ego and sharp wit have seen the lawless east fall in line under his iron boot.
+  components:
+  - type: Sprite
+    state: legionflag
+  - type: Construction
+    graph: DecorationFlagLegion
+    node: FlagLegion
+  - type: TerritoryBanner # #F14 Add - plants the Legion claim on a region
+    faction: CaesarLegion

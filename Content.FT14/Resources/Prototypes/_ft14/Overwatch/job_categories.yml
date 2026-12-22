@@ -1,0 +1,299 @@
+# #Cythisiax Added - ported from fork Resources/Prototypes/_Misfits/Roles/Jobs/*.yml (overwatchCategory lines)
+# Job ID -> Overwatch category. Replaces JobPrototype.overwatchCategory, which Wizden's JobPrototype lacks.
+
+- type: f14OverwatchJobCategory
+  id: BoSArchivist
+  category: OverwatchBosScribe
+
+- type: f14OverwatchJobCategory
+  id: BoSWestElderCommander
+  category: OverwatchBosElder
+
+- type: f14OverwatchJobCategory
+  id: BoSEyebot
+  category: OverwatchBosSupport
+
+- type: f14OverwatchJobCategory
+  id: BoSHeadKnight
+  category: OverwatchBosKnight
+
+- type: f14OverwatchJobCategory
+  id: BoSMidPaladinCommander
+  category: OverwatchBosPaladin
+
+- type: f14OverwatchJobCategory
+  id: BoSWestScribe
+  category: OverwatchBosScribe
+
+- type: f14OverwatchJobCategory
+  id: BoSHonorGuard
+  category: OverwatchBosPaladin
+
+- type: f14OverwatchJobCategory
+  id: BoSInitiate
+  category: OverwatchBosAspirant
+
+- type: f14OverwatchJobCategory
+  id: BoSKnight
+  category: OverwatchBosKnight
+
+- type: f14OverwatchJobCategory
+  id: BoSLancerKnight
+  category: OverwatchBosSupport
+
+- type: f14OverwatchJobCategory
+  id: BoSPaladin
+  category: OverwatchBosPaladin
+
+- type: f14OverwatchJobCategory
+  id: BoSScribe
+  category: OverwatchBosScribe
+
+- type: f14OverwatchJobCategory
+  id: BoSMidKnight
+  category: OverwatchBosKnight
+
+- type: f14OverwatchJobCategory
+  id: BoSMidPaladin
+  category: OverwatchBosPaladin
+
+- type: f14OverwatchJobCategory
+  id: BoSMidScribe
+  category: OverwatchBosScribe
+
+- type: f14OverwatchJobCategory
+  id: BoSMidSerf
+  category: OverwatchBosSupport
+
+- type: f14OverwatchJobCategory
+  id: BoSMidSquire
+  category: OverwatchBosAspirant
+
+- type: f14OverwatchJobCategory
+  id: FollowerMrHandy
+  category: OverwatchRobotics
+
+- type: f14OverwatchJobCategory
+  id: NCRMilitaryPoliceCaptain
+  category: OverwatchNcrMp
+
+- type: f14OverwatchJobCategory
+  id: NCRMilitaryPoliceRecruit
+  category: OverwatchNcrMp
+
+- type: f14OverwatchJobCategory
+  id: NCRMilitaryPoliceSergeant
+  category: OverwatchNcrMp
+
+- type: f14OverwatchJobCategory
+  id: NCRCommander
+  category: OverwatchNcrOfficers
+
+- type: f14OverwatchJobCategory
+  id: NCRCitizen
+  category: OverwatchNcrCivilian
+
+- type: f14OverwatchJobCategory
+  id: NCRDoctor
+  category: OverwatchNcrOfficers
+
+- type: f14OverwatchJobCategory
+  id: NCREngineer
+  category: OverwatchNcrEnlisted
+
+- type: f14OverwatchJobCategory
+  id: NCRFirstSergeant
+  category: OverwatchNcrNcos
+
+- type: f14OverwatchJobCategory
+  id: NCRHeavyTrooper
+  category: OverwatchNcrEnlisted
+
+- type: f14OverwatchJobCategory
+  id: NCRHeavyTrooperLead
+  category: OverwatchNcrNcos
+
+- type: f14OverwatchJobCategory
+  id: NCRExecutiveOfficer
+  category: OverwatchNcrOfficers
+
+- type: f14OverwatchJobCategory
+  id: NCRLTCol
+  category: OverwatchNcrOfficers
+
+- type: f14OverwatchJobCategory
+  id: NCRMajor
+  category: OverwatchNcrOfficers
+
+- type: f14OverwatchJobCategory
+  id: NCRMedic
+  category: OverwatchNcrMedical
+
+- type: f14OverwatchJobCategory
+  id: NCRMPinvestigator
+  category: OverwatchNcrMp
+
+- type: f14OverwatchJobCategory
+  id: NCRPlatoonLeader
+  category: OverwatchNcrNcos
+
+- type: f14OverwatchJobCategory
+  id: NCRPrisoner
+  category: OverwatchNcrCivilian
+
+- type: f14OverwatchJobCategory
+  id: NCRSoldier
+  category: OverwatchNcrEnlisted
+
+- type: f14OverwatchJobCategory
+  id: NCRPrivateFirstClass
+  category: OverwatchNcrEnlisted
+
+- type: f14OverwatchJobCategory
+  id: NCRProvost
+  category: OverwatchNcrMp
+
+- type: f14OverwatchJobCategory
+  id: NCRCadet
+  category: OverwatchNcrEnlisted
+
+- type: f14OverwatchJobCategory
+  id: NCRRO
+  category: OverwatchNcrOfficers
+
+- type: f14OverwatchJobCategory
+  id: NCRNCO
+  category: OverwatchNcrNcos
+
+- type: f14OverwatchJobCategory
+  id: NCRWS
+  category: OverwatchNcrEnlisted
+
+- type: f14OverwatchJobCategory
+  id: NCRStaffSergeant
+  category: OverwatchNcrNcos
+
+- type: f14OverwatchJobCategory
+  id: NCRTrader
+  category: OverwatchNcrCivilian
+
+- type: f14OverwatchJobCategory
+  id: NCRVertibirdPilot
+  category: OverwatchNcrOfficers
+
+- type: f14OverwatchJobCategory
+  id: OSIChiefScientist
+  category: OverwatchNcrOfficers
+
+- type: f14OverwatchJobCategory
+  id: OSIScientist
+  category: OverwatchNcrSupport
+
+- type: f14OverwatchJobCategory
+  id: OSIAssistant
+  category: OverwatchNcrSupport
+
+- type: f14OverwatchJobCategory
+  id: OSIAgent
+  category: OverwatchNcrSupport
+
+- type: f14OverwatchJobCategory
+  id: OSIEyebot
+  category: OverwatchNcrSupport
+
+- type: f14OverwatchJobCategory
+  id: NCRChiefRanger
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: NCRDagger
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: NCRRanger
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: NCRRangerRecruit
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: NCRFieldRanger
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: RangerChief
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: NCRRangerMedic
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: NCRPatrolRanger
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: NCRRangerStandard
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: NCRVeteranRanger
+  category: OverwatchNcrRangers
+
+- type: f14OverwatchJobCategory
+  id: SyntheticMrHandy
+  category: OverwatchRobotics
+
+- type: f14OverwatchJobCategory
+  id: SyntheticProtectron
+  category: OverwatchRobotics
+
+- type: f14OverwatchJobCategory
+  id: SyntheticMrGutsy
+  category: OverwatchRobotics
+
+- type: f14OverwatchJobCategory
+  id: SyntheticAssaultron
+  category: OverwatchRobotics
+
+- type: f14OverwatchJobCategory
+  id: SyntheticSecuritron
+  category: OverwatchRobotics
+
+- type: f14OverwatchJobCategory
+  id: VaultManagement
+  category: OverwatchCommand
+
+- type: f14OverwatchJobCategory
+  id: Overseer
+  category: OverwatchCommand
+
+- type: f14OverwatchJobCategory
+  id: VaultCargoSpecialist
+  category: OverwatchGeneral
+
+- type: f14OverwatchJobCategory
+  id: VaultCourier
+  category: OverwatchGeneral
+
+- type: f14OverwatchJobCategory
+  id: VaultDoctor
+  category: OverwatchMedical
+
+- type: f14OverwatchJobCategory
+  id: VaultDweller
+  category: OverwatchGeneral
+
+- type: f14OverwatchJobCategory
+  id: VaultEngineer
+  category: OverwatchEngineering
+
+- type: f14OverwatchJobCategory
+  id: VaultSalvageSpecialist
+  category: OverwatchGeneral
+
+- type: f14OverwatchJobCategory
+  id: VaultSecurity
+  category: OverwatchSecurity
+

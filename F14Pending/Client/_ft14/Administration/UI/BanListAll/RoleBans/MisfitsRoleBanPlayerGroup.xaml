@@ -1,0 +1,25 @@
+<PanelContainer
+    xmlns="https://spacestation14.io"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ui="clr-namespace:Content.Client.UserInterface.Controls"
+    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+    xmlns:style="clr-namespace:Content.Client.Stylesheets"
+    >
+    <!-- #Cythisiax Changed - moved to the shared theme colours -->
+    <PanelContainer.PanelOverride>
+        <gfx:StyleBoxFlat BackgroundColor="{x:Static style:StyleNano.ThemePanelRaised}" BorderThickness="0 0 0 1" BorderColor="{x:Static style:StyleNano.ThemeBorder}"
+                          ContentMarginLeftOverride="8" ContentMarginRightOverride="8"
+                          ContentMarginTopOverride="6" ContentMarginBottomOverride="6" />
+    </PanelContainer.PanelOverride>
+    <BoxContainer Orientation="Horizontal" VerticalAlignment="Center">
+        <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+            <Label Name="Player" Access="Public" StyleClasses="LabelHeading" />
+            <!-- #Cythisiax Changed - moved to the shared theme colours -->
+            <Label Name="Count" Access="Public" StyleClasses="ThemeText" />
+        </BoxContainer>
+        <ui:ConfirmButton Name="Pardon" Access="Public"
+                          Text="{Loc banlistall-roleban-pardon-active}"
+                          ConfirmationText="{Loc banlistall-roleban-pardon-confirm}"
+                          MinWidth="190" />
+    </BoxContainer>
+</PanelContainer>

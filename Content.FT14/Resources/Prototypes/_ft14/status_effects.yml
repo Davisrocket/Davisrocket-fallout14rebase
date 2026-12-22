@@ -1,0 +1,8 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/status_effects.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: statusEffect
+  id: PsionicsDisabled
+
+- type: statusEffect
+  id: PsionicallyInsulated

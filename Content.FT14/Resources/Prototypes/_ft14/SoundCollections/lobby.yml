@@ -1,0 +1,18 @@
+- type: soundCollection
+  id: N14LobbyMusic
+  files:
+    # Misfits Change - Reduced lobby playlist to Big Iron only
+    # - /Audio/_ft14/Lobby/a_kiss_to_build_a_dream_on.ogg
+    # - /Audio/_ft14/Lobby/fallout_3_title.ogg
+    # - /Audio/_ft14/Lobby/fallout_4_title.ogg
+    # - /Audio/_ft14/Lobby/fallout_4_commonwealth.ogg
+   # - /Audio/_ft14/Lobby/maintitle.ogg
+    #- /Audio/_ft14/Lobby/MUS_Aint_That_A_Kick_In_the_Head.ogg
+    # - /Audio/_ft14/Lobby/MUS_American_Swing.ogg
+    - /Audio/_ft14/Lobby/MUS_Big_Iron.ogg
+    #- /Audio/_ft14/Lobby/MUS_Jingle_Jangle_Jingle.ogg
+    # - /Audio/_ft14/Lobby/MUS_Joe_Cool_CAS.ogg
+    # - /Audio/_ft14/Lobby/MUS_Johnny_Guitar.ogg
+    # - /Audio/_ft14/Lobby/MUS_Somethings_Gotta_Give.ogg
+    # Happy Holidays
+    # - /Audio/_ft14/Lobby/Frank-Sinatra-Jingle-Bells.ogg

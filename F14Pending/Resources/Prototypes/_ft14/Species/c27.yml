@@ -1,0 +1,29 @@
+- type: species
+  id: C27ZAX
+  name: species-name-c27-zax
+  roundStart: true
+  order: 7
+  whitelistRequired: true
+  restrictedCustomization: true
+  allowedTraitCategories: # #Misfits Fix - robot accent perks: allow Speech traits so accents persist on save
+  - Speech
+  - SpeechTraits # #Cythisiax Edited - Wizden trait category for the fork speech/accent/language groups (TraitsSpeech*)
+  # allowedLoadoutCategories: # #Cythisiax Commented - no such SpeciesPrototype field in Wizden; loadout groups gate gear per species instead
+  # - Weapons
+  # - Accessories
+  # - Bags
+  # - Backpacks
+  # - Duffel
+  # - Satchel
+  jobWhitelistUnlock: C27ZAX
+  restrictedJobs:
+  - C27ZAX
+  prototype: N14MobC27ZAX
+  dollPrototype: F14AppearanceC27ZAX
+  skinColoration: Hues
+  defaultSkinTone: "#7fb6bf"
+  sexes:
+  - Unsexed
+  maleFirstNames: C27FirstZAX
+  femaleFirstNames: C27FirstZAX
+  naming: First

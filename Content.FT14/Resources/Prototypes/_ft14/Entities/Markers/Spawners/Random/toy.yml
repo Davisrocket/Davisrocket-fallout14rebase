@@ -1,0 +1,40 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Markers/Spawners/Random/toy.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: Prize Figurine Spawner
+  id: FigureSpawner
+  parent: MarkerBase
+  components:
+    - type: Sprite
+      layers:
+        - state: red
+        - sprite: Objects/Fun/mech_figurines.rsi
+          state: ripley
+    - type: RandomSpawner
+      prototypes:
+        - ToyAi
+        - ToyNuke
+        - ToyFigurinePassenger
+        - ToyGriffin
+        - ToyHonk
+        - ToyIan
+        - ToyMarauder
+        - ToyMauler
+        - ToyGygax
+        - ToyOdysseus
+        - ToyOwlman
+        - ToyDeathRipley
+        - ToyPhazon
+        - ToyFireRipley
+        - ToyReticence
+        - ToyRipley
+        - ToySeraph
+        - ToyDurand
+        - ToySkeleton
+        - MysteryFigureBox
+        - ToyZero # DeltaV Toy, see Resources/Prototypes/DeltaV/Entities/Objects/Fun/toys.yml
+        - ToyRenault # DeltaV Toy, see Resources/Prototypes/DeltaV/Entities/Objects/Fun/toys.yml
+        - ToySiobhan # DeltaV Toy, see Resources/Prototypes/DeltaV/Entities/Objects/Fun/toys.yml
+      chance: 0.5
+      offset: 0.2

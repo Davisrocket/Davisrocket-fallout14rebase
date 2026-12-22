@@ -1,0 +1,40 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Shitmed/Entities/Mobs/Species/primate.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  save: false
+  parent: AppearanceHuman
+  id: MobMonkeyDummy
+  categories: [ HideSpawnMenu ]
+  description: A dummy monkey meant to be used in character setup.
+  components:
+  - type: Icon
+    sprite: _ft14/Mobs/Animals/monkey.rsi
+    state: full
+  - type: Appearance
+  - type: HumanoidProfile
+    species: Monkey
+  - type: Body
+  - type: UserInterface
+    interfaces:
+      enum.HumanoidMarkingModifierKey.Key: # sure, this can go here too
+        type: HumanoidMarkingModifierBoundUserInterface
+
+- type: entity
+  save: false
+  parent: AppearanceHuman
+  id: MobKoboldDummy
+  categories: [ HideSpawnMenu ]
+  description: A dummy kobold meant to be used in character setup.
+  components:
+  - type: Icon
+    sprite: _ft14/Mobs/Animals/kobold.rsi
+    state: full
+  - type: Appearance
+  - type: HumanoidProfile
+    species: Kobold
+  - type: Body
+  - type: UserInterface
+    interfaces:
+      enum.HumanoidMarkingModifierKey.Key: # sure, this can go here too
+        type: HumanoidMarkingModifierBoundUserInterface

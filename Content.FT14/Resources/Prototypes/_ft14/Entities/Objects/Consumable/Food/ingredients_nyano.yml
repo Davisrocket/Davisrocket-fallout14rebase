@@ -1,0 +1,24 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Consumable/Food/ingredients.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: cheese curds
+  parent: FoodBakingBase
+  id: FoodCheeseCurds
+  description: Not to be mistaken for curd cheese. Tasty deep fried.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - cheesy
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/cheese_nyano.rsi
+    state: cheesecurds
+  - type: Solution
+    solution:
+        maxVol: 3
+        reagents:
+        - ReagentId: Protein
+          Quantity: 3
+  - type: Tag
+    tags:
+      - ClothMade # Mothic Food

@@ -1,0 +1,34 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Species/ipc.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+# #Cythisiax Edited - ported to nubody: the mob and lobby doll wear F14AppearanceIPC (IPC chassis parts in their own
+# IPC markings group, see Body/Parts/ipc.yml).
+
+- type: species
+  id: IPC
+  # #Cythisiax Fixed - without these the character voice defaults to MaleHuman and replaces the mob's own emote sounds
+  defaultSoundsBySex:
+  - UnisexSilicon
+  - UnisexSilicon
+  - UnisexSilicon
+  voices:
+  - UnisexSilicon
+  name: species-name-ipc
+  roundStart: false # #Cythisiax Edited - not a Fallout species; ported to nubody but not playable
+  prototype: MobIPC
+  defaultSkinTone: "#aaa9ad"
+  dollPrototype: F14AppearanceIPC # #Cythisiax Edited - nubody appearance as the lobby doll, like the other F14 species
+  skinColoration: Hues
+  minAge: 1
+  maxAge: 240
+  oldAge: 50
+  youngAge: 50
+  maleFirstNames: IpcFirst
+  femaleFirstNames: IpcFirst
+  maleLastNames: IpcLast # Corvax-LastnameGender
+  femaleLastNames: IpcLast # Corvax-LastnameGender
+  naming: FirstDashFirst
+  sexes:
+  - Unsexed
+
+- type: Tag
+  id: IPCMaskWearable

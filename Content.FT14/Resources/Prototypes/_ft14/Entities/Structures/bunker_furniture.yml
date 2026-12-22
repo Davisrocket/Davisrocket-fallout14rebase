@@ -1,0 +1,46 @@
+- type: entity
+  id: F14WeaponPlaque
+  parent: SignKiddiePlaque
+  name: weapon plaque
+  description: A wooden wall plaque for displaying a weapon. Use a weapon on it to mount it; use an empty hand to take it back.
+  components:
+  - type: Sprite
+    noRot: false
+  - type: WeaponPlaque
+  - type: ItemSlots
+    slots:
+      weapon:
+        ejectOnInteract: true
+        whitelist:
+          components: [Gun, MeleeWeapon, BunkerDisplayWeapon]
+        blacklist:
+          components: [MobState]
+  - type: ContainerContainer
+    containers:
+      weapon: !type:ContainerSlot
+        showEnts: true
+        occludes: false
+  # #Cythisiax Removed - Construction component, building recipes are not ported (crafting is moving into Research)
+  - type: Damageable
+    damageModifierSet: Wood
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:EmptyAllContainersBehaviour
+      - !type:DoActsBehavior
+        acts: [Destruction]
+
+- type: entity
+  id: F14BunkerWallLight
+  parent: PoweredlightEmpty
+  name: bunker wall light
+  description: A self-powered wall fixture. Insert a light tube to illuminate your room.
+  suffix: Empty, self-powered
+  components:
+  - type: Sprite
+    offset: 0, 0.72 # Respritening tube art sits lower than the fork's; raised to where live drew it (within 4 px)
+  - type: ApcPowerReceiver
+    needsPower: false
+  # #Cythisiax Removed - Construction component, building recipes are not ported (crafting is moving into Research)

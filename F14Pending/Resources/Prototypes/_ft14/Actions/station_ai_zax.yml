@@ -1,0 +1,251 @@
+# #Cythisiax Added - ported from fork Resources/Prototypes/Actions/station_ai.yml (the Z.A.X additions), rewritten to the
+# Wizden action format (Action + TargetAction + EntityTargetAction/WorldTargetAction/InstantAction components).
+# [Changed by MisfitsCrew/Operator] Command actions for selecting and ordering ZAX NPC units through camera view.
+# The fork's ActionStationAiOpenWendoverMap is not redefined: ActionGhostViewWastelandMap already opens the same map.
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiSelectNpc
+  name: Select NPC
+  description: Selects or deselects an NPC for command orders.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -20
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkCanInteract: false
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/sentient.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+    deselectOnMiss: false
+  - type: EntityTargetAction
+    event: !type:StationAiSelectNpcActionEvent
+
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiClearNpcSelection
+  name: Clear NPC selection
+  description: Clears selected NPCs and restores their normal AI.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -21
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/close.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:StationAiClearNpcSelectionActionEvent
+
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiMoveNpcs
+  name: Move selected NPCs
+  description: Orders selected NPCs to move to a location.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -22
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkCanInteract: false
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/open.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+  - type: WorldTargetAction
+    event: !type:StationAiMoveSelectedNpcsActionEvent
+
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiFormationMoveNpcs
+  name: Move selected NPCs in formation
+  description: Orders selected NPCs to move around a location in formation.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -23
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkCanInteract: false
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/group.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+  - type: WorldTargetAction
+    event: !type:StationAiFormationMoveSelectedNpcsActionEvent
+
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiMoveAndAttackNpcs
+  name: Move and attack
+  description: Orders selected NPCs to move to a location while engaging hostiles they encounter.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -24
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkCanInteract: false
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/point.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+  - type: WorldTargetAction
+    event: !type:StationAiMoveAndAttackSelectedNpcsActionEvent
+
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiEngageNpcs
+  name: Engage target
+  description: Orders selected NPCs to engage a target.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -25
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkCanInteract: false
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/point.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+  - type: EntityTargetAction
+    event: !type:StationAiEngageSelectedNpcsActionEvent
+
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiHoldNpcs
+  name: Hold selected NPCs
+  description: Orders selected NPCs to hold position and not engage targets.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -26
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/anchor.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:StationAiHoldSelectedNpcsActionEvent
+
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiHackCamera
+  name: Hack camera
+  description: Remotely hacks a visible camera into the Z.A.X camera network.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -27
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkCanInteract: false
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/zap.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+    repeat: true
+    deselectOnMiss: false
+  - type: EntityTargetAction
+    event: !type:StationAiHackCameraActionEvent
+
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiOpenLinkedUnits
+  name: Linked Z.A.X units
+  description: Opens a directory of active Z.A.X-linked units and warps the eye to a selected unit.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -29
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkCanInteract: false
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/sentient.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:OpenUiActionEvent
+      key: enum.ZaxLinkedUnitsUiKey.Key
+
+# [Changed by MisfitsCrew/Operator] Adds direct-control shunting into an eligible Z.A.X NPC chassis.
+- type: entity
+  parent: BaseAction
+  id: ActionZaxShunt
+  name: Shunt into Z.A.X unit
+  description: Moves your consciousness into a visible, unoccupied NPC Z.A.X chassis.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -30
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkCanInteract: false
+    checkConsciousness: false
+  - type: Sprite
+    layers:
+    - texture: Interface/VerbIcons/sentient.svg.192dpi.png
+      map: [enum.ActionVisuals.Icon]
+  - type: TargetAction
+    checkCanAccess: false
+    range: 0
+  - type: EntityTargetAction
+    event: !type:ZaxShuntActionEvent
+
+# [Changed by MisfitsCrew/Operator] Lets the shunted controller return to the protected brain in the physical core.
+- type: entity
+  parent: BaseAction
+  id: ActionZaxReturnToCore
+  name: Return to Z.A.X core
+  description: Shunts your consciousness back into the main Z.A.X core.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    priority: -30
+    itemIconStyle: BigAction
+    raiseOnUser: true # events are handled by systems subscribed on the performer (AI brain or shunted chassis)
+    checkCanInteract: false
+    checkConsciousness: false
+  - type: Sprite
+    sprite: Interface/Actions/actions_ai.rsi
+    layers:
+    - state: ai_core
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:ZaxReturnToCoreActionEvent

@@ -1,0 +1,525 @@
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadHeadMarlowHat
+    dummyEntity: MisfitsClothingHeadMarlowHat
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadHeadMarlowHat
+    items:
+      - MisfitsClothingHeadMarlowHat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadHeadSchlimmHat
+    dummyEntity: MisfitsClothingHeadSchlimmHat
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadHeadSchlimmHat
+    items:
+      - MisfitsClothingHeadSchlimmHat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutHeadHeadAHPhelmet
+    dummyEntity: MisfitsClothingHeadAHPhelmet
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutHeadHeadAHPhelmet
+    items:
+      - MisfitsClothingHeadAHPhelmet
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterMarkedMenCombatTribalArmor
+    dummyEntity: M14ClothingOuterMarkedMenCombatTribalArmor
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - Ghoul
+          - GhoulGlowing
+      - !type:JobRequirementLoadoutEffect
+        requirement: !type:DepartmentTimeRequirement
+          department: CaesarLegion
+          time: 18000
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterMarkedMenCombatTribalArmor
+    items:
+      - M14ClothingOuterMarkedMenCombatTribalArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterMarkedMenCombatPatrolArmor
+    dummyEntity: M14ClothingOuterMarkedMenCombatPatrolArmor
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - Ghoul
+          - GhoulGlowing
+      - !type:JobRequirementLoadoutEffect
+        requirement: !type:DepartmentTimeRequirement
+          department: NCR
+          time: 18000
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterMarkedMenCombatPatrolArmor
+    items:
+      - M14ClothingOuterMarkedMenCombatPatrolArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterHighwayPatrolJacket
+    dummyEntity: M14ClothingOuterHighwayPatrolJacket
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterHighwayPatrolJacket
+    items:
+      - M14ClothingOuterHighwayPatrolJacket
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterMarlowGangOvercoat
+    dummyEntity: M14ClothingOuterMarlowGangOvercoat
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterMarlowGangOvercoat
+    items:
+      - M14ClothingOuterMarlowGangOvercoat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterGunfightersOvercoat
+    dummyEntity: M14ClothingOuterGunfightersOvercoat
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterGunfightersOvercoat
+    items:
+      - M14ClothingOuterGunfightersOvercoat
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterVegabondsVest
+    dummyEntity: M14ClothingOuterVegabondsVest
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 2
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterVegabondsVest
+    items:
+      - M14ClothingOuterVegabondsVest
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterCombatTalon
+    dummyEntity: M14ClothingOuterCombatTalon
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterCombatTalon
+    items:
+      - M14ClothingOuterCombatTalon
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterCombatTalonDuster
+    dummyEntity: M14ClothingOuterCombatTalonDuster
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 6
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterCombatTalonDuster
+    items:
+      - M14ClothingOuterCombatTalonDuster
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterDeadHorsesArmor
+    dummyEntity: M14ClothingOuterDeadHorsesArmor
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterDeadHorsesArmor
+    items:
+      - M14ClothingOuterDeadHorsesArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterDeadHorsesLightArmor
+    dummyEntity: M14ClothingOuterDeadHorsesLightArmor
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterDeadHorsesLightArmor
+    items:
+      - M14ClothingOuterDeadHorsesLightArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterSorrowsArmor
+    dummyEntity: M14ClothingOuterSorrowsArmor
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterSorrowsArmor
+    items:
+      - M14ClothingOuterSorrowsArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterRustwalkersArmor
+    dummyEntity: M14ClothingOuterRustwalkersArmor
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterRustwalkersArmor
+    items:
+      - M14ClothingOuterRustwalkersArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterRustwalkersLightArmor
+    dummyEntity: M14ClothingOuterRustwalkersLightArmor
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterRustwalkersLightArmor
+    items:
+      - M14ClothingOuterRustwalkersLightArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutOuterWhiteLegsArmor
+    dummyEntity: MisfitsClothingOuterWhiteLegsArmor
+    effects:
+      - !type:PointsCostLoadoutEffect
+        cost: 4
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutOuterWhiteLegsArmor
+    items:
+      - MisfitsClothingOuterWhiteLegsArmor
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformADPUniform
+    dummyEntity: M14ClothingUniformADPUniform
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformADPUniform
+    items:
+      - M14ClothingUniformADPUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformMarlowdudsUniform
+    dummyEntity: M14ClothingUniformMarlowdudsUniform
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformMarlowdudsUniform
+    items:
+      - M14ClothingUniformMarlowdudsUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformIkedudsUniform
+    dummyEntity: M14ClothingUniformIkedudsUniform
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformIkedudsUniform
+    items:
+      - M14ClothingUniformIkedudsUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformHelendudsUniform
+    dummyEntity: M14ClothingUniformHelendudsUniform
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformHelendudsUniform
+    items:
+      - M14ClothingUniformHelendudsUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformMasondudsUniform
+    dummyEntity: M14ClothingUniformMasondudsUniform
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformMasondudsUniform
+    items:
+      - M14ClothingUniformMasondudsUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformSchlimmUniform
+    dummyEntity: M14ClothingUniformSchlimmUniform
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformSchlimmUniform
+    items:
+      - M14ClothingUniformSchlimmUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformDeadHorsesUniform
+    dummyEntity: M14ClothingUniformDeadHorsesUniform
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformDeadHorsesUniform
+    items:
+      - M14ClothingUniformDeadHorsesUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformSorrowsUniform
+    dummyEntity: M14ClothingUniformSorrowsUniform
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformSorrowsUniform
+    items:
+      - M14ClothingUniformSorrowsUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformRustwalkersUniform
+    dummyEntity: M14ClothingUniformRustwalkersUniform
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformRustwalkersUniform
+    items:
+      - M14ClothingUniformRustwalkersUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformWhiteLegsUniform
+    dummyEntity: M14ClothingUniformWhiteLegsUniform
+    effects:
+      - !type:F14SpeciesLoadoutEffect
+        species:
+          - SuperMutant
+          - Nightkin
+        inverted: true
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Tribe
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformWhiteLegsUniform
+    items:
+      - M14ClothingUniformWhiteLegsUniform
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsLoadoutUniformHospitaller
+    dummyEntity: MisfitsClothingUniformHospitaller
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsLoadoutUniformHospitaller
+    items:
+      - MisfitsClothingUniformHospitaller
+    exclusive: true
+    customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+  - type: loadout
+    id: MisfitsNeckHospitallerShemagh
+    dummyEntity: MisfitsClothingNeckHospitallerShemagh
+    effects:
+      - !type:F14DepartmentLoadoutEffect
+        departments:
+          - Wastelander
+          - Townsfolk
+  - type: f14LoadoutGear
+    id: MisfitsNeckHospitallerShemagh
+    items:
+      - MisfitsClothingNeckHospitallerShemagh
+    exclusive: true
+    customColorTint: true

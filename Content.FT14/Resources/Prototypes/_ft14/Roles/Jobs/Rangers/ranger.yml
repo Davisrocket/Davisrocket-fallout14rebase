@@ -1,0 +1,66 @@
+- type: job
+  id: NCRFieldRanger
+  requiredJobWhitelist: NCRRangerRecruit # #Cythisiax Added - every Ranger rank needs the Ranger Recruit whitelist first, then the hours unlock the rank
+  setPreference: true
+  alwaysUseSpawner: true
+  jobWhitelistBypassesRoleTimers: true
+  weight: 8 # #Misfits Add - position below Veteran Ranger, above Patrol
+  name: job-name-ranger-field
+  overwatchCategory: OverwatchNcrRangers
+  description: job-description-ranger-field
+  playTimeTracker: NCRFieldRanger
+  startingGear: NCRFieldRangerGear
+  icon: "JobIconSecurityOfficer"
+  supervisors: job-supervisors-ranger-veteran
+  canBeAntag: false
+  access:
+  - NCR
+  - NCRSGT
+  - NCRRanger
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Rangers
+  requirements:
+  - !type:DepartmentTimeRequirement # #Misfits Tweak - T6 faction timelock (20h Rangers)
+    department: Rangers
+    time: 20h
+  - !type:SpeciesRequirement # #Misfits Change - robots, super mutants, and glowing ghouls cannot be Rangers
+    species:
+    - Human
+    - Ghoul
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Field Ranger
+    prefix: Fld.
+    color: "#6B8E23"
+
+- type: startingGear
+  id: NCRFieldRangerGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatRangerB # Misfits Tweak - field rangers use the lighter ranger hat variant
+    back: N14ClothingBackpackMilitary # Corvax-Chande
+    jumpsuit: N14ClothingUniformRangerV2
+    ears: MisfitsClothingHeadsetNCRRanger
+    shoes: N14ClothingBootsCombatFilled
+    gloves: N14ClothingHandsGlovesBlackLeather
+    belt: ClothingBeltRevolverdesertfilled
+    mask: ClothingMaskGasRangerDesert
+    pocket1: MagazineBox45-70
+    pocket2: NCRfieldrangerloadoutkits # #Cythisiax Changed - kept as the default for anyone who picks nothing, the loadout screen deletes it once they pick weapons
+    eyes: ClothingEyesGlassesSunglasses
+    outerClothing: N14ClothingOuterRangerFieldArmor # Misfits Tweak - reserve desert combat armor for veteran-tier rangers
+    id: N14IDBadgeNCRDesertRanger
+  innerClothingSkirt: N14ClothingUniformRangerV1 #placeholder
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage: # Corvax-Change
+    back:
+    - N14BoxPlasticFilledMilitary
+    - FlashlightSeclite
+
+- type: playTimeTracker
+  id: NCRFieldRanger

@@ -1,0 +1,21 @@
+# #Cythisiax Added - Tribal Council ask, a tribal toxin for spears and arrows so they're worth using again.
+# Only comes from Tree of Life offerings. Slows the target and makes them sick, it won't kill on its own fast
+- type: reagent
+  id: WillowSap
+  name: reagent-name-willow-sap
+  group: Toxins
+  desc: reagent-desc-willow-sap
+  flavor: bitter
+  color: "#6b8f2e"
+  physicalDesc: reagent-physical-desc-viscous
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.5
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 1.5
+      - !type:MovementSpeedModifier
+        walkSpeedModifier: 0.75
+        sprintSpeedModifier: 0.75

@@ -1,0 +1,19 @@
+# #Cythisiax Added - from fork Resources/Prototypes/_Misfits/Recipes/Construction/meatspike.yml
+- type: construction
+  name: construction-recipe-ft14-meatspike
+  id: MeatSpikeConstruction
+  graph: N14MeatSpike
+  startNode: start
+  targetNode: MeatSpikeEnd
+  category: construction-category-structures
+  description: construction-recipe-ft14-meatspike-desc
+  icon:
+    sprite: Structures/meat_spike.rsi
+    state: spike
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  canRotate: false
+  hide: false
+  conditions:
+  - !type:TileNotBlocked

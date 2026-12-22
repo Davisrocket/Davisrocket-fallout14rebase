@@ -1,0 +1,48 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Structures/Doors/airlocks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: N14DoorBunkerGlass3X
+  parent: N14Airlock
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Door/glassbunkerdoor.rsi
+  - type: Door
+    occludes: false
+  - type: Occluder
+    enabled: false
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-1.5,-0.5,1.5,0.5"
+        density: 100
+        mask:
+        - FullTileMask
+        layer:
+        - AirlockLayer
+
+- type: entity
+  id: N14DoorBunker3X
+  parent: N14Airlock
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Door/bunkerdoor.rsi
+  - type: Occluder
+    polygon:
+    - -1.5,-0.5
+    - 1.5,-0.5
+    - 1.5,0.5
+    - -1.5,0.5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-1.5,-0.5,1.5,0.5"
+        density: 100
+        mask:
+        - FullTileMask
+        layer:
+        - AirlockLayer

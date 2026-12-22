@@ -1,0 +1,25 @@
+# #Cythisiax Added - Brotherhood caste rows in the job lists, each caste is a folder and each rank in it is its own row
+
+- type: jobTier
+  id: BoSPaladins
+  name: job-tier-bos-paladin
+  rankPick: false # #Cythisiax Edited - each rank is its own row, like the Legion
+  department: BrotherhoodOfSteel
+
+- type: jobTier
+  id: BoSKnights
+  name: job-tier-bos-knight
+  rankPick: false # #Cythisiax Edited - each rank is its own row, like the Legion
+  department: BrotherhoodOfSteel # the Knight-Lancer joins this row from the Lancers
+
+- type: jobTier
+  id: BoSScribes
+  name: job-tier-bos-scribe
+  rankPick: false # #Cythisiax Edited - each rank is its own row, like the Legion
+  department: BrotherhoodOfSteel
+
+- type: jobTier
+  id: BoSAspirants
+  name: job-tier-bos-initiate
+  rankPick: false # #Cythisiax Edited - each rank is its own row, like the Legion
+  department: BrotherhoodOfSteel

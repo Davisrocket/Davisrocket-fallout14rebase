@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Misc/books_author.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BookBase
+  id: BookLegionLaw
+  name: Caesar's Legion Law Code
+  description: A comprehensive list of the laws and regulations governing Caesar's Legion.
+  components:
+  - type: Sprite
+    sprite: _ft14/Overlay/Objects/Misc/books.rsi
+    layers:
+    - state: paper
+    - state: cover_strong
+      color: "#e01d1a"
+    - state: decor_wingette_circle
+      color: "#d3d317"
+    - state: icon_legion
+  - type: Paper
+    content: book-text-legion-law

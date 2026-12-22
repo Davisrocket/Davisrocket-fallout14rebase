@@ -1,0 +1,84 @@
+- type: job
+  id: BoSMidPaladinCommander
+  # #Cythisiax Added - faction leader, needs a linked Discord
+  requiresDiscordLink: true
+  tier: BoSPaladins # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideWithoutJobWhitelist: false # #Misfits Tweak - BoS Heads not whitelisted
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  weight: 110
+  showBorder: true
+  overrideConsoleVisibility: false
+  canBeAntag: true
+  name: job-name-bos-mid-paladin-comm
+  overwatchCategory: OverwatchBosPaladin
+  description: job-description-bos-mid-paladin-comm
+  playTimeTracker: BoSMidPaladinCommander
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+  - !type:DepartmentTimeRequirement # #Misfits Tweak - T7 faction timelock (40h BoS)
+    department: BrotherhoodOfSteel
+    time: 40h
+  - !type:RoleTimeRequirement # #Misfits Tweak - Require 8h as Senior Paladin before Head Paladin
+    role: BoSMidPaladin
+    time: 8h
+  - !type:RoleTimeRequirement
+    role: BoSMidSquire
+    time: 10h
+  startingGear: BoSMidPaladinCommanderGear
+  alwaysUseSpawner: true
+  icon: "JobIconBosMCommander" # Corvax-Change
+  supervisors: job-supervisors-bos-mid-commander
+  accessGroups:
+  - BOSHeadPaladin
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: FactionRoster   # #Cythisiax Added - roster GUI: Initiate -> Squire, Paladin caste
+      roster: BrotherhoodOfSteel
+      action: ActionOpenFactionRosterBoS
+    - type: NpcFactionMember
+      factions:
+      - BrotherhoodOfSteel
+      # #Misfits Add - command voice: bigger chat text
+    - type: SpeechFontOverride
+      fontSizeBonus: 4
+    - type: PowerArmorProficiency
+    - type: LanguageKnowledge   # #Misfits Add: Heads understand Brotherhood binary code by default.
+      speaks:
+      - English
+      understands:
+      - English
+      - N14BrotherBeep
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Head Paladin
+    prefix: Hd. Pal.
+    color: "#3B72BF"
+
+- type: startingGear
+  id: BoSMidPaladinCommanderGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: M14ClothingUniformBrotherhoodPaladin  #Misfits Change /Tweak/: New consolidated BoS gear
+    back: N14ClothingBackpackMilitary
+    # #Cythisiax Fixed - no starting boots since the power armor puts on its own and the old ones blocked that slot
+    head: N14ClothingPaladinBeret
+    mask: N14ClothingMaskBrotherhoodHeadCover
+    # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: N14ClothingOuterPowerArmorWashT51Elite #Misfits Tweak: Head Paladin wears T-51b (was T-51BC commander)
+    hands: N14ClothingHandsGlovesCombat
+    pocket1: BoSBrotherhoodHeadPaladinKits
+    id: N14HeadPaladin_PipBoy
+    ears: N14ClothingHeadsetBrotherhoodOfSteel
+    belt: MisfitsClothingBeltPaladinWebbing
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+    - MisfitsGrenadePlasma # #Misfits Add - faction council Head Paladin ordnance
+    - GrenadeIncendiary
+
+- type: playTimeTracker
+  id: BoSMidPaladinCommander

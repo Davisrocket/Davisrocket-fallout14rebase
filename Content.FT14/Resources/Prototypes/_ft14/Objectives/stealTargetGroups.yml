@@ -1,0 +1,47 @@
+# FactionPlansX = X faction needs to keep it secure and or find it and keep it till round end.
+# Quest = Objectives that factions need to find in the wastes.
+
+## Factions
+- type: stealTargetGroup
+  id: FactionPlansNCR
+  name: f14-stealtargetgroup-factionplansncr-name
+  sprite:
+    sprite: _ft14/Objects/Misc/tapes_cards.rsi
+    state: holotape_red
+
+- type: stealTargetGroup
+  id: FactionPlansEnclave
+  name: f14-stealtargetgroup-factionplansenclave-name
+  sprite:
+    sprite: _ft14/Objects/Misc/tapes_cards.rsi
+    state: holotape_enclave
+
+- type: stealTargetGroup
+  id: FactionPlansVault
+  name: f14-stealtargetgroup-factionplansvault-name
+  sprite:
+    sprite: _ft14/Objects/Misc/tapes_cards.rsi
+    state: holotape_green
+
+- type: stealTargetGroup
+  id: FactionPlansBOSW
+  name: f14-stealtargetgroup-factionplansbosw-name
+  sprite:
+    sprite: _ft14/Objects/Misc/tapes_cards.rsi
+    state: holotape_blue
+
+# #Misfits Change - Legion intelligence holotape for cross-faction steal objectives
+- type: stealTargetGroup
+  id: FactionPlansLegion
+  name: f14-stealtargetgroup-factionplanslegion-name
+  sprite:
+    sprite: _ft14/Objects/Misc/tapes_cards.rsi
+    state: holotape_black
+
+## Quests
+- type: stealTargetGroup
+  id: QuestHolotapeFusionplans
+  name: f14-stealtargetgroup-questholotapefusionplans-name
+  sprite:
+    sprite: _ft14/Objects/Misc/tapes_cards.rsi
+    state: holotape_yellow

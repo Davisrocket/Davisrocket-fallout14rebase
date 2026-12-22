@@ -1,0 +1,21 @@
+- type: construction
+  id: CraftWasterBurrito
+  graph: WasterBurritoGraph
+  startNode: start
+  targetNode: WasterBurrito
+  icon: {sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi, state: wasterBurrito}
+  category: construction-category-food
+  objectType: Item
+  canBuildInImpassable: true
+  hide: false
+
+- type: construction
+  id: CraftWasterBurrito_super
+  graph: WasterBurritoGraph_super
+  startNode: start
+  targetNode: WasterBurrito_super
+  icon: {sprite: _ft14/Objects/Consumable/Food/FoodStuffs.rsi, state: wasterBurritoSuper}
+  category: construction-category-food
+  objectType: Item
+  canBuildInImpassable: true
+  hide: false

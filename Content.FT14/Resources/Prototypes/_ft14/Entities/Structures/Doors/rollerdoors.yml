@@ -1,0 +1,30 @@
+- type: entity
+  parent: BaseMaterialDoor
+  id: N14DoorShutterFramedRoller
+  name: shutter
+  description: A lightweight airtight roller shutter door.
+  components:
+  - type: Door
+    bumpOpen: false
+    crushDamage:
+      types:
+        Blunt: 5
+    # #Cythisiax Edited - roller shutters used airlock sounds; the shutter set is already in the files
+    openSound:
+      path: /Audio/_ft14/Machines/doorshutter_open.ogg
+    closeSound:
+      path: /Audio/_ft14/Machines/doorshutter_close.ogg
+    denySound:
+      path: /Audio/Effects/metal_thud1.ogg
+  - type: Sprite
+    sprite: _ft14/Structures/Doors/RollerDoors/framedshutter.rsi
+    
+- type: entity
+  parent: BaseMaterialDoor
+  id: N14DoorShutterRoller
+  name: garage shutter
+  suffix: frameless
+  description: A lightweight airtight roller shutter door.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Doors/RollerDoors/garageshutter.rsi

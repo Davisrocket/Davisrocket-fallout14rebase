@@ -1,0 +1,322 @@
+# Super Mutant body parts.
+# Update sprite paths once .dmi sprites are converted to .rsi.
+
+- type: entity
+  id: MisfitsPartSuperMutant
+  parent: OrganBaseOrganic
+  name: "super mutant body part"
+  abstract: true
+  components:
+  - type: Damageable
+    damageModifierSet: SuperMutant
+  - type: F14LimbDamage # #Cythisiax Added - live: super mutant limbs take about twice what human ones do
+    severThreshold: 300
+    thresholds:
+      Healthy: 22
+      LightlyWounded: 45
+      SomewhatWounded: 90
+      ModeratelyWounded: 130
+      HeavilyWounded: 165
+      CriticallyWounded: 200
+  - type: StaticPrice
+    price: 0
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Fat
+        Quantity: 5
+      - ReagentId: Blood
+        Quantity: 15
+  # Limb gib thresholds tuned to account for double damage reduction:
+  # Both the body part and mob entity apply the SuperMutant 50% modifier,
+  # so the mob needs ~800 raw damage to crit. All limb types set to 400
+  # effective (800 raw) so limbs and body reach breaking point concurrently.
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTypeTrigger
+        damageType: Blunt
+        damage: 400
+      behaviors:
+      - !type:GibBehavior {}
+    - trigger: !type:DamageTypeTrigger
+        damageType: Slash
+        damage: 400
+      behaviors:
+      - !type:GibBehavior {}
+    - trigger: !type:DamageTypeTrigger
+        damageType: Piercing
+        damage: 500
+      behaviors:
+      - !type:GibBehavior {}
+    - trigger: !type:DamageTypeTrigger
+        damageType: Heat
+        damage: 400
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawnInContainer: true
+        spawn:
+          Ash:
+            min: 1
+            max: 1
+      - !type:BurnBodyBehavior { }
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MeatLaserImpact
+
+- type: entity
+  id: MisfitsTorsoSuperMutant
+  name: "super mutant torso"
+  parent: [MisfitsPartSuperMutant, OrganBaseTorsoSexed, OrganBaseTorso]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "torso_m"
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Fat
+        Quantity: 15
+      - ReagentId: Blood
+        Quantity: 30
+  - type: StaticPrice
+    price: 15
+  - type: Item
+    size: Large
+  # Doubled torso gib thresholds vs base human (400->800)
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTypeTrigger
+        damageType: Blunt
+        damage: 800
+      behaviors:
+      - !type:GibBehavior {}
+    - trigger: !type:DamageTypeTrigger
+        damageType: Slash
+        damage: 800
+      behaviors:
+      - !type:GibBehavior {}
+    - trigger: !type:DamageTypeTrigger
+        damageType: Piercing
+        damage: 1000
+      behaviors:
+      - !type:GibBehavior {}
+    - trigger: !type:DamageTypeTrigger
+        damageType: Heat
+        damage: 800
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawnInContainer: true
+        spawn:
+          Ash:
+            min: 1
+            max: 1
+      - !type:BurnBodyBehavior { }
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MeatLaserImpact
+
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: MisfitsHeadSuperMutant
+  name: "super mutant head"
+  parent: [MisfitsPartSuperMutant, OrganBaseHeadSexed, OrganBaseHead]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "head_m"
+  - type: Icon
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "head_m"
+  - type: Tag
+    tags:
+      - Head
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Fat
+        Quantity: 8
+      - ReagentId: Blood
+        Quantity: 15
+  - type: StaticPrice
+    price: 15
+  - type: Item
+    size: Normal
+
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: MisfitsLeftArmSuperMutant
+  name: "left super mutant arm"
+  parent: [MisfitsPartSuperMutant, OrganBaseArmLeft, BaseSlicingRefinableButchering]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "l_arm"
+  - type: StaticPrice
+    price: 10
+  - type: Item
+    size: Normal
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatSupermutant
+      amount: 1
+
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: MisfitsRightArmSuperMutant
+  name: "right super mutant arm"
+  parent: [MisfitsPartSuperMutant, OrganBaseArmRight, BaseSlicingRefinableButchering]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "r_arm"
+  - type: StaticPrice
+    price: 10
+  - type: Item
+    size: Normal
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatSupermutant
+      amount: 1
+
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: MisfitsLeftHandSuperMutant
+  name: "left super mutant hand"
+  parent: [MisfitsPartSuperMutant, OrganBaseHandLeft]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "l_hand"
+  - type: StaticPrice
+    price: 5
+  - type: Item
+    size: Small
+
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: MisfitsRightHandSuperMutant
+  name: "right super mutant hand"
+  parent: [MisfitsPartSuperMutant, OrganBaseHandRight]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "r_hand"
+  - type: StaticPrice
+    price: 5
+  - type: Item
+    size: Small
+
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: MisfitsLeftLegSuperMutant
+  name: "left super mutant leg"
+  parent: [MisfitsPartSuperMutant, OrganBaseLegLeft, BaseSlicingRefinableButchering]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "l_leg"
+  - type: StaticPrice
+    price: 10
+  - type: Item
+    size: Normal
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatSupermutant
+      amount: 2
+
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: MisfitsRightLegSuperMutant
+  name: "right super mutant leg"
+  parent: [MisfitsPartSuperMutant, OrganBaseLegRight, BaseSlicingRefinableButchering]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "r_leg"
+  - type: StaticPrice
+    price: 10
+  - type: Item
+    size: Normal
+  - type: ToolRefinable
+    refineResult:
+    - id: N14FoodMeatSupermutant
+      amount: 2
+
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: MisfitsLeftFootSuperMutant
+  name: "left super mutant foot"
+  parent: [MisfitsPartSuperMutant, OrganBaseFootLeft]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "l_foot"
+  - type: StaticPrice
+    price: 5
+  - type: Item
+    size: Small
+
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human
+- type: entity
+  id: MisfitsRightFootSuperMutant
+  name: "right super mutant foot"
+  parent: [MisfitsPartSuperMutant, OrganBaseFootRight]
+  components:
+  - type: Sprite
+    sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+    state: "r_foot"
+  - type: StaticPrice
+    price: 5
+  - type: Item
+    size: Small
+  - type: VisualOrgan
+    data:
+      sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Human

@@ -1,0 +1,54 @@
+- type: trait
+  id: MisfitsBloodyMess  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-MisfitsBloodyMess
+  description: trait-description-MisfitsBloodyMess
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: GibModifier
+      gibThresholdMultiplier: 0.5
+      # #Cythisiax Removed - 16a: severThresholdMultiplier: 0.5. Nubody limbs are not severed by damage.
+
+  cost: 6
+
+  category: Physical
+  requirements:
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - MisfitsAdamantiumSkeleton
+
+- type: trait
+  id: MisfitsAdamantiumSkeleton  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-MisfitsAdamantiumSkeleton
+  description: trait-description-MisfitsAdamantiumSkeleton
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: GibModifier
+      ungibbable: true
+
+  cost: -4
+  category: Physical
+  requirements:
+  - !type:CharacterTraitRequirement
+    inverted: true
+    traits:
+    - MisfitsBloodyMess
+
+# #Cythisiax Added - Pack Mule, an extra back slot for a second bag, needs 8 Strength
+- type: trait
+  id: MisfitsPackMule  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-MisfitsPackMule
+  description: trait-description-MisfitsPackMule
+  specials:
+  - !type:AddComponentSpecial
+    components:
+    - type: N14BosBackpackSlot
+    removeExisting: false
+  cost: -6
+  category: Physical
+  requirements:
+  - !type:CharacterSpecialRequirement
+    stat: Strength
+    min: 8

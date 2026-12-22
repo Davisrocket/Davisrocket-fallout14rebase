@@ -1,0 +1,23 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Catalog/Fills/Backpacks/StarterGear/duffelbag.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: ClothingBackpackDuffel
+  id: ClothingBackpackDuffelFilled
+
+# #Cythisiax Added - rest of this file, promoted once its references were live
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: ClothingBackpackDuffelScience
+  id: ClothingBackpackDuffelScienceFilled
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: ClothingBackpackDuffelRobotics
+  id: ClothingBackpackDuffelRoboticsFilled
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: ClothingBackpackDuffelChemistry
+  id: ClothingBackpackDuffelChemistryFilled

@@ -1,0 +1,817 @@
+# #Cythisiax Edited - fork weather ported onto Wizden weather status effects (WeatherBase / WeatherStatusEffect).
+# Each weather is a status effect entity that the map weather pool or an admin puts on a map.
+# The fork's EE `weather` prototype ids are kept, so map pools only change their key type.
+# Fork-only settings go on WeatherSettings, the look blocks on ParticulateLook / HailLook / SandstormLook,
+# puddle fields on WeatherPuddle, rain and snow looks on RainfallLook / SnowfallLook.
+# Weathers with one of the look components are drawn by the client WeatherLookOverlay (shader), not the scrolling sprite.
+# The RainThunder sound collection is left out because its clips are not in the tree.
+
+# ---------- Ash and fallout ----------
+
+- type: entity
+  parent: WeatherBase
+  id: Ashfall
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: ashfall
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 0 # ash and sand storms are out of the random rotation
+    temperature: 330
+    visibilityClearRadius: 5
+    visibilityClearBuffer: 2
+    message: weather-ashfall
+  - type: ParticulateLook
+    motes: false
+    density: 0.5
+    size: 1.0
+    fallSpeed: 0.8
+    wind: 0.7
+    gust: 0.8
+    swirl: 0.3
+    haze: 0.35
+    glow: 0.4
+    flicker: 0.6
+    embers: 0.06
+    billow: 0.25
+    particleColor: "#8A8A8A"
+    glowColor: "#FF7A2A"
+    hazeColor: "#3C3C3C"
+    emberColor: "#FF7A2A"
+
+- type: entity
+  parent: WeatherBase
+  id: AshfallLight
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: ashfall_light
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 320
+    message: weather-ashfall-light
+  - type: ParticulateLook
+    motes: false
+    density: 0.22
+    size: 0.85
+    fallSpeed: 0.6
+    wind: 0.5
+    gust: 0.5
+    swirl: 0.3
+    haze: 0.15
+    glow: 0.0
+    flicker: 0.4
+    particleColor: "#A8A8A8"
+    glowColor: "#FF7A2A"
+    hazeColor: "#505050"
+
+- type: entity
+  parent: WeatherBase
+  id: AshfallHeavy
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: ashfall_heavy
+    sound:
+      path: /Audio/Effects/Weather/snowstorm.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 340
+    visibilityClearRadius: 8
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-ashfall-heavy
+  - type: ParticulateLook
+    motes: false
+    density: 0.85
+    size: 1.15
+    fallSpeed: 1.3
+    wind: 1.3
+    gust: 1.5
+    swirl: 0.2
+    haze: 0.6
+    glow: 0.8
+    flicker: 0.9
+    embers: 0.28
+    billow: 0.85
+    particleColor: "#5A5A5A"
+    glowColor: "#FF6A1A"
+    hazeColor: "#1E1C1B"
+    emberColor: "#FF7A2A"
+
+- type: entity
+  parent: WeatherBase
+  id: Fallout
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: fallout
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 1
+    temperature: 340
+    radioactive: true
+    showMessage: true
+    sender: weather-announcement
+    message: weather-fallout
+  - type: ParticulateLook
+    motes: false
+    density: 0.45
+    size: 1.0
+    fallSpeed: 0.9
+    wind: 0.9
+    gust: 1.2
+    swirl: 0.25
+    haze: 0.5
+    glow: 0.5
+    flicker: 0.6
+    particleColor: "#857963"
+    glowColor: "#B3CC40"
+    hazeColor: "#6B5C38"
+
+# ---------- Radioactive (Glowing Sea) ----------
+
+- type: soundCollection
+  id: NCRadioactiveParticles
+  files:
+  - /Audio/Effects/Weather/wind_2_1.ogg
+  - /Audio/Effects/Weather/wind_2_2.ogg
+  - /Audio/Effects/Weather/wind_3_1.ogg
+  - /Audio/Effects/Weather/wind_4_1.ogg
+  - /Audio/Effects/Weather/wind_4_2.ogg
+  - /Audio/Effects/Weather/wind_5_1.ogg
+
+- type: entity
+  parent: WeatherBase
+  id: NCRadioactiveParticles
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: fallout
+    sound:
+      collection: NCRadioactiveParticles
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 180
+    chance: 1
+    radioactive: true
+    radsPerSecond: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-radioactive-particles
+  - type: ParticulateLook
+    motes: true
+    density: 0.5
+    size: 1.0
+    fallSpeed: 0.12
+    wind: 1.1
+    gust: 0.9
+    swirl: 0.9
+    haze: 0.22
+    glow: 0.9
+    flicker: 0.8
+    particleColor: "#BFFFB3"
+    glowColor: "#33F24D"
+    hazeColor: "#1F7326"
+
+- type: entity
+  parent: WeatherBase
+  id: NCRadioactiveRain
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: rain
+      # Wizden's weather.rsi has no rain_radioactive state, so the rain sprite is tinted green instead.
+    color: "#A8E070"
+    sound:
+      path: /Audio/Effects/Weather/rain2.ogg
+      params:
+        loop: true
+        volume: -5
+  - type: WeatherSettings
+    duration: 180
+    chance: 1
+    radioactive: true
+    radsPerSecond: 0.75
+    snowAccumulation: -0.0025
+    showMessage: true
+    sender: weather-announcement
+    message: weather-radioactive-rain
+  # #Cythisiax Edited - rainfall look moved onto a component (was the EE weather prototype rainfall block)
+  - type: RainfallLook
+    density: 0.5
+    streakLength: 1.0
+    fallSpeed: 9
+    wind: 0.6
+    gust: 0.5
+    haze: 0.08
+    splash: 0.6
+    glow: 0.6
+    rainColor: "#A8E070"
+    hazeColor: "#3E5A34"
+
+- type: entity
+  parent: WeatherBase
+  id: NCRadioactiveStorm
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: storm
+      # Wizden's weather.rsi has no storm_radioactive state, so the storm sprite is tinted green instead.
+    color: "#A8E070"
+    sound:
+      path: /Audio/Effects/Weather/rain_heavy.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 180
+    chance: 1
+    radioactive: true
+    radsPerSecond: 1
+    snowAccumulation: -0.004
+    visibilityClearRadius: 8
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-radioactive-rain
+  # #Cythisiax Edited - rainfall look moved onto a component (was the EE weather prototype rainfall block)
+  - type: RainfallLook
+    density: 0.7
+    streakLength: 1.6
+    fallSpeed: 12
+    wind: 1.6
+    gust: 1.2
+    haze: 0.22
+    splash: 0.9
+    glow: 0.8
+    rainColor: "#A8E070"
+    hazeColor: "#3E5A34"
+    flashColor: "#D6F2B8"
+    lightning: 5
+
+# ---------- Hail and sand ----------
+
+- type: entity
+  parent: WeatherBase
+  id: Hail
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: hail
+    sound:
+      path: /Audio/Effects/Weather/rain.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 0 # excluded from random weather pool
+    temperature: 300
+    message: weather-hail
+  - type: HailLook
+    density: 0.55
+    stoneSize: 2.0
+    fallSpeed: 14
+    wind: 0.5
+    gust: 0.4
+    bounce: 0.7
+    haze: 0.12
+    flash: 0
+    stoneColor: "#CFE3F5"
+    hazeColor: "#8A97A3"
+
+- type: entity
+  parent: WeatherBase
+  id: Sandstorm
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: sandstorm
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 320
+    visibilityClearRadius: 8
+    visibilityClearBuffer: 2
+    message: weather-sandstorm
+  - type: SandstormLook
+    density: 0.5
+    grainSize: 1.0
+    wind: 2.5
+    gust: 1.5
+    haze: 0.45
+    wall: 0.0
+    sandColor: "#C79A5C"
+    hazeColor: "#80613D"
+
+- type: entity
+  parent: WeatherBase
+  id: SandstormHeavy
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: sandstorm_heavy
+    sound:
+      path: /Audio/Effects/Weather/snowstorm.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 0
+    temperature: 330
+    visibilityClearRadius: 6
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-sandstorm-heavy
+  - type: SandstormLook
+    density: 0.8
+    grainSize: 1.1
+    wind: 4.0
+    gust: 2.5
+    haze: 0.7
+    wall: 0.4
+    sandColor: "#BC8C50"
+    hazeColor: "#6E5030"
+
+- type: entity
+  parent: WeatherBase
+  id: SandstormHeavyExtreme
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: sandstorm_heavy
+    sound:
+      path: /Audio/_ft14/Weather/sandstorm_loop.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 600
+    chance: 0 # sand storms are out of the random rotation
+    temperature: 400
+    visibilityClearRadius: 5
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-sandstorm-extreme
+  - type: SandstormLook
+    density: 1.0
+    grainSize: 1.2
+    wind: 6.0
+    gust: 3.5
+    haze: 0.95
+    wall: 0.8
+    sandColor: "#B07A42"
+    hazeColor: "#5A3C22"
+
+# ---------- Rain ----------
+
+- type: entity
+  parent: WeatherBase
+  id: Rain
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: rain
+    sound:
+      collection: Rain
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 600
+    chance: 0 # replaced in the rotation by RainLight to RainThunderStorm, kept so saved maps still load
+    temperature: 300
+    snowAccumulation: -0.0025
+    message: weather-rain
+  - type: WeatherPuddle
+    # Puddles grow silently on open outdoor tiles near players only. Volume is capped below the 20 u
+    # overflow threshold so the fluid spreader never triggers and puddles stay out of interiors.
+    spawnPuddles: true
+    puddleReagent: Water
+    puddleAmountPerInterval: 3
+    puddleInterval: 30
+    puddleMaxVolume: 15
+    puddleViewportRadius: 15
+    puddleChance: 0.25
+    washBloodPuddles: true
+    puddleWashAmount: 2
+  # #Cythisiax Edited - rainfall look moved onto a component (was the EE weather prototype rainfall block)
+  - type: RainfallLook
+    density: 0.5
+    streakLength: 1.0
+    fallSpeed: 9
+    wind: 0.6
+    gust: 0.5
+    haze: 0.06
+    splash: 0.6
+
+- type: entity
+  parent: WeatherBase
+  id: RainLight
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: rain
+    sound:
+      path: /Audio/Effects/Weather/rain.ogg
+      params:
+        loop: true
+        volume: -9
+  - type: WeatherSettings
+    duration: 600
+    chance: 2
+    temperature: 295
+    snowAccumulation: -0.0012
+    message: weather-rain-light
+  # #Cythisiax Edited - rainfall look moved onto a component (was the EE weather prototype rainfall block)
+  - type: RainfallLook
+    density: 0.28
+    streakLength: 0.6
+    fallSpeed: 8
+    wind: 0.3
+    gust: 0.3
+    haze: 0
+    splash: 0.35
+
+- type: entity
+  parent: WeatherBase
+  id: RainMedium
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: rain
+    sound:
+      collection: Rain
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 600
+    chance: 2
+    temperature: 290
+    snowAccumulation: -0.0025
+    message: weather-rain-medium
+  # #Cythisiax Edited - rainfall look moved onto a component (was the EE weather prototype rainfall block)
+  - type: RainfallLook
+    density: 0.5
+    streakLength: 1.0
+    fallSpeed: 9
+    wind: 0.6
+    gust: 0.5
+    haze: 0.06
+    splash: 0.6
+
+- type: entity
+  parent: WeatherBase
+  id: RainHeavy
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: storm
+    sound:
+      path: /Audio/Effects/Weather/rain_heavy.ogg
+      params:
+        loop: true
+        volume: -5
+  - type: WeatherSettings
+    duration: 600
+    chance: 1
+    temperature: 285
+    snowAccumulation: -0.004
+    visibilityClearRadius: 7
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-rain-heavy
+  # #Cythisiax Edited - rainfall look moved onto a component (was the EE weather prototype rainfall block)
+  - type: RainfallLook
+    density: 0.75
+    streakLength: 1.5
+    fallSpeed: 11
+    wind: 1.2
+    gust: 0.9
+    haze: 0.18
+    splash: 0.95
+
+- type: entity
+  parent: WeatherBase
+  id: RainHeavyExtreme
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: storm
+    sound:
+      path: /Audio/Effects/Weather/rain_heavy.ogg
+      params:
+        loop: true
+        volume: -1
+  - type: WeatherSettings
+    duration: 600
+    chance: 0 # admin only, same as extreme snow
+    temperature: 280
+    snowAccumulation: -0.006
+    visibilityClearRadius: 5
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-rain-extreme
+  # #Cythisiax Edited - rainfall look moved onto a component (was the EE weather prototype rainfall block)
+  - type: RainfallLook
+    density: 0.95
+    streakLength: 2.2
+    fallSpeed: 14
+    wind: 3.0
+    gust: 2.0
+    haze: 0.45
+    splash: 1.3
+
+- type: entity
+  parent: WeatherBase
+  id: RainThunderStorm
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: storm
+    sound:
+      path: /Audio/Effects/Weather/rain_heavy.ogg
+      params:
+        loop: true
+        volume: -4
+  - type: WeatherSettings
+    duration: 600
+    chance: 1
+    temperature: 288
+    snowAccumulation: -0.004
+    visibilityClearRadius: 8
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-rain-thunderstorm
+  # #Cythisiax Edited - rainfall look moved onto a component (was the EE weather prototype rainfall block)
+  - type: RainfallLook
+    density: 0.7
+    streakLength: 1.6
+    fallSpeed: 12
+    wind: 1.6
+    gust: 1.2
+    haze: 0.22
+    splash: 0.9
+    rainColor: "#B4C0D4"
+    hazeColor: "#4A5262"
+    lightning: 5
+    # thunder: RainThunder sound collection is left out, its clips are not in the tree yet
+
+- type: entity
+  parent: WeatherBase
+  id: Storm
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: storm
+    sound:
+      path: /Audio/Effects/Weather/rain_heavy.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 600
+    chance: 0 # replaced in the rotation by RainThunderStorm, kept so saved maps still load
+    temperature: 310
+    snowAccumulation: -0.004
+    showMessage: true
+    sender: weather-announcement
+    message: weather-storm
+  # #Cythisiax Edited - rainfall look moved onto a component (was the EE weather prototype rainfall block)
+  - type: RainfallLook
+    density: 0.7
+    streakLength: 1.6
+    fallSpeed: 12
+    wind: 1.6
+    gust: 1.2
+    haze: 0.22
+    splash: 0.9
+    lightning: 4
+    # thunder: RainThunder sound collection is left out, its clips are not in the tree yet
+
+# ---------- Snow (Wendover only) ----------
+
+- type: entity
+  parent: WeatherBase
+  id: SnowfallLight
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: snowfall_light
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 8 # common snow on Wendover, weighted high so the rare snow stays rare
+    temperature: 280
+    allowedMaps: [ Wendover ]
+    snowAccumulation: 0.00067
+    message: weather-snowfall-light
+  # #Cythisiax Edited - snowfall look moved onto a component (was the EE weather prototype snowfall block)
+  - type: SnowfallLook
+    density: 0.22
+    flakeSize: 0.8
+    fallSpeed: 0.9
+    wind: 0.15
+    gust: 0.25
+    sway: 1.4
+    haze: 0
+    landing: 0.35
+
+- type: entity
+  parent: WeatherBase
+  id: SnowfallMedium
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: snowfall_med
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 6 # snow rolls on Wendover
+    temperature: 270
+    allowedMaps: [ Wendover ]
+    snowAccumulation: 0.0014
+    message: weather-snowfall-medium
+  # #Cythisiax Edited - snowfall look moved onto a component (was the EE weather prototype snowfall block)
+  - type: SnowfallLook
+    density: 0.42
+    flakeSize: 1.0
+    fallSpeed: 1.3
+    wind: 0.4
+    gust: 0.7
+    sway: 1.0
+    haze: 0.06
+    landing: 0.7
+
+# Rare glowing green snow on Wendover, irradiates anyone caught outside
+- type: entity
+  parent: WeatherBase
+  id: SnowfallRadioactive
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: snowfall_med
+    sound:
+      path: /Audio/Effects/Weather/snowstorm_weak.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 180
+    chance: 1
+    temperature: 270
+    allowedMaps: [ Wendover ]
+    radioactive: true
+    radsPerSecond: 0.5
+    snowAccumulation: 0.0014
+    showMessage: true
+    sender: weather-announcement
+    message: weather-snowfall-radioactive
+  # #Cythisiax Edited - snowfall look moved onto a component (was the EE weather prototype snowfall block)
+  - type: SnowfallLook
+    density: 0.45
+    flakeSize: 1.0
+    fallSpeed: 1.1
+    wind: 0.35
+    gust: 0.6
+    sway: 1.1
+    haze: 0.1
+    landing: 0.8
+    flakeColor: "#B8FF8C"
+    hazeColor: "#9CC48A"
+    glow: 1
+
+- type: entity
+  parent: WeatherBase
+  id: SnowfallHeavy
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: snowfall_heavy
+    sound:
+      path: /Audio/Effects/Weather/snowstorm.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 500
+    chance: 0 # snow events are excluded from random weather pool
+    temperature: 260
+    allowedMaps: [ Wendover ]
+    snowAccumulation: 0.0029
+    visibilityClearRadius: 6
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-snowfall-heavy
+  # #Cythisiax Edited - snowfall look moved onto a component (was the EE weather prototype snowfall block)
+  - type: SnowfallLook
+    density: 0.68
+    flakeSize: 1.35
+    fallSpeed: 1.8
+    wind: 1.0
+    gust: 1.4
+    sway: 0.7
+    haze: 0.18
+    landing: 1.2
+
+- type: entity
+  parent: WeatherBase
+  id: SnowfallHeavyExtreme
+  components:
+  - type: WeatherStatusEffect
+    sprite:
+      sprite: /Textures/Effects/weather.rsi
+      state: snowfall_heavy
+    sound:
+      path: /Audio/Effects/Weather/snowstorm.ogg
+      params:
+        loop: true
+        volume: -6
+  - type: WeatherSettings
+    duration: 600
+    chance: 0 # admin-only, excluded from random weather pool
+    temperature: 2
+    snowAccumulation: 0.006
+    visibilityClearRadius: 5
+    visibilityClearBuffer: 2
+    showMessage: true
+    sender: weather-announcement
+    message: weather-snowfall-extreme
+  # #Cythisiax Edited - snowfall look moved onto a component (was the EE weather prototype snowfall block)
+  - type: SnowfallLook
+    density: 0.95
+    flakeSize: 1.6
+    fallSpeed: 2.6
+    wind: 3.2
+    gust: 2.2
+    sway: 0.35
+    haze: 0.55
+    landing: 1.8

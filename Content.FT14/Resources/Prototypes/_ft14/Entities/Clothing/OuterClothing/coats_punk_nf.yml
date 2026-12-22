@@ -1,0 +1,43 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_NF/Entities/Clothing/OuterClothing/coats_punk.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# Acid raincoat
+- type: entity
+  parent: ClothingOuterStorageToggleableBase
+  id: ClothingOuterCoatAcidRaincoat
+  name: acid raincoat
+  description: Mostly transparent raincoat made out of acid resistant polymers. Please, for the love of Space God, do wear undergarments.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Coats/acid_raincoat_nf.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Coats/acid_raincoat_nf.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Caustic: 0.4
+  - type: ToggleableClothing
+    clothingPrototype: ClothingHeadHatHoodAcidRaincoat
+
+- type: entity
+  parent: ClothingOuterCoatAcidRaincoat
+  id: ClothingOuterCoatAcidRaincoatYellow
+  name: yellow acid raincoat
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Coats/acid_raincoat_yellow_nf.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Coats/acid_raincoat_yellow_nf.rsi
+  - type: ToggleableClothing
+    clothingPrototype: ClothingHeadHatHoodAcidRaincoatGreen
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatJacketLettermanBrown
+  name: brown letterman jacket
+  description: Where is your lacrosse stick?
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Coats/jacket_letterman_brown_nf.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Coats/jacket_letterman_brown_nf.rsi

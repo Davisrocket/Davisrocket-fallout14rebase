@@ -1,0 +1,262 @@
+# #Cythisiax Added - Town rep proposal, recipes for the town sewing bench. Everything is made from cloth.
+# Costs sit above what each piece cuts back down into, so it never makes free cloth
+
+- type: latheCategory
+  id: MisfitsTailoring
+  name: lathe-category-misfits-tailoring
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitSuitAristocratic
+  result: ClothingUniformJumpsuitSuitAristocratic
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitSuitAristocraticTuxedo
+  result: ClothingUniformJumpsuitSuitAristocraticTuxedo
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitSuitRegal
+  result: ClothingUniformJumpsuitSuitRegal
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitSuitStriped
+  result: ClothingUniformJumpsuitSuitStriped
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitSuitVictorianVest
+  result: ClothingUniformJumpsuitSuitVictorianVest
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitSuitVictorianRedVest
+  result: ClothingUniformJumpsuitSuitVictorianRedVest
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitSuitBlueBlazer
+  result: ClothingUniformJumpsuitSuitBlueBlazer
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitSuitRolledSleeves
+  result: ClothingUniformJumpsuitSuitRolledSleeves
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtSuitBlueBlazer
+  result: ClothingUniformJumpskirtSuitBlueBlazer
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressEvening
+  result: ClothingUniformJumpskirtDressEvening
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressVictorianBlack
+  result: ClothingUniformJumpskirtDressVictorianBlack
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressVictorianRed
+  result: ClothingUniformJumpskirtDressVictorianRed
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressLacyGown
+  result: ClothingUniformJumpskirtDressLacyGown
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressFormalRed
+  result: ClothingUniformJumpskirtDressFormalRed
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressBlackAndGold
+  result: ClothingUniformJumpskirtDressBlackAndGold
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressTea
+  result: ClothingUniformJumpskirtDressTea
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressLong
+  result: ClothingUniformJumpskirtDressLong
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressSundress
+  result: ClothingUniformJumpskirtDressSundress
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitManagerSuit
+  result: N14ClothingUniformJumpsuitManagerSuit
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpsuitBlueSuit
+  result: N14ClothingUniformJumpsuitBlueSuit
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressBlack
+  result: N14ClothingUniformJumpskirtDressBlack
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewUniformJumpskirtDressBlue
+  result: N14ClothingUniformJumpskirtDressBlue
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 400
+
+- type: latheRecipe
+  id: MisfitsSewOuterSuitJacket
+  result: ClothingOuterSuitJacket
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 500
+
+- type: latheRecipe
+  id: MisfitsSewOuterCoatVictorian
+  result: ClothingOuterCoatVictorian
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 500
+
+- type: latheRecipe
+  id: MisfitsSewOuterCoatVictorianRed
+  result: ClothingOuterCoatVictorianRed
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 500
+
+- type: latheRecipe
+  id: MisfitsSewOuterVest
+  result: ClothingOuterVest
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 500
+
+- type: latheRecipe
+  id: MisfitsSewOuterTownCoat
+  result: N14ClothingOuterTownCoat
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 500
+
+- type: latheRecipe
+  id: MisfitsSewOuterCoatDuster
+  result: N14ClothingOuterCoatDuster
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 500
+
+- type: latheRecipe
+  id: MisfitsSewHeadHatTophat
+  result: ClothingHeadHatTophat
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 200
+
+- type: latheRecipe
+  id: MisfitsSewHeadHatBowlerHat
+  result: ClothingHeadHatBowlerHat
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 200
+
+- type: latheRecipe
+  id: MisfitsSewHeadHatFedoraBrown
+  result: ClothingHeadHatFedoraBrown
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 200
+
+- type: latheRecipe
+  id: MisfitsSewHeadHatFedoraGrey
+  result: ClothingHeadHatFedoraGrey
+  category: MisfitsTailoring
+  completetime: 5
+  materials:
+    Cloth: 200

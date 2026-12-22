@@ -1,0 +1,195 @@
+- type: entity
+  parent: BaseTree
+  id: BasePrayerTree
+  abstract: true
+  components:
+  - type: Prayable
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 10000
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          path: /Audio/Effects/tree_fell.ogg
+          params:
+            volume: 5
+            variation: 0.05
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          N14FloraLogTimber:
+            min: 2
+            max: 8
+          HeadSkeleton:
+            min: 1
+            max: 1
+          MaterialBones1:
+            min: 3
+            max: 10
+
+
+- type: entity
+  parent: BasePrayerTree
+  id: TreeOfMars
+  name: Tree of Mars
+  description: The leaves whisper of past deeds and glories.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Decoration/Flora/mutant_trees.rsi
+    state: tree-of-mars
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.9,-0.8,0.9,0.4"
+        density: 1000
+        layer:
+        - WallLayer
+  - type: PointLight
+    color: "#fadcc0"
+    radius: 5
+    power: 4
+
+- type: entity
+  parent: BasePrayerTree
+  id: TribalTree
+  name: Tree of Life
+  description: The glowing strands sway gently in the still air.
+  components:
+  - type: Sprite
+    sprite: _ft14/Structures/Decoration/Flora/tribal_tree_large.rsi
+    state: tribal-tree-large
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.66,-0.87,0.66,0.27"
+        density: 1000
+        layer:
+        - WallLayer
+  - type: PointLight   # #Misfits Tweak - subtle cyan ambient glow, matching Bwonsamdi's non-shadowed aura.
+    color: "#a8f6ff"
+    radius: 5
+    energy: 1.5
+    castShadows: false
+    # #Misfits Add - restores living players who remain close to the Tree of Life.
+  - type: TreeOfLifeHealing
+    range: 8
+    healingCooldown: 3
+    healing:
+      types:
+        Heat: -1
+        Shock: -1
+        Caustic: -1
+    # #Misfits Add - warns the Tribe when a stranger reaches the sacred roots.
+        Blunt: -0.33
+        Slash: -0.33
+        Piercing: -0.33
+  - type: TreeOfLifeWatch
+    range: 4
+    entryCooldown: 60
+  - type: TreeOfLifeRites
+    # #Cythisiax Added - a Shaman asks the tree what it wants, the tribe brings it to the roots and gets paid back
+  - type: TreeOfLifeOfferings
+    requests:
+    - name: tree-of-life-wants-gecko-hides
+      accepts: [N14MaterialHideGecko]
+      count: 3
+      rewards: [TreeOfLifeHealingRoot, TreeOfLifeHealingRoot]
+    - name: tree-of-life-wants-brahmin-hides
+      accepts: [BrahminHide]
+      count: 3
+      rewards: [MisfitsHealingSalve5, TreeOfLifeHealingRoot]
+    - name: tree-of-life-wants-yaoguai-hide
+      accepts: [N14MaterialYaoguaiHide]
+      count: 1
+      rewards: [TreeOfLifeWillowSapBottle, TreeOfLifeHealingRoot]
+    - name: tree-of-life-wants-nightstalker-pelt
+      accepts: [N14MaterialNightstalkerPelt]
+      count: 1
+      rewards: [TreeOfLifeWillowSapBottle]
+    - name: tree-of-life-wants-trophies
+      accepts: [TribalHuntTrophy]
+      count: 3
+      rewards: [TreeOfLifeHealingRoot, TreeOfLifeHealingRoot, TreeOfLifeHealingRoot]
+      # #Cythisiax Added - offerings that want one specific kind of trophy and pay better than the generic ones
+    - name: tree-of-life-wants-radscorpion-stingers
+      accepts: [TribalHuntTrophyRadscorpion]
+      count: 2
+      rewards: [TreeOfLifeHealingRoot, TreeOfLifeHealingRoot, TreeOfLifeHealingRoot, TreeOfLifeHealingRoot]
+    - name: tree-of-life-wants-yaoguai-fang
+      accepts: [TribalHuntTrophyYaoguai]
+      count: 1
+      rewards: [TreeOfLifeWillowSapBottle, TreeOfLifeHealingRoot, TreeOfLifeHealingRoot]
+    - name: tree-of-life-wants-nightstalker-fangs
+      accepts: [TribalHuntTrophyNightstalker]
+      count: 2
+      rewards: [TreeOfLifeWillowSapBottle, TreeOfLifeWillowSapBottle, TreeOfLifeHealingRoot]
+    - name: tree-of-life-wants-deathclaw-talon
+      accepts: [TribalHuntTrophyDeathclaw]
+      count: 1
+      rewards: [TreeOfLifeWillowSapBottle, TreeOfLifeWillowSapBottle, TreeOfLifeHealingRoot, TreeOfLifeHealingRoot, TreeOfLifeHealingRoot, TreeOfLifeHealingRoot]
+    - name: tree-of-life-wants-mirelurk-claws
+      accepts: [N14FoodMeatMirelurkClaw, MeatMirelurkClaw]
+      count: 2
+      rewards: [N14FloraWildMutfruitClippingSeed, N14FloraWildBrocFlowerClippingSeed]
+    - name: tree-of-life-wants-broc
+      accepts: [BrocFlower]
+      count: 5
+      rewards: [TreeOfLifeHealingRoot, TreeOfLifeHealingRoot]
+    - name: tree-of-life-wants-xander
+      accepts: [XanderRoot]
+      count: 5
+      rewards: [N14HealingPowder, N14HealingPowder]
+    - name: tree-of-life-wants-mutfruit
+      accepts: [Mutfruit]
+      count: 4
+      rewards: [N14FloraWildBrocFlowerClippingSeed, TreeOfLifeHealingRoot]
+    - name: tree-of-life-wants-legendary-leather
+      accepts: [TribalLegendaryLeather]
+      count: 1
+      rewards: [TreeOfLifeWillowSapBottle, TreeOfLifeWillowSapBottle, TreeOfLifeHealingRoot, TreeOfLifeHealingRoot]
+    # #Cythisiax Added - admin only role, an admin can become this tree and use its spirit powers
+  - type: TreeOfLifeSpirit
+    blessHealing:
+      types:
+        Blunt: -8.33
+        Slash: -8.33
+        Piercing: -8.33
+        Heat: -6.25
+        Shock: -6.25
+        Cold: -6.25
+        Caustic: -6.25
+  - type: Eye
+    # #Cythisiax Added - the tree needs every language so it can understand and talk to anyone, same as ghosts
+  - type: LanguageSpeaker
+  - type: UniversalLanguageSpeaker
+    # #Misfits Add - permanent Tribe message relay, matching campfire access/cooldown.
+  - type: SmokeSignal
+    cooldown: 600
+    maxMessageLength: 128
+    targetDepartment: Tribe
+    nearbyRange: 0
+    openOnActivate: false
+    verb: willower-tree-announce-verb
+    broadcastMessage: willower-tree-announcement
+    cooldownMessage: willower-tree-announcement-cooldown
+  - type: UserInterface
+    interfaces:
+      enum.SmokeSignalUiKey.Key:
+        type: SmokeSignalBoundUserInterface
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
+      enum.TreeOfLifeRitesUiKey.Key:
+        type: TreeOfLifeRitesBoundUserInterface
+    # #Misfits Add - Willower leadership pendant-tracking TacMap.
+  - type: WastelandMap
+    mapTitle: Willowers Tree of Life
+    tacticalFeed: Tribe
+    activatorJobs: [SuperElder, TribalElder, TribalGreatShaman]     # #Cythisiax Changed - the Great Shaman can open the tree map too
+  - type: ActivatableUI
+    inHandsOnly: false
+    singleUser: true
+    key: enum.WastelandMapUiKey.Key

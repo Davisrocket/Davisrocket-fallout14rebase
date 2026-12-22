@@ -1,0 +1,821 @@
+#MARK: Healing
+- type: reagent
+  id: Stimpak #used in regular stimpacks
+  #Misfits Change /Fix:/ aligned metabolism effects list items under the same sequence.
+  name: reagent-name-stimpak
+  group: Chems
+  desc: reagent-desc-stimpak
+  physicalDesc: reagent-physical-desc-soothing
+  color: "#934435"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 1.0
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: StimpakAmbient
+        cooldown: 45
+        messageKeys:
+        - stimpak-1
+        - stimpak-2
+        - stimpak-3
+        - stimpak-4
+        - stimpak-5
+        - stimpak-6
+        - stimpak-7
+      - !type:HealthChange
+        damage:
+          types:
+            Heat: -2.25
+            Shock: -2.25
+            Cold: -2.25
+            Caustic: -2.25
+            Blunt: -3.0
+            Slash: -3.0
+            Piercing: -3.0
+            Asphyxiation: -1.5
+            Bloodloss: -1.5
+      - !type:ModifyBleed
+        amount: -2
+      - !type:Vomit
+        conditions:
+        - !type:ReagentCondition
+          reagent: Stimpak
+          min: 30
+
+- type: reagent
+  id: DirtyStimpak
+  name: reagent-name-dirty-stimpak
+  group: Chems
+  desc: reagent-desc-dirty-stimpak
+  physicalDesc: reagent-physical-desc-soothing
+  color: "#934435"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: DirtyStimpakAmbient
+        cooldown: 45
+        messageKeys:
+        - dirty-stimpak-1
+        - dirty-stimpak-2
+        - dirty-stimpak-3
+        - dirty-stimpak-4
+        - dirty-stimpak-5
+        - dirty-stimpak-6
+        - dirty-stimpak-7
+      - !type:GenericStatusEffect # Misfits Add: mark entity as having an active recovery drug — enables 2s crit stand-up
+        key: RecoveryDrugActive
+        component: RecoveryDrugActiveComponent
+        type: Add
+        time: 3
+      - !type:HealthChange
+        damage:
+          types:
+            Radiation: 0.25
+            Poison: 0.25
+            Heat: -0.5
+            Shock: -0.5
+            Cold: -0.5
+            Caustic: -0.5
+            Blunt: -0.67
+            Slash: -0.67
+            Piercing: -0.67
+            Asphyxiation: -1.0
+            Bloodloss: -1.0
+      - !type:ModifyBleed
+        amount: -1
+      - !type:HealthChange # to prevent doping
+        conditions:
+        - !type:ReagentCondition
+          reagent: DirtyStimpak
+          min: 30
+        damage:
+          types:
+            Poison: 0.75
+            Heat: -0.25
+            Shock: -0.25
+            Cold: -0.25
+            Caustic: -0.25
+            Blunt: -0.33
+            Slash: -0.33
+            Piercing: -0.33
+            Asphyxiation: -0.5
+            Bloodloss: -0.5
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: DirtyStimpak
+          min: 50
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        damage:
+          types:
+            Poison: 1
+
+- type: reagent
+  id: HealingPowder
+  name: reagent-name-healing-powder
+  group: Chems
+  desc: reagent-desc-healing-powder
+  physicalDesc: reagent-physical-desc-soothing
+  color: "#00e5ff"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.1 # Slow
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: HealingPowderAmbient
+        cooldown: 150 # Misfits Tweak: raised from 55 — was flooding chat when multiple doses stacked
+        messageKeys:
+        - healing-powder-1
+        - healing-powder-2
+        - healing-powder-3
+        - healing-powder-4
+        - healing-powder-5
+        - healing-powder-6
+        - healing-powder-7
+      - !type:GenericStatusEffect
+        key: HealingPowderHaze
+        component: HealingPowderHaze
+        type: Add
+        time: 14
+      - !type:HealthChange
+        damage: # Healing Powder is quite cheap to produce, and thus should not be as effective as it was, especially with more alternatives now in the game.
+          types:
+            Heat: -0.25
+            Shock: -0.25
+            Cold: -0.25
+            Caustic: -0.25
+            Blunt: -0.58
+            Slash: -0.58
+            Piercing: -0.58
+      - !type:ModifyBleed
+        amount: -0.5
+      - !type:Vomit
+        conditions:
+        - !type:ReagentCondition
+          reagent: HealingPowder
+          min: 30
+      - !type:SuppressChronicPainReagent
+        SuppressionTime: 180
+
+# Strong overtime healing
+- type: reagent
+  id: TraumaPowder
+  name: reagent-name-trauma-powder
+  group: Medicine
+  desc: reagent-desc-trauma-powder
+  physicalDesc: reagent-physical-desc-exotic-smelling
+  flavor: lostfriendship
+  color: "#990000"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.1
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: TraumaPowderAmbient
+        cooldown: 55
+        messageKeys:
+        - trauma-powder-1
+        - trauma-powder-2
+        - trauma-powder-3
+        - trauma-powder-4
+        - trauma-powder-5
+        - trauma-powder-6
+        - trauma-powder-7
+      - !type:HealthChange
+        damage: # Trauma powder is a 2x2, and can only have 5u, non grindable, non dissolvable. it can be quite good.
+          types:
+            Poison: -2
+            Radiation: -1.5
+            Heat: -2.25
+            Shock: -2.25
+            Cold: -2.25
+            Caustic: -2.25
+            Blunt: -3.0
+            Slash: -3.0
+            Piercing: -3.0
+            Asphyxiation: -6.0
+            Bloodloss: -6.0
+      - !type:ModifyBleed
+        amount: -2.5
+      - !type:SuppressChronicPainReagent
+        SuppressionTime: 3600
+
+# Poison
+- type: reagent
+  id: AntidoteWeak
+  name: reagent-name-antidote-mixture
+  group: Chems
+  desc: reagent-desc-antidote-mixture
+  physicalDesc: reagent-physical-desc-soothing
+  color: "#982d1e"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Slow
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: AntidoteWeakAmbient
+        cooldown: 50
+        messageKeys:
+        - antidote-mixture-1
+        - antidote-mixture-2
+        - antidote-mixture-3
+        - antidote-mixture-4
+        - antidote-mixture-5
+        - antidote-mixture-6
+        - antidote-mixture-7
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: -1 # Misfits Change - the basic Antidote Mix heals poison only now.
+      - !type:Vomit
+        probability: 0.01 # TODO: rework antidotes to heal rad/poison by vomitting
+
+- type: reagent
+  id: Antidote
+  name: reagent-name-antidote
+  group: Chems
+  desc: reagent-desc-antidote
+  physicalDesc: reagent-physical-desc-soothing
+  color: "#D41244"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Slow
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: AntidoteAmbient
+        cooldown: 40
+        messageKeys:
+        - antidote-1
+        - antidote-2
+        - antidote-3
+        - antidote-4
+        - antidote-5
+        - antidote-6
+        - antidote-7
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: -2 # Misfits Change - refined Antidote now heals poison more efficiently while also healing some rads.
+            Radiation: -0.5
+
+
+- type: reagent
+  id: SuperStimpak #used in super stimpacks
+  name: reagent-name-super-stimpak
+  group: Chems
+  desc: reagent-desc-super-stimpak
+  physicalDesc: reagent-physical-desc-gleaming
+  color: "#ff113a"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: SuperStimpakAmbient
+        cooldown: 40
+        messageKeys:
+        - super-stimpak-1
+        - super-stimpak-2
+        - super-stimpak-3
+        - super-stimpak-4
+        - super-stimpak-5
+        - super-stimpak-6
+        - super-stimpak-7
+      - !type:HealthChange
+        damage:
+          types:
+            Heat: -2.25
+            Shock: -2.25
+            Cold: -2.25
+            Caustic: -2.25
+            Blunt: -3.0
+            Slash: -3.0
+            Piercing: -3.0
+            Asphyxiation: -2.25
+            Bloodloss: -2.25
+      - !type:ModifyBleed
+        amount: -3
+      - !type:HealthChange # Taking 2 is more or less a guaranteed death
+        conditions:
+        - !type:ReagentCondition
+          reagent: SuperStimpak
+          min: 30
+        - !type:MobStateCondition
+                                  #Misfits Tweak: OD can push to crit but never kill
+        damage:
+          types:
+            Poison: 5
+            Cellular: 0.75 # permanent damage, be glad you aint dead
+            Heat: -0.38
+            Shock: -0.38
+            Cold: -0.38
+            Caustic: -0.38
+            Blunt: -0.5
+            Slash: -0.5
+            Piercing: -0.5
+            Asphyxiation: -0.75
+            Bloodloss: -0.75
+      - !type:MovementSpeedModifier
+        walkSpeedModifier: 0.50
+        sprintSpeedModifier: 0.50
+        conditions:
+        - !type:ReagentCondition
+          reagent: SuperStimpak
+          min: 30
+      # !type:Drunk — #Misfits Tweak: Removed. TryAddTime stacks per tick → multi-minute overlay on OD.
+      # MovespeedModifier above already communicates the OD state visually.
+      # conditions:
+      # - !type:ReagentThreshold
+      #   min: 30
+
+# Radiation
+- type: reagent
+  id: RadAway
+  name: reagent-name-radaway
+  group: Chems
+  desc: reagent-desc-radaway
+  physicalDesc: reagent-physical-desc-oily
+  color: "#ff9000"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: RadAwayAmbient
+        cooldown: 50
+        messageKeys:
+        - radaway-1
+        - radaway-2
+        - radaway-3
+        - radaway-4
+        - radaway-5
+        - radaway-6
+        - radaway-7
+      - !type:HealthChange
+        damage:
+          types:
+            Radiation: -2
+      - !type:ModifyFeralization # Misfits Add
+        delta: -1
+
+- type: reagent
+  id: RadAwayDiluted
+  name: reagent-name-diluted-radaway
+  group: Chems
+  desc: reagent-desc-diluted-radaway
+  physicalDesc: reagent-physical-desc-oily
+  color: "#ffbb60"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: RadAwayDilutedAmbient
+        cooldown: 55
+        messageKeys:
+        - radaway-diluted-1
+        - radaway-diluted-2
+        - radaway-diluted-3
+        - radaway-diluted-4
+        - radaway-diluted-5
+        - radaway-diluted-6
+        - radaway-diluted-7
+      - !type:HealthChange
+        damage:
+          types:
+            Radiation: -1
+      - !type:ModifyFeralization # Misfits Add
+        delta: -0.5
+
+- type: reagent
+  id: CleansingPowder
+  name: reagent-name-cleansing-powder
+  group: Chems
+  desc: reagent-desc-cleansing-powder
+  physicalDesc: reagent-physical-desc-scouring
+  color: "#163018"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.1 # Effectively once every 10 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: CleansingPowderAmbient
+        cooldown: 25
+        messageKeys:
+        - cleansing-powder-1
+        - cleansing-powder-2
+        - cleansing-powder-3
+        - cleansing-powder-4
+        - cleansing-powder-5
+        - cleansing-powder-6
+        - cleansing-powder-7
+      - !type:HealthChange
+        damage:
+          types:
+            Radiation: -0.5
+      - !type:ModifyFeralization # Misfits Add - Cleansing powder is bargain bin anti-rad, it can only buy you time
+        delta: -0.3
+        minimumThreshold: 80
+      - !type:GenericStatusEffect
+        key: Drowsiness
+        component: Drowsiness
+        time: 2
+        type: Add
+
+- type: reagent
+  id: RadX
+  name: reagent-name-rad-x # Should provide a radiation resistance instead of healing it
+  group: Chems
+  desc: reagent-desc-rad-x
+  physicalDesc: reagent-physical-desc-soapy
+  color: "#ba4900"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.1 # Effectively once every 10 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: RadXAmbient
+        cooldown: 55
+        messageKeys:
+        - radx-1
+        - radx-2
+        - radx-3
+        - radx-4
+        - radx-5
+        - radx-6
+        - radx-7
+      - !type:HealthChange
+        damage:
+          types:
+            Radiation: -1
+      - !type:ModifyFeralization # Misfits Add
+        delta: -0.2
+        minimumThreshold: 50
+
+# Other
+- type: reagent
+  id: Fixer
+  name: reagent-name-fixer
+  group: Chems
+  desc: reagent-desc-fixer
+  physicalDesc: reagent-physical-desc-volatile
+  color: "#612f9e"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.1 # Effectively once every 10 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: FixerAmbient
+        cooldown: 50
+        messageKeys:
+        - fixer-1
+        - fixer-2
+        - fixer-3
+        - fixer-4
+        - fixer-5
+        - fixer-6
+        - fixer-7
+      - !type:GenericStatusEffect # Remove this block when !type:CureAddiction is functional
+        key: Drunk
+        time: 6.0
+        type: Remove
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: -0.5
+      - !type:SuppressAddiction #Misfits Change
+        time: 30
+     # - !type:Drunk
+     # - !type:CureAddiction
+
+# - type: reagent
+#   id: Addictol
+#   name: TBD
+#   group: Medicine
+#   desc: TBD
+#   physicalDesc: reagent-physical-desc-soothing
+#   color: "#e8fffe"
+#   metabolisms:
+#     Medicine:
+#       effects:
+#       - !type:CureAddiction
+
+- type: reagent
+  id: SmellingSalts
+  name: reagent-name-smelling-salts
+  group: Chems
+  desc: reagent-desc-smelling-salts
+  physicalDesc: reagent-physical-desc-strong-smelling
+  color: "#e1f5f4"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Slow Acting
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: SmellingSaltsAmbient
+        cooldown: 25
+        messageKeys:
+        - smelling-salts-1
+        - smelling-salts-2
+        - smelling-salts-3
+        - smelling-salts-4
+        - smelling-salts-5
+        - smelling-salts-6
+        - smelling-salts-7
+      - !type:HealthChange # Base Airloss fixing
+        damage:
+          types:
+            Asphyxiation: -5
+            Cold: -2
+      - !type:HealthChange # Conditional Epinephrine-like bonus on unconscious
+        conditions:
+        - !type:MobStateCondition
+          mobstate: Critical
+        - !type:ReagentCondition
+          reagent: SmellingSalts
+          min: 0
+          max: 20
+        damage:
+          types:
+            Asphyxiation: -3
+            Poison: -0.5
+            Blunt: -0.17
+            Slash: -0.17
+            Piercing: -0.17
+            Heat: -0.12
+            Shock: -0.12
+            Cold: -0.12
+            Caustic: -0.12
+      - !type:HealthChange # 20u threshold
+        conditions:
+        - !type:ReagentCondition
+          reagent: SmellingSalts
+          min: 20
+        damage:
+          types:
+            Asphyxiation: 3
+            Poison: 1
+      - !type:GenericStatusEffect
+        key: Stun
+        time: 0.75
+        type: Remove
+      - !type:GenericStatusEffect
+        key: KnockedDown
+        time: 0.75
+        type: Remove
+      - !type:Jitter
+      - !type:Vomit
+        probability: 0.05
+
+- type: reagent
+  id: HealingPoultice
+  name: reagent-name-healing-poultice
+  group: Chems
+  desc: reagent-desc-healing-poultice
+  physicalDesc: reagent-physical-desc-soothing
+  color: "#24b530"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: HealingPoulticeAmbient
+        cooldown: 150 # Misfits Tweak: raised from 50 — was flooding chat when multiple doses stacked
+        messageKeys:
+        - healing-poultice-1
+        - healing-poultice-2
+        - healing-poultice-3
+        - healing-poultice-4
+        - healing-poultice-5
+        - healing-poultice-6
+        - healing-poultice-7
+      - !type:GenericStatusEffect # Misfits Add: mark entity as having an active recovery drug — enables 2s crit stand-up
+        key: RecoveryDrugActive
+        component: RecoveryDrugActiveComponent
+        type: Add
+        time: 3
+      - !type:HealthChange
+        damage:
+          types:
+            Heat: -1.12
+            Shock: -1.12
+            Cold: -1.12
+            Caustic: -1.12
+            Blunt: -1.5
+            Slash: -1.5
+            Piercing: -1.5
+            Asphyxiation: -0.5
+            Bloodloss: -0.5
+      - !type:ModifyBleed
+        amount: -2
+      # !type:Drunk — #Misfits Tweak: Removed. TryAddTime accumulates per metabolism tick, causing ~10 min overlay.
+      # HealingPoultice is a medicine not a drink; Jitter below already signals discomfort without screen distortion.
+      - !type:Jitter
+      - !type:Vomit
+        conditions:
+        - !type:ReagentCondition
+          reagent: HealingPoultice
+          min: 26
+      # #Misfits Add - OD threshold: drinking poultice in bulk causes poison damage
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: HealingPoultice
+          min: 30
+        - !type:MobStateCondition
+        damage:
+          types:
+            Poison: 1.5
+
+- type: reagent
+  id: Bitterdrink
+  name: reagent-name-bitterdrink
+  group: Chems
+  desc: reagent-desc-bitterdrink
+  physicalDesc: reagent-physical-desc-sticky
+  color: "#ba67f5"
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.2 # Effectively once every 5 seconds.
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: BitterdrinkAmbient
+        cooldown: 50
+        messageKeys:
+        - bitterdrink-1
+        - bitterdrink-2
+        - bitterdrink-3
+        - bitterdrink-4
+        - bitterdrink-5
+        - bitterdrink-6
+        - bitterdrink-7
+      - !type:HealthChange
+        damage:
+          types:
+            # #Cythisiax Changed - meets the old and buffed healing 59% of the way up, was 0.5 and 1 before, 1 and 1.5 buffed
+            Radiation: -0.8
+            Poison: -1.3
+      - !type:Emote
+        emote: Cough
+        showInChat: true
+        probability: 0.05
+      - !type:Vomit
+        probability: 0.05
+        conditions:
+        - !type:ReagentCondition
+          reagent: Bitterdrink
+          min: 25
+      - !type:ModifyFeralization
+        delta: -0.5
+        minimumThreshold: 80
+
+- type: reagent
+  id: UltraStimpak
+  name: reagent-name-ultra-stimpak
+  group: Chems
+  desc: reagent-desc-ultra-stimpak
+  physicalDesc: reagent-physical-desc-overpowering
+  color: "#934435"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: UltraStimpakAmbient
+        cooldown: 35
+        messageKeys:
+        - ultra-stimpak-1
+        - ultra-stimpak-2
+        - ultra-stimpak-3
+        - ultra-stimpak-4
+        - ultra-stimpak-5
+        - ultra-stimpak-6
+        - ultra-stimpak-7
+      - !type:GenericStatusEffect # Misfits Add: mark entity as having an active recovery drug — enables 2s crit stand-up
+        key: RecoveryDrugActive
+        component: RecoveryDrugActiveComponent
+        type: Add
+        time: 3
+      - !type:HealthChange
+        damage:
+          types:
+            Heat: -3.12
+            Shock: -3.12
+            Cold: -3.12
+            Caustic: -3.12
+            Blunt: -4.17
+            Slash: -4.17
+            Piercing: -4.17
+            Asphyxiation: -6.25
+            Bloodloss: -6.25
+            Poison: 0.38
+            Radiation: 0.38
+      - !type:ModifyBleed
+        amount: -4
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: UltraStimpak
+          min: 30
+        damage:
+          types:
+            Poison: 4.5
+            Cellular: 3 # Congratulations. Still revivable, but permanently fucked
+            Heat: -3.75
+            Shock: -3.75
+            Cold: -3.75
+            Caustic: -3.75
+            Blunt: -5.0
+            Slash: -5.0
+            Piercing: -5.0
+            Asphyxiation: -7.5
+            Bloodloss: -7.5
+      - !type:MovementSpeedModifier
+        walkSpeedModifier: 0.40
+        sprintSpeedModifier: 0.40
+        conditions:
+        - !type:ReagentCondition
+          reagent: UltraStimpak
+          min: 25
+      # !type:Drunk — #Misfits Tweak: Removed. Same TryAddTime stacking issue as HealingPoultice — OD duration causes indefinite overlay.
+      # MovespeedModifier above already signals the OD state.
+      # conditions:
+      # - !type:ReagentThreshold
+      #   min: 25
+
+- type: reagent
+  id: Epoetine
+  name: reagent-name-epoetine
+  desc: reagent-desc-epoetine
+  physicalDesc: reagent-physical-desc-refreshing
+  color: "#0041a8"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: EpoetineMisfitsAmbient
+        cooldown: 55
+        messageKeys:
+        - epoetine-1 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - epoetine-2 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - epoetine-3 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - epoetine-4 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - epoetine-5 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - epoetine-6 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - epoetine-7 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+      - !type:HealthChange
+        damage:
+          types:
+            Asphyxiation: -1
+            Bloodloss: -0.5
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Epoetine
+          min: 20
+        damage:
+          types:
+            Asphyxiation: 3
+            Cold: 1
+
+- type: reagent
+  id: BetaEpoetine
+  name: reagent-name-beta-epoetine
+  desc: reagent-desc-beta-epoetine
+  physicalDesc: reagent-physical-desc-tangy
+  color: "#4da0bd"
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:AmbientDrugFlavorText
+        cooldownId: BetaEpoetineMisfitsAmbient
+        cooldown: 55
+        messageKeys:
+        - beta-epoetine-1 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - beta-epoetine-2 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - beta-epoetine-3 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - beta-epoetine-4 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - beta-epoetine-5 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - beta-epoetine-6 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+        - beta-epoetine-7 # #Cythisiax Fixed - the fork FTL names this key without misfits-chem-
+      - !type:HealthChange
+        damage:
+          types:
+            Asphyxiation: -3.5
+            Bloodloss: -3
+      - !type:AdjustReagent
+        conditions:
+        - !type:ReagentCondition
+          reagent: HeartbreakerToxin
+          min: 1
+        reagent: HeartbreakerToxin
+        amount: -3
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: BetaEpoetine
+          min: 25
+        damage:
+          types:
+            Asphyxiation: 5
+            Cold: 3

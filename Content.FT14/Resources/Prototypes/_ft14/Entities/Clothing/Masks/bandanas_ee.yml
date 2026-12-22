@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/Masks/bandanas.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingMaskBandanaBase
+  id: ClothingMaskBandWhite
+  name: bandana
+  description: A bandana to make you look cool.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Bandanas/white.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Bandanas/white.rsi

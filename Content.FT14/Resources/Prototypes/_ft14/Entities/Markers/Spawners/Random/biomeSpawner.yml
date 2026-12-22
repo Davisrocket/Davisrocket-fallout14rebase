@@ -1,0 +1,27 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Markers/Spawners/Random/biomeSpawner.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14BaseBiomeSpawner
+  id: NCBiomeSpawnerFloraConcrete
+  name: flora random spawn
+  suffix: Flora, Concrete
+  components:
+  - type: Sprite
+    layers:
+      - state: waste
+      - state: frame
+  - type: CP14BiomeSpawner
+    biome: NCFloraConcrete
+
+- type: entity
+  parent: NCBiomeSpawnerFloraConcrete
+  id: NCBiomeSpawnerFloraWasteland
+  suffix: Flora, Wasteland
+  components:
+  - type: Sprite
+    layers:
+      - state: waste
+      - state: frame
+  - type: CP14BiomeSpawner
+    biome: NCFloraWasteland

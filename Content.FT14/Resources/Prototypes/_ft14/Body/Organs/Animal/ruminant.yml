@@ -1,0 +1,9 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Body/Organs/Animal/ruminant.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: OrganAnimalRuminantStomach
+  parent: OrganAnimalStomach
+  name: ruminant stomach
+  categories: [ HideSpawnMenu ]
+  components: []

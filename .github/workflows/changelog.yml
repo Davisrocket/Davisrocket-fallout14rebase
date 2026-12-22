@@ -1,0 +1,79 @@
+# #Cythisiax Added - writes the :cl: entry of a merged PR into the Fallout14 changelog
+name: PR Changelogs
+
+concurrency:
+  group: changelog
+  cancel-in-progress: false
+
+# A merged PR is a push to master, so this runs on that push and asks GitHub which PR the commit came from
+# (pull_request_target is blocked on public repos). Pushes made with the workflow's own token don't start
+# workflows, so the changelog commit below doesn't loop back into this.
+on:
+  push:
+    branches: [master]
+
+# All of the CHANGELOG_* repo variables are optional, the values after || are used without them
+env:
+  CHANGELOG_DIR: Content.FT14/Resources/Changelog/Fallout14.yml
+  CHANGELOG_BRANCH: ${{ vars.CHANGELOG_BRANCH || 'master' }}
+  CHANGELOG_MESSAGE: ${{ vars.CHANGELOG_MESSAGE || 'Automatic changelog update' }}
+  CHANGELOG_USER: ${{ vars.CHANGELOG_USER || 'github-actions[bot]' }}
+  CHANGELOG_EMAIL: ${{ vars.CHANGELOG_EMAIL || '41898282+github-actions[bot]@users.noreply.github.com' }}
+
+jobs:
+  changelog:
+    runs-on: ubuntu-latest
+    if: "!startsWith(github.event.head_commit.message, vars.CHANGELOG_MESSAGE || 'Automatic changelog update')"
+    permissions:
+      contents: write # commits the changelog
+      pull-requests: read # changelog.js reads the PR body
+    steps:
+    # Direct pushes with no PR have nothing to read, so they stop here
+    - name: Find the merged PR
+      id: pr
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        number=$(gh api "repos/${{ github.repository }}/commits/${{ github.sha }}/pulls" --jq '[.[] | select(.merged_at != null)][0].number // empty')
+        echo "number=$number" >> "$GITHUB_OUTPUT"
+        if [ -z "$number" ]; then echo "No merged PR for this push, no changelog to write."; else echo "PR #$number"; fi
+
+    - name: Checkout Master
+      if: steps.pr.outputs.number != ''
+      uses: actions/checkout@v7
+      with:
+        ref: ${{ env.CHANGELOG_BRANCH }}
+
+    - name: Setup Node
+      if: steps.pr.outputs.number != ''
+      uses: actions/setup-node@v4
+      with:
+        node-version: 22.x
+
+    - name: Install Dependencies
+      if: steps.pr.outputs.number != ''
+      run: |
+        cd "Tools/changelogs"
+        npm install
+
+    - name: Generate Changelog
+      if: steps.pr.outputs.number != ''
+      env:
+        GITHUB_TOKEN: ${{ github.token }}
+        PR_NUMBER: ${{ steps.pr.outputs.number }}
+      run: |
+        cd "Tools/changelogs"
+        node changelog.js
+
+    - name: Commit Changelog
+      if: steps.pr.outputs.number != ''
+      env:
+        PR_NUMBER: ${{ steps.pr.outputs.number }}
+      run: |
+        if git diff --quiet -- "$CHANGELOG_DIR"; then echo "No changelog entry to commit."; exit 0; fi
+        git config user.name "$CHANGELOG_USER"
+        git config user.email "$CHANGELOG_EMAIL"
+        git add "$CHANGELOG_DIR"
+        git commit -m "$CHANGELOG_MESSAGE (#$PR_NUMBER)"
+        git pull --rebase origin "$CHANGELOG_BRANCH"
+        git push origin "HEAD:$CHANGELOG_BRANCH"

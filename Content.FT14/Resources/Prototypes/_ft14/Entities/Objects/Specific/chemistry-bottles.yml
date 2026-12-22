@@ -1,0 +1,28 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Objects/Specific/chemistry-bottles.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: RobustHarvestChemistryBottle
+  name: robust harvest bottle
+  description: This will increase the potency of your plants.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: RobustHarvest
+          Quantity: 30
+
+- type: entity
+  id: NocturineChemistryBottle
+  name: nocturine bottle
+  description: This will make someone fall down almost immediately. Hard to overdose on.
+  parent: BaseChemistryBottleFilled
+  components:
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Nocturine
+          Quantity: 30

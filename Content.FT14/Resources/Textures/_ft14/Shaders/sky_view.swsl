@@ -1,0 +1,134 @@
+// the look up sky, a soft gradient with stars and the sun or moon
+// colours are mixed the way they look on screen and turned linear at the very end
+light_mode unshaded;
+
+uniform highp vec2 resolution;
+uniform highp float artPixel;
+
+uniform highp vec2 bodyPos;
+uniform highp vec3 bodyColor;
+uniform highp float bodyAlpha;
+uniform highp float moon;
+
+uniform highp vec3 glowColor;
+uniform highp float glow;
+
+uniform highp vec3 zenith;
+uniform highp vec3 horizon;
+uniform highp float stars;
+
+uniform highp float cover;      // how much of the sky the weather hides, 0 is clear and 1 is all cloud
+uniform highp vec3 cloudLight;
+uniform highp vec3 cloudDark;
+uniform highp float flash;      // lightning lighting the clouds up from inside
+uniform highp vec3 flashColor;
+
+highp float hash12(highp vec2 p) {
+    highp vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.x + p3.y) * p3.z);
+}
+
+highp float valueNoise(highp vec2 p) {
+    highp vec2 i = floor(p);
+    highp vec2 f = fract(p);
+    f = f * f * (3.0 - 2.0 * f);
+    highp float a = hash12(i);
+    highp float b = hash12(i + vec2(1.0, 0.0));
+    highp float c = hash12(i + vec2(0.0, 1.0));
+    highp float d = hash12(i + vec2(1.0, 1.0));
+    return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);
+}
+
+// slow rolling cloud, big lumps with smaller ones on top that drift a bit faster
+highp float cloudNoise(highp vec2 p) {
+    highp float n = valueNoise(p / 110.0 + vec2(TIME * 0.030, TIME * 0.008)) * 0.5;
+    n += valueNoise(p / 48.0 + vec2(TIME * 0.055, 7.3)) * 0.28;
+    n += valueNoise(p / 20.0 + vec2(TIME * 0.095, 31.7)) * 0.15;
+    n += valueNoise(p / 9.0 + vec2(TIME * 0.140, 53.1)) * 0.07;
+    return clamp((n - 0.2) / 0.6, 0.0, 1.0);
+}
+
+// 1 inside a round crater, 0 outside
+highp float crater(highp vec2 p, highp vec2 at, highp float radius) {
+    return 1.0 - step(radius, length(p - at));
+}
+
+void fragment() {
+    // whole art pixels only so it matches the sprites
+    highp vec2 px = floor(FRAGCOORD.xy / artPixel);
+    highp vec2 frag = (px + 0.5) * artPixel;
+
+    // straight up in the middle, the horizon out at the corners
+    highp float r = length((frag - resolution * 0.5) / (resolution * 0.5)) / 1.4142;
+    highp vec3 col = mix(zenith, horizon, smoothstep(0.1, 1.0, r));
+
+    // distance to the sun or moon in art pixels
+    highp vec2 d = px - floor(bodyPos / artPixel);
+    highp float dist = length(d);
+
+    highp float halo = exp(-dist / 30.0) * 0.6 + exp(-dist / 150.0) * 0.4;
+    col = mix(col, glowColor, clamp(halo * glow, 0.0, 1.0));
+
+    // one star in some of the little cells
+    if (stars > 0.0) {
+        highp vec2 cell = floor(px / 14.0);
+        highp float h = hash12(cell);
+        if (h > 0.72) {
+            highp vec2 spot = floor(vec2(hash12(cell + 17.3), hash12(cell + 41.7)) * 12.0) + 1.0;
+            highp vec2 off = abs(px - cell * 14.0 - spot);
+            highp float ring = off.x + off.y;
+            highp float core = 0.0;
+            if (ring < 0.5) {
+                core = 1.0;
+            } else if (h > 0.96 && ring < 1.5) {
+                core = 0.45;
+            }
+
+            highp float twinkle = 0.75 + 0.25 * sin(TIME * (1.0 + h * 2.0) + h * 90.0);
+            highp float bright = 0.4 + 0.6 * fract(h * 37.0);
+            col = mix(col, vec3(0.90, 0.93, 1.0), core * stars * twinkle * bright);
+        }
+    }
+
+    // a little dither so the gradient does not band
+    col += (mod(px.x + px.y * 2.0, 4.0) - 1.5) / 400.0;
+
+    if (bodyAlpha > 0.0) {
+        if (moon > 0.5) {
+            if (dist <= 17.5) {
+                highp vec3 face = bodyColor;
+                highp float holes = crater(d, vec2(-6.0, 5.0), 4.5);
+                holes += crater(d, vec2(5.0, -3.0), 5.5);
+                holes += crater(d, vec2(-3.0, -8.0), 3.0);
+                holes += crater(d, vec2(7.0, 8.0), 2.5);
+                face *= 1.0 - 0.18 * min(holes, 1.0);
+                // darker rim so it reads as a ball
+                face *= 1.0 - 0.16 * step(14.5, dist);
+                col = mix(col, face, bodyAlpha);
+            }
+        } else if (dist <= 19.5) {
+            highp vec3 face = mix(vec3(1.0, 1.0, 0.94), bodyColor, smoothstep(6.0, 18.0, dist));
+            col = mix(col, face, bodyAlpha);
+        }
+    }
+
+    // weather clouds go over the stars, the sun and the moon
+    if (cover > 0.0) {
+        // stretched sideways a little so it looks like a cloud deck
+        highp float n = cloudNoise((px - resolution * 0.5 / artPixel) * vec2(0.75, 1.0));
+        // a few flat shades only so it reads as pixel art
+        highp float shade = floor(n * 7.0 + 0.5) / 7.0;
+        highp vec3 cloud = mix(cloudDark, cloudLight, shade);
+        // the sun still makes a dull bright patch behind it
+        cloud += cloudLight * exp(-dist / 70.0) * glow * 0.22;
+        cloud = mix(cloud, flashColor, clamp(flash, 0.0, 1.0) * (0.15 + 0.35 * shade));
+        highp float hide = clamp((n + cover * 1.15 - 1.0) / 0.15, 0.0, 1.0);
+        hide = floor(hide * 4.0 + 0.5) / 4.0;
+        // the last gaps close as the storm settles in
+        hide = max(hide, smoothstep(0.8, 0.95, cover));
+        col = mix(col, cloud, hide);
+    }
+
+    COLOR = vec4(pow(clamp(col, 0.0, 1.0), vec3(2.2)), 1.0);
+}

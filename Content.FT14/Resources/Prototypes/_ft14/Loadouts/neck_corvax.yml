@@ -1,0 +1,26 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Loadouts/neck.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: ClothingNeckCrucifixColor
+  dummyEntity: ClothingNeckCrucifixColor
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14SpeciesLoadoutEffect
+      species:
+        - SuperMutant
+        - Nightkin
+      inverted: true
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - CaesarLegion
+        - Tribe
+      inverted: true
+- type: f14LoadoutGear
+  id: ClothingNeckCrucifixColor
+  items:
+    - ClothingNeckCrucifixColor
+  exclusive: true
+  customColorTint: true

@@ -1,0 +1,111 @@
+# #Cythisiax Added - brain removal, transplant and lobotomy surgeries, stage 4.
+
+- type: f14Surgery
+  id: F14SurgeryRemoveBrain
+  name: f14-surgery-remove-brain
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Head
+  organ: Brain
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepClampOrganBleeders
+  - F14SurgeryStepRemoveBrain
+
+- type: f14Surgery
+  id: F14SurgeryInsertBrain
+  name: f14-surgery-insert-brain
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Head
+  organ: Brain
+  organMissing: true
+  steps:
+  - F14SurgeryStepSawBones
+  - F14SurgeryStepInsertBrain
+  - F14SurgeryStepSealOrganWound
+
+- type: f14Surgery
+  id: F14SurgeryLobotomize
+  name: f14-surgery-lobotomize
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Head
+  organ: Brain
+  lobotomized: false
+  steps:
+  - F14SurgeryStepLobotomize
+  - F14SurgeryStepCloseIncision
+
+- type: f14Surgery
+  id: F14SurgeryMendBrainTissue
+  name: f14-surgery-mend-brain-tissue
+  requirement: F14SurgeryOpenIncision
+  parts:
+  - Head
+  organ: Brain
+  lobotomized: true
+  steps:
+  - F14SurgeryStepMendBrainTissue
+  - F14SurgeryStepCloseIncision
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepRemoveBrain
+  name: f14-surgery-step-remove-brain
+  popup: f14-surgery-step-remove-brain-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Tweezers
+  duration: 8
+  action: RemoveOrgan
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepInsertBrain
+  name: f14-surgery-step-insert-brain
+  popup: f14-surgery-step-insert-brain-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/manipulation.rsi
+    state: insertion
+  tool: Organ
+  duration: 6
+  action: InsertOrgan
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepLobotomize
+  name: f14-surgery-step-lobotomize
+  popup: f14-surgery-step-lobotomize-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/drill.rsi
+    state: drill
+  tool: Drill
+  duration: 5
+  action: Lobotomize
+  scream: true
+
+- type: f14SurgeryStep
+  id: F14SurgeryStepMendBrainTissue
+  name: f14-surgery-step-mend-brain-tissue
+  popup: f14-surgery-step-mend-brain-tissue-popup
+  icon:
+    sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
+    state: hemostat
+  tool: Hemostat
+  duration: 4
+  action: MendBrain
+  scream: true
+
+# What a lobotomy does. Both go on and off with the brain.
+- type: entity
+  parent: [ StatusEffectClumsyAll, MobStatusEffectBase ]
+  id: F14StatusEffectClumsyLobotomy
+  name: lobotomized
+
+- type: entity
+  parent: MobStatusEffectBase
+  id: F14StatusEffectRatvarianLobotomy
+  name: garbled speech
+  components:
+  - type: RatvarianLanguage

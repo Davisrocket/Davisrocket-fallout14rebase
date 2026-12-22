@@ -1,0 +1,55 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Adapted from Goob Station / Trauma Station
+
+# pending-ref: - type: entity
+# pending-ref:   parent: BaseMachineCircuitboard
+# pending-ref:   id: RoboticArmCircuitboard
+# pending-ref:   name: robotic arm machine board
+# pending-ref:   description: A machine printed circuit board for a robotic arm.
+# pending-ref:   components:
+# pending-ref:   - type: Sprite
+# pending-ref:     state: engineering
+# pending-ref:   - type: MachineBoard
+# pending-ref:     prototype: RoboticArm
+
+# pending-ref: - type: entity
+# pending-ref:   parent: BaseMachineCircuitboard
+# pending-ref:   id: ConstructorCircuitboard
+# pending-ref:   name: constructor machine board
+# pending-ref:   description: A machine printed circuit board for a constructor.
+# pending-ref:   components:
+# pending-ref:   - type: Sprite
+# pending-ref:     state: engineering
+# pending-ref:   - type: MachineBoard
+# pending-ref:     prototype: Constructor
+
+# pending-ref: - type: entity
+# pending-ref:   parent: BaseMachineCircuitboard
+# pending-ref:   id: StorageBinCircuitboard
+# pending-ref:   name: storage bin machine board
+# pending-ref:   description: A machine printed circuit board for a storage bin.
+# pending-ref:   components:
+# pending-ref:   - type: MachineBoard
+# pending-ref:     prototype: StorageBin
+
+# pending-ref: - type: entity
+# pending-ref:   parent: BaseMachineCircuitboard
+# pending-ref:   id: InteractorCircuitboard
+# pending-ref:   name: interactor machine board
+# pending-ref:   description: A machine printed circuit board for an interactor.
+# pending-ref:   components:
+# pending-ref:   - type: Sprite
+# pending-ref:     state: engineering
+# pending-ref:   - type: MachineBoard
+# pending-ref:     prototype: Interactor
+
+- type: entity
+  parent: BaseMachineCircuitboard
+  id: PlumbingPumpCircuitboard
+  name: liquid pump machine board
+  description: A machine printed circuit board for a liquid pump.
+  components:
+  - type: Sprite
+    state: engineering
+  - type: MachineBoard
+    prototype: PlumbingPump

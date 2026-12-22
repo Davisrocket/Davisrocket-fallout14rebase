@@ -1,0 +1,15 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Recipes/Lathes/security.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# pending-ref: - type: latheRecipe
+# pending-ref:   id: ShellSoulbreaker
+# pending-ref:   icon:
+# pending-ref:     sprite: Objects/Weapons/Guns/Ammunition/Casings/shotgun_shell.rsi
+# pending-ref:     state: practice
+# pending-ref:   result: ShellSoulbreaker
+# pending-ref:   completetime: 4
+# pending-ref:   materials:
+# pending-ref:     Plastic: 15
+# pending-ref:     Steel: 10
+# pending-ref:     Bluespace: 10
+# pending-ref:     Glass: 5

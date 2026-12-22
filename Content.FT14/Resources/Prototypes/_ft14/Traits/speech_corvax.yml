@@ -1,0 +1,37 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Traits/speech.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: trait
+  id: LanguageLatin  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-LanguageLatin
+  description: trait-description-LanguageLatin
+  category: Speech
+  requirements:
+    - !type:CharacterDepartmentRequirement
+      inverted: true
+      departments:
+        - CaesarLegion
+  cost: -6
+  specials:
+    - !type:TraitModifyLanguages
+      languagesSpoken:
+        - Latin
+      languagesUnderstood:
+        - Latin
+
+- type: trait
+  id: LanguageNerd  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-LanguageNerd
+  description: trait-description-LanguageNerd
+  category: Speech
+  cost: -9
+  specials:
+    - !type:TraitModifyLanguages
+      languagesSpoken:
+        - Spanish
+        - Latin
+        - Chinese
+      languagesUnderstood:
+        - Spanish
+        - Latin
+        - Chinese

@@ -1,0 +1,36 @@
+# #Cythisiax Added - the fork's round mode (preset N14 "MFNW", rule N14Rule), renamed Fallout14 and made the default
+# preset in FT14ConfigDefaultsSystem. Wizden's station modes stay defined but are out of the vote.
+- type: gamePreset
+  id: Fallout14
+  alias:
+  - fallout14
+  - n14
+  name: f14-preset-fallout14-title
+  description: f14-preset-fallout14-description
+  showInVote: true
+  rules:
+  - Fallout14Rule
+
+- type: entity
+  parent: BaseGameRule
+  id: Fallout14Rule
+  components:
+  - type: Fallout14Rule
+
+- type: objectiveIssuer
+  id: F14Wasteland
+  name: objective-issuer-f14-wasteland
+
+# The fork's rule asked for a SurviveObjective that no prototype defined.
+- type: entity
+  parent: BaseSurviveObjective
+  id: F14SurviveObjective
+  name: Survive
+  description: Stay alive until the end of the round, whatever it takes.
+  components:
+  - type: Objective
+    difficulty: 1
+    issuer: F14Wasteland
+    icon:
+      sprite: Mobs/Species/Human/organs.rsi
+      state: heart-on

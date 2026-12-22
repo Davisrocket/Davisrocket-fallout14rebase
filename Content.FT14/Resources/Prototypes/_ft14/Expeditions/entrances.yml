@@ -1,0 +1,85 @@
+- type: entity
+  id: N14ExpeditionEntranceBase
+  name: "unknown underground site" # #Cythisiax Changed - renamed from auspicious entry, real text here because the game shows this field as written
+  description: "Something lies below. Use it to head down, and anyone nearby who also uses it during the countdown goes with you. The destination is unknown." # #Cythisiax Fixed - real text here because the game shows this field as written and does not look it up
+  abstract: true
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    bodyType: Static
+    canCollide: false
+  - type: N14ExpeditionEntranceLandmark
+  - type: N14ExpeditionBoard
+    directLaunch: true
+    directDifficultyId: N14ExpeditionUnknownProcedural
+    gatherRadius: 7
+    launchCountdownSeconds: 10
+    cooldownSeconds: 600
+
+- type: entity
+  parent: N14ExpeditionEntranceBase
+  id: N14ExpeditionEntranceBunker
+  # #Cythisiax Changed - each entrance hints at what lies below and sets its own destination
+  name: "sealed bunker hatch" # #Cythisiax Fixed - real text here because the game shows this field as written and does not look it up
+  description: "A heavy hatch leaning open. Cold air drifts up from the dark, along with the faint tick of a generator still running. Use it to head down, and anyone nearby who also uses it during the countdown goes with you." # #Cythisiax Fixed - real text here because the game shows this field as written and does not look it up
+  components:
+  - type: N14ExpeditionBoard
+    directDifficultyId: N14ExpeditionVaultProcedural
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/laddersms13.rsi
+    state: bunker_open
+    noRot: true
+    netsync: false
+    offset: 0, 0.25
+
+- type: entity
+  parent: N14ExpeditionEntranceBase
+  id: N14ExpeditionEntranceManhole
+  # #Cythisiax Changed - each entrance hints at what lies below and sets its own destination
+  name: "open manhole" # #Cythisiax Fixed - real text here because the game shows this field as written and does not look it up
+  description: "A manhole with its cover shoved aside. The smell of standing water rises from below. Use it to head down, and anyone nearby who also uses it during the countdown goes with you." # #Cythisiax Fixed - real text here because the game shows this field as written and does not look it up
+  components:
+  - type: N14ExpeditionBoard
+    directDifficultyId: N14ExpeditionSewerProcedural
+  - type: Sprite
+    drawdepth: FloorTiles
+    sprite: _ft14/Structures/Misc/laddersms13.rsi
+    state: manhole_open
+    noRot: true
+    netsync: false
+
+- type: entity
+  parent: N14ExpeditionEntranceBase
+  id: N14ExpeditionEntranceSquareLadder
+  # #Cythisiax Changed - each entrance hints at what lies below and sets its own destination
+  name: "square ladder shaft" # #Cythisiax Fixed - real text here because the game shows this field as written and does not look it up
+  description: "A square shaft with a rusted ladder. A draught pulls past you and a long rail groan echoes far off. Use it to head down, and anyone nearby who also uses it during the countdown goes with you." # #Cythisiax Fixed - real text here because the game shows this field as written and does not look it up
+  components:
+  - type: N14ExpeditionBoard
+    directDifficultyId: N14ExpeditionMetroProcedural
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/laddersms13.rsi
+    state: ladder01
+    noRot: true
+    netsync: false
+    offset: 0, 0.25
+
+- type: entity
+  parent: N14ExpeditionEntranceBase
+  id: N14ExpeditionEntranceBoardedWell
+  # #Cythisiax Changed - each entrance hints at what lies below and sets its own destination
+  name: "boarded well" # #Cythisiax Fixed - real text here because the game shows this field as written and does not look it up
+  description: "An old well with its boards pried loose. The smell of standing water hangs in the air. Use it to head down, and anyone nearby who also uses it during the countdown goes with you." # #Cythisiax Fixed - real text here because the game shows this field as written and does not look it up
+  components:
+  - type: N14ExpeditionBoard
+    directDifficultyId: N14ExpeditionSewerProcedural
+  - type: Sprite
+    sprite: _ft14/Structures/Misc/well.rsi
+    state: well
+    noRot: true
+    netsync: false

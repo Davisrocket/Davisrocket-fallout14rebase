@@ -1,0 +1,56 @@
+# Misfits Change - Super Mutant NPC mob variants
+# Ported and adapted from DesertRose2/desertrose supermutant.dm
+# Original BYOND mobs: hulk_113_s (base), hulk_melee_s (brute), hulk_ranged_s (hunter),
+# night_s (nightkin), night_ranged_s (nightkin vet), night_boss_s (nightkin elite),
+# hulk_suicider_s (suicider), hulk_s (armored)
+# Sprites: DesertRose2/desertrose supermutant.dmi / supermutant_dead.dmi (CC-BY-NC-SA-3.0)
+# #Cythisiax Changed - the grunt, brute, hunter, nightkin, nightkin veteran, nightkin elite, suicider, armored, NCR and NCO mutants
+# moved to supermutant_body_variants.yml and now use the real mutant body with gear instead of the flat DesertRose sprites.
+# Same ids, names, health and weapons, so maps and spawners did not need to change. Only the behemoth is left here,
+# it is far too big for the mutant body so it keeps its own art.
+
+#MARK: Behemoth
+# Misfits Add - the largest and most fearsome super mutant variant.
+# Sprites: Foundation-19/Big-Iron behemoth.dmi (upstream DesertRose2/desertrose, CC-BY-NC-SA-3.0)
+- type: entity
+  name: Super Mutant Behemoth
+  id: N14MobBehemoth
+  parent: N14MobBaseHostileSuperMutant
+  description: A towering ancient super mutant, its body warped beyond recognition by decades of FEV exposure. A walking natural disaster.
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      800: Dead
+  - type: HTN
+    rootTask:
+      task: N14HostileCompound
+    blackboard:
+      NavSmash: !type:Bool
+        true
+      MeleeRange: !type:Single
+        2.2
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: N14SuperMutantAttack
+    angle: 75
+    animation: WeaponArcFist
+    damage:
+      types:
+        Blunt: 75
+        Structural: 100
+    range: 2.2
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: behemoth
+      Dead:
+        Base: behemoth_dead
+  - type: Sprite
+    scale: 1.0, 1.0 # Misfits Add: 62x88 art renders at ~2x1.94 wide × 2.75 tiles tall
+    drawdepth: Mobs
+    layers:
+    - map: ["enum.DamageStateVisualLayers.Base"]
+      state: behemoth
+      sprite: _ft14/Mobs/NPCs/behemoth.rsi

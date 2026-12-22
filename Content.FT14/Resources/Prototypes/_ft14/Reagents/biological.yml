@@ -1,0 +1,115 @@
+- type: reagent
+  id: WastelandBlood
+  name: reagent-name-wasteland-blood
+  group: Biological
+  desc: reagent-desc-wasteland-blood
+  flavor: metallic
+  color: "#800000"
+  metamorphicSprite:
+    sprite: Objects/Consumable/Drinks/bloodglass.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+  recognizable: true
+  physicalDesc: reagent-physical-desc-necrotic
+  # slippery: false # #Cythisiax Commented - Wizden reagents only slip with slipData
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 0.5
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Human]
+          inverted: true
+      - !type:AdjustReagent
+        reagent: N14UncookedAnimalProteinsRad
+        amount: 0.5
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Bloodsucker]
+        damage:
+          types:
+            Radiation: 0.2
+            Blunt: -1.0
+            Slash: -1.0
+            Piercing: -1.0
+            Heat: -0.31
+            Shock: -0.31
+            Cold: -0.31
+            Caustic: -0.31
+      - !type:Vomit
+        probability: 0.25
+  plantMetabolism:
+  - !type:PlantAdjustWater
+    amount: 0.25
+  footstepSound:
+    collection: FootstepBlood
+    params:
+      volume: 6
+
+- type: reagent
+  id: NightstalkerBlood
+  name: reagent-name-nightstalker-blood
+  group: Biological
+  desc: reagent-desc-nightstalker-blood
+  flavor: metallic
+  color: "#bf1029"
+  metamorphicSprite:
+    sprite: Objects/Consumable/Drinks/bloodglass.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+  recognizable: true
+  physicalDesc: reagent-physical-desc-necrotic
+  # slippery: false # #Cythisiax Commented - Wizden reagents only slip with slipData
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 0.5
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Human]
+          inverted: true
+      - !type:AdjustReagent
+        reagent: N14UncookedAnimalProteinsRad
+        amount: 0.5
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.25
+            Radiation: 0.25
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [Bloodsucker]
+        damage:
+          types:
+            Radiation: -0.05
+            Blunt: -1.0
+            Slash: -1.0
+            Piercing: -1.0
+            Heat: -0.31
+            Shock: -0.31
+            Cold: -0.31
+            Caustic: -0.31
+            Poison: -0.25
+      - !type:Vomit
+        probability: 0.25
+  plantMetabolism:
+  - !type:PlantAdjustWater
+    amount: 0.25
+  footstepSound:
+    collection: FootstepBlood
+    params:
+      volume: 6

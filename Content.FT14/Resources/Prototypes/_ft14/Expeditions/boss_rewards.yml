@@ -1,0 +1,118 @@
+# #Cythisiax Added - the locked strongbox, the loot table and the trophy for expedition bosses
+
+# Spawned empty and locked. Nobody carries this access so only the boss code can open it.
+- type: entity
+  parent: N14CrateVaultBigRusted
+  id: M14ExpeditionStrongbox
+  name: sealed strongbox
+  description: A heavy strongbox with its lock fused shut. Cables run from it into the walls, wired to whatever lives in this room.
+  categories: [HideSpawnMenu]
+  components:
+  - type: Lock
+    locked: true
+  - type: AccessReader
+    access: [["CentralCommand"]]
+  - type: Destructible
+    f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
+    - trigger: !type:DamageTrigger
+        damage: 5000
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+
+# Rich haul for the ghoul boss strongbox
+- type: entityTable
+  id: M14ExpeditionStrongboxGhoul
+  table: !type:AllSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeWeaponT3
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeArmorGuaranteed
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeHealing
+      rolls: !type:RangeNumberSelector
+        range: 3, 4
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeBlueprint
+      prob: 0.6
+
+# Keepsake with no gameplay use
+- type: entity
+  parent: BaseItem
+  id: M14TrophyGlowingOneJaw
+  name: glowing one's jaw
+  description: The lantern jaw of the glowing one, still faintly warm. It makes a fine thing to brag about.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/brahminskull.rsi
+    state: icon
+    color: "#b8e6a0"
+  - type: Item
+    size: Small
+
+# #Cythisiax Added - haul for the robot boss strongbox, better blueprint chance and a bonus blueprint roll
+- type: entityTable
+  id: M14ExpeditionStrongboxRobot
+  table: !type:AllSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeWeaponT3
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeArmorGuaranteed
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeHealing
+      rolls: !type:RangeNumberSelector
+        range: 3, 4
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeBlueprint
+      prob: 0.9
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeBlueprint
+      prob: 0.35
+
+# #Cythisiax Added - haul for the deathclaw boss strongbox, more healing and two sure armour rolls
+- type: entityTable
+  id: M14ExpeditionStrongboxDeathclaw
+  table: !type:AllSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeWeaponT3
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeArmorGuaranteed
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeArmorGuaranteed
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeHealing
+      rolls: !type:RangeNumberSelector
+        range: 5, 6
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeBlueprint
+      prob: 0.5
+
+# #Cythisiax Added - keepsake from the lockdown sentry with no gameplay use
+- type: entity
+  parent: BaseItem
+  id: M14TrophySentryCore
+  name: sentry core
+  description: The burnt out power core of a lockdown sentry. It is cold and dead now, which is more than you can say for the last owner.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Weapons/Guns/Ammunition/Battery/microfusion.rsi
+    state: empty
+    color: "#ff9090"
+  - type: Item
+    size: Small
+
+# #Cythisiax Added - keepsake from the matriarch with no gameplay use
+- type: entity
+  parent: BaseItem
+  id: M14TrophyMatriarchClaw
+  name: matriarch's claw
+  description: A huge pale claw cut from the matriarch. It is a fine thing to brag about.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Misc/mob_drops.rsi
+    state: bone_claw
+  - type: Item
+    size: Small

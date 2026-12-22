@@ -1,0 +1,146 @@
+- type: entity
+  parent: Pill
+  id: N14RadXPill
+  description: A pill of Rad-X. It makes you more resistant to radiation.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_drugs.rsi
+    state: radx
+  - type: Item
+    sprite: _ft14/Objects/Specific/Medical/pills.rsi
+  - type: Edible
+    forceFeedDelay: 1
+    transferAmount:
+    useSound: /Audio/Items/pill.ogg
+  - type: Label
+    localizedLabel: ft14-label-rad-x # #Cythisiax Edited - was currentLabel: rad-x
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: RadX
+          Quantity: 20
+  - type: SolutionSpiker
+    sourceSolution: food
+  - type: DeleteOnTrigger
+  - type: Extractable
+    grindableSolutionName: food
+
+- type: entity
+  parent: N14RadXPill
+  id: N14BuffoutPill
+  description: A pill of Buffout. It makes you stronger, enhances your reflexes, and allows you to endure more.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_drugs.rsi
+    state: buffout
+  - type: Label
+    localizedLabel: ft14-label-buffout # #Cythisiax Edited - was currentLabel: buffout
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Buffout
+          Quantity: 20
+
+- type: entity
+  parent: N14RadXPill
+  id: N14BuffjetPill
+  description: A pill of Buffjet. A potent, if highly addictive, mixture of Buffout and Jet. Providing a boost to physical prowess, heightened reflexes, and a burst of adrenaline.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_drugs.rsi
+    state: buffout
+  - type: Label
+    localizedLabel: ft14-label-buffjet # #Cythisiax Edited - was currentLabel: buffjet
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Buffjet
+          Quantity: 20
+
+- type: entity
+  parent: N14RadXPill
+  id: N14BufftatsPill
+  description: A pill of Bufftat. A potent, if highly addictive, mixture of Buffout and Mentats. Providing a boost to physical prowess, heightened reflexes, and an increase to perception.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_drugs.rsi
+    state: buffout
+  - type: Label
+    localizedLabel: ft14-label-bufftats # #Cythisiax Edited - was currentLabel: bufftats
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Bufftats
+          Quantity: 20
+
+- type: entity
+  parent: N14RadXPill
+  id: N14MentatsPill
+  description: A pill of Mentat. It makes you mentally sharper.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_drugs.rsi
+    state: mentants
+  - type: Label
+    localizedLabel: ft14-label-mentats # #Cythisiax Edited - was currentLabel: mentats
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Mentats
+          Quantity: 20
+
+- type: entity
+  parent: N14RadXPill
+  id: N14FixerPill
+  description: A pill of Fixer. It helps you get over your addictions.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_drugs.rsi
+    state: generic1
+  - type: Label
+    localizedLabel: ft14-label-fixer # #Cythisiax Edited - was currentLabel: fixer
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Fixer
+          Quantity: 20
+
+- type: entity
+  parent: N14RadXPill
+  id: N14CateyePill
+  description: A pill of Cateye. It temporarily grants you better low-light vision.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ms13_drugs.rsi
+    state: cateyes
+  - type: Label
+    localizedLabel: ft14-label-cateye # #Cythisiax Edited - was currentLabel: cateye
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Cateye
+          Quantity: 30
+
+- type: entity
+  parent: N14RadXPill
+  id: N14DaytripperPill
+  description: A pill of Daytripper. Lets you forget all your sorrows.
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Specific/Medical/ss13_chemical.rsi
+    state: pill_happy
+  - type: Label
+    localizedLabel: ft14-label-daytripper # #Cythisiax Edited - was currentLabel: daytripper
+  - type: Solution
+    solution:
+        maxVol: 20
+        reagents:
+        - ReagentId: Daytripper
+          Quantity: 30

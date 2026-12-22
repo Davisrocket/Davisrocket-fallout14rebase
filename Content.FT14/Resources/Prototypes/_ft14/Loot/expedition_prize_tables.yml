@@ -1,0 +1,210 @@
+# #Cythisiax Added - tables for the few prize crates placed by the dungeon plan
+# Each crate tier pulls from one of these so players know what a good crate holds.
+
+# Healing pool that every crate tier reuses. Rolls are set where it is nested.
+- type: entityTable
+  id: M14ExpeditionPrizeHealing
+  table: !type:GroupSelector
+    children:
+    - !type:EntSelector
+      id: N14Stimpak
+      weight: 200
+    - !type:EntSelector
+      id: N14RadAwayInhaler
+      weight: 200
+    - !type:EntSelector
+      id: N14Hydra
+      weight: 100
+    - !type:EntSelector
+      id: N14MedkitCombatFilled
+      weight: 50
+
+# One armour piece with a fair chance of nothing
+- type: entityTable
+  id: M14ExpeditionPrizeArmorChance
+  table: !type:GroupSelector
+    children:
+    - !type:NoneSelector
+      weight: 100
+    - !type:EntSelector
+      id: N14ClothingOuterMetalArmor
+      weight: 80
+    - !type:EntSelector
+      id: N14ClothingOuterPoliceVest
+      weight: 80
+    - !type:EntSelector
+      id: N14ClothingOuterCombatArmor
+      weight: 50
+    - !type:EntSelector
+      id: N14ClothingOuterBattlecoatCoat
+      weight: 40
+    - !type:EntSelector
+      id: N14ClothingOuterCoatCombatDuster
+      weight: 30
+
+# One armour piece always
+- type: entityTable
+  id: M14ExpeditionPrizeArmorGuaranteed
+  table: !type:GroupSelector
+    children:
+    - !type:EntSelector
+      id: N14ClothingOuterMetalArmor
+      weight: 80
+    - !type:EntSelector
+      id: N14ClothingOuterPoliceVest
+      weight: 80
+    - !type:EntSelector
+      id: N14ClothingOuterCombatArmor
+      weight: 50
+    - !type:EntSelector
+      id: N14ClothingOuterBattlecoatCoat
+      weight: 40
+    - !type:EntSelector
+      id: N14ClothingOuterCoatCombatDuster
+      weight: 30
+
+# Tier 1 weapon roll leaning toward tier 2
+- type: entityTable
+  id: M14ExpeditionPrizeWeaponT1
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14WeaponLootTier1
+      weight: 35
+    - !type:NestedSelector
+      tableId: M14WeaponLootTier2
+      weight: 65
+
+# Tier 2 weapon roll leaning toward tier 3 only slightly
+- type: entityTable
+  id: M14ExpeditionPrizeWeaponT2
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14WeaponLootTier2
+      weight: 65
+    - !type:NestedSelector
+      tableId: M14WeaponLootTier3
+      weight: 35
+
+# Tier 3 weapon roll with a small shot at tier 4
+- type: entityTable
+  id: M14ExpeditionPrizeWeaponT3
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14WeaponLootTier3
+      weight: 90
+    - !type:NestedSelector
+      tableId: M14WeaponLootTier4
+      weight: 10
+
+- type: entityTable
+  id: M14ExpeditionPrizeBlueprint
+  table: !type:GroupSelector
+    children:
+    - !type:EntSelector
+      id: N14BlueprintVaultWeaponsT1
+      weight: 3
+    - !type:EntSelector
+      id: N14BlueprintVaultWeaponsT2
+      weight: 2
+    - !type:EntSelector
+      id: N14BlueprintVaultArmorT1
+      weight: 3
+    - !type:EntSelector
+      id: N14BlueprintNCRWeaponsT1
+      weight: 2
+    - !type:EntSelector
+      id: N14BlueprintLegionWeaponsT1
+      weight: 2
+
+- type: entityTable
+  id: M14ExpeditionPrizeTableT1
+  table: !type:AllSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeWeaponT1
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeHealing
+      rolls: !type:RangeNumberSelector
+        range: 1, 1
+- type: entityTable
+  id: M14ExpeditionPrizeTableT2
+  table: !type:AllSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeWeaponT2
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeArmorChance
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeHealing
+      rolls: !type:RangeNumberSelector
+        range: 2, 2
+- type: entityTable
+  id: M14ExpeditionPrizeTableT3
+  table: !type:AllSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeWeaponT3
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeArmorGuaranteed
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeHealing
+      rolls: !type:RangeNumberSelector
+        range: 2, 3
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeBlueprint
+      prob: 0.25
+
+# Supply stash has ammo, healing and food only, no guns
+- type: entityTable
+  id: M14ExpeditionSupplyAmmo
+  table: !type:GroupSelector
+    children:
+    - !type:EntSelector
+      id: MagazineBox9mm
+    - !type:EntSelector
+      id: MagazineBox10mm
+    - !type:EntSelector
+      id: MagazineBox556
+    - !type:EntSelector
+      id: MagazineBox45
+    - !type:EntSelector
+      id: MagazineBox762
+    - !type:EntSelector
+      id: MagazineBox308
+    - !type:EntSelector
+      id: MagazineBox12gauge
+    - !type:EntSelector
+      id: MagazineBox22
+
+- type: entityTable
+  id: M14ExpeditionSupplyFood
+  table: !type:GroupSelector
+    children:
+    - !type:EntSelector
+      id: N14FoodCram
+    - !type:EntSelector
+      id: N14FoodPorkBeans
+    - !type:EntSelector
+      id: N14FoodDogfood
+    - !type:EntSelector
+      id: N14DrinkNukaCola
+
+- type: entityTable
+  id: M14ExpeditionSupplyTable
+  table: !type:AllSelector
+    children:
+    - !type:NestedSelector
+      tableId: M14ExpeditionSupplyAmmo
+      rolls: !type:RangeNumberSelector
+        range: 2, 2
+    - !type:NestedSelector
+      tableId: M14ExpeditionPrizeHealing
+      rolls: !type:RangeNumberSelector
+        range: 1, 1
+    - !type:NestedSelector
+      tableId: M14ExpeditionSupplyFood
+      rolls: !type:RangeNumberSelector
+        range: 2, 2

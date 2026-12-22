@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Structures/Doors/acces.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: N14DoorBunkerGlass3X
+  id: N14DoorBunkerGlass3XLockedBoSMidwest
+  suffix: BoSMidwest, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsBOSMidwestOffDuty ]
+  - type: Wires
+    layoutId: HighSec

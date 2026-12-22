@@ -1,0 +1,143 @@
+# #Cythisiax Added - Fork loadouts from Loadouts/Generic (and role/legion/follower extras) that no port loadout handed out;
+# converted like Tools/f14port/loadouts.py. Group membership is in groups.yml (and the F14Loadout* groups).
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesEyepatchColor
+  dummyEntity: ClothingEyesEyepatchColor
+- type: f14LoadoutGear
+  id: LoadoutEyesEyepatchColor
+  items:
+    - ClothingEyesEyepatchColor
+  customColorTint: true
+  canBeHeirloom: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesGlasses
+  dummyEntity: ClothingEyesGlasses
+- type: f14LoadoutGear
+  id: LoadoutEyesGlasses
+  items:
+    - ClothingEyesGlasses
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesGlassesJamjar
+  dummyEntity: ClothingEyesGlassesJamjar
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutEyesGlassesJamjar
+  items:
+    - ClothingEyesGlassesJamjar
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesGlasses3D
+  dummyEntity: ClothingEyesGlasses3D
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutEyesGlasses3D
+  items:
+    - ClothingEyesGlasses3D
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesGlassesJensen
+  dummyEntity: ClothingEyesGlassesJensen
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutEyesGlassesJensen
+  items:
+    - ClothingEyesGlassesJensen
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesBlindfold
+  dummyEntity: ClothingEyesBlindfold
+- type: f14LoadoutGear
+  id: LoadoutEyesBlindfold
+  items:
+    - ClothingEyesBlindfold
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesBlindfoldColor
+  dummyEntity: ClothingEyesBlindfoldColor
+- type: f14LoadoutGear
+  id: LoadoutEyesBlindfoldColor
+  items:
+    - ClothingEyesBlindfoldColor
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemCheapSunglasses
+  dummyEntity: ClothingEyesGlassesCheapSunglasses
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutItemCheapSunglasses
+  items:
+    - ClothingEyesGlassesCheapSunglasses
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesGlassesCheapSunglassesAviator
+  dummyEntity: ClothingEyesGlassesCheapSunglassesAviator
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+- type: f14LoadoutGear
+  id: LoadoutEyesGlassesCheapSunglassesAviator
+  items:
+    - ClothingEyesGlassesCheapSunglassesAviator
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemSunglasses
+  dummyEntity: ClothingEyesGlassesSunglasses
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: LoadoutItemSunglasses
+  items:
+    - ClothingEyesGlassesSunglasses
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesGlassesSunglassesAviator
+  dummyEntity: ClothingEyesGlassesSunglassesAviator
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: LoadoutEyesGlassesSunglassesAviator
+  items:
+    - ClothingEyesGlassesSunglassesAviator
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutEyesGlassesSunglassesBig
+  dummyEntity: ClothingEyesGlassesSunglassesBig
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 3
+- type: f14LoadoutGear
+  id: LoadoutEyesGlassesSunglassesBig
+  items:
+    - ClothingEyesGlassesSunglassesBig
+  exclusive: true
+  customColorTint: true

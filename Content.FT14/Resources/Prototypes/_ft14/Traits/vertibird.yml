@@ -1,0 +1,12 @@
+# #Misfits Add - Vertibird pilot perk for flyable vertibird access.
+- type: trait
+  id: N14VertibirdPilotPerk  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14VertibirdPilotPerk
+  description: trait-description-N14VertibirdPilotPerk
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: VertibirdPilotPerk
+      removeExisting: false
+  cost: -6
+  category: Mental

@@ -1,0 +1,5060 @@
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_MachineGuns
+  name: "Machine Guns"
+  entries:
+  - proto: N14WeaponLMGBren # one more time for those who dont understand buying power: DENARIUS is FOUR TIMES AS VALUABLE as caps, so the prices are 1/4th of cap prices
+    price: 1200
+    count: 2
+  - proto: N14WeaponM60GPMG
+    price: 1000
+    count: 2
+  - proto: N14WeaponLMGchinese
+    price: 900
+    count: 2
+  - proto: N14WeaponRifleAk112
+    price: 400
+    count: 3
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Rifles
+  name: "Rifles"
+  entries:
+  - proto: N14WeaponRifle556EM2
+    price: 80
+  - proto: N14WeaponRifle762SKS
+    price: 45
+  - proto: N14WeaponRifle762Chinese
+    price: 100
+  - proto: N14WeaponSniper308Ross
+    price: 31
+  - proto: N14WeaponRifle308Battle
+    price: 25
+  - proto: N14WeaponSniper308Tribal
+    price: 20
+  - proto: N14WeaponSniper308TribalUpgraded
+    price: 25
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Smgs
+  name: "SMGs"
+  entries:
+  - proto: N14WeaponSMG45
+    price: 38
+  - proto: N14WeaponSMGGreaseGun
+    price: 40
+  - proto: N14WeaponSMG10mmChinese
+    price: 45
+  - proto: N14WeaponSMGPPSh41
+    price: 50
+  - proto: N14WeaponSMG10mm
+    price: 63
+  - proto: N14WeaponSMGWt550
+    price: 120
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Shotguns
+  name: "Shotguns"
+  entries:
+  - proto: N14WeaponShotgunNeostead
+    price: 160
+    count: 3
+  - proto: N14WeaponShotgunBoomstick
+    price: 25
+  - proto: N14WeaponShotgunBlowback
+    price: 110
+    count: 4
+  - proto: N14WeaponShotgunAuto
+    price: 75
+  - proto: N14WeaponShotgunSawedOff
+    price: 31
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Pistols
+  name: "Pistols"
+  entries:
+  - proto: N14WeaponSMG10mmPipe
+    price: 43
+  - proto: N14WeaponRevolver44TribalUpgradedExtra
+    price: 30
+  - proto: N14WeaponPistol45Colt
+    price: 11
+  - proto: N14WeaponRevolver45-70HandcannonUpgraded
+    price: 93
+  - proto: N14WeaponRevolver45-70Handcannon
+    price: 10
+  - proto: N14WeaponRevolver44Magnum
+    price: 20
+  - proto: N14WeaponRevolver44Tribal
+    price: 13
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterLegionnaireVeteranArmor
+    price: 160
+  - proto: N14ClothingOuterLegionnaireExplorerArmor
+    price: 75
+  - proto: N14ClothingOuterLegionnaireBaseArmor
+    price: 50
+  - proto: N14ClothingOuterLegionnaireRecruitArmor
+    price: 25
+  - proto: N14ClothingOuterLegionnaireReconnaissanceArmor
+    price: 75
+  - proto: N14ClothingOuterLegionnaireVexillariusArmor
+    price: 75
+  - proto: N14ClothingLegionReconArmor
+    price: 60
+  - proto: N14ClothingOuterDeanLegionnairePrimeArmor
+    price: 200
+  - proto: N14ClothingOuterDeanLegionnaireRecruitArmor
+    price: 180
+  - proto: N14ClothingOuterMarsCultRobes
+    price: 100
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Helmets
+  name: "Helmets"
+  entries:
+  - proto: N14ClothingHeadHatAnimal
+    price: 8
+  - proto: N14ClothingHeadHatLegionHood
+    price: 1
+  - proto: N14ClothingHeadHatDeanRecruitHelmet
+    price: 25
+  - proto: N14ClothingHeadHatDeanPrimeHelmet
+    price: 30
+  - proto: N14ClothingHeadHatBaseballHelmet
+    price: 30
+  - proto: N14ClothingHeadHatLightBaseballHelmet
+    price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Ammo
+  name: "Ammo"
+  entries:
+  - proto: N14AmmoBox556
+    price: 55
+  - proto: N14AmmoBox9mm
+    price: 40
+  - proto: N14AmmoBox10mm
+    price: 40
+  - proto: N14AmmoBox12gauge
+    price: 45
+  - proto: N14AmmoBox308
+    price: 50
+  - proto: N14AmmoBox44Magnum
+    price: 32
+  - proto: N14AmmoBox762
+    price: 55
+  - proto: N14AmmoBox45
+    price: 40
+  - proto: N14AmmoBox127
+    price: 60
+  - proto: 40mmGrenadeFrag
+    price: 63
+    count: 10
+  - proto: 40mmGrenadeFire
+    price: 55
+    count: 10
+  - proto: MagazineBox545
+    price: 35
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Melee
+  name: "Melee"
+  entries:
+  - proto: N14LongSword
+    price: 25
+  - proto: N14WastelandSpear
+    price: 19
+  - proto: N14PilumSpear
+    price: 10
+  - proto: ThrowingKnife
+    price: 10
+  - proto: N14TribalKnife
+    price: 8
+  - proto: N14WastelandTribalJavelin
+    price: 15
+  - proto: N14TribalRecurveBow
+    price: 5
+  - proto: N14TribalClub
+    price: 10
+  - proto: N14TribalBigClubDecorated
+    price: 150
+  - proto: N14Gladius
+    price: 80
+  - proto: N14CeremonialSword
+    price: 138
+  - proto: N14ClothingHandsPowerFistGoliath
+    price: 160
+  - proto: N14WastelandTribalSpear
+    price: 20
+  - proto: N14SledgeHammer
+    price: 50
+  - proto: N14TribalBigClub
+    price: 30
+  - proto: N14TrenchClub
+    price: 3
+  - proto: N14TribalMachete
+    price: 2
+  - proto: N14TribalSword
+    price: 70
+  # pending-ref: N14LegionnaireShield not ported yet
+  # - proto: N14LegionnaireShield
+  #   price: 15
+  # pending-ref: N14LegionnaireBuckler not ported yet
+  # - proto: N14LegionnaireBuckler
+  #   price: 8
+  - proto: N14WeaponKebab
+    price: 50
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Medicine
+  name: "Medicine"
+  entries:
+
+  # Traditional Legion medicine
+  - proto: N14HealingPoultice
+    price: 20
+  - proto: N14HealingPowder
+    price: 10
+  - proto: N14CleansingPowder
+    price: 5
+  - proto: N14BerserkerPowder
+    price: 30
+  - proto: N14Bitterdrink
+    price: 35
+  - proto: N14BarkskinPowder
+    price: 30
+  # Basic dressings and salves
+  - proto: N14CleanGauze10
+    amount: 10
+    price: 10
+  - proto: N14AloeSalve
+    amount: 10
+    price: 25
+  # Misfits herbal topicals
+  - proto: MisfitsDaturaHide10
+    amount: 10
+    price: 40
+  - proto: MisfitsSnakebiteTourniquet10
+    amount: 10
+    price: 35
+  - proto: MisfitsHealingSalve10
+    amount: 10
+    price: 50
+  - proto: MisfitsHerbalAnodyne10
+    amount: 10
+    price: 45
+  - proto: MisfitsHerbalAntimicrobial10
+    amount: 10
+    price: 55
+  # Herbal pain management
+  # pending-ref: MisfitsWillowbark not ported yet
+  # - proto: MisfitsWillowbark
+  #   price: 12
+  - proto: MisfitsMedkitFieldFilled
+    price: 120
+  # Tribal medicine and natural stimulants
+  - proto: MisfitsHerbalStimulant
+    price: 25
+  - proto: MisfitsBloodShield
+    price: 30
+  - proto: MisfitsPilgrimsRemedy
+    price: 25
+  - proto: MisfitsPowderedHealingSalve
+    price: 16
+  # Traditional purgatives
+  - proto: MisfitsFieryPurgative
+    price: 40
+  - proto: MisfitsGravesalt
+    price: 30
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Materials
+  name: "Materials"
+  entries:
+  - proto: MaterialWoodPlank
+    amount: 30
+    price: 25
+  - proto: SheetSteel
+    amount: 30
+    price: 88
+  - proto: N14IngotBrass
+    amount: 5
+    price: 100
+  - proto: N14MaterialThread
+    amount: 5
+    price: 25
+  - proto: N14MaterialBrick
+    amount: 1
+    price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Survival
+  name: "Survival Gear"
+  entries:
+  - proto: ClothingBeltRope
+    price: 19
+  - proto: ClothingBeltMilitary
+    price: 25
+  - proto: MisfitsWendoverMap
+    price: 19
+  - proto: N14Binoculars
+    price: 25
+  - proto: OreBag
+    price: 10
+  - proto: RadioHandheld
+    price: 10
+  # pending-ref: FishingRod not ported yet
+  # - proto: FishingRod
+  #   price: 13
+  # pending-ref: M14OldSatchel not ported yet
+  # - proto: M14OldSatchel
+  #   price: 10
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Cosmetics
+  name: "Cosmetics"
+  entries:
+  # pending-ref: TrainingManualLegionLatin not ported yet
+  # - proto: TrainingManualLegionLatin
+  #   price: 350
+  - proto: BookLegionLaw
+    price: 1 #to know the will of Mars is free
+  - proto: N14DecorationFlagpoleLegion
+    price: 5
+  - proto: M14ClothingNeckLegionForgemaster
+    price: 10
+  - proto: M14ClothingNeckLegionMedicus
+    price: 10
+  # pending-ref: NCClothingCollarLegionSlave not ported yet
+  # - proto: NCClothingCollarLegionSlave
+  #   price: 10
+  - proto: LegionnaireStandard
+    price: 10
+  - proto: N14ClothingNeckCloakLegionRed
+    price: 10
+  - proto: N14ClothingNeckCloakLegionBlack
+    price: 10
+  - proto: N14ClothingNeckCloakLegionWhite
+    price: 10
+  - proto: N14ClothingUniformJumpsuitLegionnaire
+    price: 3
+  - proto: N14ClothingUniformJumpsuitLegionnaireOther
+    price: 3
+  - proto: M14LegionBackpackCapeBlack
+    price: 25
+  - proto: M14LegionBackpackCapeRed
+    price: 25
+  - proto: N14ClothingNeckAcolyteCloak
+    price: 25
+  - proto: SprayPaintRed
+    price: 5
+  - proto: SprayPaintBlack
+    price: 5
+  - proto: SprayPaintPurple
+    price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionBuy2_Currency # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH
+  name: "Currency"
+  entries:
+  - proto: N14CurrencyLegionAureus
+    price: 10
+    amount: 1
+  - proto: N14CurrencyCap4
+    price: 1
+    amount: 4 # N14CurrencyCap4's Stack count is 4; amount sets units-per-purchase so buying once actually gives 4 caps.
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storePresetStructured #list of categories
+  id: legion_buy2
+  currency: LegionDenarius
+  categories:
+  - LegionBuy2_MachineGuns
+  - LegionBuy2_Rifles
+  - LegionBuy2_Smgs
+  - LegionBuy2_Shotguns
+  - LegionBuy2_Pistols
+  - LegionBuy2_Armor
+  - LegionBuy2_Helmets
+  - LegionBuy2_Ammo
+  - LegionBuy2_Melee
+  - LegionBuy2_Medicine
+  - LegionBuy2_Materials
+  - LegionBuy2_Survival
+  - LegionBuy2_Cosmetics
+  - LegionBuy2_Currency
+  - LegionBuy2_Animals
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_MachineGuns
+  name: "Machine Guns"
+  entries:
+  - proto: N14WeaponLMGBren
+    price: 600
+  - proto: N14WeaponM60GPMG
+    price: 500
+  - proto: N14WeaponLMGchinese
+    price: 450
+  - proto: N14WeaponRifleAk112
+    price: 400
+  - proto: N14WeaponLMG
+    price: 100
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Rifles
+  name: "Rifles"
+  entries:
+  - proto: N14WeaponRifle556EM2
+    price: 30
+  - proto: N14WeaponRifle762SKS
+    price: 19
+  - proto: N14WeaponRifle762Chinese
+    price: 10
+  - proto: N14WeaponSniper308Ross
+    price: 24 # #Cythisiax Fixed - was selling back for more than the buy price
+  - proto: N14WeaponRifle308Battle
+    price: 20 # #Cythisiax Fixed - was selling back for more than the buy price
+  - proto: N14WeaponSniper308Tribal
+    price: 20
+  - proto: N14WeaponSniper308TribalUpgraded
+    price: 25
+  - proto: N14WeaponLMGAutoRifle
+    price: 94
+  - proto: N14WeaponSniper50NCRRifle
+    price: 156
+  - proto: N14WeaponSniperEnfield
+    price: 25
+  - proto: N14WeaponSniper45-70BrushGun
+    price: 41
+  - proto: N14WeaponRifle10mmM1Carbine
+    price: 18
+  - proto: N14WeaponRifleM1Garand
+    price: 19
+  - proto: N14WeaponRifle762Fal
+    price: 44
+  - proto: N14WeaponRifle556Carbine
+    price: 50
+  - proto: N14WeaponRifle762Marksman
+    price: 53
+  - proto: N14WeaponRifle556Service
+    price: 19
+  - proto: N14WeaponRifle556R91
+    price: 26
+  - proto: N14WeaponRifle556Scout
+    price: 56
+  - proto: N14WeaponSniper50Pipe
+    price: 88
+  - proto: N14WeaponSniperHunting
+    price: 15
+  - proto: N14WeaponRifle556Pipe
+    price: 15
+  - proto: N14WeaponSniper556Tribal
+    price: 13
+  - proto: N14WeaponSniper556TribalUpgraded
+    price: 13
+  - proto: N14WeaponSniper308LeverRifle
+    price: 15
+  - proto: N14WeaponSniper44LeverCarbine
+    price: 15
+  - proto: N14WeaponRifle308SniperRifle
+    price: 64
+  - proto: N14WeaponRifle556ServiceScoped
+    price: 25
+  - proto: N14WeaponRifle762M14
+    price: 28
+  - proto: N14WeaponRifle762Canadian
+    price: 78
+  - proto: N14WeaponRifle762MarksmanCanadian
+    price: 55
+  - proto: N14WeaponRifle556CarbineOld
+    price: 30
+  - proto: N14WeaponSniperPaciencia
+    price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Smgs
+  name: "SMGs"
+  entries:
+  - proto: N14WeaponSMG10mmChinese
+    price: 23
+  - proto: N14WeaponSMG45
+    price: 19
+  - proto: N14WeaponSMG12mm
+    price: 28
+  - proto: N14WeaponSMG10mm
+    price: 30
+  - proto: N14WeaponSMG10mmPipe
+    price: 21
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponSMG10mmPipeEmpty
+    price: 21
+  - proto: N14WeaponSMGPPSh41
+    price: 28
+  - proto: N14WeaponSMG12mmPipe
+    price: 15
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponSMG12mmPipeEmpty
+    price: 15
+  - proto: N14WeaponHMGcanadian
+    price: 210
+  - proto: N14WeaponSMGAmerican180
+    price: 8
+  - proto: N14WeaponSMG9mm
+    price: 18
+  - proto: N14WeaponSMGGreaseGun
+    price: 20
+  - proto: N14WeaponSMG9mminfiltrator
+    price: 32
+  - proto: N14WeaponSMG10mmSuppressed
+    price: 40
+  - proto: N14WeaponSMG9mmCanadian
+    price: 25
+  - proto: N14WeaponSMG12mmAdvancedChinese
+    price: 50
+  - proto: N14WeaponSMG12mmAdvancedCanadian
+    price: 35
+  - proto: N14WeaponSMG12mmAdvanced
+    price: 75
+  - proto: N14WeaponSMGWt550
+    price: 60
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Shotguns
+  name: "Shotguns"
+  entries:
+  - proto: N14WeaponShotgunNeostead
+    price: 80
+  - proto: N14WeaponShotgunBoomstick
+    price: 13
+  - proto: N14WeaponShotgunBlowback
+    price: 55
+  - proto: N14WeaponShotgunAuto
+    price: 38
+  - proto: N14WeaponShotgunSawedOff
+    price: 16
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponShotgunSawedOffEmpty
+    price: 16
+  - proto: N14WeaponShotgunRiot
+    price: 38
+  - proto: N14WeaponShotgunCaravan
+    price: 2
+  - proto: N14WeaponShotgunTrench
+    price: 25
+  - proto: N14WeaponShotgunCanadian
+    price: 56
+  - proto: N14WeaponShotgunChinese
+    price: 56
+  - proto: N14WeaponShotgun
+    price: 6
+  - proto: N14WeaponShotgunPipe
+    price: 3
+  - proto: N14WeaponShotgunLever
+    price: 3
+  - proto: N14WeaponShotgunDoubleBarrel
+    price: 4
+  - proto: N14WeaponShotgunBloodyStick
+    price: 4
+  - proto: N14WeaponShotgunShort
+    price: 4
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Pistols
+  name: "Pistols"
+  entries:
+  - proto: N14WeaponRevolver44TribalUpgradedExtra
+    price: 15
+  - proto: N14WeaponPistol45Colt
+    price: 6
+  - proto: N14WeaponRevolver45-70HandcannonUpgraded
+    price: 47
+  - proto: N14WeaponRevolver45-70Handcannon
+    price: 5
+  - proto: N14WeaponRevolver44Magnum
+    price: 10
+  - proto: N14WeaponRevolver44Tribal
+    price: 7
+  - proto: N14WeaponPistolWebley
+    price: 8
+  - proto: N14WeaponPistol12mm
+    price: 9
+  - proto: N14WeaponPistol22lr
+    price: 5
+  - proto: N14WeaponLaserPistol
+    price: 15
+  - proto: N14WeaponPistol9mmChinese
+    price: 5
+  - proto: N14WeaponRevolver9mm
+    price: 7
+  - proto: N14WeaponRevolver10mm
+    price: 9
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponRevolver10mmEmpty
+    price: 9
+  - proto: N14WeaponRevolver44TribalUpgraded
+    price: 22
+  - proto: N14WeaponRevolverWebley
+    price: 22
+  - proto: N14WeaponRevolver45-70Hunter
+    price: 44
+  - proto: N14WeaponPistol9mm
+    price: 5
+  - proto: N14WeaponPistol10mmPipe
+    price: 4
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponPistol10mmPipeEmpty
+    price: 4
+  - proto: N14WeaponPistol10mm
+    price: 5
+  - proto: N14WeaponPistol9mmSpy
+    price: 15
+  - proto: N14WeaponDesertEagle44
+    price: 55
+  - proto: N14WeaponLaserdotDesertEagle44
+    price: 75
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterLegionnaireVeteranArmor
+    price: 80
+  - proto: N14ClothingOuterLegionnaireExplorerArmor
+    price: 38
+  - proto: N14ClothingOuterLegionnaireBaseArmor
+    price: 25
+  - proto: N14ClothingOuterLegionnaireRecruitArmor
+    price: 13
+  - proto: N14ClothingOuterLegionnaireReconnaissanceArmor
+    price: 38
+  - proto: N14ClothingOuterLegionnaireVexillariusArmor
+    price: 38
+  - proto: N14ClothingLegionReconArmor
+    price: 60
+  - proto: N14ClothingOuterDeanLegionnairePrimeArmor
+    price: 100
+  - proto: N14ClothingOuterDeanLegionnaireRecruitArmor
+    price: 90
+  - proto: N14ClothingOuterNCRPlateDesert
+    price: 50
+  - proto: N14ClothingOuterRangerCoat
+    price: 88
+  - proto: N14ClothingOuterNCRPatrolRangerArmorVariant
+    price: 81
+  - proto: N14ClothingOuterRangerFieldArmor
+    price: 86
+  - proto: N14ClothingOuterRangerVest
+    price: 62
+  - proto: N14ClothingOuterNCRPouchedVestSnow
+    price: 44
+  - proto: N14ClothingOuterNCRPouchedVestWoods
+    price: 44
+  - proto: N14ClothingOuterNCRPouchedVestDesert
+    price: 40
+  # pending-ref: N14ClothingOuterNCRVestpaddedWebDesert not ported yet
+  # - proto: N14ClothingOuterNCRVestpaddedWebDesert
+  #   price: 44
+  - proto: N14ClothingOuterNCRCombatArmor
+    price: 80
+  - proto: N14ClothingOuterNCRCombatArmorMK2
+    price: 105
+  - proto: N14ClothingOuterCombatTribal
+    price: 44
+  - proto: N14ClothingOuterRaiderCombat1
+    price: 62
+  - proto: N14ClothingOuterPoliceCombat
+    price: 38
+  - proto: N14ClothingOuterCombatArmorMK2
+    price: 100
+  - proto: N14ClothingOuterCombatArmorChinese
+    price: 62
+  - proto: N14ClothingOuterPainspike
+    price: 12
+  - proto: N14ClothingOuterVestChinese
+    price: 25
+  - proto: N14ClothingOuterCoatDuster
+    price: 2
+  - proto: N14ClothingOuterCoatLeatherDuster
+    price: 2
+  - proto: N14ClothingOuterCoatLeatherCoat
+    price: 2
+  - proto: N14ClothingOuterRaiderBadlands
+    price: 2
+  - proto: N14ClothingOuterRaiderBlastmaster
+    price: 2
+  - proto: N14ClothingOuterPoliceOfficer
+    price: 2
+  - proto: N14ClothingOuterTownCoat
+    price: 3
+  - proto: N14ClothingOuterPoliceLieutenant
+    price: 3
+  - proto: N14ClothingOuterTownSpecialCoat
+    price: 3
+  - proto: N14ClothingOuterBattlecoatCoat
+    price: 3
+  - proto: N14ClothingOuterBattlecoatTan
+    price: 3
+  - proto: N14ClothingOuterVestLeather
+    price: 5
+  - proto: N14ClothingOuterMetalArmor
+    price: 12
+  - proto: N14ClothingOuterTownMediumCoat
+    price: 13
+  - proto: N14ClothingOuterTownHeavyCoat
+    price: 15
+  - proto: N14ClothingOuterCoatCombatDuster
+    price: 15
+  - proto: N14ClothingOuterCoatFollowersArmored
+    price: 8
+  - proto: N14ClothingOuterInsectArmor
+    price: 8
+  - proto: N14ClothingOuterLightMetalArmor
+    price: 8
+  - proto: N14ClothingOuterLeatherArmor
+    price: 8
+  - proto: N14ClothingOuterPressArmor
+    price: 8
+  - proto: N14ClothingOuterPoliceVest
+    price: 28
+  - proto: ClothingOuterArmorBasicSlim
+    price: 9
+  - proto: N14ClothingOuterCombatRusted
+    price: 9
+  - proto: N14ClothingOuterCombatRaider
+    price: 9
+  - proto: N14ClothingOuterVaultSecVest
+    price: 9
+  - proto: N14ClothingOuterCombatPainspike
+    price: 28
+  - proto: N14ClothingOuterCombatArmor
+    price: 17
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Helmets
+  name: "Helmets"
+  entries:
+  - proto: N14ClothingHeadHatAnimal
+    price: 4
+  - proto: N14ClothingHeadHatLegionHood
+    price: 1
+  - proto: N14ClothingHeadHatDeanRecruitHelmet
+    price: 13
+  - proto: N14ClothingHeadHatDeanPrimeHelmet
+    price: 15
+  - proto: N14ClothingHeadHatBaseballHelmet
+    price: 15
+  - proto: N14ClothingHeadHatLightBaseballHelmet
+    price: 3
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Melee
+  name: "Melee"
+  entries:
+  - proto: N14LongSword
+    price: 13
+  - proto: N14WastelandSpear
+    price: 10
+  - proto: N14PilumSpear
+    price: 5
+  - proto: N14WastelandTribalJavelin
+    price: 8
+  - proto: N14TribalRecurveBow
+    price: 3
+  - proto: N14TribalClub
+    price: 5
+  - proto: N14TribalBigClubDecorated
+    price: 75
+  - proto: N14Gladius
+    price: 40
+  - proto: N14CeremonialSword
+    price: 69
+  - proto: N14WastelandTribalSpear
+    price: 10
+  - proto: N14SledgeHammer
+    price: 25
+  - proto: N14TribalBigClub
+    price: 15
+  - proto: N14TrenchClub
+    price: 2
+  - proto: N14TribalMachete
+    price: 1
+  - proto: N14TribalSword
+    price: 35
+  # pending-ref: N14LegionnaireShield not ported yet
+  # - proto: N14LegionnaireShield
+  #   price: 8
+  # pending-ref: N14LegionnaireBuckler not ported yet
+  # - proto: N14LegionnaireBuckler
+  #   price: 4
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Medicine
+  name: "Medicine"
+  entries:
+  - proto: N14HealingPoultice
+    price: 10
+  - proto: N14HealingPowder
+    price: 5
+  - proto: N14CleansingPowder
+    price: 3
+  - proto: N14BerserkerPowder
+    price: 15
+  - proto: N14Bitterdrink
+    price: 18
+  - proto: N14BarkskinPowder
+    price: 15
+  # pending-ref: N14CleanGauze not ported yet
+  # - proto: N14CleanGauze
+  #   price: 1
+  - proto: N14AloeSalve
+    price: 1
+
+  # Misfits herbal medicine
+  # pending-ref: MisfitsWillowbark not ported yet
+  # - proto: MisfitsWillowbark
+  #   price: 6
+  - proto: MisfitsHerbalStimulant
+    price: 12
+  - proto: MisfitsBloodShield
+    price: 15
+  - proto: MisfitsPilgrimsRemedy
+    price: 12
+  - proto: MisfitsFieryPurgative
+    price: 20
+  - proto: MisfitsGravesalt
+    price: 15
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Materials
+  name: "Materials"
+  entries:
+  - proto: MaterialWoodPlank2
+    count: 2
+    price: 1
+  - proto: SheetSteel
+    price: 1
+  - proto: N14IngotLead
+    price: 2
+  - proto: N14IngotBrass
+    price: 10
+  - proto: N14MaterialThread
+    price: 2
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Survival
+  name: "Survival"
+  entries:
+  - proto: ClothingBeltRope
+    price: 10
+  - proto: ClothingBeltMilitary
+    price: 13
+  - proto: MisfitsWendoverMap
+    price: 10
+  - proto: N14Binoculars
+    price: 13
+  - proto: OreBag
+    price: 5
+  - proto: RadioHandheld
+    price: 5
+  # pending-ref: FishingRod not ported yet
+  # - proto: FishingRod
+  #   price: 7
+  # pending-ref: M14OldSatchel not ported yet
+  # - proto: M14OldSatchel
+  #   price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Cosmetics
+  name: "Cosmetics"
+  entries:
+  # pending-ref: TrainingManualLegionLatin not ported yet
+  # - proto: TrainingManualLegionLatin
+  #   price: 175
+  - proto: BookLegionLaw
+    price: 1
+  - proto: N14DecorationFlagpoleLegion
+    price: 3
+  - proto: M14ClothingNeckLegionForgemaster
+    price: 5
+  - proto: M14ClothingNeckLegionMedicus
+    price: 5
+  # pending-ref: NCClothingCollarLegionSlave not ported yet
+  # - proto: NCClothingCollarLegionSlave
+  #   price: 5
+  - proto: LegionnaireStandard
+    price: 5
+  - proto: N14ClothingNeckCloakLegionRed
+    price: 5
+  - proto: N14ClothingNeckCloakLegionBlack
+    price: 5
+  - proto: N14ClothingNeckCloakLegionWhite
+    price: 5
+  - proto: N14ClothingUniformJumpsuitLegionnaire
+    price: 2 # #Cythisiax Fixed - was selling back for more than the buy price
+  - proto: N14ClothingUniformJumpsuitLegionnaireOther
+    price: 2 # cant be any less or it allows an exploit of butching for cloth then selling it for profit # #Cythisiax Fixed - was selling back for more than the buy price
+  - proto: M14LegionBackpackCapeBlack
+    price: 13
+  - proto: M14LegionBackpackCapeRed
+    price: 13
+  - proto: SprayPaintRed
+    price: 3
+  - proto: SprayPaintBlack
+    price: 3
+  - proto: SprayPaintPurple
+    price: 3
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Currency # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH
+  name: "Currency"
+  entries:
+  - proto: N14IngotGold1
+    price: 6
+  - proto: N14IngotSilver1
+    price: 5
+  - proto: N14CurrencyCap4
+    amount: 4
+    price: 1
+  - proto: N14CurrencyLegionAureus
+    price: 10
+  - proto: N14IngotCopper1
+    price: 2
+  - proto: N14IngotAluminum1
+    price: 2
+  - proto: N14IngotIron1
+    price: 2
+  - proto: N14IngotBrass1
+    price: 10
+  - proto: N14IngotLead1
+    price: 2
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: LegionSell2_Bulk
+  name: "Bulk"
+  entries:
+  - proto: MaterialCloth1
+    price: 1
+  - proto: N14JunkDuctTape
+    price: 1
+  - proto: N14ScrapElectronic1
+    price: 2
+  - proto: N14ScrapGold1
+    price: 2
+  - proto: N14FoodMeatPigrat
+    price: 1
+  - proto: N14FoodMeatRadRaw
+    price: 1
+  - proto: N14JunkAbraxoCleaner
+    price: 2
+  - proto: N14MaterialLeather1
+    price: 3
+  - proto: N14MaterialAntChitin1
+    price: 3
+  - proto: N14MaterialHideGecko
+    price: 4
+  - proto: N14MaterialHideGeckoFire
+    price: 4
+  - proto: N14FoodFireantNectar
+    price: 4
+  - proto: N14FoodMeatGeckoGolden
+    price: 4
+  - proto: N14FoodMeatMirelurkClaw
+    price: 4
+  - proto: N14MaterialCircuitry1
+    price: 5
+  - proto: Charcoal1
+    amount: 1
+    price: 2
+  - proto: N14FoodMeatRadlurkClaw
+    price: 5
+  - proto: N14FoodEggDeathclaw
+    price: 10
+  - proto: N14MaterialYaoguaiHide
+    price: 10
+  - proto: N14MaterialNightstalkerPelt
+    price: 10
+  - proto: N14FoodCazadorAcidSac
+    price: 11
+  - proto: N14MaterialRadscorpionTail
+    price: 13
+  - proto: N14FoodMeatBrahmin
+    price: 6
+  - proto: N14FoodMeatRadstag
+    price: 8
+  # pending-ref: FoodMeatRedfishRaw not ported yet
+  # - proto: FoodMeatRedfishRaw
+  #   price: 5
+  # pending-ref: FoodMeatWhitefishRaw not ported yet
+  # - proto: FoodMeatWhitefishRaw
+  #   price: 4
+  # pending-ref: FoodRedCaviar not ported yet
+  # - proto: FoodRedCaviar
+  #   price: 8
+  - proto: N14WeaponLaserRevolver
+    price: 20
+  - proto: N14WeaponLaserRifleMakeshift
+    price: 16
+  - proto: N14WeaponLaserRifleCrude
+    price: 25
+  - proto: N14WeaponLaserPistol
+    price: 16
+  - proto: N14WeaponLaserRifle
+    price: 62
+  - proto: N14WeaponLaserPistolRecharger
+    price: 14
+  - proto: N14WeaponLaserRiflePrototypeAER14
+    price: 90
+  - proto: N14WeaponPlasmaDefender
+    price: 45
+  - proto: N14WeaponPlasmaRifle
+    price: 47
+  - proto: N14WeaponPlasmaRifleUrban
+    price: 52
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Legiontrade.yml (store presets/categories the terminals need).
+- type: storePresetStructured #list of categories
+  id: legion_sell2
+  currency: LegionDenarius
+  categories:
+  - LegionSell2_MachineGuns
+  - LegionSell2_Rifles
+  - LegionSell2_Smgs
+  - LegionSell2_Shotguns
+  - LegionSell2_Pistols
+  - LegionSell2_Armor
+  - LegionSell2_Helmets
+  - LegionSell2_Melee
+  - LegionSell2_Medicine
+  - LegionSell2_Materials
+  - LegionSell2_Survival
+  - LegionSell2_Cosmetics
+  - LegionSell2_Currency
+  - LegionSell2_Bulk
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Materials
+  name: "Materials"
+  entries:
+  - proto: SheetSteel
+    amount: 30
+    price: 700 #reminder than ncr fiat is inflated and can be exchanged at 2:1 with caps, so all prices are doubled relative to caps
+  - proto: MaterialWoodPlank
+    amount: 30
+    price: 200
+  - proto: MaterialCloth
+    amount: 15
+    price: 400
+  - proto: N14ScrapElectronic
+    amount: 10
+    price: 500
+  - proto: N14MaterialCircuitry
+    amount: 10
+    price: 750
+    count: 5
+  - proto: N14IngotCopper
+    amount: 10
+    price: 300
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Rifles
+  name: "Rifles"
+  entries:
+  - proto: N14WeaponLMGAutoRifle
+    price: 1500
+    count: 4
+  - proto: N14WeaponSniper50NCRRifle
+    price: 2500
+    count: 2
+  - proto: N14WeaponSniperEnfield
+    price: 500
+  - proto: N14WeaponSniper45-70BrushGun
+    price: 650
+  - proto: N14WeaponRifle10mmM1Carbine
+    price: 280
+  - proto: N14WeaponRifleM1Garand
+    price: 320
+  - proto: N14WeaponRifle762Fal
+    price: 950
+  - proto: N14WeaponRifle556Carbine
+    price: 800
+    count: 8
+  - proto: N14WeaponRifle762Marksman
+    price: 1200
+    count: 5
+  - proto: N14WeaponRifle556Service
+    price: 300
+  - proto: N14WeaponRifle556R91
+    price: 420
+  - proto: N14WeaponRifle556Scout
+    price: 900
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Smgs
+  name: "SMGs"
+  entries:
+  - proto: N14WeaponSMG45
+    price: 700
+  - proto: N14WeaponSMG12mm
+    price: 450
+  - proto: N14WeaponSMG10mm
+    price: 500
+  - proto: N14WeaponSMG10mmPipe
+    price: 340
+  - proto: N14WeaponSMGPPSh41
+    price: 1100
+  - proto: N14WeaponLMG
+    price: 1300
+  - proto: N14WeaponSMGWt550
+    price: 720
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Shotguns
+  name: "Shotguns"
+  entries:
+  - proto: N14WeaponShotgunRiot
+    price: 600
+  - proto: N14WeaponShotgunCaravan
+    price: 50
+  - proto: N14WeaponShotgunAuto
+    price: 600
+  - proto: N14WeaponShotgunTrench
+    price: 800
+  - proto: N14WeaponShotgunCanadian
+    price: 900
+    count: 4
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Pistols
+  name: "Pistols"
+  entries:
+  - proto: N14WeaponPistol9mm
+    price: 35
+  - proto: N14WeaponPistol10mm
+    price: 40
+  - proto: N14WeaponRevolver45-70Hunter
+    price: 520
+  - proto: N14WeaponRevolver9mm
+    price: 50
+  - proto: N14WeaponRevolver10mm
+    price: 60
+  - proto: N14WeaponRevolver44Magnum
+    price: 140
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Lasers
+  name: "Lasers"
+  entries:
+  - proto: N14WeaponLaserRevolver
+    price: 450
+  - proto: N14WeaponLaserRifleMakeshift
+    price: 550
+  - proto: N14WeaponLaserRifleCrude
+    price: 500
+  - proto: N14WeaponLaserPistol
+    price: 400
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterNCRPlateDesert
+    price: 800
+  - proto: N14ClothingOuterRangerCoat
+    price: 1400
+  - proto: N14ClothingOuterNCRPatrolRangerArmorVariant
+    price: 1300
+  - proto: N14ClothingOuterRangerFieldArmor
+    price: 1380
+  - proto: N14ClothingOuterRangerVest
+    price: 1000
+  - proto: N14ClothingOuterNCRPouchedVestSnow
+    price: 700
+  - proto: N14ClothingOuterNCRPouchedVestWoods
+    price: 700
+  - proto: N14ClothingOuterNCRPouchedVestDesert
+    price: 650
+  # pending-ref: N14ClothingOuterNCRVestpaddedWebDesert not ported yet
+  # - proto: N14ClothingOuterNCRVestpaddedWebDesert
+  #   price: 700
+  - proto: N14ClothingOuterNCRCombatArmor
+    price: 1100
+  - proto: N14ClothingOuterNCRCombatArmorMK2
+    price: 1500
+    count: 3
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Headgear
+  name: "Headgear"
+  entries:
+  - proto: N14ClothingHeadHatNCRHelmetMetalSnow
+    price: 60
+  - proto: N14ClothingHeadHatNCRHelmetMetalWoods
+    price: 60
+  - proto: N14ClothingHeadHatNCRHelmetMetalDesert
+    price: 60
+  - proto: N14ClothingHeadHatNCRM1HelmetNoCover
+    price: 60
+  - proto: N14ClothingHeadHatNCRM1Helmet
+    price: 60
+  - proto: N14ClothingHeadHatNCRHelmetMetalMedic
+    price: 60
+  - proto: N14ClothingHeadHatNCRStetson
+    price: 35
+  - proto: N14ClothingHeadHatNCRSlouch
+    price: 35
+  - proto: N14ClothingHeadHatNCRBeretMedic
+    price: 35
+  - proto: N14ClothingHeadHatNCRBeretRecon
+    price: 50
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Ammo
+  name: "Ammo"
+  entries:
+  - proto: MagazineBox20gauge
+    price: 300
+  - proto: N14AmmoBox12gauge
+    price: 380
+  - proto: N14AmmoBox50
+    price: 600
+  - proto: N14AmmoBox556
+    price: 420
+  - proto: N14AmmoBox762
+    price: 460
+  - proto: N14AmmoBox9mm
+    price: 300
+  - proto: N14AmmoBox10mm
+    price: 375
+  - proto: N14AmmoBox45-70
+    price: 500
+  - proto: N14AmmoBox308
+    price: 420
+  - proto: N14AmmoBox44Magnum
+    price: 290
+  - proto: N14PowerCellSmall
+    price: 500
+  - proto: N14ElectronChargePack
+    price: 600
+  - proto: N14MicrofusionCell
+    price: 700
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Medicine
+  name: "Medicine"
+  entries:
+  - proto: ClothingBeltMedical
+    price: 200
+  - proto: N14Stimpak
+    price: 300
+  - proto: N14StimpakDirty
+    price: 120
+  # #Cythisiax Removed - drugs only come from the 80s and Khans or get made in round
+  - proto: N14Ointment10
+    amount: 10
+    price: 300
+  - proto: Ointment
+    amount: 10
+    price: 300
+  - proto: Brutepack
+    amount: 10
+    price: 280
+  - proto: Gauze
+    amount: 10
+    price: 250
+  - proto: N14MedkitFilled
+    price: 500
+  - proto: N14MedkitCombatFilled
+    price: 600
+  - proto: N14RadAwayPhial
+    price: 650
+  - proto: N14RadXCanisterFilled
+    price: 380
+  - proto: ClothingBackpackDuffelSurgeryFilled
+    price: 580
+  # General medicine and radiation treatment
+  - proto: MisfitsPillAntibiotics
+    price: 160
+  - proto: MisfitsPillPenicillin
+    price: 180
+  - proto: MisfitsPillPrussianBlue
+    price: 260
+  - proto: MisfitsPillRadShield
+    price: 420
+  - proto: MisfitsPillRushingWater
+    price: 320
+  - proto: MisfitsPillBloodShield
+    price: 350
+  - proto: MisfitsPillRefreshingBeverage
+    price: 850
+  - proto: MisfitsPillClearwake
+    price: 450
+  - proto: MisfitsPillWidowbane
+    price: 300
+  - proto: MisfitsPillCinderSerum
+    price: 300
+  - proto: MisfitsPillGravesalt
+    price: 250
+  - proto: MisfitsPillFieryPurgative
+    price: 300
+  - proto: MisfitsPillPilgrimsRemedy
+    price: 230
+  - proto: MisfitsPillHerbalStimulant
+    price: 250
+  - proto: N14DaytripperPill
+    price: 210
+  # Psychiatric medication
+  - proto: MisfitsPillClearhead
+    price: 220
+  - proto: MisfitsPillChlorpromazine
+    price: 350
+  - proto: MisfitsPillLucidine
+    price: 520
+  - proto: MisfitsPillPsychocline
+    price: 800
+  - proto: MisfitsPillNeurostatic
+    price: 1500
+  # Pain management and anesthetics
+  - proto: MisfitsPillWillowbark
+    price: 140
+  - proto: MisfitsPillAnodyne
+    price: 240
+  - proto: MisfitsPillAnalgesine
+    price: 380
+  - proto: MisfitsPillNerveblock
+    price: 570
+  - proto: MisfitsPillTraumadol
+    price: 620
+  - proto: MisfitsPillAnesthezine
+    price: 850
+  - proto: MisfitsPillNeuroblock
+    price: 1250
+  - proto: MisfitsPillNeuroreguline
+    price: 2500
+  # Narcolepsy and wakefulness
+  - proto: MisfitsPillVigilazine
+    price: 350
+  - proto: MisfitsPillWakeguard
+    price: 550
+  - proto: MisfitsPillSomnoreguline
+    price: 1400
+  # Tribal medicine and medical supplies
+  - proto: MisfitsDaturaHide10
+    price: 350
+  - proto: MisfitsSnakebiteTourniquet10
+    price: 370
+  - proto: MisfitsHealingSalve10
+    price: 300
+  - proto: MisfitsHerbalAnodyne10
+    price: 300
+  - proto: MisfitsHerbalAntimicrobial10
+    price: 300
+  - proto: N14BarkskinPowder
+    price: 400
+  - proto: MisfitsPowderedHealingSalve
+    price: 160
+  # Advanced medical supplies
+  - proto: MisfitsGlowingBloodPack
+    price: 600
+  - proto: MisfitsHelix9Injector
+    price: 2400
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Cosmetics
+  name: "Cosmetics"
+  entries:
+  - proto: SprayPaintOrange
+    price: 50
+  - proto: SprayPaintGreen
+    price: 50
+  - proto: SprayPaintDesertTan
+    price: 50
+  - proto: N14ClothingNeckROmantleNCR
+    price: 200
+  - proto: N14ClothingNeckCloakNCRWoods
+    price: 120
+  - proto: N14ClothingNeckCloakNCRSnow
+    price: 120
+  - proto: N14ClothingNeckCloakNCR
+    price: 100
+  - proto: N14DecorationFlagpoleNCR2
+    price: 40
+  - proto: N14ClothingOuterNCRDressJacket
+    price: 150
+  - proto: N14ClothingUniformNCRShorts
+    price: 35
+  - proto: N14ClothingUniformNCRDesert
+    price: 35
+  - proto: N14ClothingUniformNCRReconLongSleeve
+    price: 35
+  - proto: N14ClothingUniformNCRMedicVariant
+    price: 35
+  - proto: N14ClothingUniformNCRFatiguePants
+    price: 35
+  - proto: PlushieCatOrange # Garf's secret supply
+    price: 200
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Melee
+  name: "Melee"
+  entries:
+  - proto: N14SledgeHammer
+    price: 400
+  - proto: N14CombatKnife
+    price: 40
+  - proto: N14WastelandFlagSpear
+    price: 300
+  - proto: NCRCommissarSabre
+    price: 1200
+    count: 2
+  - proto: N14Hatchet
+    price: 250
+  - proto: N14BaseAxe
+    price: 240
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRBuy2_Storage
+  name: "Storage"
+  entries:
+  - proto: ClothingBeltNCR
+    price: 180
+  - proto: ClothingBeltRevolver
+    price: 180
+  - proto: ClothingBeltNCRShotgunner
+    price: 150
+  - proto: ClothingBeltNCRHarness
+    price: 180
+  - proto: ClothingBeltHolster
+    price: 200
+  - proto: N14ClothingBackpackSatchelNCR
+    price: 150
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH
+  id: NCRBuy2_Currency
+  name: "Currency"
+  entries:
+  - proto: N14CurrencyCap
+    amount: 1
+    price: 2
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storePresetStructured #list of categories
+  id: NCR_buy2
+  currency: NCRDollar
+  categories:
+  - NCRBuy2_Rifles
+  - NCRBuy2_Smgs
+  - NCRBuy2_Shotguns
+  - NCRBuy2_Pistols
+  - NCRBuy2_Lasers
+  - NCRBuy2_Armor
+  - NCRBuy2_Headgear
+  - NCRBuy2_Ammo
+  - NCRBuy2_Medicine
+  - NCRBuy2_Materials
+  - NCRBuy2_Cosmetics
+  - NCRBuy2_Currency
+  - NCRBuy2_Melee
+  - NCRBuy2_Storage
+  - NCRBuy2_Animals
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Ammo
+  name: "Ammo"
+  entries:
+  - proto: N14PowerCellSmall
+    price: 250
+  - proto: N14ElectronChargePack
+    price: 300
+  - proto: N14MicrofusionCell
+    price: 350
+  - proto: N14MicrofusionCellRed
+    price: 100
+  - proto: N14PlasmaCartridge
+    price: 180
+  - proto: 40mmGrenadeFrag
+    price: 180
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Materials
+  name: "Materials"
+  entries:
+  - proto: SheetSteel
+    price: 8
+  - proto: MaterialWoodPlank
+    price: 4
+  - proto: MaterialCloth
+    price: 12
+  - proto: N14ScrapElectronic
+    price: 25
+  - proto: N14MaterialCircuitry
+    price: 30
+  - proto: N14IngotCopper1
+    price: 15
+  - proto: N14MaterialLeather10
+    price: 15
+  - proto: FertilizerOre
+    price: 20
+  - proto: N14IngotAluminum1
+    price: 20
+  - proto: N14IngotIron1
+    price: 20
+  - proto: N14IngotBrass1
+    price: 80
+  - proto: N14IngotLead1
+    price: 20
+  - proto: N14IngotSilver1 # if you fuck with the price of one currency, silver, or gold you need to change all the others to match
+    price: 40
+  - proto: N14IngotGold1
+    price: 50
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Medicine
+  name: "Medicine"
+  entries:
+  - proto: N14Stimpak
+    price: 100
+  - proto: N14Psycho
+    price: 200
+  - proto: N14Med-X
+    price: 500
+  - proto: N14Ointment1
+    price: 10
+  - proto: Brutepack
+    price: 14
+  - proto: Gauze
+    price: 2
+  - proto: N14HealingPowder
+    price: 80
+  - proto: N14RadAwayBloodbag
+    price: 100
+  - proto: N14RadAwayInhaler
+    price: 300
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Lasers
+  name: "Lasers"
+  entries:
+  - proto: N14WeaponLaserRevolver
+    price: 450
+  - proto: N14WeaponLaserRifleMakeshift
+    price: 550
+  - proto: N14WeaponLaserRifleCrude
+    price: 500
+  - proto: N14WeaponLaserPistol
+    price: 400
+  - proto: N14WeaponLaserRifle
+    price: 500
+  - proto: N14WeaponLaserPistolRecharger
+    price: 110
+  - proto: N14WeaponLaserRiflePrototypeAER14
+    price: 700
+  - proto: N14WeaponPlasmaDefender
+    price: 360
+  - proto: N14WeaponPlasmaRifle
+    price: 370
+  - proto: N14WeaponPlasmaRifleUrban
+    price: 420
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Pistols
+  name: "Pistols"
+  entries:
+  - proto: N14WeaponPistol9mm
+    price: 18
+  - proto: N14WeaponPistol10mm
+    price: 20
+  - proto: N14WeaponRevolver45-70Hunter
+    price: 260
+  - proto: N14WeaponRevolver9mm
+    price: 25
+  - proto: N14WeaponRevolver10mm
+    price: 30
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponRevolver10mmEmpty
+    price: 30
+  - proto: N14WeaponRevolver44Magnum
+    price: 70
+  - proto: N14WeaponPistolWebley
+    price: 30
+  - proto: N14WeaponPistol12mm
+    price: 40
+  - proto: N14WeaponPistol45Colt
+    price: 50
+  - proto: N14WeaponPistol22lr
+    price: 20
+  - proto: N14WeaponLaserPistol
+    price: 60
+  - proto: N14WeaponPistol9mmChinese
+    price: 20
+  - proto: N14WeaponRevolver44Tribal
+    price: 60
+  - proto: N14WeaponRevolver45-70Handcannon
+    price: 88
+  - proto: N14WeaponRevolver44TribalUpgraded
+    price: 88
+  - proto: N14WeaponRevolverWebley
+    price: 88
+  - proto: N14WeaponRevolver45-70HandcannonUpgraded
+    price: 188
+  - proto: N14WeaponRevolver44TribalUpgradedExtra
+    price: 132
+  - proto: N14WeaponPistol10mmPipe
+    price: 16
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponPistol10mmPipeEmpty
+    price: 16
+  - proto: N14WeaponPistol9mmSpy
+    price: 62
+  - proto: N14WeaponDesertEagle44
+    price: 220
+  - proto: N14WeaponLaserdotDesertEagle44
+    price: 300
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Rifles
+  name: "Rifles"
+  entries:
+  - proto: N14WeaponSniper50NCRRifle
+    price: 1250
+  - proto: N14WeaponSniperEnfield
+    price: 200
+  - proto: N14WeaponSniper45-70BrushGun
+    price: 325
+  - proto: N14WeaponRifle10mmM1Carbine
+    price: 140
+  - proto: N14WeaponRifleM1Garand
+    price: 160
+  - proto: N14WeaponRifle762Fal
+    price: 350
+  - proto: N14WeaponRifle556Carbine
+    price: 400
+  - proto: N14WeaponRifle762Marksman
+    price: 425
+  - proto: N14WeaponRifle556Service
+    price: 150
+  - proto: N14WeaponRifle556R91
+    price: 210
+  - proto: N14WeaponRifle556Scout
+    price: 450
+  - proto: N14WeaponSniper50Pipe
+    price: 700
+  - proto: N14WeaponSniperHunting
+    price: 120
+  - proto: N14WeaponRifle556Pipe
+    price: 120
+  - proto: N14WeaponRifle762SKS
+    price: 150
+  - proto: N14WeaponSniper556Tribal
+    price: 90
+  - proto: N14WeaponSniper556TribalUpgraded
+    price: 110
+  - proto: N14WeaponSniper308Ross
+    price: 150
+  - proto: N14WeaponSniper308LeverRifle
+    price: 110
+  - proto: N14WeaponSniper44LeverCarbine
+    price: 110
+  - proto: N14WeaponSniper308Tribal
+    price: 220
+  - proto: N14WeaponSniper308TribalUpgraded
+    price: 240
+  - proto: N14WeaponRifle308Battle
+    price: 110
+  - proto: N14WeaponRifle308SniperRifle
+    price: 500
+  - proto: N14WeaponRifle556ServiceScoped
+    price: 200
+  - proto: N14WeaponRifle762M14
+    price: 220
+  - proto: N14WeaponRifle556EM2
+    price: 260
+  - proto: N14WeaponRifle762Canadian
+    price: 620
+  - proto: N14WeaponRifle762MarksmanCanadian
+    price: 440
+  - proto: N14WeaponLMGAutoRifle
+    price: 700
+  - proto: N14WeaponRifle556CarbineOld
+    price: 240
+  - proto: N14WeaponSniperPaciencia
+    price: 40
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Shotguns
+  name: "Shotguns"
+  entries:
+  - proto: N14WeaponShotgunRiot
+    price: 300
+  - proto: N14WeaponShotgunCaravan
+    price: 25
+  - proto: N14WeaponShotgunAuto
+    price: 300
+  - proto: N14WeaponShotgunTrench
+    price: 200
+  - proto: N14WeaponShotgunCanadian
+    price: 450
+  - proto: N14WeaponShotgunChinese
+    price: 450
+  - proto: N14WeaponShotgun
+    price: 50
+  - proto: N14WeaponShotgunPipe
+    price: 20
+  - proto: N14WeaponShotgunLever
+    price: 20
+  - proto: N14WeaponShotgunDoubleBarrel
+    price: 28
+  - proto: N14WeaponShotgunBoomstick
+    price: 28
+  - proto: N14WeaponShotgunBloodyStick
+    price: 30
+  - proto: N14WeaponShotgunSawedOff
+    price: 140
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponShotgunSawedOffEmpty
+    price: 140
+  - proto: N14WeaponShotgunShort
+    price: 30
+  - proto: N14WeaponShotgunBlowback
+    price: 500
+  - proto: N14WeaponShotgunNeostead
+    price: 600
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_SMGs
+  name: "SMGs"
+  entries:
+  - proto: N14WeaponSMG45
+    price: 150
+  - proto: N14WeaponSMG12mm
+    price: 225
+  - proto: N14WeaponSMG10mm
+    price: 250
+  - proto: N14WeaponSMG10mmPipe
+    price: 170
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponSMG10mmPipeEmpty
+    price: 170
+  - proto: N14WeaponSMGPPSh41
+    price: 275
+  - proto: N14WeaponLMG
+    price: 660
+  - proto: N14WeaponSMG12mmPipe
+    price: 120
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponSMG12mmPipeEmpty
+    price: 120
+  - proto: N14WeaponLMGchinese
+    price: 3600
+  - proto: N14WeaponLMGBren
+    price: 1900
+  - proto: N14WeaponRifleAk112pn
+    price: 1440
+  - proto: N14WeaponHMGcanadian
+    price: 1650
+  - proto: N14WeaponSMGAmerican180
+    price: 60
+  - proto: N14WeaponSMG9mm
+    price: 140
+  - proto: N14WeaponSMGGreaseGun
+    price: 160
+  - proto: N14WeaponSMG9mminfiltrator
+    price: 260
+  - proto: N14WeaponSMG10mmSuppressed
+    price: 320
+  - proto: N14WeaponSMG9mmCanadian
+    price: 200
+  - proto: N14WeaponSMG10mmChinese
+    price: 380
+  - proto: N14WeaponSMG12mmAdvancedChinese
+    price: 400
+  - proto: N14WeaponSMG12mmAdvancedCanadian
+    price: 280
+  - proto: N14WeaponSMG12mmAdvanced
+    price: 550
+  - proto: N14WeaponSMGWt550
+    price: 360
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Storage
+  name: "Storage"
+  entries:
+  - proto: ClothingBeltNCR
+    price: 90
+  - proto: ClothingBeltRevolver
+    price: 90
+  - proto: ClothingBeltNCRShotgunner
+    price: 75
+  - proto: ClothingBeltNCRHarness
+    price: 90
+  - proto: ClothingBeltHolster
+    price: 100
+  - proto: N14ClothingBackpackSatchelNCR
+    price: 75
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterNCRPlateDesert
+    price: 400
+  - proto: N14ClothingOuterRangerCoat
+    price: 700
+  - proto: N14ClothingOuterNCRPatrolRangerArmorVariant
+    price: 650
+  - proto: N14ClothingOuterRangerFieldArmor
+    price: 690
+  - proto: N14ClothingOuterRangerVest
+    price: 500
+  - proto: N14ClothingOuterNCRPouchedVestSnow
+    price: 350
+  - proto: N14ClothingOuterNCRPouchedVestWoods
+    price: 350
+  - proto: N14ClothingOuterNCRPouchedVestDesert
+    price: 325
+  # pending-ref: N14ClothingOuterNCRVestpaddedWebDesert not ported yet
+  # - proto: N14ClothingOuterNCRVestpaddedWebDesert
+  #   price: 350
+  - proto: N14ClothingOuterNCRCombatArmor
+    price: 640
+  - proto: N14ClothingOuterNCRCombatArmorMK2
+    price: 825
+  - proto: N14ClothingOuterCombatTribal
+    price: 350
+  - proto: N14ClothingOuterRaiderCombat1
+    price: 500
+  - proto: N14ClothingOuterPoliceCombat
+    price: 300
+  - proto: N14ClothingOuterCombatArmorMK2
+    price: 800
+  - proto: N14ClothingOuterCombatArmorChinese
+    price: 500
+  - proto: N14ClothingOuterPainspike
+    price: 100
+  - proto: N14ClothingOuterVestChinese
+    price: 200
+  - proto: N14ClothingOuterCoatDuster
+    price: 12
+  - proto: N14ClothingOuterCoatLeatherDuster
+    price: 12
+  - proto: N14ClothingOuterCoatLeatherCoat
+    price: 12
+  - proto: N14ClothingOuterRaiderBadlands
+    price: 12
+  - proto: N14ClothingOuterRaiderBlastmaster
+    price: 12
+  - proto: N14ClothingOuterPoliceOfficer
+    price: 16
+  - proto: N14ClothingOuterTownCoat
+    price: 22
+  - proto: N14ClothingOuterPoliceLieutenant
+    price: 22
+  - proto: N14ClothingOuterTownSpecialCoat
+    price: 22
+  - proto: N14ClothingOuterBattlecoatCoat
+    price: 22
+  - proto: N14ClothingOuterBattlecoatTan
+    price: 22
+  - proto: N14ClothingOuterVestLeather
+    price: 38
+  - proto: N14ClothingOuterMetalArmor
+    price: 50
+  - proto: N14ClothingOuterTownMediumCoat
+    price: 56
+  - proto: N14ClothingOuterTownHeavyCoat
+    price: 110
+  - proto: N14ClothingOuterCoatCombatDuster
+    price: 110
+  - proto: N14ClothingOuterCoatFollowersArmored
+    price: 60
+  - proto: N14ClothingOuterInsectArmor
+    price: 60
+  - proto: N14ClothingOuterLightMetalArmor
+    price: 60
+  - proto: N14ClothingOuterLeatherArmor
+    price: 72
+  - proto: N14ClothingOuterPressArmor
+    price: 72
+  - proto: N14ClothingOuterPoliceVest
+    price: 220
+  - proto: ClothingOuterArmorBasicSlim
+    price: 72
+  - proto: N14ClothingOuterCombatRusted
+    price: 72
+  - proto: N14ClothingOuterCombatRaider
+    price: 72
+  - proto: N14ClothingOuterVaultSecVest
+    price: 78
+  - proto: N14ClothingOuterCombatPainspike
+    price: 280
+  - proto: N14ClothingOuterCombatArmor
+    price: 140
+  - proto: N14ClothingOuterLegionnaireVeteranArmor
+    price: 640
+  - proto: N14ClothingOuterLegionnaireExplorerArmor
+    price: 320
+  - proto: N14ClothingOuterLegionnaireBaseArmor
+    price: 200
+  - proto: N14ClothingOuterLegionnaireRecruitArmor
+    price: 100
+  - proto: N14ClothingOuterLegionnaireReconnaissanceArmor
+    price: 320
+  - proto: N14ClothingOuterLegionnaireVexillariusArmor
+    price: 320
+  - proto: N14ClothingLegionReconArmor
+    price: 480
+  - proto: N14ClothingOuterDeanLegionnairePrimeArmor
+    price: 800
+  - proto: N14ClothingOuterDeanLegionnaireRecruitArmor
+    price: 700
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Headgear
+  name: "Headgear"
+  entries:
+  - proto: N14ClothingHeadHatNCRHelmetMetalSnow
+    price: 30
+  - proto: N14ClothingHeadHatNCRHelmetMetalWoods
+    price: 30
+  - proto: N14ClothingHeadHatNCRM1HelmetNoCover
+    price: 30
+  - proto: N14ClothingHeadHatNCRM1Helmet
+    price: 30
+  - proto: N14ClothingHeadHatNCRHelmetMetalMedic
+    price: 30
+  - proto: N14ClothingHeadHatNCRStetson
+    price: 18
+  - proto: N14ClothingHeadHatNCRSlouch
+    price: 18
+  - proto: N14ClothingHeadHatNCRBeretMedic
+    price: 18
+  - proto: N14ClothingHeadHatNCRBeretRecon
+    price: 25
+  - proto: N14ClothingHeadHatNCRHelmetMetalDesert
+    price: 30
+  - proto: N14ClothingHeadHatCombatHelmetMK2Cargo
+    price: 150
+  - proto: N14ClothingHeadHatChineseHelmet
+    price: 100
+  - proto: N14ClothingHeadHatChinese
+    price: 50
+  - proto: N14ClothingHeadHatChineseHelmetMk2
+    price: 166
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Cosmetics
+  name: "Cosmetics"
+  entries:
+  - proto: SprayPaintOrange
+    price: 25
+  - proto: SprayPaintGreen
+    price: 25
+  - proto: SprayPaintDesertTan
+    price: 25
+  - proto: N14ClothingNeckROmantleNCR
+    price: 100
+  - proto: N14ClothingNeckCloakNCRWoods
+    price: 60
+  - proto: N14ClothingNeckCloakNCRSnow
+    price: 60
+  - proto: N14ClothingNeckCloakNCR
+    price: 50
+  - proto: N14DecorationFlagpoleNCR2
+    price: 20
+  - proto: N14ClothingOuterNCRDressJacket
+    price: 75
+  - proto: N14ClothingUniformNCRShorts
+    price: 18
+  - proto: N14ClothingUniformNCRDesert
+    price: 18
+  - proto: N14ClothingUniformNCRReconLongSleeve
+    price: 18
+  - proto: N14ClothingUniformNCRMedicVariant
+    price: 18
+  - proto: N14ClothingUniformNCRFatiguePants
+    price: 18
+  - proto: PlushieCatOrange
+    price: 100
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Melee
+  name: "Melee"
+  entries:
+  - proto: N14SledgeHammer
+    price: 200
+  - proto: N14CombatKnife
+    price: 20
+  - proto: N14WastelandFlagSpear
+    price: 150
+  - proto: NCRCommissarSabre
+    price: 600
+  - proto: N14Hatchet
+    price: 125
+  - proto: N14BaseAxe
+    price: 120
+  - proto: KukriKnife
+    price: 40
+  - proto: SurvivalKnife
+    price: 40
+  - proto: N14TrenchClub
+    price: 150
+  - proto: N14FireAxe
+    price: 300
+  - proto: N14TribalSword
+    price: 500
+  - proto: N14LongSword
+    price: 400
+  - proto: N14ChineseSword
+    price: 700
+  # pending-ref: N14ShieldMetalHeavy not ported yet
+  # - proto: N14ShieldMetalHeavy
+  #   price: 150
+  # pending-ref: N14ShieldMetalLight not ported yet
+  # - proto: N14ShieldMetalLight
+  #   price: 75
+  - proto: N14CeremonialSword
+    price: 560
+  - proto: N14Gladius
+    price: 320
+  - proto: N14TribalBigClubDecorated
+    price: 600
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Currency # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH
+  name: "Currency"
+  entries:
+  - proto: N14CurrencyCap
+    amount: 1
+    price: 2
+  - proto: N14CurrencyLegionDenarius
+    amount: 1
+    price: 4 # prices of coins are the same as when sold to bazaar for caps despite ncr dollar being worth less because ncr wont pay full price for legion coins. yuck!
+  - proto: N14CurrencyLegionAureus
+    amount: 1
+    price: 40 # prices of coins are the same as when sold to bazaar for caps despite ncr dollar being worth less because ncr wont pay full price for legion coins. yuck!
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: NCRSell2_Bulk
+  name: "Bulk"
+  entries:
+  - proto: N14MaterialThread1
+    price: 8
+  - proto: N14JunkDuctTape
+    price: 6
+  - proto: N14ScrapGold1
+    price: 12
+  - proto: N14FoodMeatPigrat
+    price: 10
+  - proto: N14FoodMeatRadRaw
+    price: 10
+  - proto: N14JunkAbraxoCleaner
+    price: 16
+  - proto: N14MaterialLeather1
+    price: 20
+  - proto: N14MaterialAntChitin1
+    price: 20
+  - proto: N14MaterialHideGecko
+    price: 40
+  - proto: N14MaterialHideGeckoFire
+    price: 40
+  - proto: N14FoodFireantNectar
+    price: 40
+  - proto: N14FoodMeatGeckoGolden
+    price: 40
+  - proto: N14FoodMeatMirelurkClaw
+    price: 40
+  - proto: N14FoodMeatRadlurkClaw
+    price: 50
+  - proto: N14FoodEggDeathclaw
+    price: 80
+  - proto: N14MaterialYaoguaiHide
+    price: 80
+  - proto: N14MaterialNightstalkerPelt
+    price: 80
+  - proto: N14FoodCazadorAcidSac
+    price: 90
+  - proto: N14MaterialRadscorpionTail
+    price: 100
+  - proto: N14FoodMeatBrahmin
+    price: 50
+  - proto: N14FoodMeatRadstag
+    price: 60
+  # pending-ref: FoodMeatRedfishRaw not ported yet
+  # - proto: FoodMeatRedfishRaw
+  #   price: 40
+  # pending-ref: FoodMeatWhitefishRaw not ported yet
+  # - proto: FoodMeatWhitefishRaw
+  #   price: 30
+  # pending-ref: FoodRedCaviar not ported yet
+  # - proto: FoodRedCaviar
+  #   price: 60
+  # pending-ref: FishBone not ported yet
+  # - proto: FishBone
+  #   price: 20
+  - proto: PowerCellHigh
+    price: 50
+  - proto: N14Flashlight
+    price: 20
+  - proto: Charcoal1
+    amount: 1
+    price: 10
+  - proto: Torch
+    price: 2
+  - proto: DrinkWaterBottleFull
+    price: 50
+  - proto: Pickaxe
+    price: 80
+  - proto: GeigerCounter
+    price: 100
+  - proto: N14RadXCanisterFilled
+    price: 200
+  - proto: MisfitsWendoverMap
+    price: 300
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/NCRtrade.yml (store presets/categories the terminals need).
+- type: storePresetStructured #list of categories
+  id: NCR_sell2
+  currency: NCRDollar
+  categories:
+  - NCRSell2_Rifles
+  - NCRSell2_SMGs
+  - NCRSell2_Shotguns
+  - NCRSell2_Pistols
+  - NCRSell2_Lasers
+  - NCRSell2_Armor
+  - NCRSell2_Headgear
+  - NCRSell2_Ammo
+  - NCRSell2_Medicine
+  - NCRSell2_Materials
+  - NCRSell2_Cosmetics
+  - NCRSell2_Currency
+  - NCRSell2_Melee
+  - NCRSell2_Storage
+  - NCRSell2_Bulk
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Drinks
+  name: "Drinks"
+  entries:
+  - proto: N14DrinkRoentgenRum
+    price: 30
+  - proto: N14DrinkWhisky
+    price: 30
+  - proto: DrinkBeerCan
+    price: 15
+  - proto: DrinkBeerBottleFull
+    price: 15
+  - proto: N14DrinkNukaColaIceCold
+    price: 10
+  - proto: N14DrinkNukaColaCherryIceCold
+    price: 10
+  - proto: N14DrinkNukaColaGrapeIceCold
+    price: 10
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Food
+  name: "Food"
+  entries:
+  - proto: N14FoodMeatBrahminCooked
+    price: 20
+  - proto: N14FoodMeatRadstagCooked
+    price: 20
+  - proto: N14FoodMeatBighornerCooked
+    price: 20
+  - proto: N14FoodMeatRadscorpionCooked
+    price: 20
+  - proto: N14FoodMeatGeckoCooked
+    price: 20
+  - proto: N14FoodDandyboyapples
+    price: 10
+  - proto: N14FoodInstamash
+    price: 10
+  - proto: N14FoodYumyumdeviledeggs
+    price: 10
+  - proto: N14FoodCrisps
+    price: 10
+  - proto: N14FoodSalisburysteak
+    price: 10
+  - proto: N14ReagentContainerRice
+    price: 10
+  - proto: N14ReagentContainerFlour
+    price: 10
+  - proto: N14ReagentContainerSugar
+    price: 10
+  - proto: MisfitsItemRaiserCan
+    price: 10
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_SurvivalGear
+  name: "Survival Gear"
+  entries:
+  - proto: PowerCellHigh
+    price: 25
+  - proto: OreBag
+    price: 50
+  - proto: N14Flashlight
+    price: 10
+  - proto: Charcoal1
+    amount: 1
+    price: 10
+  - proto: BoxFlare
+    price: 35
+  - proto: Torch
+    price: 1
+  - proto: DrinkWaterBottleFull
+    price: 25
+  - proto: Pickaxe
+    price: 40
+  - proto: GeigerCounter
+    price: 50
+  - proto: N14RadXCanisterFilled
+    price: 100
+  - proto: MisfitsWendoverMap
+    price: 150
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Melee
+  name: "Melee"
+  entries:
+  - proto: KukriKnife
+    price: 20
+  - proto: SurvivalKnife
+    price: 20
+  - proto: N14TrenchClub
+    price: 75
+  - proto: N14FireAxe
+    price: 150
+  - proto: N14TribalSword
+    price: 300
+  - proto: N14LongSword
+    price: 200
+  - proto: N14ChineseSword
+    price: 400
+  # pending-ref: N14ShieldMetalHeavy not ported yet
+  # - proto: N14ShieldMetalHeavy
+  #   price: 200
+  # pending-ref: N14ShieldMetalLight not ported yet
+  # - proto: N14ShieldMetalLight
+  #   price: 100
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Longguns
+  name: "Long guns"
+  entries:
+  - proto: N14WeaponLaserRifleCrude
+    price: 300
+  - proto: N14WeaponPlasmaRifleCrude
+    price: 350
+  - proto: N14WeaponLaserRifle
+    price: 450
+  - proto: N14WeaponSniper50Pipe
+    price: 1200
+    count: 3
+  - proto: N14WeaponSMG10mmPipe
+    price: 170
+  - proto: N14WeaponSMG12mmPipe
+    price: 125
+  - proto: N14WeaponSMGWt550
+    price: 360
+  - proto: N14WeaponSMG12mmAdvancedChinese
+    price: 350
+    count: 3
+  - proto: N14WeaponLMGchinese
+    price: 3600
+    count: 2
+  - proto: N14WeaponRifle762MarksmanChinese
+    price: 550
+    count: 5
+  - proto: N14WeaponShotgunCanadian
+    price: 450
+    count: 4
+  - proto: N14WeaponSniperHunting
+    price: 125
+  - proto: N14WeaponRifle556Pipe
+    price: 120
+  - proto: N14WeaponShotgun
+    price: 50
+  - proto: N14WeaponRifle762SKS
+    price: 150
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Handguns
+  name: "Handguns"
+  entries:
+  - proto: N14WeaponPistolWebley
+    price: 30
+  - proto: N14WeaponPistol12mm
+    price: 35
+  - proto: N14WeaponPistol45Colt
+    price: 45
+  - proto: N14WeaponRevolver44Magnum
+    price: 70
+  - proto: N14WeaponPistol22lr
+    price: 20
+  - proto: N14WeaponLaserPistol
+    price: 250
+  - proto: N14WeaponPistol9mmChinese
+    price: 18
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterCombatTribal
+    price: 350
+  - proto: N14ClothingOuterRaiderCombat1
+    price: 500
+  - proto: N14ClothingOuterPoliceCombat
+    price: 300
+  - proto: N14ClothingOuterCombatArmorMK2
+    price: 800
+  - proto: N14ClothingOuterCombatArmorChinese
+    price: 500
+  - proto: N14ClothingOuterPainspike
+    price: 100
+  - proto: N14ClothingOuterVestChinese
+    price: 200
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Clothes
+  name: "Clothes"
+  entries:
+  - proto: N14ClothingUniformJumpsuitChinese
+    price: 100
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Headgear
+  name: "Headgear"
+  entries:
+  - proto: N14ClothingHeadHatCombatHelmetMK2Cargo
+    price: 150
+  - proto: N14ClothingHeadHatChineseHelmet
+    price: 100
+  - proto: N14ClothingHeadHatChinese
+    price: 50
+  - proto: N14ClothingHeadHatChineseHelmetMk2
+    price: 175
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Footwear
+  name: "Footwear"
+  entries:
+  - proto: ClothingShoesBootsJack
+    price: 25
+  - proto: N14ClothingBootsLeather
+    price: 10
+  - proto: N14ClothingBootsCombatFilled
+    price: 35
+  - proto: N14ClothingBootsCombatMK2Filled
+    price: 50
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Ammo
+  name: "Ammo"
+  entries:
+  - proto: N14PowerCellSmall
+    price: 250
+  - proto: N14MicrofusionCell
+    price: 350
+  - proto: N14AmmoBox50
+    price: 350
+  - proto: N14AmmoBox9mm
+    price: 120
+  - proto: N14AmmoBox10mm
+    price: 180
+  - proto: N14AmmoBox44Magnum
+    price: 220
+  - proto: N14AmmoBox22lr
+    price: 100
+  - proto: N14AmmoBox127
+    price: 220
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Medicine
+  name: "Medicine"
+  entries:
+  - proto: N14CleanGauze10
+    amount: 10
+    price: 75
+  - proto: N14Ointment10
+    amount: 10
+    price: 90
+  - proto: Ointment
+    amount: 10
+    price: 120
+  - proto: Brutepack
+    amount: 10
+    price: 150
+  - proto: N14MedkitFilled
+    price: 500
+  - proto: N14Stimpak
+    price: 150
+  - proto: N14HealingPowder
+    price: 80
+  - proto: N14RadAwayBloodbag
+    price: 100
+  - proto: N14RadAwayInhaler
+    price: 300
+  - proto: N14MedkitCombatFilled
+    price: 600
+  # #Cythisiax Removed - drugs only come from the 80s and Khans or get made in round
+  # Tribal and field-crafted medicine
+  - proto: N14HealingPoultice
+    price: 100
+  - proto: N14CleansingPowder
+    price: 45
+  - proto: N14BerserkerPowder
+    price: 130
+  - proto: N14BarkskinPowder
+    price: 130
+  - proto: N14Bitterdrink
+    price: 145
+  # pending-ref: MisfitsWillowbark not ported yet
+  # - proto: MisfitsWillowbark
+  #   price: 65
+  - proto: MisfitsDaturaHide
+    amount: 10
+    price: 160
+  - proto: MisfitsSnakebiteTourniquet
+    amount: 10
+    price: 175
+  - proto: MisfitsHealingSalve
+    amount: 10
+    price: 160
+  - proto: MisfitsHerbalAnodyne
+    amount: 10
+    price: 150
+  - proto: MisfitsHerbalAntimicrobial
+    amount: 10
+    price: 160
+  - proto: MisfitsHerbalStimulant
+    price: 140
+  - proto: MisfitsBloodShield
+    price: 175
+  - proto: MisfitsPilgrimsRemedy
+    price: 135
+  - proto: MisfitsFieryPurgative
+    price: 175
+  - proto: MisfitsGravesalt
+    price: 140
+  # Scavenged and commercial medical treatments
+  - proto: MisfitsPillAntibiotics
+    price: 95
+  - proto: N14DaytripperPill
+    price: 65
+  - proto: MisfitsPillPenicillin
+    price: 110
+  - proto: MisfitsPillPrussianBlue
+    price: 165
+  - proto: MisfitsPillRadShield
+    price: 255
+  - proto: MisfitsPillRushingWater
+    price: 190
+  - proto: MisfitsPillRefreshingBeverage
+    price: 520
+  - proto: MisfitsPillClearwake
+    price: 280
+  - proto: MisfitsPillWidowbane
+    price: 185
+  - proto: MisfitsPillCinderSerum
+    price: 180
+  - proto: MisfitsPillLazarusCompound
+    price: 900
+  - proto: MisfitsGlowingBloodPack
+    price: 680
+  # Psychiatric medication
+  - proto: MisfitsPillClearhead
+    price: 140
+  - proto: MisfitsPillChlorpromazine
+    price: 220
+  - proto: MisfitsPillLucidine
+    price: 330
+  - proto: MisfitsPillPsychocline
+    price: 500
+  - proto: MisfitsPillNeurostatic
+    price: 950
+  # Pain management and anesthetics
+  - proto: MisfitsPillAnodyne
+    price: 155
+  - proto: MisfitsPillAnalgesine
+    price: 240
+  - proto: MisfitsPillNerveblock
+    price: 365
+  - proto: MisfitsPillTraumadol
+    price: 400
+  - proto: MisfitsPillAnesthezine
+    price: 550
+  - proto: MisfitsPillNeuroblock
+    price: 820
+  - proto: MisfitsPillNeuroreguline
+    price: 1550
+  # Narcolepsy and wakefulness medicine
+  - proto: MisfitsPillVigilazine
+    price: 220
+  - proto: MisfitsPillWakeguard
+    price: 345
+  - proto: MisfitsPillSomnoreguline
+    price: 875
+  # Rare recreational and combat chems
+  - proto: MisfitsPillCalmex
+    price: 465
+  - proto: MisfitsPillFury
+    price: 565
+  - proto: MisfitsPillCrank
+    price: 285
+  - proto: MisfitsPillOverdrive
+    price: 750
+  - proto: MisfitsPillXCell
+    price: 1320
+  - proto: MisfitsPillSkeetoSpit
+    price: 325
+  - proto: MisfitsPowderedHealingSalve
+    price: 135
+  - proto: MisfitsHelix9Injector
+    price: 1150
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Materials
+  name: "Materials"
+  entries:
+  - proto: SheetSteel
+    amount: 30
+    price: 350
+  - proto: MaterialWoodPlank
+    amount: 30
+    price: 100
+  - proto: N14MaterialLeather10
+    amount: 10
+    price: 250
+  - proto: FertilizerOre
+    amount: 10
+    price: 200
+  - proto: N14MaterialCircuitry
+    amount: 10
+    price: 375
+    count: 8
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Cosmetic
+  name: "Cosmetic"
+  entries:
+  - proto: SprayPaintBlue
+    price: 25
+  - proto: SprayPaintBlack
+    price: 25
+  - proto: SprayPaintWhite
+    price: 25
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Storage
+  name: "Storage"
+  entries:
+  - proto: ClothingBackpackSatchelLeather
+    price: 150
+  - proto: ClothingBackpackSatchelSalvage
+    price: 150
+  - proto: ClothingBackpackDuffel
+    price: 200
+  - proto: ClothingBeltSecurityWebbing
+    price: 300
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Sprouts
+  name: "Cuttings"
+  entries:
+  - proto: MisfitsKokoaSeeds
+    price: 5
+  - proto: N14FloraWildAgaveClippingSeed
+    price: 5
+  - proto: N14FloraWildBananaYuccaClippingSeed
+    price: 5
+  - proto: N14FloraWildBarrelCactusClippingSeed
+    price: 5
+  - proto: N14FloraWildBlackberryClippingSeed
+    price: 5
+  - proto: N14FloraWildBrocFlowerClippingSeed
+    price: 5
+  - proto: N14FloraWildBuffaloGourdClippingSeed
+    price: 5
+  - proto: N14FloraWildCabbageClippingSeed
+    price: 5
+  - proto: N14FloraWildCarrotClippingSeed
+    price: 5
+  - proto: N14FloraWildCoyoteTobaccoClippingSeed
+    price: 5
+  - proto: N14FloraWildCannabisClippingSeed
+    price: 5
+  - proto: N14FloraDaturaClippingSeed
+    price: 5
+  - proto: N14FloraWildGlowpepperClippingSeed
+    price: 5
+  - proto: N14FloraWildMaizeClippingSeed
+    price: 5
+  - proto: N14FloraWildHoneyMesquiteClippingSeed
+    price: 5
+  - proto: N14FloraWildMutfruitClippingSeed
+    price: 5
+  - proto: N14FloraWildNettleClippingSeed
+    price: 5
+  - proto: N14FloraWildOnionClippingSeed
+    price: 5
+  - proto: N14FloraWildPinyonClippingSeed
+    price: 5
+  - proto: N14FloraWildPricklyPearClippingSeed
+    price: 5
+  - proto: N14FloraWildRazorgrainClippingSeed
+    price: 5
+  - proto: N14FloraWildStarlightBerryClippingSeed
+    price: 5
+  - proto: N14FloraWildTarberryClippingSeed
+    price: 5
+  - proto: N14FloraWildTatoClippingSeed
+    price: 5
+  - proto: N14FloraWildWhiteHorsenettleClippingSeed
+    price: 5
+  - proto: N14FloraWildXanderRootClippingSeed
+    price: 5
+  - proto: CocoaSeeds
+    price: 10
+  - proto: RiceSeeds
+    price: 10
+  - proto: SugarcaneSeeds
+    price: 10
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterBuy2_Currency # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH
+  name: "Currency"
+  entries:
+  - proto: N14CurrencyNCRDollar2
+    amount: 2
+    price: 1
+  - proto: N14CurrencyLegionDenarius
+    price: 4
+  - proto: N14CurrencyLegionAureus
+    price: 40
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storePresetStructured #list of categories
+  id: Waster_Buy2
+  currency: Caps
+  categories:
+  - WasterBuy2_Drinks
+  - WasterBuy2_Food
+  - WasterBuy2_SurvivalGear
+  - WasterBuy2_Melee
+  - WasterBuy2_Longguns
+  - WasterBuy2_Handguns
+  - WasterBuy2_Armor
+  - WasterBuy2_Clothes
+  - WasterBuy2_Headgear
+  - WasterBuy2_Footwear
+  - WasterBuy2_Ammo
+  - WasterBuy2_Medicine
+  - WasterBuy2_Materials
+  - WasterBuy2_Cosmetic
+  - WasterBuy2_Storage
+  - WasterBuy2_Currency
+  - WasterBuy2_Sprouts
+  - WasterBuy2_Animals
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Drinks
+  name: "Drinks"
+  entries:
+  - proto: N14DrinkRoentgenRum
+    price: 15
+  - proto: N14DrinkWhisky
+    price: 15
+  - proto: DrinkBeerCan
+    price: 8
+  - proto: DrinkBeerBottleFull
+    price: 8
+  - proto: N14DrinkNukaColaIceCold
+    price: 5
+  - proto: N14DrinkNukaColaCherryIceCold
+    price: 5
+  - proto: N14DrinkNukaColaGrapeIceCold
+    price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Food
+  name: "Food"
+  entries:
+  - proto: N14FoodMeatBrahminCooked
+    price: 10
+  - proto: N14FoodMeatRadstagCooked
+    price: 10
+  - proto: N14FoodMeatBighornerCooked
+    price: 10
+  - proto: N14FoodMeatRadscorpionCooked
+    price: 10
+  - proto: N14FoodMeatGeckoCooked
+    price: 10
+  - proto: N14FoodDandyboyapples
+    price: 5
+  - proto: N14FoodInstamash
+    price: 5
+  - proto: N14FoodYumyumdeviledeggs
+    price: 5
+  - proto: N14FoodCrisps
+    price: 5
+  - proto: N14FoodSalisburysteak
+    price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_SurvivalGear
+  name: "Survival Gear"
+  entries:
+  - proto: PowerCellHigh
+    price: 13
+  - proto: OreBag
+    price: 25
+  - proto: N14Flashlight
+    price: 5
+  - proto: Charcoal
+    price: 5
+  - proto: BoxFlare
+    price: 18
+  - proto: Torch
+    price: 1
+  - proto: DrinkWaterBottleFull
+    price: 13
+  - proto: Pickaxe
+    price: 20
+  - proto: GeigerCounter
+    price: 25
+  - proto: N14RadXCanisterFilled
+    price: 50
+  - proto: MisfitsWendoverMap
+    price: 75
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Melee
+  name: "Melee"
+  entries:
+  - proto: KukriKnife
+    price: 10
+  - proto: SurvivalKnife
+    price: 10
+  - proto: N14TrenchClub
+    price: 38
+  - proto: N14FireAxe
+    price: 75
+  - proto: N14TribalSword
+    price: 150
+  - proto: N14LongSword
+    price: 100
+  - proto: N14ChineseSword
+    price: 200
+  # pending-ref: N14ShieldMetalHeavy not ported yet
+  # - proto: N14ShieldMetalHeavy
+  #   price: 100
+  # pending-ref: N14ShieldMetalLight not ported yet
+  # - proto: N14ShieldMetalLight
+  #   price: 50
+  - proto: N14CombatKnife
+    price: 15
+  - proto: N14KitchenKnife
+    price: 15
+  - proto: N14BrassKnife
+    price: 15
+  - proto: N14WastelandSpear
+    price: 15
+  - proto: N14PilumSpear
+    price: 15
+  - proto: N14WastelandPolearm
+    price: 15
+  - proto: N14GolfClub
+    price: 15
+  - proto: N14WastelandTribalJavelin
+    price: 15
+  - proto: N14PoliceBaton
+    price: 25
+  - proto: N14SledgeHammer
+    price: 140
+  - proto: N14BaseAxe
+    price: 30
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Longguns
+  name: "Longguns"
+  entries:
+  - proto: N14WeaponLaserRifleCrude
+    price: 100
+  - proto: N14WeaponPlasmaRifleCrude
+    price: 120
+  - proto: N14WeaponSniper50Pipe
+    price: 400
+  - proto: N14WeaponSMG10mmPipe
+    price: 85
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponSMG10mmPipeEmpty
+    price: 85
+  - proto: N14WeaponSMG12mmPipe
+    price: 63
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponSMG12mmPipeEmpty
+    price: 63
+  - proto: N14WeaponLMGchinese
+    price: 1800
+  - proto: N14WeaponRifle762MarksmanChinese
+    price: 275
+  - proto: N14WeaponShotgunChinese
+    price: 225
+  - proto: N14WeaponShotgunCanadian
+    price: 225
+  - proto: N14WeaponSniperHunting
+    price: 63
+  - proto: N14WeaponRifle556Pipe
+    price: 60
+  - proto: N14WeaponShotgun
+    price: 25
+  - proto: N14WeaponRifle762SKS
+    price: 75
+  - proto: N14WeaponLaserPistol
+    price: 33
+  - proto: N14WeaponLaserRifleMakeshift
+    price: 41
+  - proto: N14WeaponLaserRevolver
+    price: 44
+  - proto: N14WeaponLaserPistolRecharger
+    price: 56
+  - proto: N14WeaponLaserRifle
+    price: 120
+  - proto: N14WeaponPlasmaPistol
+    price: 140
+  - proto: N14WeaponLaserRifleRecharger
+    price: 140
+  - proto: N14WeaponLaserRiflePrototypeAER14
+    price: 180
+  - proto: N14WeaponPlasmaDefender
+    price: 180
+  - proto: N14WeaponPlasmaRifle
+    price: 185
+  - proto: N14WeaponPlasmaRifleUrban
+    price: 210
+  - proto: N14WeaponSniper308PipeRifle
+    price: 15
+  - proto: N14WeaponSniper556Tribal
+    price: 45
+  - proto: N14WeaponSniper556VarmintRifle
+    price: 20
+  - proto: N14WeaponSniper556TribalUpgraded
+    price: 55
+  - proto: N14WeaponSniper308Ross
+    price: 75
+  - proto: N14WeaponSniper308LeverRifle
+    price: 55
+  - proto: N14WeaponSniper44LeverCarbine
+    price: 55
+  - proto: N14WeaponSniper308Tribal
+    price: 110
+  - proto: N14WeaponSniper308TribalUpgraded
+    price: 120
+  - proto: N14WeaponSniperEnfield
+    price: 110
+  - proto: N14WeaponRifle308Battle
+    price: 55
+  - proto: N14WeaponRifle308SniperRifle
+    price: 275
+  - proto: N14WeaponLMGBren
+    price: 990
+  - proto: N14WeaponRifleAk112pn
+    price: 715
+  - proto: N14WeaponHMGcanadian
+    price: 825
+  - proto: N14WeaponRifle556Service
+    price: 85
+  - proto: N14WeaponRifle556Butchered
+    price: 85
+  - proto: N14WeaponRifle556ServiceScoped
+    price: 102
+  - proto: N14WeaponRifle762M14
+    price: 110
+  - proto: N14WeaponRifle556R91
+    price: 120
+  - proto: N14WeaponRifle762Chinese
+    price: 200
+  - proto: N14WeaponRifle556CarbineOld
+    price: 125
+  - proto: N14WeaponRifleAk112
+    price: 130
+  - proto: N14WeaponRifle556Carbine
+    price: 248
+  - proto: N14WeaponSniper308Canadian
+    price: 165
+  - proto: N14WeaponRifle556EM2
+    price: 135
+  - proto: N14WeaponRifle762Marksman
+    price: 275
+  - proto: N14WeaponRifle762Fal
+    price: 193
+  - proto: N14WeaponRifle762Canadian
+    price: 330
+  - proto: N14WeaponRifle762MarksmanCanadian
+    price: 220
+  - proto: N14WeaponLMGAutoRifle
+    price: 245
+  - proto: N14WeaponShotgunPipe
+    price: 10
+  - proto: N14WeaponShotgunLever
+    price: 10
+  - proto: N14WeaponShotgunDoubleBarrel
+    price: 15
+  - proto: N14WeaponShotgunBoomstick
+    price: 14
+  - proto: N14WeaponShotgunBloodyStick
+    price: 15
+  - proto: N14WeaponShotgunCaravan
+    price: 15
+  - proto: N14WeaponShotgunSawedOff
+    price: 70
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponShotgunSawedOffEmpty
+    price: 70
+  - proto: N14WeaponShotgunTrench
+    price: 40
+  - proto: N14WeaponShotgunShort
+    price: 30
+  - proto: N14WeaponShotgunAuto
+    price: 165
+  - proto: N14WeaponShotgunRiot
+    price: 160
+  - proto: N14WeaponShotgunBlowback
+    price: 550
+  - proto: N14WeaponShotgunNeostead
+    price: 550
+  - proto: N14WeaponSMGAmerican180
+    price: 30
+  - proto: N14WeaponSMGWt550
+    price: 180
+  - proto: N14WeaponSMG9mm
+    price: 72
+  - proto: N14WeaponSMGGreaseGun
+    price: 80
+  - proto: N14WeaponSMG10mm
+    price: 110
+  - proto: N14WeaponSMG9mminfiltrator
+    price: 138
+  - proto: N14WeaponSMG10mmSuppressed
+    price: 165
+  - proto: N14WeaponSMGPPSh41
+    price: 100
+  - proto: N14WeaponSMG45
+    price: 83
+  - proto: N14WeaponSMG9mmCanadian
+    price: 110
+  - proto: N14WeaponSMG10mmChinese
+    price: 182
+  - proto: N14WeaponSMG12mm
+    price: 121
+  - proto: N14WeaponSMG12mmAdvancedChinese
+    price: 220
+  - proto: N14WeaponSMG12mmAdvancedCanadian
+    price: 138
+  - proto: N14WeaponSMG12mmAdvanced
+    price: 330
+  - proto: N14WeaponSniperPaciencia
+    price: 20
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Handguns
+  name: "Handguns"
+  entries:
+  - proto: N14WeaponPistolWebley
+    price: 15
+  - proto: N14WeaponPistol12mm
+    price: 18
+  - proto: N14WeaponPistol45Colt
+    price: 23
+  - proto: N14WeaponRevolver44Magnum
+    price: 35
+  - proto: N14WeaponPistol22lr
+    price: 10
+  - proto: N14WeaponLaserPistol
+    price: 30
+  - proto: N14WeaponPistol9mmChinese
+    price: 9
+  - proto: N14WeaponRevolver9mm
+    price: 14
+  - proto: N14WeaponRevolver10mm
+    price: 17
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponRevolver10mmEmpty
+    price: 17
+  - proto: N14WeaponRevolver44Tribal
+    price: 28
+  - proto: N14WeaponRevolver45-70Handcannon
+    price: 44
+  - proto: N14WeaponRevolver44TribalUpgraded
+    price: 44
+  - proto: N14WeaponRevolverWebley
+    price: 44
+  - proto: N14WeaponRevolver45-70Hunter
+    price: 88
+  - proto: N14WeaponRevolver45-70HandcannonUpgraded
+    price: 94
+  - proto: N14WeaponRevolver44TribalUpgradedExtra
+    price: 66
+  - proto: N14WeaponPistol9mm
+    price: 10
+  - proto: N14WeaponPistol10mmPipe
+    price: 8
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponPistol10mmPipeEmpty
+    price: 8
+  - proto: N14WeaponPistol10mm
+    price: 11
+  - proto: N14WeaponPistol9mmSpy
+    price: 31
+  - proto: N14WeaponDesertEagle44
+    price: 110
+  - proto: N14WeaponLaserdotDesertEagle44
+    price: 150
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterCombatTribal
+    price: 175
+  - proto: N14ClothingOuterRaiderCombat1
+    price: 250
+  - proto: N14ClothingOuterPoliceCombat
+    price: 150
+  - proto: N14ClothingOuterCombatArmorMK2
+    price: 400
+  - proto: N14ClothingOuterCombatArmorChinese
+    price: 250
+  - proto: N14ClothingOuterPainspike
+    price: 50
+  - proto: N14ClothingOuterVestChinese
+    price: 100
+  - proto: N14ClothingOuterCoatDuster
+    price: 6
+  - proto: N14ClothingOuterCoatLeatherDuster
+    price: 6
+  - proto: N14ClothingOuterCoatLeatherCoat
+    price: 6
+  - proto: N14ClothingOuterRaiderBadlands
+    price: 6
+  - proto: N14ClothingOuterRaiderBlastmaster
+    price: 6
+  - proto: N14ClothingOuterPoliceOfficer
+    price: 8
+  - proto: N14ClothingOuterTownCoat
+    price: 11
+  - proto: N14ClothingOuterPoliceLieutenant
+    price: 11
+  - proto: N14ClothingOuterTownSpecialCoat
+    price: 11
+  - proto: N14ClothingOuterBattlecoatCoat
+    price: 11
+  - proto: N14ClothingOuterBattlecoatTan
+    price: 11
+  - proto: N14ClothingOuterVestLeather
+    price: 19
+  - proto: N14ClothingOuterMetalArmor
+    price: 25
+  - proto: N14ClothingOuterTownMediumCoat
+    price: 28
+  - proto: N14ClothingOuterTownHeavyCoat
+    price: 55
+  - proto: N14ClothingOuterCoatCombatDuster
+    price: 55
+  - proto: N14ClothingOuterCoatFollowersArmored
+    price: 30
+  - proto: N14ClothingOuterInsectArmor
+    price: 30
+  - proto: N14ClothingOuterLightMetalArmor
+    price: 30
+  - proto: N14ClothingOuterLeatherArmor
+    price: 36
+  - proto: N14ClothingOuterPressArmor
+    price: 36
+  - proto: N14ClothingOuterPoliceVest
+    price: 110
+  - proto: ClothingOuterArmorBasicSlim
+    price: 36
+  - proto: N14ClothingOuterCombatRusted
+    price: 36
+  - proto: N14ClothingOuterCombatRaider
+    price: 36
+  - proto: N14ClothingOuterVaultSecVest
+    price: 39
+  - proto: N14ClothingOuterCombatPainspike
+    price: 140
+  - proto: N14ClothingOuterCombatArmor
+    price: 140
+  - proto: N14ClothingOuterNCRPlateDesert
+    price: 100
+  - proto: N14ClothingOuterRangerCoat
+    price: 170
+  - proto: N14ClothingOuterNCRPatrolRangerArmorVariant
+    price: 160
+  - proto: N14ClothingOuterRangerFieldArmor
+    price: 170
+  - proto: N14ClothingOuterRangerVest
+    price: 120
+  - proto: N14ClothingOuterNCRPouchedVestSnow
+    price: 88
+  - proto: N14ClothingOuterNCRPouchedVestWoods
+    price: 88
+  - proto: N14ClothingOuterNCRPouchedVestDesert
+    price: 80
+  # pending-ref: N14ClothingOuterNCRVestpaddedWebDesert not ported yet
+  # - proto: N14ClothingOuterNCRVestpaddedWebDesert
+  #   price: 88
+  - proto: N14ClothingOuterNCRCombatArmor
+    price: 160
+  - proto: N14ClothingOuterNCRCombatArmorMK2
+    price: 210
+  - proto: N14ClothingOuterLegionnaireVeteranArmor
+    price: 160
+  - proto: N14ClothingOuterLegionnaireExplorerArmor
+    price: 80
+  - proto: N14ClothingOuterLegionnaireBaseArmor
+    price: 50
+  - proto: N14ClothingOuterLegionnaireRecruitArmor
+    price: 25
+  - proto: N14ClothingOuterLegionnaireReconnaissanceArmor
+    price: 80
+  - proto: N14ClothingOuterLegionnaireVexillariusArmor
+    price: 80
+  - proto: N14ClothingLegionReconArmor
+    price: 120
+  - proto: N14ClothingOuterDeanLegionnairePrimeArmor
+    price: 200
+  - proto: N14ClothingOuterDeanLegionnaireRecruitArmor
+    price: 180
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Clothes
+  name: "Clothes"
+  entries:
+  - proto: N14ClothingUniformJumpsuitChinese
+    price: 50
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Headgear
+  name: "Headgear"
+  entries:
+  - proto: N14ClothingHeadHatCombatHelmetMK2Cargo
+    price: 75
+  - proto: N14ClothingHeadHatChineseHelmet
+    price: 50
+  - proto: N14ClothingHeadHatChinese
+    price: 25
+  - proto: N14ClothingHeadHatChineseHelmetMk2
+    price: 88
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Footwear
+  name: "Footwear"
+  entries:
+  - proto: ClothingShoesBootsJack
+    price: 13
+  - proto: N14ClothingBootsLeather
+    price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Ammo
+  name: "Ammo"
+  entries:
+  - proto: N14PowerCellSmall
+    price: 125
+  - proto: N14MicrofusionCell
+    price: 175
+  - proto: N14MicrofusionCellRed
+    price: 45
+  - proto: N14PlasmaCartridge
+    price: 85
+  - proto: 40mmGrenadeFrag
+    price: 85
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Medicine
+  name: "Medicine"
+  entries:
+  - proto: N14CleanGauze10
+    price: 1
+  - proto: N14AloeSalve
+    price: 5
+  - proto: N14Stimpak
+    price: 75
+  - proto: N14HealingPowder
+    price: 40
+  - proto: N14RadAwayBloodbag
+    price: 50
+  - proto: N14RadAwayInhaler
+    price: 150
+  - proto: N14Jet
+    price: 100
+  - proto: N14Psycho
+    price: 125
+  - proto: N14Med-X
+    price: 225
+  - proto: N14Turbo
+    price: 150
+
+  # Tribal and field-crafted medicine
+  - proto: N14HealingPoultice
+    price: 45
+  - proto: N14CleansingPowder
+    price: 15
+  - proto: N14BerserkerPowder
+    price: 55
+  - proto: N14BarkskinPowder
+    price: 55
+  - proto: N14Bitterdrink
+    price: 65
+  # pending-ref: MisfitsWillowbark not ported yet
+  # - proto: MisfitsWillowbark
+  #   price: 25
+  - proto: MisfitsDaturaHide
+    amount: 10
+    price: 60
+  - proto: MisfitsSnakebiteTourniquet
+    amount: 10
+    price: 65
+  - proto: MisfitsHealingSalve
+    amount: 10
+    price: 65
+  - proto: MisfitsHerbalAnodyne
+    amount: 10
+    price: 60
+  - proto: MisfitsHerbalAntimicrobial
+    amount: 10
+    price: 65
+  - proto: MisfitsHerbalStimulant
+    price: 50
+  - proto: MisfitsBloodShield
+    price: 65
+  - proto: MisfitsPilgrimsRemedy
+    price: 50
+  - proto: MisfitsFieryPurgative
+    price: 70
+  - proto: MisfitsGravesalt
+    price: 55
+  # Scavenged and commercial medical treatments
+  - proto: MisfitsPillAntibiotics
+    price: 40
+  - proto: MisfitsPillPenicillin
+    price: 45
+  - proto: MisfitsPillPrussianBlue
+    price: 65
+  - proto: MisfitsPillRadShield
+    price: 100
+  - proto: MisfitsPillRushingWater
+    price: 75
+  - proto: MisfitsPillRefreshingBeverage
+    price: 195
+  - proto: MisfitsPillClearwake
+    price: 110
+  - proto: MisfitsPillWidowbane
+    price: 70
+  - proto: MisfitsPillCinderSerum
+    price: 70
+  - proto: MisfitsPillLazarusCompound
+    price: 350
+  - proto: MisfitsGlowingBloodPack
+    price: 255
+  # Psychiatric medication
+  - proto: MisfitsPillClearhead
+    price: 55
+  - proto: MisfitsPillChlorpromazine
+    price: 85
+  - proto: MisfitsPillLucidine
+    price: 125
+  - proto: MisfitsPillPsychocline
+    price: 195
+  - proto: MisfitsPillNeurostatic
+    price: 360
+  # Pain management and anesthetics
+  - proto: MisfitsPillAnodyne
+    price: 60
+  - proto: MisfitsPillAnalgesine
+    price: 90
+  - proto: MisfitsPillNerveblock
+    price: 140
+  - proto: MisfitsPillTraumadol
+    price: 155
+  - proto: MisfitsPillAnesthezine
+    price: 210
+  - proto: MisfitsPillNeuroblock
+    price: 305
+  - proto: MisfitsPillNeuroreguline
+    price: 590
+  # Narcolepsy and wakefulness medicine
+  - proto: MisfitsPillVigilazine
+    price: 85
+  - proto: MisfitsPillWakeguard
+    price: 130
+  - proto: MisfitsPillSomnoreguline
+    price: 330
+  # Rare recreational and combat chems
+  - proto: MisfitsPillCalmex
+    price: 175
+  - proto: MisfitsPillFury
+    price: 210
+  - proto: MisfitsPillCrank
+    price: 110
+  - proto: MisfitsPillOverdrive
+    price: 285
+  - proto: MisfitsPillXCell
+    price: 495
+  - proto: MisfitsPillSkeetoSpit
+    price: 120
+  - proto: MisfitsPowderedHealingSalve
+    price: 55
+  - proto: MisfitsHelix9Injector
+    price: 420
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Materials
+  name: "Materials"
+  entries:
+  - proto: SheetSteel
+    price: 5
+  - proto: MaterialWoodPlank
+    price: 1
+  - proto: N14MaterialLeather10
+    price: 15
+  - proto: FertilizerOre
+    price: 10
+  - proto: N14MaterialCircuitry
+    price: 15
+  - proto: N14IngotCopper1
+    price: 10
+  - proto: N14IngotAluminum1
+    price: 10
+  - proto: N14IngotIron1
+    price: 10
+  - proto: N14IngotBrass1
+    price: 40
+  - proto: N14IngotLead1
+    price: 10
+  - proto: N14IngotSilver1 # if you fuck with the price of one currency, silver, or gold you need to change all the others to match
+    price: 20
+  - proto: N14IngotGold1
+    price: 25
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Cosmetic
+  name: "Cosmetic"
+  entries:
+  - proto: SprayPaintBlue
+    price: 13
+  - proto: SprayPaintBlack
+    price: 13
+  - proto: SprayPaintWhite
+    price: 13
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Storage
+  name: "Storage"
+  entries:
+  - proto: ClothingBackpackSatchelLeather
+    price: 75
+  - proto: ClothingBackpackSatchelSalvage
+    price: 75
+  - proto: ClothingBackpackDuffel
+    price: 100
+  - proto: ClothingBeltSecurityWebbing
+    price: 150
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Currency # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH
+  name: "Currency"
+  entries:
+  - proto: N14CurrencyLegionDenarius
+    price: 4
+  - proto: N14CurrencyLegionAureus
+    price: 40
+  - proto: N14CurrencyNCRDollar2
+    amount: 2
+    price: 1
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: WasterSell2_Bulk
+  name: "Bulk"
+  entries:
+  - proto: MaterialCloth1
+    price: 4
+  - proto: N14MaterialThread1
+    price: 4
+  - proto: N14JunkDuctTape
+    price: 3
+  - proto: N14ScrapElectronic1
+    price: 6
+  - proto: N14ScrapGold1
+    price: 6
+  - proto: N14FoodMeatPigrat
+    price: 5
+  - proto: N14FoodMeatRadRaw
+    price: 5
+  - proto: N14JunkAbraxoCleaner
+    price: 8
+  - proto: N14MaterialLeather1
+    price: 10
+  - proto: N14MaterialAntChitin1
+    price: 10
+  - proto: N14MaterialHideGecko
+    price: 20
+  - proto: N14MaterialHideGeckoFire
+    price: 20
+  - proto: N14FoodFireantNectar
+    price: 20
+  - proto: N14FoodMeatGeckoGolden
+    price: 20
+  - proto: N14FoodMeatMirelurkClaw
+    price: 20
+  - proto: N14FoodMeatRadlurkClaw
+    price: 25
+  - proto: N14FoodEggDeathclaw
+    price: 40
+  - proto: N14MaterialYaoguaiHide
+    price: 40
+  - proto: N14MaterialNightstalkerPelt
+    price: 40
+  - proto: N14FoodCazadorAcidSac
+    price: 45
+  - proto: N14MaterialRadscorpionTail
+    price: 50
+  - proto: N14FoodMeatBrahmin
+    price: 25
+  - proto: N14FoodMeatRadstag
+    price: 30
+  # pending-ref: FoodMeatRedfishRaw not ported yet
+  # - proto: FoodMeatRedfishRaw
+  #   price: 20
+  # pending-ref: FoodMeatWhitefishRaw not ported yet
+  # - proto: FoodMeatWhitefishRaw
+  #   price: 15
+  # pending-ref: FoodRedCaviar not ported yet
+  # - proto: FoodRedCaviar
+  #   price: 30
+  # pending-ref: FishBone not ported yet
+  # - proto: FishBone
+  #   price: 10
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/Wastertrade.yml (store presets/categories the terminals need).
+- type: storePresetStructured #list of categories
+  id: Waster_Sell2
+  currency: Caps
+  categories:
+  - WasterSell2_Drinks
+  - WasterSell2_Food
+  - WasterSell2_SurvivalGear
+  - WasterSell2_Melee
+  - WasterSell2_Longguns
+  - WasterSell2_Handguns
+  - WasterSell2_Armor
+  - WasterSell2_Clothes
+  - WasterSell2_Headgear
+  - WasterSell2_Footwear
+  - WasterSell2_Ammo
+  - WasterSell2_Medicine
+  - WasterSell2_Materials
+  - WasterSell2_Cosmetic
+  - WasterSell2_Storage
+  - WasterSell2_Currency
+  - WasterSell2_Bulk
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsBuy_Weapons
+  name: "Weapons"
+  entries:
+  - proto: N14WeaponPistol9mmSpy
+    price: 1
+  - proto: N14WeaponPlasmaPistol
+    price: 3
+  - proto: N14WeaponRevolverWebley
+    price: 2
+  - proto: N14WeaponRevolver45-70Hunter
+    price: 2
+  - proto: N14WeaponDesertEagle44
+    price: 3
+  - proto: N14WeaponSMG12mmAdvancedChinese
+    price: 13
+  - proto: N14WeaponSMG12mmAdvanced
+    price: 14
+  - proto: N14WeaponShotgunBlowback
+    price: 3
+  - proto: N14WeaponShotgunChinese
+    price: 4
+  - proto: N14WeaponShotgunCanadian
+    price: 4
+  - proto: N14WeaponRifle556Carbine
+    price: 2
+  - proto: N14WeaponRifle762Chinese
+    price: 3
+  - proto: N14WeaponRifle762Marksman
+    price: 4
+  - proto: N14WeaponLaserRiflePrototypeAER14
+    price: 5
+  - proto: N14WeaponLaserRifleAuto
+    price: 6
+  - proto: N14WeaponPlasmaRifle
+    price: 7
+  - proto: N14WeaponRifle762MarksmanChinese
+    price: 4
+  - proto: N14WeaponLMG
+    price: 8
+  - proto: N14WeaponLMGchinese
+    price: 12
+  - proto: N14WeaponHMGcanadian
+    price: 13
+  - proto: N14WeaponLMGBren
+    price: 16
+  - proto: N14WeaponLMGAutoRifle
+    price: 14
+  - proto: N14WeaponMinigun
+    price: 18
+  - proto: N14WeaponLauncherMissile
+    price: 18
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsBuy_Ammo
+  name: "Ammunition"
+  entries:
+  - proto: CartridgeMissile
+    price: 2
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsBuy_Melee
+  name: "Melee"
+  entries:
+  - proto: N14SuperSledgeHammer
+    price: 3
+  - proto: N14WeaponThermospear
+    price: 4
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsBuy_Explosives
+  name: "Explosives"
+  entries:
+  - proto: C4
+    price: 2
+  - proto: GrenadeIncendiary
+    price: 1
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsBuy_Meds
+  name: "Medicine"
+  entries:
+  - proto: MedicatedSuture
+    price: 2
+  - proto: RegenerativeMesh
+    price: 2
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsBuy_PowerArmor
+  name: "Power Armor"
+  entries:
+  - proto: PowerArmorFrameRaiderCore # #Cythisiax Edited - was N14ClothingOuterPowerArmorRaider, old PA suit retired for the PA frame (user, 2026-12-21)
+    price: 25
+    count: 2
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsBuy_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterMarineArmor
+    price: 18
+  - proto: N14ClothingHeadHatBaseHelmetmarine
+    price: 5
+  - proto: N14ClothingBootsCombatMK2
+    price: 1
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storePresetStructured
+  id: caravan_storetickets
+  currency: PrizeTicket
+  categories:
+  - TicketsBuy_Weapons
+  - TicketsBuy_Ammo
+  - TicketsBuy_Melee
+  - TicketsBuy_Explosives
+  - TicketsBuy_Meds
+  - TicketsBuy_PowerArmor
+  - TicketsBuy_Armor
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsSell_Weapons
+  name: "Weapons"
+  entries:
+  - proto: N14WeaponPistol9mmSpy
+    price: 1
+  - proto: N14WeaponPlasmaPistol
+    price: 1
+  - proto: N14WeaponRevolverWebley
+    price: 1
+  - proto: N14WeaponRevolver45-70Hunter
+    price: 1
+  - proto: N14WeaponDesertEagle44
+    price: 1
+  - proto: N14WeaponSMG12mmAdvancedChinese
+    price: 5
+  - proto: N14WeaponSMG12mmAdvanced
+    price: 5
+  - proto: N14WeaponShotgunBlowback
+    price: 1
+  - proto: N14WeaponShotgunChinese
+    price: 2
+  - proto: N14WeaponShotgunCanadian
+    price: 2
+  - proto: N14WeaponRifle556Carbine
+    price: 1
+  - proto: N14WeaponRifle762Chinese
+    price: 1
+  - proto: N14WeaponRifle762Marksman
+    price: 2
+  - proto: N14WeaponLaserRiflePrototypeAER14
+    price: 2
+  - proto: N14WeaponLaserRifleAuto
+    price: 3
+  - proto: N14WeaponPlasmaRifle
+    price: 3
+  - proto: N14WeaponRifle762MarksmanChinese
+    price: 2
+  - proto: N14WeaponLMG
+    price: 3
+  - proto: N14WeaponLMGchinese
+    price: 4
+  - proto: N14WeaponHMGcanadian
+    price: 5
+  - proto: N14WeaponLMGBren
+    price: 5
+  - proto: N14WeaponLMGAutoRifle
+    price: 6
+  - proto: N14WeaponMinigun
+    price: 9
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsSell_Melee
+  name: "Melee"
+  entries:
+  - proto: N14SuperSledgeHammer
+    price: 1
+  - proto: N14WeaponThermospear
+    price: 1
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsSell_Explosives
+  name: "Explosives"
+  entries:
+  - proto: C4
+    price: 1
+  - proto: GrenadeIncendiary
+    price: 1
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsSell_PowerArmor
+  name: "Power Armor"
+  entries:
+  - proto: PowerArmorPartRaiderTorso # #Cythisiax Edited - was N14ClothingOuterPowerArmorRaider, old PA suit retired for the PA frame (user, 2026-12-21)
+    price: 9
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: TicketsSell_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterCombatArmorMK2
+    price: 3
+  - proto: N14ClothingOuterRaiderCombat2
+    price: 3
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storePresetStructured
+  id: caravan_storetickets_sell
+  currency: PrizeTicket
+  categories:
+  - TicketsSell_Weapons
+  - TicketsSell_Melee
+  - TicketsSell_Explosives
+  - TicketsSell_PowerArmor
+  - TicketsSell_Armor
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Revolvers
+  name: "Revolvers"
+  entries:
+  - proto: N14WeaponRevolver10mm
+    price: 30
+  - proto: N14WeaponRevolver44Tribal
+    price: 50
+  - proto: N14WeaponRevolver45-70Handcannon
+    price: 80
+  - proto: N14WeaponRevolver44Magnum
+    price: 70
+  - proto: N14WeaponRevolver44TribalUpgraded
+    price: 80
+  - proto: N14WeaponRevolverWebley
+    price: 80
+  - proto: N14WeaponRevolver44TribalUpgradedExtra
+    price: 120
+  - proto: N14WeaponRevolver45-70HandcannonUpgraded
+    price: 370
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Pistols
+  name: "Pistols"
+  entries:
+  - proto: N14WeaponPistol10mmPipe
+    price: 15
+  - proto: N14WeaponPistol9mmChinese
+    price: 18
+  - proto: N14WeaponPistol10mm
+    price: 20
+  - proto: N14WeaponPistol22lr
+    price: 20
+  - proto: N14WeaponPistolWebley
+    price: 30
+  - proto: N14WeaponPistol12mm
+    price: 35
+  - proto: N14WeaponPistol45Colt
+    price: 45
+  - proto: N14WeaponLaserPistol
+    price: 60
+  - proto: N14WeaponDesertEagle44
+    price: 500
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_SMGs
+  name: "Submachine Guns"
+  entries:
+  - proto: N14WeaponSMG9mm
+    price: 130
+  - proto: N14WeaponSMG45
+    price: 150
+  - proto: N14WeaponSMG12mmPipe
+    price: 125
+  - proto: N14WeaponSMG10mmPipe
+    price: 170
+  - proto: N14WeaponSMG9mmCanadian
+    price: 220
+  - proto: N14WeaponSMG10mm
+    price: 250
+  - proto: N14WeaponSMG9mminfiltrator
+    price: 250
+  - proto: N14WeaponSMG12mmAdvancedCanadian
+    price: 230
+  - proto: N14WeaponSMG10mmSuppressed
+    price: 300
+  - proto: N14WeaponSMG12mmAdvanced
+    price: 350
+    count: 2
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Shotguns
+  name: "Shotguns"
+  entries:
+  - proto: N14WeaponShotgunPipe
+    price: 15
+  - proto: N14WeaponShotgunDoubleBarrel
+    price: 25
+  - proto: N14WeaponShotgunBoomstick
+    price: 25
+  - proto: N14WeaponShotgunBloodyStick
+    price: 25
+  - proto: N14WeaponShotgunCaravan
+    price: 25
+  - proto: N14WeaponShotgun
+    price: 50
+  - proto: N14WeaponShotgunShort
+    price: 50
+  - proto: N14WeaponShotgunSawedOff
+    price: 125
+  - proto: N14WeaponShotgunAuto
+    price: 300
+  - proto: N14WeaponShotgunCanadian
+    price: 450
+    count: 4
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_AssaultRifles
+  name: "Assault Rifles"
+  entries:
+  - proto: N14WeaponRifle556Pipe
+    price: 120
+  - proto: N14WeaponRifle762SKS
+    price: 150
+  - proto: N14WeaponRifle556Butchered
+    price: 150
+  - proto: N14WeaponRifle762M14
+    price: 200
+  - proto: N14WeaponRifle556R91
+    price: 210
+  - proto: N14WeaponRifle556CarbineOld
+    price: 220
+  - proto: N14WeaponRifleAk112
+    price: 300
+    count: 2
+  - proto: N14WeaponRifle556EM2
+    price: 240
+  - proto: N14WeaponSniper308Canadian
+    price: 300
+  - proto: N14WeaponRifle762Fal
+    price: 350
+  - proto: N14WeaponRifle556Carbine
+    price: 400
+    count: 8
+  - proto: N14WeaponRifle762MarksmanCanadian
+    price: 400
+    count: 2
+  - proto: N14WeaponRifle762Canadian
+    price: 550
+    count: 4
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_MachineGuns
+  name: "Machine Guns"
+  entries:
+  - proto: N14WeaponLMG
+    price: 2200
+    count: 2
+  - proto: N14WeaponRifleAk112pn
+    price: 2300
+    count: 2
+  - proto: N14WeaponHMGcanadian
+    price: 3500
+    count: 2
+  - proto: N14WeaponLMGBren
+    price: 4800
+    count: 2
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Rifles
+  name: "Rifles"
+  entries:
+  - proto: N14WeaponSniper308PipeRifle
+    price: 20
+  - proto: N14WeaponSniper556VarmintRifle
+    price: 35
+  - proto: N14WeaponSniper556Tribal
+    price: 80
+  - proto: N14WeaponSniper308LeverRifle
+    price: 100
+  - proto: N14WeaponSniper44LeverCarbine
+    price: 100
+  - proto: N14WeaponRifle308Battle
+    price: 100
+  - proto: N14WeaponSniperHunting
+    price: 125
+  - proto: N14WeaponSniper308Ross
+    price: 125
+  - proto: N14WeaponSniper308Tribal
+    price: 200
+  - proto: N14WeaponSniperEnfield
+    price: 200
+  - proto: N14WeaponSniper308TribalUpgraded
+    price: 210
+  - proto: N14WeaponRifle308SniperRifle
+    price: 320
+    count: 3
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_EnergyWeapons
+  name: "Energy Weapons"
+  entries:
+  - proto: N14WeaponLaserRifleMakeshift
+    price: 75
+  - proto: N14WeaponLaserRevolver
+    price: 80
+  - proto: N14WeaponLaserRifleCrude
+    price: 200
+  - proto: N14WeaponPlasmaRifleCrude
+    price: 240
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Ammo
+  name: "Ammunition"
+  entries:
+  - proto: N14MicrofusionCellRed
+    price: 375
+  - proto: N14MicrofusionCellRed
+    price: 250
+    count: 15
+  - proto: N14PlasmaCartridge
+    price: 450
+    count: 12
+  - proto: 40mmGrenadeFrag
+    price: 250
+    count: 10
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Melee
+  name: "Melee"
+  entries:
+  - proto: N14TrainingSword
+    price: 5
+  - proto: N14ScrapMachete
+    price: 10
+  - proto: N14LongSword
+    price: 20
+  - proto: N14CombatKnife
+    price: 20
+  - proto: N14KitchenKnife
+    price: 20
+  - proto: N14BrassKnife
+    price: 20
+  - proto: N14WastelandSpear
+    price: 75
+  - proto: N14PilumSpear
+    price: 60
+  - proto: N14WastelandPolearm
+    price: 235
+  - proto: N14GolfClub
+    price: 50
+  - proto: N14WastelandTribalJavelin
+    price: 55
+  - proto: N14BaseAxe
+    price: 120
+  - proto: N14SledgeHammer
+    price: 200
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Headwear
+  name: "Headgear"
+  entries:
+  - proto: N14ClothingHeadHatArmyBeret
+    price: 5
+  - proto: N14ClothingHeadHatChinese
+    price: 5
+  - proto: N14ClothingMaskPlate
+    price: 15
+  - proto: N14ClothingMaskBreather
+    price: 15
+  - proto: N14ClothingHeadHatChineseHelmet
+    price: 35
+  - proto: N14ClothingHeadHatPrewarMilitaryHelmet
+    price: 35
+  - proto: N14ClothingHeadHatCombatHelmetCargo
+    price: 35
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterCoatDuster
+    price: 10
+  - proto: N14ClothingOuterCoatLeatherDuster
+    price: 10
+  - proto: N14ClothingOuterCoatLeatherCoat
+    price: 10
+  - proto: N14ClothingOuterRaiderBadlands
+    price: 10
+  - proto: N14ClothingOuterRaiderBlastmaster
+    price: 10
+  - proto: N14ClothingOuterPoliceOfficer
+    price: 15
+  - proto: N14ClothingOuterTownCoat
+    price: 20
+  - proto: N14ClothingOuterPoliceLieutenant
+    price: 20
+  - proto: N14ClothingOuterTownSpecialCoat
+    price: 20
+  - proto: N14ClothingOuterBattlecoatCoat
+    price: 20
+  - proto: N14ClothingOuterBattlecoatTan
+    price: 20
+  - proto: N14ClothingOuterPainspike
+    price: 30
+  - proto: N14ClothingOuterVestLeather
+    price: 35
+  - proto: N14ClothingOuterMetalArmor
+    price: 45
+  - proto: N14ClothingOuterTownMediumCoat
+    price: 50
+  - proto: N14ClothingOuterCoatFollowersArmored
+    price: 55
+  - proto: N14ClothingOuterInsectArmor
+    price: 55
+  - proto: N14ClothingOuterLightMetalArmor
+    price: 55
+  - proto: N14ClothingOuterLeatherArmor
+    price: 65
+  - proto: N14ClothingOuterPressArmor
+    price: 65
+  - proto: ClothingOuterArmorBasicSlim
+    price: 65
+  - proto: N14ClothingOuterCombatRusted
+    price: 65
+  - proto: N14ClothingOuterCombatRaider
+    price: 65
+#  - proto: N14ClothingOuterVaultSecVest
+#    price: 70
+  - proto: N14ClothingOuterTownHeavyCoat
+    price: 100
+  - proto: N14ClothingOuterCoatCombatDuster
+    price: 100
+  - proto: N14ClothingOuterPoliceVest
+    price: 200
+  - proto: N14ClothingOuterCombatPainspike
+    price: 500
+  - proto: N14ClothingOuterRaiderCombat1
+    price: 500
+  - proto: N14ClothingOuterCombatArmor
+    price: 500
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Rigs
+  name: "Equipment (RPS)"
+  entries:
+  - proto: ClothingBeltRope
+    price: 75
+  - proto: ClothingBeltCowboy
+    price: 100
+  - proto: ClothingBeltMilitary
+    price: 100
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Medical
+  name: "Medicine"
+  entries:
+  - proto: N14DirtyGauze10
+    amount: 10
+    price: 10
+  - proto: N14CleanGauze10
+    amount: 10
+    price: 15
+  - proto: N14RadAwayBloodbag
+    price: 50
+  - proto: N14Antidote
+    price: 95
+  - proto: N14StimpakDirty
+    price: 50
+  - proto: N14Stimpak
+    price: 75
+  - proto: N14Ointment10
+    amount: 10
+    price: 150
+  - proto: N14SuperStimpak
+    price: 550
+    count: 5
+  - proto: N14HandheldHealthAnalyzer
+    price: 350
+  # Tribal medicines and field remedies
+  - proto: N14HealingPoultice
+    price: 60
+  - proto: N14CleansingPowder
+    price: 25
+  - proto: N14BarkskinPowder
+    price: 75
+  - proto: N14BerserkerPowder
+    price: 80
+  - proto: N14Bitterdrink
+    price: 90
+  # pending-ref: MisfitsWillowbark not ported yet
+  # - proto: MisfitsWillowbark
+  #   price: 40
+  - proto: MisfitsDaturaHide5
+    price: 90
+  - proto: MisfitsSnakebiteTourniquet5
+    price: 95
+  - proto: MisfitsHealingSalve5
+    price: 95
+  - proto: MisfitsPowderedHealingSalve
+    price: 80
+  - proto: MisfitsHerbalAnodyne5
+    price: 85
+  - proto: MisfitsHerbalAntimicrobial5
+    price: 90
+  - proto: MisfitsHerbalStimulant
+    price: 85
+  - proto: MisfitsBloodShield
+    price: 100
+  - proto: MisfitsPilgrimsRemedy
+    price: 75
+  - proto: MisfitsFieryPurgative
+    price: 105
+  - proto: MisfitsGravesalt
+    price: 80
+  # General medicine and antidotes
+  - proto: N14DaytripperPill
+    price: 55
+  - proto: MisfitsPillAntibiotics
+    price: 60
+  - proto: MisfitsPillPenicillin
+    price: 65
+  - proto: MisfitsPillPrussianBlue
+    price: 100
+  - proto: MisfitsPillRadShield
+    price: 165
+  - proto: MisfitsPillX111Compound
+    price: 425
+  - proto: MisfitsPillRushingWater
+    price: 120
+  - proto: MisfitsPillRefreshingBeverage
+    price: 340
+  - proto: MisfitsPillClearwake
+    price: 175
+  - proto: MisfitsPillWidowbane
+    price: 115
+  - proto: MisfitsPillCinderSerum
+    price: 115
+  - proto: MisfitsPillLazarusCompound
+    price: 625
+  - proto: MisfitsGlowingBloodPack
+    price: 460
+  # Psychiatric medicines
+  - proto: MisfitsPillClearhead
+    price: 95
+  - proto: MisfitsPillChlorpromazine
+    price: 140
+  - proto: MisfitsPillLucidine
+    price: 200
+  - proto: MisfitsPillPsychocline
+    price: 320
+  - proto: MisfitsPillNeurostatic
+    price: 620
+  # Pain management and anesthetics
+  - proto: MisfitsPillAnodyne
+    price: 100
+  - proto: MisfitsPillAnalgesine
+    price: 160
+  - proto: MisfitsPillNerveblock
+    price: 240
+  - proto: MisfitsPillTraumadol
+    price: 265
+  - proto: MisfitsPillAnesthezine
+    price: 360
+  - proto: MisfitsPillNeuroblock
+    price: 525
+  - proto: MisfitsPillNeuroreguline
+    price: 995
+  # Narcolepsy and wakefulness medicines
+  - proto: MisfitsPillVigilazine
+    price: 140
+  - proto: MisfitsPillWakeguard
+    price: 210
+  - proto: MisfitsPillSomnoreguline
+    price: 555
+  # Scavenged specialist stimulants
+  - proto: MisfitsPillCalmex
+    price: 300
+  - proto: MisfitsPillCrank
+    price: 180
+  - proto: MisfitsPillSkeetoSpit
+    price: 205
+  - proto: MisfitsHelix9Injector
+    price: 750
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Materials
+  name: "Materials"
+  entries:
+  - proto: SheetSteel
+    amount: 30
+    price: 350
+  - proto: MaterialWoodPlank
+    amount: 30
+    price: 100
+  - proto: SheetPlastic
+    amount: 30
+    price: 350
+  - proto: N14Gunpowder10
+    amount: 10
+    price: 350
+  - proto: N14IngotLead
+    amount: 10
+    price: 200
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Alcohol
+  name: "Alcohol"
+  entries:
+  - proto: N14DrinkGammagulpBeer
+    price: 5
+  - proto: DrinkVodkaBottleFull
+    price: 5
+  - proto: DrinkGinBottleFull
+    price: 5
+  - proto: DrinkCognacBottleFull
+    price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Misc
+  name: "Misc"
+  entries:
+  - proto: N14Binoculars
+    price: 100
+  - proto: SprayPaintBlue
+    price: 5
+  - proto: SprayPaintRed
+    price: 5
+  - proto: SprayPaintGreen
+    price: 5
+  - proto: SprayPaintBlack
+    price: 5
+  - proto: SprayPaintOrange
+    price: 5
+  - proto: SprayPaintPurple
+    price: 5
+  - proto: SprayPaintWhite
+    price: 5
+  - proto: N14JunkDuctTape
+    price: 5
+  - proto: CrayonBox
+    price: 5
+  - proto: N14JunkAbraxoCleaner
+    price: 15
+  - proto: RadioHandheld
+    price: 75
+  - proto: OreBag # Misfits Add - ore magnet bag for miners on Wendover
+    price: 40
+  - proto: MisfitsWendoverMap
+    price: 75
+  - proto: CrateRadioStationVinyls
+    price: 150
+  - proto: BoxTapeRecorder
+    price: 100
+  # pending-ref: FishingRod not ported yet
+  # - proto: FishingRod
+  #   price: 50
+  # pending-ref: FishingRodGolden not ported yet
+  # - proto: FishingRodGolden
+  #   price: 250
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Sprouts
+  name: "Seedlings"
+  entries:
+  - proto: MisfitsKokoaSeeds
+    price: 5
+  - proto: N14FloraWildAgaveClippingSeed
+    price: 5
+  - proto: N14FloraWildBananaYuccaClippingSeed
+    price: 5
+  - proto: N14FloraWildBarrelCactusClippingSeed
+    price: 5
+  - proto: N14FloraWildBlackberryClippingSeed
+    price: 5
+  - proto: N14FloraWildBrocFlowerClippingSeed
+    price: 5
+  - proto: N14FloraWildBuffaloGourdClippingSeed
+    price: 5
+  - proto: N14FloraWildCabbageClippingSeed
+    price: 5
+  - proto: N14FloraWildCarrotClippingSeed
+    price: 5
+  - proto: N14FloraWildCoyoteTobaccoClippingSeed
+    price: 5
+  - proto: N14FloraWildCannabisClippingSeed
+    price: 5
+  - proto: N14FloraDaturaClippingSeed
+    price: 5
+  - proto: N14FloraWildGlowpepperClippingSeed
+    price: 5
+  - proto: N14FloraWildMaizeClippingSeed
+    price: 5
+  - proto: N14FloraWildHoneyMesquiteClippingSeed
+    price: 5
+  - proto: N14FloraWildMutfruitClippingSeed
+    price: 5
+  - proto: N14FloraWildNettleClippingSeed
+    price: 5
+  - proto: N14FloraWildOnionClippingSeed
+    price: 5
+  - proto: N14FloraWildPinyonClippingSeed
+    price: 5
+  - proto: N14FloraWildPricklyPearClippingSeed
+    price: 5
+  - proto: N14FloraWildRazorgrainClippingSeed
+    price: 5
+  - proto: N14FloraWildStarlightBerryClippingSeed
+    price: 5
+  - proto: N14FloraWildTarberryClippingSeed
+    price: 5
+  - proto: N14FloraWildTatoClippingSeed
+    price: 5
+  - proto: N14FloraWildWhiteHorsenettleClippingSeed
+    price: 5
+  - proto: N14FloraWildXanderRootClippingSeed
+    price: 5
+  - proto: CocoaSeeds
+    price: 5
+  - proto: RiceSeeds
+    price: 5
+  - proto: SugarcaneSeeds
+    price: 5
+  - proto: GarlicSeeds
+    price: 5
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Currency # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH
+  name: "Currency"
+  entries:
+  - proto: N14CurrencyLegionDenarius
+    amount: 1
+    price: 4
+  - proto: N14CurrencyLegionAureus
+    amount: 1
+    price: 40
+  - proto: N14CurrencyNCRDollar2
+    amount: 2
+    price: 1
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanBuy2_Plushies
+  name: "Plushies"
+  entries:
+  - proto: PlushiePeterPro
+    price: 500
+  - proto: PlushieDangerouslyJoyful
+    price: 500
+  - proto: PlushieCatBlack
+    price: 50
+  - proto: PlushieCatTuxedo
+    price: 50
+  - proto: PlushieCatTabby
+    price: 50
+  - proto: PlushieDeer
+    price: 50
+  # pending-ref: PlushieGrey not ported yet
+  # - proto: PlushieGrey
+  #   price: 50
+  - proto: PlushiePenguin
+    price: 50
+  - proto: PlushieHampter
+    price: 50
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storePresetStructured
+  id: caravan_buy2
+  currency: Caps
+  categories:
+  - CaravanBuy2_Revolvers
+  - CaravanBuy2_Pistols
+  - CaravanBuy2_SMGs
+  - CaravanBuy2_Shotguns
+  - CaravanBuy2_AssaultRifles
+  - CaravanBuy2_MachineGuns
+  - CaravanBuy2_Rifles
+  - CaravanBuy2_EnergyWeapons
+  - CaravanBuy2_Ammo
+  - CaravanBuy2_Melee
+  - CaravanBuy2_Headwear
+  - CaravanBuy2_Armor
+  - CaravanBuy2_Rigs
+  - CaravanBuy2_Medical
+  - CaravanBuy2_Materials
+  - CaravanBuy2_Alcohol
+  - CaravanBuy2_Misc
+  - CaravanBuy2_Plushies
+  - CaravanBuy2_Sprouts
+  - CaravanBuy2_Currency
+  - WasterBuy2_Food # if this shouldnt be here give me a 10 page design doc and 13 reasons why
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Revolvers
+  name: "Revolvers"
+  entries:
+  - proto: N14WeaponRevolver9mm
+    price: 14
+  - proto: N14WeaponRevolver10mm
+    price: 17
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponRevolver10mmEmpty
+    price: 17
+  - proto: N14WeaponRevolver44Tribal
+    price: 28
+  - proto: N14WeaponRevolver45-70Handcannon
+    price: 44
+  - proto: N14WeaponRevolver44Magnum
+    price: 39
+  - proto: N14WeaponRevolver44TribalUpgraded
+    price: 44
+  - proto: N14WeaponRevolverWebley
+    price: 44
+  - proto: N14WeaponRevolver45-70Hunter
+    price: 88
+  - proto: N14WeaponRevolver45-70HandcannonUpgraded
+    price: 94
+  - proto: N14WeaponRevolver44TribalUpgradedExtra
+    price: 66
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Pistols
+  name: "Pistols"
+  entries:
+  - proto: N14WeaponPistol9mm
+    price: 10
+  - proto: N14WeaponPistol10mmPipe
+    price: 8
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponPistol10mmPipeEmpty
+    price: 8
+  - proto: N14WeaponPistol9mmChinese
+    price: 10
+  - proto: N14WeaponPistol10mm
+    price: 11
+  - proto: N14WeaponPistol22lr
+    price: 11
+  - proto: N14WeaponPistolWebley
+    price: 17
+  - proto: N14WeaponPistol12mm
+    price: 19
+  - proto: N14WeaponPistol9mmSpy
+    price: 31
+  - proto: N14WeaponPistol45Colt
+    price: 25
+  - proto: N14WeaponLaserPistol
+    price: 33
+  - proto: N14WeaponDesertEagle44
+    price: 110
+  - proto: N14WeaponLaserdotDesertEagle44
+    price: 150
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_SMGs
+  name: "Submachine Guns"
+  entries:
+  - proto: N14WeaponSMGAmerican180
+    price: 30
+  - proto: N14WeaponSMG10mmPipe
+    price: 83
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponSMG10mmPipeEmpty
+    price: 83
+  - proto: N14WeaponSMG12mmPipe
+    price: 69
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponSMG12mmPipeEmpty
+    price: 69
+  - proto: N14WeaponSMG9mm
+    price: 72
+  - proto: N14WeaponSMGGreaseGun
+    price: 80
+  - proto: N14WeaponSMG10mm
+    price: 110
+  - proto: N14WeaponSMG9mminfiltrator
+    price: 138
+  - proto: N14WeaponSMG10mmSuppressed
+    price: 165
+  - proto: N14WeaponSMGPPSh41
+    price: 100
+  - proto: N14WeaponSMG45
+    price: 83
+  - proto: N14WeaponSMG9mmCanadian
+    price: 110
+  - proto: N14WeaponSMG10mmChinese
+    price: 182
+  - proto: N14WeaponSMG12mm
+    price: 121
+  - proto: N14WeaponSMG12mmAdvancedChinese
+    price: 220
+  - proto: N14WeaponSMG12mmAdvancedCanadian
+    price: 138
+  - proto: N14WeaponSMG12mmAdvanced
+    price: 330
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Shotguns
+  name: "Shotguns"
+  entries:
+  - proto: N14WeaponShotgunPipe
+    price: 10
+  - proto: N14WeaponShotgunLever
+    price: 10
+  - proto: N14WeaponShotgunDoubleBarrel
+    price: 15
+  - proto: N14WeaponShotgunBoomstick
+    price: 14
+  - proto: N14WeaponShotgunBloodyStick
+    price: 15
+  - proto: N14WeaponShotgunCaravan
+    price: 15
+  - proto: N14WeaponShotgunSawedOff
+    price: 70
+  # #Cythisiax Fixed - empty mapped copy sells the same as the normal one
+  - proto: N14WeaponShotgunSawedOffEmpty
+    price: 70
+  - proto: N14WeaponShotgunTrench
+    price: 40
+  - proto: N14WeaponShotgun
+    price: 45
+  - proto: N14WeaponShotgunShort
+    price: 30
+  - proto: N14WeaponShotgunAuto
+    price: 165
+  - proto: N14WeaponShotgunChinese
+    price: 220
+  - proto: N14WeaponShotgunCanadian
+    price: 275
+  - proto: N14WeaponShotgunRiot
+    price: 160
+  - proto: N14WeaponShotgunBlowback
+    price: 550
+  - proto: N14WeaponShotgunNeostead
+    price: 550
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_AssaultRifles
+  name: "Assault Rifles"
+  entries:
+  - proto: N14WeaponRifle556Pipe
+    price: 70
+  - proto: N14WeaponRifle762SKS
+    price: 85
+  - proto: N14WeaponRifle556Service
+    price: 85
+  - proto: N14WeaponRifle556Butchered
+    price: 85
+  - proto: N14WeaponRifle556ServiceScoped
+    price: 102
+  - proto: N14WeaponRifle762M14
+    price: 110
+  - proto: N14WeaponRifle556R91
+    price: 120
+  - proto: N14WeaponRifle762Chinese
+    price: 200
+  - proto: N14WeaponRifle556CarbineOld
+    price: 125
+  - proto: N14WeaponRifleAk112
+    price: 130
+  - proto: N14WeaponRifle556Carbine
+    price: 248
+  - proto: N14WeaponSniper308Canadian
+    price: 165
+  - proto: N14WeaponRifle556EM2
+    price: 135
+  - proto: N14WeaponRifle762Marksman
+    price: 275
+  - proto: N14WeaponRifle762Fal
+    price: 193
+  - proto: N14WeaponRifle762MarksmanChinese
+    price: 330
+  - proto: N14WeaponRifle762Canadian
+    price: 330
+  - proto: N14WeaponRifle762MarksmanCanadian
+    price: 220
+  - proto: N14WeaponLMGAutoRifle
+    price: 245
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_MachineGuns
+  name: "Machine Guns"
+  entries:
+  - proto: N14WeaponLMGBren
+    price: 990
+  - proto: N14WeaponRifleAk112pn
+    price: 715
+  - proto: N14WeaponLMGchinese
+    price: 880
+  - proto: N14WeaponHMGcanadian
+    price: 825
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Rifles
+  name: "Rifles"
+  entries:
+  - proto: N14WeaponSniper308PipeRifle
+    price: 15
+  - proto: N14WeaponSniper556Tribal
+    price: 45
+  - proto: N14WeaponSniper556VarmintRifle
+    price: 20
+  - proto: N14WeaponSniper556TribalUpgraded
+    price: 55
+  - proto: N14WeaponSniperHunting
+    price: 80
+  - proto: N14WeaponSniper308Ross
+    price: 75
+  - proto: N14WeaponSniper50Pipe
+    price: 45
+  - proto: N14WeaponSniper308LeverRifle
+    price: 55
+  - proto: N14WeaponSniper44LeverCarbine
+    price: 55
+  - proto: N14WeaponSniper308Tribal
+    price: 110
+  - proto: N14WeaponSniper308TribalUpgraded
+    price: 120
+  - proto: N14WeaponSniperEnfield
+    price: 110
+  - proto: N14WeaponRifle308Battle
+    price: 55
+  - proto: N14WeaponRifle308SniperRifle
+    price: 275
+  - proto: N14WeaponSniperPaciencia
+    price: 20
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_EnergyWeapons
+  name: "Energy Weapons"
+  entries:
+  - proto: N14WeaponLaserPistol
+    price: 33
+  - proto: N14WeaponLaserRifleMakeshift
+    price: 41
+  - proto: N14WeaponLaserRevolver
+    price: 44
+  - proto: N14WeaponLaserPistolRecharger
+    price: 56
+  - proto: N14WeaponLaserRifle
+    price: 120
+  - proto: N14WeaponPlasmaPistol
+    price: 140
+  - proto: N14WeaponLaserRifleRecharger
+    price: 140
+  - proto: N14WeaponLaserRifleCrude
+    price: 110
+  - proto: N14WeaponPlasmaRifleCrude
+    price: 140
+  - proto: N14WeaponLaserRiflePrototypeAER14
+    price: 180
+  - proto: N14WeaponPlasmaDefender
+    price: 180
+  - proto: N14WeaponPlasmaRifle
+    price: 185
+  - proto: N14WeaponPlasmaRifleUrban
+    price: 210
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Ammo
+  name: "Ammunition"
+  entries:
+  - proto: N14MicrofusionCellRed
+    price: 45
+  - proto: N14MicrofusionCellRed
+    price: 70
+  - proto: N14PlasmaCartridge
+    price: 85
+  - proto: 40mmGrenadeFrag
+    price: 85
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Melee
+  name: "Melee"
+  entries:
+  - proto: N14TrainingSword
+    price: 5
+  - proto: N14ScrapMachete
+    price: 10
+  - proto: N14ChineseSword
+    price: 110
+  - proto: N14CeremonialSword
+    price: 110
+  - proto: N14LongSword
+    price: 15
+  - proto: N14CombatKnife
+    price: 15
+  - proto: N14KitchenKnife
+    price: 15
+  - proto: N14BrassKnife
+    price: 15
+  - proto: N14WastelandSpear
+    price: 15
+  - proto: N14PilumSpear
+    price: 15
+  - proto: N14WastelandPolearm
+    price: 15
+  - proto: N14GolfClub
+    price: 15
+  - proto: N14WastelandTribalJavelin
+    price: 15
+  - proto: N14PoliceBaton
+    price: 25
+  - proto: N14SledgeHammer
+    price: 140
+  - proto: N14BaseAxe
+    price: 30
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Headwear
+  name: "Headwear"
+  entries:
+  - proto: N14ClothingHeadHatArmyBeret
+    price: 3
+  - proto: N14ClothingHeadHatArmyBeretRanger
+    price: 4
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Armor
+  name: "Armor"
+  entries:
+  - proto: N14ClothingOuterCoatDuster
+    price: 6
+  - proto: N14ClothingOuterCoatLeatherDuster
+    price: 6
+  - proto: N14ClothingOuterCoatLeatherCoat
+    price: 6
+  - proto: N14ClothingOuterRaiderBadlands
+    price: 6
+  - proto: N14ClothingOuterRaiderBlastmaster
+    price: 6
+  - proto: N14ClothingOuterPoliceOfficer
+    price: 8
+  - proto: N14ClothingOuterTownCoat
+    price: 11
+  - proto: N14ClothingOuterPoliceLieutenant
+    price: 11
+  - proto: N14ClothingOuterTownSpecialCoat
+    price: 11
+  - proto: N14ClothingOuterBattlecoatCoat
+    price: 11
+  - proto: N14ClothingOuterBattlecoatTan
+    price: 11
+  - proto: N14ClothingOuterPainspike
+    price: 17
+  - proto: N14ClothingOuterVestLeather
+    price: 19
+  - proto: N14ClothingOuterMetalArmor
+    price: 25
+  - proto: N14ClothingOuterTownMediumCoat
+    price: 28
+  - proto: N14ClothingOuterTownHeavyCoat
+    price: 55
+  - proto: N14ClothingOuterCoatCombatDuster
+    price: 55
+  - proto: N14ClothingOuterCoatFollowersArmored
+    price: 30
+  - proto: N14ClothingOuterInsectArmor
+    price: 30
+  - proto: N14ClothingOuterLightMetalArmor
+    price: 30
+  - proto: N14ClothingOuterLeatherArmor
+    price: 36
+  - proto: N14ClothingOuterPressArmor
+    price: 36
+  - proto: N14ClothingOuterPoliceVest
+    price: 110
+  - proto: ClothingOuterArmorBasicSlim
+    price: 36
+  - proto: N14ClothingOuterCombatRusted
+    price: 36
+  - proto: N14ClothingOuterCombatRaider
+    price: 36
+  - proto: N14ClothingOuterVaultSecVest
+    price: 39
+  - proto: N14ClothingOuterVestChinese
+    price: 110
+  - proto: N14ClothingOuterCombatPainspike
+    price: 140
+  - proto: N14ClothingOuterRaiderCombat1
+    price: 140
+  - proto: N14ClothingOuterCombatArmor
+    price: 140
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Rigs
+  name: "Gear (RPS)"
+  entries:
+  - proto: ClothingBeltCowboy
+    price: 55
+  - proto: ClothingBeltMilitary
+    price: 55
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_MaterialsAndJunk
+  name: "Materials and Junk"
+  entries:
+  - proto: MaterialCloth1
+    price: 4
+  - proto: N14MaterialThread1
+    price: 4
+  - proto: N14JunkDuctTape
+    price: 3
+  - proto: N14ScrapElectronic1
+    price: 6
+  - proto: N14ScrapGold1
+    price: 6
+  - proto: N14FoodMeatPigrat
+    price: 5
+  - proto: N14FoodMeatRadRaw
+    price: 5
+  - proto: N14JunkAbraxoCleaner
+    price: 8
+  - proto: N14MaterialLeather1
+    price: 10
+  - proto: N14MaterialAntChitin1
+    price: 10
+  - proto: N14MaterialHideGecko
+    price: 20
+  - proto: N14MaterialHideGeckoFire
+    price: 20
+  - proto: N14FoodFireantNectar
+    price: 20
+  - proto: N14FoodMeatGeckoGolden
+    price: 20
+  - proto: N14FoodMeatMirelurkClaw
+    price: 20
+  - proto: N14MaterialCircuitry1
+    price: 25
+  - proto: N14FoodMeatRadlurkClaw
+    price: 25
+  - proto: N14FoodEggDeathclaw
+    price: 40
+  - proto: N14MaterialYaoguaiHide
+    price: 40
+  - proto: N14MaterialNightstalkerPelt
+    price: 40
+  - proto: N14FoodCazadorAcidSac
+    price: 45
+  - proto: N14MaterialRadscorpionTail
+    price: 50
+  - proto: N14FoodMeatBrahmin
+    price: 25
+  - proto: N14FoodMeatRadstag
+    price: 30
+  # pending-ref: FoodMeatRedfishRaw not ported yet
+  # - proto: FoodMeatRedfishRaw
+  #   price: 20
+  # pending-ref: FoodMeatWhitefishRaw not ported yet
+  # - proto: FoodMeatWhitefishRaw
+  #   price: 15
+  # pending-ref: FoodRedCaviar not ported yet
+  # - proto: FoodRedCaviar
+  #   price: 30
+  # pending-ref: FishBone not ported yet
+  # - proto: FishBone
+  #   price: 10
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Fish
+  name: Fishing
+  entries: []
+  # pending-ref: FishBone not ported yet
+  # - proto: FishBone
+  #   price: 10
+  # pending-ref: NF14FishAngler not ported yet
+  # - proto: NF14FishAngler
+  #   price: 15
+  # pending-ref: FishPowerArmor not ported yet
+  # - proto: FishPowerArmor
+  #   price: 20
+  # pending-ref: FishOctopus not ported yet
+  # - proto: FishOctopus
+  #   price: 20
+  # pending-ref: FishTropic not ported yet
+  # - proto: FishTropic
+  #   price: 35
+  # pending-ref: FishClown not ported yet
+  # - proto: FishClown
+  #   price: 50
+  # pending-ref: FishGun not ported yet
+  # - proto: FishGun
+  #   price: 30
+  # pending-ref: FishBomb not ported yet
+  # - proto: FishBomb
+  #   price: 60
+  # pending-ref: FishLegion not ported yet
+  # - proto: FishLegion
+  #   price: 75
+  # pending-ref: FishSvarka not ported yet
+  # - proto: FishSvarka
+  #   price: 50
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Ore
+  name: "Ore"
+  entries:
+  - proto: N14IngotCopper1
+    price: 10
+  - proto: N14IngotAluminum1
+    price: 10
+  - proto: N14IngotIron1
+    price: 10
+  - proto: N14IngotBrass1
+    price: 40
+  - proto: N14IngotLead1
+    price: 10
+  - proto: N14IngotSilver1 # if you fuck with the price of one currency, silver, or gold you need to change all the others to match
+    price: 20
+  - proto: N14IngotGold1
+    price: 25
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Alcohol
+  name: "Alcohol"
+  entries:
+  - proto: N14DrinkGammagulpBeer
+    price: 3
+  - proto: DrinkVodkaBottleFull
+    price: 3
+  - proto: DrinkGinBottleFull
+    price: 3
+  - proto: DrinkCognacBottleFull
+    price: 3
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storeCategoryStructured
+  id: CaravanSell2_Currency # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH
+  name: "Currency"
+  entries:
+  - proto: N14CurrencyLegionDenarius
+    price: 4
+  - proto: N14CurrencyLegionAureus
+    price: 40
+  - proto: N14CurrencyNCRDollar2
+    amount: 2
+    price: 1
+
+# #Cythisiax Added - ported from fallout14 Resources/Prototypes/Corvax/Trade/trade.yml (store presets/categories the terminals need).
+- type: storePresetStructured
+  id: caravan_sell2
+  currency: Caps
+  categories:
+  - CaravanSell2_Revolvers
+  - CaravanSell2_Pistols
+  - CaravanSell2_SMGs
+  - CaravanSell2_Shotguns
+  - CaravanSell2_AssaultRifles
+  - CaravanSell2_MachineGuns
+  - CaravanSell2_Rifles
+  - CaravanSell2_EnergyWeapons
+  - CaravanSell2_Ammo
+  - CaravanSell2_Melee
+  - CaravanSell2_Headwear
+  - CaravanSell2_Armor
+  - CaravanSell2_Rigs
+  - CaravanSell2_MaterialsAndJunk
+  - CaravanSell2_Ore
+  - CaravanSell2_Alcohol
+  - CaravanSell2_Fish
+  - CaravanSell2_Currency

@@ -1,0 +1,248 @@
+# Friction here is the fork's value divided by 8, because the movement code multiplies it by the
+# physics.tile_friction setting. brakeModifier gives the fork's hard stop when you let go of the keys.
+- type: entity
+  parent: BaseLandVehicle
+  id: N14VehicleBikeGreen
+  name: Harley Motorbike
+  description: Hers is a spirit meant for warfare, a companion that will never betray you. She has seen the world before your time, and she will show it to you now, if you can keep up.
+  components:
+  - type: LandVehicle
+    overlayPrototype: MisfitsMountRiderOverlay
+    brakeModifier: 93.3 # stops at 14
+  - type: GenericKeyedVehicle
+    containerId: key_slot
+    keyWhitelist:
+      tags:
+      - MotorbikeKeys
+  - type: Motorbike
+  - type: DirectionalBuckleOffset
+    offsets:
+      North: 0, -0.05
+      South: 0, 0
+      East: -0.15, -0.18
+      West: 0.15, -0.18
+  - type: Damageable
+    # #Cythisiax Fixed - was Inorganic, which ignored Structural/Caustic/Radiation damage and made motorbikes take zero damage from plasma
+    damageModifierSet: Motorbike
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Repairable
+    fuelCost: 10
+    doAfterDelay: 15
+    qualityNeeded: Welding
+  - type: ExplosionResistance
+    worn: false
+    damageCoefficient: 1.1
+  - type: Solution
+    id: motorbikeFuel
+    solution:
+      maxVol: 200
+  - type: ExaminableSolution
+    solution: motorbikeFuel
+  - type: Strap
+    # #Misfits Change - vehicle riding requires the shared riding perk instead of any humanoid.
+    whitelist:
+      requireAll: true
+      components:
+      - HumanoidProfile
+      - RidingPerk
+    # #Misfits Fix - Super Mutants and Power Armor wearers are too heavy to ride motorbikes
+    blacklist:
+      tags:
+      - CannotRide
+      components:
+      - PowerArmorWorn
+  - type: Sprite
+    sprite: _ft14/Objects/Vehicles/bikesbuggy.rsi
+    layers:
+    - state: bike_green
+    noRot: true
+  - type: MovementSpeedModifier
+    baseAcceleration: 5
+    baseFriction: 0.01875 # 0.15
+    # #Cythisiax Changed - 7 to 10.5, so a bike beats any mount without chems
+    baseWalkSpeed: 10.5
+    baseSprintSpeed: 10.5
+  - type: Fixtures # So they cant fit through 1 door.
+    fixtures:
+      fix1:
+        hard: true
+        shape: !type:PhysShapeCircle
+          radius: 0.75
+        density: 50
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: ItemSlots
+    slots:
+      key_slot:
+        name: vehicle-slot-component-slot-name-keys
+        whitelist:
+          requireAll: true
+          tags:
+          - VehicleKey
+          - MotorbikeKeys
+        insertSound:
+          path: /Audio/Effects/Vehicle/vehiclestartup.ogg
+          params:
+            volume: -3
+
+- type: entity
+  parent: N14VehicleBikeGreen
+  id: N14VehicleBikeFlamey
+  name: Chopper Motorbike
+  description: Fast as the devil on your heels, this speed demon has a spirit that thirsts to chase down rangers and drag vault security officers behind it, painting the sacred I-80 red.
+  components:
+  - type: Sprite
+    layers:
+    - state: bike_flamy2
+
+- type: entity
+  parent: N14VehicleBikeGreen
+  id: N14VehicleBikeRustLight
+  name: Rustbird Motorbike
+  description: She has suffered greatly since the fall of society, left without proper care or maintenance for decades before she was recovered. But she will be safe now, by your side.
+  components:
+  - type: Sprite
+    layers:
+    - state: bike_rust_light
+
+- type: entity
+  parent: N14VehicleBikeGreen
+  id: N14VehicleBikeScrambler
+  name: Scrambler Dirt Bike
+  description: Rugged and dependable, these motorbikes are unique in that they are made for off-road activity. Often straying from the sacred I-80, some say they lack true souls.
+  components:
+  - type: Sprite
+    layers:
+    - state: bike_scrambler2
+  - type: DirectionalBuckleOffset
+    offsets:
+      North: 0, -0.05
+      South: 0, 0.12
+      East: -0.22, -0.16
+      West: 0.22, -0.16
+
+- type: entity
+  parent: N14VehicleBikeGreen
+  id: N14VehicleBikeClassic
+  name: Thunderbird Motorbike
+  description: Reliable as can be, this machine has a powerful spirit made to endure past the apocalypse. She can carry you from coast to coast without any issue.
+  components:
+  - type: Sprite
+    layers:
+    - state: bike2
+
+- type: entity
+  parent: BaseLandVehicleDestructible
+  id: N14VehicleBuggyDune
+  name: Locust Buggy
+  description: These unpainted off-road vehicles are a common sight among raiders and recon infantry, slapped together for a quick salvage party or skirmish with an enemy encampment.
+  components:
+  - type: LandVehicle
+    drawOverRider: true
+    brakeModifier: 28 # stops at 14
+  - type: Sprite
+    sprite: _ft14/Objects/Vehicles/bikesbuggy.rsi
+    layers:
+    - state: buggy_dune
+    - state: buggy_dune_cover
+    noRot: true
+  - type: MovementSpeedModifier
+    baseAcceleration: 1
+    baseFriction: 0.0625 # 0.5
+    baseWalkSpeed: 4.5
+    baseSprintSpeed: 8
+
+- type: entity
+  parent: N14VehicleBuggyDune
+  id: N14VehicleBuggyOlive
+  name: Warthog Buggy
+  description: These forest green off-road vehicles are a popular choice in more rural regions of New California, and the mysterious boglands of the uncharted wasteland, a symbol of self-reliance.
+  components:
+  - type: Sprite
+    layers:
+    - state: buggy_olive
+    - state: buggy_olive_cover
+
+- type: entity
+  parent: N14VehicleBuggyDune
+  id: N14VehicleBuggyRed
+  name: Rust Bucket Buggy
+  description: This rusted off-road vehicle was once a proud road warrior clad in chrome, but it has worn away in the battle against time. Her tires lack pressure, her body creaks, death comes soon.
+  components:
+  - type: Sprite
+    layers:
+    - state: buggy_red
+    - state: buggy_red_cover
+
+- type: entity
+  parent: N14VehicleBuggyDune
+  id: N14VehicleBuggyHot
+  name: Charbone Buggy
+  description: These gold painted off-road vehicles are a rare sight, their beautiful bodywork is valued both among raider tribes and waster road warriors, as everyone knows flames make you go fast.
+  components:
+  - type: Sprite
+    layers:
+    - state: buggy_hot
+    - state: buggy_hot_cover
+
+- type: entity
+  id: VehicleBuggyOverlay
+  name: buggy overlay
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Vehicles/bikesbuggy.rsi
+    layers:
+    - state: buggy_dune_cover
+    noRot: true
+    drawdepth: OverMobs
+  - type: Tag
+    tags:
+    - HideContextMenu
+
+- type: entity
+  id: VehicleBuggy
+  parent: BaseLandVehicleDestructible
+  name: Wasteland Buggy
+  description: Slapped together with Old World vehicle parts, these off-road vehicles are reliable in the wasteland to both loners and scouts, with a salvaged fusion engine meaning no fuel is needed.
+  components:
+  - type: LandVehicle
+    overlayPrototype: VehicleBuggyOverlay
+    brakeModifier: 140 # stops at 14
+    hornSound:
+      collection: BikeHorn
+      params:
+        variation: 0.125
+  - type: VehicleHandBlocker
+    blockedHands: 2
+  - type: GenericKeyedVehicle
+    containerId: key_slot
+    keyWhitelist:
+      tags:
+      - MotorbikeKeys
+  - type: Sprite
+    sprite: _ft14/Objects/Vehicles/bikesbuggy.rsi
+    layers:
+    - state: buggy_dune
+    noRot: true
+  - type: MovementSpeedModifier
+    baseAcceleration: 6
+    baseFriction: 0.0125 # 0.1
+    baseWalkSpeed: 4
+    baseSprintSpeed: 8
+  - type: ItemSlots
+    slots:
+      key_slot:
+        name: vehicle-slot-component-slot-name-keys
+        whitelist:
+          requireAll: true
+          tags:
+          - VehicleKey
+          - MotorbikeKeys
+        insertSound:
+          path: /Audio/Effects/Vehicle/vehiclestartup.ogg
+          params:
+            volume: -3

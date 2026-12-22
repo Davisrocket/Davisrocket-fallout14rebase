@@ -1,0 +1,64 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Objects/Consumable/Food/soup.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  name: fried eggplant and polenta
+  parent: FoodBowlBase
+  id: FoodMothEggplantPolenta
+  description: Polenta loaded with cheese, served with a few discs of fried eggplant and some tomato sauce.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - corn
+      - cheesy
+      - eggplant
+      - tomato
+  - type: Sprite
+    sprite: _ft14/Objects/Consumable/Food/soup_nyano.rsi
+    state: eggplantpolenta
+  - type: Solution
+    solution:
+        maxVol: 30
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 10
+        - ReagentId: Vitamin
+          Quantity: 6
+        - ReagentId: Protein
+          Quantity: 12
+  - type: Tag
+    tags:
+      - ClothMade # Mothic Food
+#Tastes like cornmeal, cheese, eggplant and tomato sauce
+
+- type: entity
+  name: vegetarian chili
+  parent: FoodBowlBase
+  id: FoodMothVegetarianChili
+  description: For the hombres who don't want carne.
+  components:
+  - type: FlavorProfile
+    flavors:
+      - bitter
+      - sour
+      - tomato
+  - type: Sprite
+    sprite: Objects/Consumable/Food/bowl.rsi
+    layers:
+    - state: bowl
+    - state: chili-hot
+  - type: Solution
+    solution:
+        maxVol: 15
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 6
+        - ReagentId: CapsaicinOil
+          Quantity: 3
+        - ReagentId: Vitamin
+          Quantity: 3
+        - ReagentId: JuiceTomato
+          Quantity: 3
+  - type: Tag
+    tags:
+      - ClothMade # Mothic Food

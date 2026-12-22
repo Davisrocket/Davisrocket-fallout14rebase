@@ -1,0 +1,17 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Interactions/help_interactions.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: Interaction
+  id: BaseHelp
+  parent: [BaseDangerous, BaseHands]
+  abstract: true
+  priority: -5
+  cooldown: 4
+  range: {max: 1.2}
+  allowedContests: [Mass]
+  contestAdvantageRange:
+    min: 0.4 # Only lower bound; you can be as much stronger than your target as you like
+  contestAdvantageLimit:
+    min: 0.5
+    max: 2
+  contestDelay: true

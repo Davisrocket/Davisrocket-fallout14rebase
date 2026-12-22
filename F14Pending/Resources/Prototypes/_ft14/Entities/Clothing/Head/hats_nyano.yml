@@ -1,0 +1,39 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Entities/Clothing/Head/hats.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadTinfoil
+  name: tinfoil hat
+  description: Protects you from all manner of psionic assaults.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/tinfoil_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/tinfoil_nyano.rsi
+  - type: TinfoilHat
+  - type: Armor
+    modifiers:
+      coefficients:
+        Radiation: 0.95
+  - type: Construction
+    graph: TinfoilHat
+    node: tinfoilhat
+  # #Misfits Removed - GuideHelp: guide entries not present in Nuclear-14 (PsionicInsulation)
+
+- type: entity
+  parent: ClothingHeadTinfoil
+  id: ClothingHeadCage
+  name: insulative headcage
+  description: Psionically insulates whoevers head is inside it. It takes time to resist out of.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/Hats/cage_nyano.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/Hats/cage_nyano.rsi
+    equipDelay: 0.5
+    unequipDelay: 6
+  - type: HeadCage
+  - type: Tag
+    tags:
+    - ForensicBeltEquip

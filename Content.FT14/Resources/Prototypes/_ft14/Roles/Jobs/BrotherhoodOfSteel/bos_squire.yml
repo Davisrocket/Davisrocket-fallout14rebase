@@ -1,0 +1,58 @@
+- type: job
+  id: BoSMidSquire # It was renamed to Initiate, but don't change the ID!
+  tier: BoSAspirants # #Cythisiax Added - tier row in the job lists
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true # #Misfits Change
+  weight: 20
+  showBorder: true
+  overrideConsoleVisibility: true
+  canBeAntag: false
+  name: job-name-bos-mid-squire
+  overwatchCategory: OverwatchBosAspirant
+  description: job-description-bos-mid-squire
+  playTimeTracker: BoSMidSquire
+  requirements:
+    - !type:SpeciesRequirement # BoS does not accept Ghouls or Glowing Ghouls
+      species:
+        - Human
+    - !type:DepartmentTimeRequirement # #Misfits Tweak - T2 faction timelock (4h BoS)
+      department: BrotherhoodOfSteel
+      time: 4h
+  startingGear: BoSMidSquireGear
+  alwaysUseSpawner: true
+  icon: "JobIconBosMSquire" # Forge-Change
+  supervisors: job-supervisors-bos-mid-initiate
+  accessGroups:
+    - BOSSquire
+  special:
+    - !type:AddComponentSpecial
+      components:
+        - type: NpcFactionMember
+          factions:
+            - BrotherhoodOfSteel
+# #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Squire
+    prefix: Sqr.
+    color: "#3B72BF"
+
+- type: startingGear
+  id: BoSMidSquireGear
+  equipment:
+    wallet: N14Wallet
+    jumpsuit: M14ClothingUniformBrotherhoodSquire #Misfits Change /Tweak/: New consolidated BoS gear
+    back: MisfitsClothingBackpackSquire # #Misfits Add - Squire Bag starting back item
+    shoes: N14ClothingBootsCombatFilled
+    head: N14ClothingBrotherhoodSidecap
+    outerClothing: MisfitsBoSSquireArmor # #Misfits Tweak: T3 armor (0.80/0.75) — Squires sit between Initiate (T2) and Knight (T4)
+    pocket1: BoSBrotherhoodSquireKits
+    id: N14IDBrotherhoodOfSteelHolotagSquire
+    ears: N14ClothingHeadsetBrotherhoodOfSteel
+    belt: MisfitsClothingBeltSquireWebbingBlack # #Misfits Add - black Squire Webbing default belt
+  storage:
+    back:
+      - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: BoSMidSquire

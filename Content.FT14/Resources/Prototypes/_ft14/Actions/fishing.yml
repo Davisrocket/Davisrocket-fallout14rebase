@@ -1,0 +1,47 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/_Goobstation/Actions/fishing.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+# SPDX-FileCopyrightText: 2025 Aidenkrz <aiden@djkraz.com>
+# SPDX-FileCopyrightText: 2025 GoobBot <uristmchands@proton.me>
+# SPDX-FileCopyrightText: 2025 Roudenn <romabond091@gmail.com>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+- type: entity
+  id: ActionStartFishing
+  name: action-fishing-start
+  description: action-fishing-start-desc
+  components:
+  - type: Action
+    sound:
+      path: /Audio/_ft14/Items/Fishing/fishing_rod_cast_goob.ogg
+    itemIconStyle: BigAction
+    useDelay: 2.5
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Specific/Fishing/fishing_lure_goob.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: WorldTargetAction
+    event: !type:ThrowFishingLureActionEvent
+  - type: TargetAction
+    range: 15
+    checkCanAccess: false
+
+# #Cythisiax Added - from fallout14 Resources/Prototypes/_Goobstation/Actions/fishing.yml
+# Reel-in action. Fork's reel sound (_Goobstation/Items/Fishing/fishing_rod_reel.ogg) and
+# goon_rod icon are not in the port, so the sound is dropped and the icon uses fishing_rod_goob.rsi.
+- type: entity
+  id: ActionStopFishing
+  parent: BaseAction
+  name: action-fishing-stop
+  description: action-fishing-stop-desc
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+  - type: Sprite
+    layers:
+    - sprite: _ft14/Objects/Specific/Fishing/fishing_rod_goob.rsi
+      state: icon
+      map: [enum.ActionVisuals.Icon]
+  - type: InstantAction
+    event: !type:PullFishingLureActionEvent

@@ -1,0 +1,38 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Roles/Jobs/Science/senior_researcher.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: job
+  id: SeniorResearcher
+  name: job-name-senior-researcher
+  description: job-description-senior-researcher
+  playTimeTracker: JobSeniorResearcher
+# pending-ref:   requirements:
+  requirements: [] # pending-ref-new
+# pending-ref:   - !type:DepartmentTimeRequirement
+# pending-ref:     department: Epistemics   # DeltaV - Epistemics Department replacing Science
+# pending-ref:     time: 60h
+  startingGear: SeniorResearcherGear
+  icon: "JobIconSeniorResearcher"
+  supervisors: job-supervisors-rd
+  access:
+  - Research
+  - Maintenance
+  setPreference: false
+
+- type: startingGear
+  id: SeniorResearcherGear
+  subGear:
+  - ScientistPlasmamanGear
+  equipment:
+    wallet: N14Wallet
+    head: ClothingHeadHatBeretRND
+    jumpsuit: ClothingUniformJumpsuitSeniorResearcher
+    back: ClothingBackpackScienceFilled
+    shoes: ClothingShoesColorBlack
+    outerClothing: ClothingOuterCoatLabSeniorResearcher
+    id: SeniorResearcherPDA
+    ears: ClothingHeadsetScience
+    pocket1: BookPsionicsGuidebook
+  innerClothingSkirt: ClothingUniformJumpskirtSeniorResearcher
+  satchel: ClothingBackpackSatchelScienceFilled
+  duffelbag: ClothingBackpackDuffelScienceFilled

@@ -1,0 +1,19 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Catalog/Fills/Items/gas_tanks.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  id: DoubleEmergencyPlasmaTankFilled
+  parent: DoubleEmergencyPlasmaTank
+  suffix: Filled
+  components:
+  - type: GasTank
+    outputPressure: 5.325
+    air:
+      # 62 minutes with Plasmaman lungs
+      volume: 1.5
+      moles:
+        - 0           # oxygen
+        - 0           # nitrogen
+        - 0           # CO2
+        - 1.025689525 # plasma
+      temperature: 293.15

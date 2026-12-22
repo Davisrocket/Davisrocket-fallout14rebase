@@ -1,0 +1,97 @@
+- type: entity
+  parent: [F14AppearanceHuman, BaseSpeciesMobOrganic]
+  id: N14BaseMobRaider
+  abstract: true
+  name: Raider
+  suffix: AI
+  components:
+    #- type: RandomHumanoidAppearance #wassuy disabled for now may cause confusion
+  - type: Special    #misfits add, wassuy added speical so they would be a lil tougher to deal with
+  - type: Damageable      # Misfits Add - Override from BaseMobSpeciesOrganic to prevent hunger/thirst damage
+  - type: Injurable
+    damageContainer: MisfitsNPCBiological
+  - type: NpcFactionMember
+    factions:
+    - Raider
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      50: Critical   # #Cythisiax Edited - raiders were way too tanky, was 80 down and 160 dead
+      100: Dead
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      20: 0.6
+    #- type: Destructible #Misfits Change /Add: Drop bottle caps on death (1-7) #wassuy this do not work, please someone fixit
+  - type: PassiveDamage
+    allowedStates:
+    - Alive
+    damageCap: 300   # makes it works with life giver
+    damage:
+      types:            #wassuy changes, reverted regen to original regen, being alive regen but dont heal main damages.
+        Asphyxiation: -1
+        Bloodloss: -1
+        Poison: -1
+  - type: MindContainer
+  - type: InputMover
+  - type: MobMover
+  - type: Tool
+  - type: ProximityNPC   # Misfits Add — sleep distant NPCs to reduce tick load
+  - type: NPCRetaliation   # Aggro on the attacker when damaged from any range
+  - type: HTN
+    rootTask:
+      task: N14RangedHostileCompound
+    blackboard:
+      NavInteract: !type:Bool true
+      NavClimb: !type:Bool true
+      NavPry: !type:Bool false # #Cythisiax Edited - owner: raiders never pry doors
+      NavSmash: !type:Bool true # #Cythisiax Edited - owner: raiders smash doors, barricades and obstacles
+      AggroVisionRadius: !type:Single 14.0 # #Cythisiax Fixed - live fork default, Wizden's is 10
+      VisionRadius: !type:Single 10.5
+      MeleeRange: !type:Single 1.5
+        # #Cythisiax Added - raiders run when badly hurt and use a carried healing item below half health
+      FleeHealthFraction: !type:Single 0.25
+      HealHealthFraction: !type:Single 0.5
+    # #Cythisiax Removed - Prying component, it let raiders pry a door just by activating it
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      collection: Punch
+    attackRate: 0.6667 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.5 seconds per attack
+    range: 1.5
+    angle: 30
+    animation: WeaponArcPunch
+    damage:
+      types:
+        Blunt: 15
+  - type: Carriable # fork parity: fireman carry
+  - type: Perishable
+    rotAfter: 3600   # Rots after an in-game day
+  - type: RotInto
+    entity: N14FoodMeatHuman   # and becomes a single chunk of meat.
+  - type: Butcherable  # kitchen spike (EE butcheringType: Spike)
+    spawned:
+    - id: N14FoodMeatHuman
+      amount: 4
+      prob: 0.75
+    - id: MaterialBones1
+      amount: 8
+      prob: 0.75
+    - id: TorsoSkeleton
+      amount: 1
+      prob: 0.75
+  - type: IdleSound   #Misfits Change
+  - type: SpamEmitSound   #Misfits Change
+    minInterval: 10
+    maxInterval: 120
+    sound:
+      collection: M14RaiderIdle
+      params:
+        volume: -6
+        maxDistance: 7
+  - type: AggroSound
+    sound:   #Misfits Change - separate aggro/alert vocalization on combat entry
+      collection: M14RaiderAlert
+      params:
+        volume: -3
+        maxDistance: 10
+  - type: Sprite

@@ -1,0 +1,13 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Entities/Clothing/OuterClothing/wintercoats.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: ClothingOuterWinterCoat
+  id: ClothingOuterDdCorporateJacket
+  name: Discount Dan's Corporate Jacket
+  description: A cozy jacket with the Discount Dan's logo printed on the back. Merchandise rewarded to stations with a safety factor of uhh... seven.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/WinterCoats/corpo_jacket_discount_dans_ee.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/WinterCoats/corpo_jacket_discount_dans_ee.rsi

@@ -1,0 +1,10 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Stacks/Materials/ore.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: stack
+  id: BluespaceOre
+  name: f14-stack-bluespaceore-name
+  icon: {sprite: _ft14/Overlay/Objects/Materials/ore.rsi, state: bluespace}
+  spawn: BluespaceOre1
+  maxCount: 30
+  itemSize: 2

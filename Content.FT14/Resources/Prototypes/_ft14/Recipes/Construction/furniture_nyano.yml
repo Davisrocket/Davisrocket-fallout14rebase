@@ -1,0 +1,306 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Nyanotrasen/Recipes/Construction/furniture.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarNanotrasen
+  graph: Altar
+  startNode: start
+  targetNode: nanotrasen
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/nanotrasen.rsi
+    state: nanotrasen
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarChaos
+  graph: Altar
+  startNode: start
+  targetNode: chaos
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/nanotrasen.rsi
+    state: chaos
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarDruid
+  graph: Altar
+  startNode: start
+  targetNode: druid
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/nanotrasen.rsi
+    state: druid
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarToolbox
+  graph: Altar
+  startNode: start
+  targetNode: toolbox
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/nanotrasen.rsi
+    state: toolbox
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarSpaceChristian
+  graph: Altar
+  startNode: start
+  targetNode: spacechristian
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/nanotrasen.rsi
+    state: space-christian
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarSatana
+  graph: Altar
+  startNode: start
+  targetNode: satana
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/nanotrasen.rsi
+    state: satana
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarTechnology
+  graph: Altar
+  startNode: start
+  targetNode: technology
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/nanotrasen.rsi
+    state: technology
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarConvertFestival
+  graph: Altar
+  startNode: start
+  targetNode: festival
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/convertaltar.rsi
+    state: festival
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarConvertMaint
+  graph: Altar
+  startNode: start
+  targetNode: maint
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/convertaltar.rsi
+    state: maint
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarConvertBlue
+  graph: Altar
+  startNode: start
+  targetNode: blue
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/convertaltar.rsi
+    state: blue
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarConvertBurden
+  graph: Altar
+  startNode: start
+  targetNode: burden
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/convertaltar.rsi
+    state: burden
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarConvert
+  graph: Altar
+  startNode: start
+  targetNode: convert
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/convertaltar.rsi
+    state: convertaltar
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarConvertOrange
+  graph: Altar
+  startNode: start
+  targetNode: orange
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/convertaltar.rsi
+    state: orange
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarConvertRed
+  graph: Altar
+  startNode: start
+  targetNode: red
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/convertaltar.rsi
+    state: red
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarConvertWhite
+  graph: Altar
+  startNode: start
+  targetNode: white
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/convertaltar.rsi
+    state: white
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarConvertYellow
+  graph: Altar
+  startNode: start
+  targetNode: yellow
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Gods/convertaltar.rsi
+    state: yellow
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarHeaven
+  graph: Altar
+  startNode: start
+  targetNode: heaven
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Cults/heaven.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: AltarFangs
+  graph: Altar
+  startNode: start
+  targetNode: fanged
+  category: construction-category-furniture
+  icon:
+    sprite: Structures/Furniture/Altars/Cults/fangs.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  hide: false # #Cythisiax Edited - base default is now hide: true; show Fallout14 recipe
+  id: TableWoodReinforced
+  graph: Table
+  startNode: start
+  targetNode: TableWoodReinforced
+  category: construction-category-furniture
+  icon:
+    sprite: _ft14/Structures/Furniture/Tables/rwood_nyano.rsi
+    state: full
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked

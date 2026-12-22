@@ -1,0 +1,5 @@
+# #Cythisiax Commented - the round-start announcement is picked at random from every roundAnnouncement;
+# Fallout14 plays only its own (N14Welcome in Content.FT14).
+# - type: roundAnnouncement
+#   id: Welcome
+#   sound: /Audio/Announcements/welcome.ogg

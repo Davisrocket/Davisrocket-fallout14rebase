@@ -1,0 +1,20 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Datasets/Names/military.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: localizedDataset
+  id: NamesLastMilitary
+  values:
+    prefix: f14-dataset-nameslastmilitary-
+    count: 43
+
+- type: localizedDataset
+  id: NamesFirstMilitaryLeader
+  values:
+    prefix: f14-dataset-namesfirstmilitaryleader-
+    count: 5
+
+- type: localizedDataset
+  id: NamesFirstMilitary
+  values:
+    prefix: f14-dataset-namesfirstmilitary-
+    count: 5

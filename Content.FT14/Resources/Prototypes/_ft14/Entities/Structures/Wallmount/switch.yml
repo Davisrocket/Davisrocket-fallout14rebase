@@ -1,0 +1,10 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Structures/Wallmount/switch.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: LockableButton
+  id: N14LockableButtonVault
+  suffix: Overserver, Guard
+  components:
+  - type: AccessReader
+    access: [["VaultSecurity"], ["VaultOverseer"]]

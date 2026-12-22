@@ -1,0 +1,81 @@
+- type: job
+  id: NCRVeteranRanger
+  requiredJobWhitelist: NCRRangerRecruit # #Cythisiax Added - every Ranger rank needs the Ranger Recruit whitelist first, then the hours unlock the rank
+  setPreference: true
+  whitelisted: false # #Cythisiax Changed - only Ranger Recruit takes a whitelist now, this rank unlocks on Ranger hours
+  alwaysUseSpawner: true
+  jobWhitelistBypassesRoleTimers: false # #Cythisiax Changed - no skipping the hours, everyone earns this rank by playing
+  name: job-name-ranger-veteran-n14
+  overwatchCategory: OverwatchNcrRangers
+  description: job-description-ranger-veteran-n14
+  playTimeTracker: NCRVeteranRanger
+  weight: 10
+  showBorder: true
+  startingGear: NCRVeteranRangerGear
+  icon: "JobIconHeadOfSecurity"
+  supervisors: job-supervisors-ranger-veteran
+  requireAdminNotify: true
+  canBeAntag: false
+  # #Misfits Change - was "accessGroups: NCRRanger", whose group tags also include the
+  # base NCR tag. Spelled out instead so Rangers keep their specialist tags only.
+  access:
+  - NCRSGT
+  - NCRMedic
+  - NCRRanger
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: NpcFactionMember
+      factions:
+      - Rangers
+      # #Misfits Add - command voice: bigger chat text
+    - type: SpeechFontOverride
+      fontSizeBonus: 4
+    - type: GrantRangerCombat   # #Misfits Change - re-enabled: Ranger Lead starts with the Ranger Combat Technique
+    - type: FactionRoster   # #Cythisiax Added - roster GUI: recruit, promote and demote Rangers via job whitelists
+      roster: Rangers
+  - !type:AddTraitSpecial # #Misfits Add - Rangers spawn with the riding perk
+    traits: [N14RidingPerk]
+  requirements:
+  - !type:DepartmentTimeRequirement # #Misfits Tweak - T7 faction timelock (40h Rangers)
+    department: Rangers
+    time: 40h
+  - !type:SpeciesRequirement # #Misfits Change - robots, super mutants, and glowing ghouls cannot be Rangers
+    species:
+    - Human
+    - Ghoul
+  # #Cythisiax Added - rank shown in front of their name in chat, stamped on their ID tag
+  rank:
+    name: Ranger Lead
+    prefix: Ldr.
+    color: "#6B8E23"
+
+- type: startingGear
+  id: NCRVeteranRangerGear
+  equipment:
+    wallet: N14Wallet
+    head: N14ClothingHeadHatRangerHelmetElite
+    back: N14ClothingBackpackMilitary # Corvax-Change
+    jumpsuit: N14ClothingUniformRangerVeteran
+    ears: MisfitsClothingHeadsetNCRRangerCommand
+    shoes: N14ClothingBootsCombatFilled
+    gloves: N14ClothingHandsGlovesCombat
+    belt: ClothingBeltRevolvervetfilled
+    mask: ClothingMaskGasRangerDesert
+    pocket1: MagazineBox45-70
+    pocket2: NCRveteranrangerloadoutkits # #Cythisiax Changed - kept as the default for anyone who picks nothing, the loadout screen deletes it once they pick weapons
+    eyes: ClothingEyesGlassesSunglasses
+    outerClothing: N14ClothingOuterRangerElite
+    id: N14NCRVeteranRangerPipboy
+    neck: N14ClothingNeckRangerDuster
+  innerClothingSkirt: N14ClothingUniformRangerV3 #placeholder
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage: # Corvax-Change
+    back:
+    - N14BoxPlasticFilledMilitary
+    - FlashlightSeclite
+    - N14Binoculars # #Misfits Add - Veteran Rangers spawn with binoculars for scouting
+
+- type: playTimeTracker
+  id: NCRVeteranRanger

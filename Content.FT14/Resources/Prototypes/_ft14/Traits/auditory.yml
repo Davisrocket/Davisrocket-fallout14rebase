@@ -1,0 +1,55 @@
+# #Cythisiax Edited - 16a: N14Singer moved to F14Pending/Resources/Prototypes/_ft14/Traits/singer.yml (needs the instrument UI on the species base)
+- type: trait
+  id: N14Snoring  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Snoring
+  description: trait-description-N14Snoring
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: Snoring
+
+      removeExisting: false
+
+  category: Auditory
+
+- type: trait
+  id: N14Stomper  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Stomper
+  description: trait-description-N14Stomper
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: FootstepVolumeModifier
+          sprintVolumeModifier: 15
+          walkVolumeModifier: 15
+
+  cost: 0
+
+  category: Auditory
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14Sneak
+
+- type: trait
+  id: N14Sneak  # #Cythisiax Edited - charlayer.py: EE trait converted to Wizden trait format
+  name: trait-name-N14Sneak
+  description: trait-description-N14Sneak
+  specials:
+    - !type:AddComponentSpecial
+      components:
+        - type: FootstepVolumeModifier
+          sprintVolumeModifier: -10
+          walkVolumeModifier: -10
+          # Half the footstep reduction; 0 would make sneak not affect armor at all.
+          clothVolumeModifier: -5
+
+  cost: -2
+
+  category: Auditory
+  requirements:
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - N14Stomper

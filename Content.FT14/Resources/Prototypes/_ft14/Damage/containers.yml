@@ -1,0 +1,25 @@
+- type: damageContainer
+  id: MisfitsNPCBiological
+  supportedGroups:
+  - Brute
+  - Burn
+  - Toxin
+  - Airloss
+  - Genetic
+
+# Aircraft hull integrity is collision-only. Projectiles pass through the
+# aircraft fixture and retain the existing risk to its stacked occupants.
+- type: damageContainer
+  id: AircraftStructural
+  supportedTypes:
+  - Structural
+
+# Hostile robots (assaultron, gutsy, sentry...). Same weapon damage as before (plasma is Caustic, rads are Toxin),
+# but a container of their own so they show on the diagnostic HUD instead of the medical HUD and robot repair
+# patches can fix them.
+- type: damageContainer
+  id: N14Robot
+  supportedGroups:
+  - Brute
+  - Burn
+  - Toxin

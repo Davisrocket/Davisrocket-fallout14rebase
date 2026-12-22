@@ -1,0 +1,183 @@
+# #Cythisiax Added - short lived effects and the arena barrier used by expedition boss fights
+
+# Copy of the stock radiation pulse but stronger and gone in two and a half seconds.
+# Walls block radiation so standing behind cover is the dodge.
+- type: entity
+  name: blazing radiation burst
+  id: M14BossRadBurst
+  categories: [ HideSpawnMenu ]
+  description: The air itself is glowing and it hurts to look at.
+  components:
+  - type: RadiationSource
+    intensity: 15
+  - type: TimedDespawn
+    lifetime: 2.5
+  - type: EmitSoundOnSpawn
+    sound:
+      collection:
+        RadiationPulse
+  - type: RadiationPulse
+
+# Glowing puddle on the floor that keeps hurting for half a minute. Nothing about it blocks walking.
+- type: entity
+  name: radioactive sludge
+  id: M14BossRadPool
+  categories: [ HideSpawnMenu ]
+  description: A glowing green puddle. Standing in it cannot be good for you.
+  components:
+  - type: Transform
+    anchored: true
+  - type: Physics
+    bodyType: Static
+    canCollide: false
+  - type: Sprite
+    drawdepth: FloorObjects
+    noRot: true
+    sprite: Fluids/tomato_splat.rsi
+    state: puddle-0
+    color: "#79d34f"
+  - type: PointLight
+    radius: 2
+    energy: 1
+    color: "#79d34f"
+  - type: RadiationSource
+    intensity: 3
+  - type: TimedDespawn
+    lifetime: 30
+
+# Red floor warning that shows where a hazard is about to land. No physics and no click box.
+- type: entity
+  name: danger marker
+  id: M14BossTelegraphMarker
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1.5
+  - type: Sprite
+    drawdepth: FloorObjects
+    noRot: true
+    sprite: Decals/markings.rsi
+    state: caution
+    color: "#ff2a2aCC"
+
+# Solid see through barrier that seals the arena entrance. Cannot be hurt, moved or timed out.
+# The boss system removes it when the fight ends.
+- type: entity
+  name: crackling barrier
+  id: M14ExpeditionArenaBarrier
+  categories: [ HideSpawnMenu ]
+  description: A wall of humming energy. Nothing gets through until whatever lives here is dead.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: Physics
+    bodyType: Static
+    canCollide: true
+  - type: Sprite
+    drawdepth: Effects
+    sprite: Structures/Holo/field.rsi
+    state: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.5,-0.5,0.5,0.5"
+        mask:
+        - FullTileMask
+        layer:
+        - GlassLayer
+  - type: PointLight
+    enabled: true
+    radius: 3
+    color: "#ff5533"
+  - type: Clickable
+  - type: Tag
+    tags:
+      - NoPaint
+
+# #Cythisiax Added - burning patch the lockdown sentry drops under players, hurts anyone standing in it for 3 seconds
+# Same trick as kudzu, a non solid fixture with damage on contact.
+- type: entity
+  name: burning floor
+  id: M14BossFirePatch
+  categories: [ HideSpawnMenu ]
+  description: The floor is on fire. Do not stand in it.
+  components:
+  - type: Transform
+    anchored: true
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        hard: false
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.4,-0.4,0.4,0.4"
+        layer:
+        - MidImpassable
+  - type: Sprite
+    drawdepth: FloorObjects
+    noRot: true
+    sprite: Effects/fire.rsi
+    state: fire
+  - type: PointLight
+    radius: 2
+    energy: 1.5
+    color: "#ff8a30"
+  - type: DamageContacts
+    damage:
+      types:
+        Heat: 15
+  - type: TimedDespawn
+    lifetime: 3
+
+# #Cythisiax Added - rubble burst the matriarch throws up under players, hurts anyone standing in it for 4 seconds
+- type: entity
+  name: bursting rubble
+  id: M14BossRubbleBurst
+  categories: [ HideSpawnMenu ]
+  description: Rock and dust are erupting out of the floor.
+  components:
+  - type: Transform
+    anchored: true
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        hard: false
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.4,-0.4,0.4,0.4"
+        layer:
+        - MidImpassable
+  - type: Sprite
+    drawdepth: FloorObjects
+    noRot: true
+    sprite: Effects/rockspawn.rsi
+    state: asteroid
+  - type: DamageContacts
+    damage:
+      types:
+        Blunt: 18
+  - type: TimedDespawn
+    lifetime: 4
+
+# #Cythisiax Added - harmless dust cloud for the matriarch roar, copy of the sentry steam with a dusty tint and a roar
+- type: entity
+  parent: SentryBotSteam
+  id: M14BossRoarDust
+  name: dust cloud
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Effects/chemsmoke.rsi
+    state: chemsmoke
+    color: "#b09870cc"
+  - type: EmitSoundOnSpawn
+    sound:
+      collection: N14DeathclawAttack

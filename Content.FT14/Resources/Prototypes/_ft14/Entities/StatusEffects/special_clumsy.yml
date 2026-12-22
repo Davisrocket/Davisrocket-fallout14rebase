@@ -1,0 +1,5 @@
+# #Cythisiax Added - Fallout14 SPECIAL low Luck makes a character clumsy; the chance is set per character in code
+- type: entity
+  parent: [ StatusEffectClumsyAll, MobStatusEffectBase ]
+  id: F14StatusEffectClumsyLuck
+  name: unlucky

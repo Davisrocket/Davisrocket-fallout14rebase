@@ -1,0 +1,50 @@
+# #Cythisiax Added - extracted from fallout14 Resources/Prototypes/DeltaV/Entities/Objects/Fun/toys.yml
+# (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
+
+- type: entity
+  parent: BasePlushie
+  id: ToyRenault
+  name: renault toy
+  description: Almost as cute and adorable as the real Renault!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/Toys/renaulttoy_deltav.rsi
+    state: base
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Animals/fox_squeak.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/Animals/fox_squeak.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Animals/fox_squeak.ogg
+
+- type: entity
+  parent: BasePlushie
+  id: ToySiobhan
+  name: siobhan toy
+  description: Nearly as fluffy as the real Shivs!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/Toys/siobhantoy_deltav.rsi
+    state: base
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Animals/fox_squeak.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/Animals/fox_squeak.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Animals/fox_squeak.ogg
+
+- type: entity
+  parent: BaseFigurine
+  id: ToyZero
+  name: toy zero
+  description: whirrrrrrrrr taktaktaktaktak BOOM whirrrrrrr
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Fun/Toys/zerotoy_deltav.rsi
+    state: icon

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/4d150fd98a7b067305c157ad79431fa150f2c145/icons/obj/objects.dmi, modified and adapted by EmoGarbage404 (github) | Fork-only states (black-closed, black-full, black-open, blue-closed, blue-open, red-closed, red-full, red-open, yellow-closed, yellow-full, yellow-open) from fallout14: Mithrandalf Discord 93652604520767488",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "silicatebarrel"
+    },
+    {
+      "name": "metalbarrel"
+    },
+    {
+      "name": "radbarrel"
+    },
+    {
+      "name": "black-closed"
+    },
+    {
+      "name": "black-full"
+    },
+    {
+      "name": "black-open"
+    },
+    {
+      "name": "blue-closed"
+    },
+    {
+      "name": "blue-open"
+    },
+    {
+      "name": "red-closed"
+    },
+    {
+      "name": "red-full"
+    },
+    {
+      "name": "red-open"
+    },
+    {
+      "name": "yellow-closed"
+    },
+    {
+      "name": "yellow-full"
+    },
+    {
+      "name": "yellow-open"
+    }
+  ]
+}

@@ -238374,14 +238374,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -37.5,11.5
-    - type: SolutionContainerManager
-      solutions:
-        output:
-          temperature: 293.15
-          name: null
-          maxVol: 1000
-          reagents: []
-          canReact: False
     - type: MaterialReclaimer
       enabled: True
     - type: DeviceLinkSink

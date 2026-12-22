@@ -153,6 +153,22 @@
       strippingWindowPos: 2,3
       dependsOn: jumpsuit
       displayName: Wallet
+    # #Cythisiax Fixed - extra back slot for a second bag, only open with the Pack Mule perk (from the fork's template)
+    - name: back2
+      slotTexture: back
+      fullTextureName: template_small
+      slotFlags: BACK
+      slotGroup: SecondHotbar
+      stripTime: 6
+      uiWindowPos: 4,0
+      strippingWindowPos: 2,6
+      hideOnDepsMissing: true
+      wearerComponents:
+      - type: N14BosBackpackSlot
+      displayName: Extra Back
+      blacklist:
+        tags:
+        - PetOnly
     # #Cythisiax Added - hidden slot the power armor's power systems ride in (from the fork's template), so the suit's
     # parts have somewhere to deploy and retract and the armor can be taken off again
     - name: powersystems

@@ -100,7 +100,7 @@
     # #Cythisiax Fixed - no starting boots since the power armor puts on its own and the old ones blocked that slot
     mask: N14ClothingMaskBrotherhoodHeadCover
     # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: MisfitsT45ClothingOuterPowerArmorBoS
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     pocket1: BoSBrotherhoodPaladinKits
     id: N14IDBrotherhoodOfSteelHolotagPaladin
     ears: N14ClothingHeadsetBrotherhoodOfSteel

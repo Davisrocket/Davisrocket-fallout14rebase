@@ -5,3 +5,10 @@
   id: N14HyposprayDynamicMode
   mobTime: 1
   selfModifier: 0
+
+# #Cythisiax Added - picked from the right-click menu, pours what is left in the syringe into a beaker or bottle
+- type: injectorMode
+  parent: N14HyposprayDynamicMode
+  id: N14HyposprayInjectMode
+  name: injector-component-inject-mode-name
+  behavior: Inject

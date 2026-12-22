@@ -810,6 +810,7 @@
     baseWalkSpeed: 3.0
     baseSprintSpeed: 6.0
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     hidden: true
     altDisarm: false
     soundHit:

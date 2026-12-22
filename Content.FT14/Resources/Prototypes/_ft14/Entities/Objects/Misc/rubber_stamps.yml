@@ -13,6 +13,9 @@
   - type: Sprite
     sprite: _ft14/Objects/Misc/clutter.rsi # Forge-Change
     state: stamp-ok # Forge-Change
+  # #Cythisiax Fixed - no held sprites in that rsi, use Wizden's stamp ones
+  - type: Item
+    sprite: Objects/Misc/stamps.rsi
 
 - type: entity
   name: magistrate rubber stamp
@@ -26,3 +29,6 @@
   - type: Sprite
     sprite: _ft14/Objects/Misc/clutter.rsi # Forge-Change
     state: stamp-ok # Forge-Change
+  # #Cythisiax Fixed - no held sprites in that rsi, use Wizden's stamp ones
+  - type: Item
+    sprite: Objects/Misc/stamps.rsi

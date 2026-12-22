@@ -434,6 +434,7 @@
   - type: Clothing
     sprite: Clothing/Hands/Gloves/northstar.rsi
   - type: MeleeWeapon
+    heavyStaminaCost: 2 # #Cythisiax Fixed - wide swing stamina cost from the old server
     autoAttack: true
     attackRate: 4
     damage:

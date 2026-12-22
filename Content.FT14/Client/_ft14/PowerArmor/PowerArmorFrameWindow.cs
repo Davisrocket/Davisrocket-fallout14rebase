@@ -142,6 +142,7 @@ public sealed class PowerArmorFrameWindow : FancyWindow
         }
 
         _core.Disabled = state.Piloted;
+        _core.Visible = !state.Coreless || state.Core != null;
 
         _dock.Text = Loc.GetString(state.Docked ? "pa-frame-window-undock" : "pa-frame-window-dock");
         _dock.Disabled = state.Piloted;

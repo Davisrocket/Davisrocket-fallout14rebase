@@ -32,6 +32,8 @@ namespace Content.Client.PDA
         {
             _menu = this.CreateWindowCenteredLeft<PdaMenu>();
 
+            _menu.SetupPipBoy(Owner); // #Cythisiax Fixed - Pip-Boy look
+
             _menu.FlashLightToggleButton.OnToggled += _ =>
             {
                 SendMessage(new PdaToggleFlashlightMessage());

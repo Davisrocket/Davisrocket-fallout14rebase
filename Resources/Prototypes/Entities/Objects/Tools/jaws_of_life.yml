@@ -61,6 +61,7 @@
           params:
             volume: -5
   - type: MeleeWeapon
+    heavyStaminaCost: 5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: 90
     damage:
       types:

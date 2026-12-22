@@ -8,3 +8,4 @@ pa-energy-light-no-power = The helmet lamp has no power.
 pa-climate-on = Climate control on. The cabin is sealed.
 pa-climate-off = Climate control off. The cabin is open.
 pa-climate-no-power = Climate control has no power.
+pa-energy-core-unneeded = This salvaged frame runs without a fusion core.

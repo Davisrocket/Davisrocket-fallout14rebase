@@ -1,4 +1,3 @@
-using System.Globalization;
 using Content.Server.Chat.Managers;
 using Content.Server.Ghost;
 using Content.Server.Station.Systems;
@@ -36,7 +35,6 @@ public sealed partial class CryostorageSystem : SharedCryostorageSystem
     [Dependency] private IPlayerManager _playerManager = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private AccessReaderSystem _accessReader = default!;
-    [Dependency] private SharedChatSystem _chatSystem = default!;
     [Dependency] private ClimbSystem _climb = default!;
     [Dependency] private SharedContainerSystem _container = default!;
     [Dependency] private GhostSystem _ghostSystem = default!;
@@ -192,7 +190,21 @@ public sealed partial class CryostorageSystem : SharedCryostorageSystem
 
                 _stationJobs.TryRemovePlayerJobs(uniqueStation, userId.Value, stationJobs);
             }
+
+            // #Cythisiax Fixed - leaving through cryo or a bunker frees the character to rejoin this round
+            var lockName = name;
+            if (Mind.TryGetMind(ent.Owner, out _, out var lockMind)
+                && !string.IsNullOrWhiteSpace(lockMind.CharacterName))
+            {
+                lockName = lockMind.CharacterName;
+            }
+            EntityManager.System<Content.Server._ft14.JobSlotReclaim.MisfitsJobSlotReclaimSystem>()
+                .ClearLockFor(userId.Value, lockName);
         }
+
+        // #Cythisiax Fixed - the slot is already freed, don't let a later death free it twice
+        EntityManager.System<Content.Server._ft14.JobSlotReclaim.MisfitsJobSlotReclaimSystem>()
+            .ClearMobTracking(ent.Owner);
 
         _audio.PlayPvs(cryostorageComponent.RemoveSound, ent);
 
@@ -222,26 +234,14 @@ public sealed partial class CryostorageSystem : SharedCryostorageSystem
         if (!TryComp<StationRecordsComponent>(station, out var stationRecords))
             return;
 
-        var jobName = Loc.GetString("earlyleave-cryo-job-unknown");
         var recordId = _stationRecords.GetRecordByName(station.Value, name);
         if (recordId != null)
         {
             var key = new StationRecordKey(recordId.Value, station.Value);
-            if (_stationRecords.TryGetRecord<GeneralStationRecord>(key, out var entry, stationRecords))
-                jobName = entry.JobTitle;
-
             _stationRecords.RemoveRecord(key, stationRecords);
         }
 
-        _chatSystem.DispatchStationAnnouncement(station.Value,
-            Loc.GetString(
-                "earlyleave-cryo-announcement",
-                ("character", name),
-                ("entity", ent.Owner), // gender things for supporting downstreams with other languages
-                ("job", CultureInfo.CurrentCulture.TextInfo.ToTitleCase(jobName))
-            ), Loc.GetString("earlyleave-cryo-sender"),
-            playDefaultSound: false
-        );
+        // #Cythisiax Removed - no announcement when someone enters cryo
     }
 
     private void HandleCryostorageReconnection(Entity<CryostorageContainedComponent> entity)

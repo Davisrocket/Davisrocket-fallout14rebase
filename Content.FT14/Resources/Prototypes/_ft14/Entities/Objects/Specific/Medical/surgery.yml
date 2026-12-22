@@ -28,6 +28,7 @@
       right:
       - state: inhand-right-on
   - type: MeleeWeapon
+    heavyStaminaCost: 4 # #Cythisiax Fixed - wide swing stamina cost from the old server
     damage:
       types:
         Slash: 6.5

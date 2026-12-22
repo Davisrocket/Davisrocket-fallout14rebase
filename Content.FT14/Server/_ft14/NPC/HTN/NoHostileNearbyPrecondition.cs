@@ -3,7 +3,8 @@ using Content.Server.NPC;
 using Content.Server.NPC.HTN;
 using Content.Server.NPC.HTN.Preconditions;
 using Content.Server.NPC.HTN.PrimitiveTasks;
-using Content.Shared.Mobs.Systems;
+using Content.Shared._ft14.PowerArmor.Frame;
+using Content.Shared.Mobs;
 using Content.Shared.NPC.Components;
 using Content.Shared.NPC.Systems;
 
@@ -45,12 +46,12 @@ public static partial class NpcHelpers
             return false;
 
         var factions = entManager.System<NpcFactionSystem>();
-        var mobState = entManager.System<MobStateSystem>();
+        var powerArmor = entManager.System<PowerArmorTargetSystem>();
         var self = new Entity<NpcFactionMemberComponent?, FactionExceptionComponent?>(owner, faction, null);
 
         foreach (var hostile in factions.GetNearbyHostiles(self, range))
         {
-            if (entManager.HasComponent<Content.Shared.Mobs.Components.MobStateComponent>(hostile) && mobState.IsAlive(hostile))
+            if (powerArmor.TryGetTargetState(hostile, out var state) && state == MobState.Alive)
                 return true;
         }
 

@@ -8,9 +8,7 @@
   description: It's a dirty wasteland animal. Watch out for it's bite, it could be infectious.
   components:
   - type: Body
-  - type: InitialBody
-    organs:
-      Stomach: OrganAnimalStomach
+  # #Cythisiax Fixed - organs come from the stock animal base, listing them here too gave a second stomach
   - type: InputMover
   - type: ProximityNPC # Misfits fix — Didn't have comp to reduce tick load and activate ai
                         #TODO: make every NPC inherit from same base to avoid issues in future

@@ -124,6 +124,7 @@ public sealed partial class DeliverySystem
         _audio.PlayPvs(ent.Comp.SpawnSound, ent.Owner);
         UpdateDeliverySpawnerVisuals(ent, ent.Comp.ContainedDeliveryAmount);
         Dirty(ent);
+        DropF14Mail(ent); // #Cythisiax Added - fork teleporters drop their parcels at once
     }
 
     private void UpdateSpawner(float frameTime)

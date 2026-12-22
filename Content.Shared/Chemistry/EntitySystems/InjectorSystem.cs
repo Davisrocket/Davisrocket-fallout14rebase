@@ -344,6 +344,10 @@ public sealed partial class InjectorSystem : EntitySystem
         if (!activeMode.Behavior.HasAnyFlag(InjectorBehavior.Draw | InjectorBehavior.Dynamic))
             return true;
 
+        // #Cythisiax Fixed - fork stim syringes can be emptied into a beaker
+        if (F14PoursInto(injector, target, activeMode))
+            return true;
+
         if (!_solutionContainer.ResolveSolution(injector.Owner, injector.Comp.SolutionName, ref injector.Comp.Solution, out var solution)
             || solution.AvailableVolume == 0)
         {
@@ -422,6 +426,16 @@ public sealed partial class InjectorSystem : EntitySystem
                     && _solutionContainer.TryGetInjectableSolution(target, out var injectableSolution, out _))
                 {
                     return TryInject(injector, user, target, injectableSolution.Value, false);
+                }
+
+                // #Cythisiax Fixed - fork stim syringes can be emptied into a beaker
+                if (isOpenOrIgnored && F14PoursInto(injector, target, activeMode))
+                {
+                    if (_solutionContainer.TryGetInjectableSolution(target, out var pourSolution, out _))
+                        return TryInject(injector, user, target, pourSolution.Value, false);
+
+                    if (_solutionContainer.TryGetRefillableSolution(target, out var pourRefillable, out _))
+                        return TryInject(injector, user, target, pourRefillable.Value, true);
                 }
 
                 // Draw from an object (food, beaker, etc.)

@@ -10,7 +10,6 @@ public sealed partial class PlantTraitKudzuSystem : EntitySystem
 {
     [Dependency] private PlantHolderSystem _plantHolder = default!;
     [Dependency] private PlantTraySystem _plantTray = default!;
-    [Dependency] private SharedTransformSystem _transform = default!;
 
     [Dependency] private EntityQuery<PlantTrayComponent> _trayQuery;
 
@@ -27,12 +26,6 @@ public sealed partial class PlantTraitKudzuSystem : EntitySystem
         if (trayComp is { WaterLevel: > 10, NutritionLevel: > 5 })
             _plantTray.AdjustWeed(trayUid, ent.Comp.WeedGrowthAmount);
 
-        // Handle kudzu transformation.
-        if (trayComp.WeedLevel >= ent.Comp.WeedLevelThreshold)
-        {
-            PredictedSpawn(ent.Comp.KudzuPrototype, _transform.GetMapCoordinates(ent.Owner));
-            RemComp<PlantTraitKudzuComponent>(ent.Owner);
-            _plantHolder.KillPlant(ent.Owner);
-        }
+        // #Cythisiax Removed - kudzu is disabled, seeds that already carry the trait no longer turn into it
     }
 }

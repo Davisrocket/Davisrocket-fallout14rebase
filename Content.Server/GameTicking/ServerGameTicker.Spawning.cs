@@ -215,6 +215,19 @@ namespace Content.Server.GameTicking
                 // had no available job priorities (ie Captain on Dev) set, then the player will spawn as a ghost
             }
 
+            // #Cythisiax Fixed - a character that died this round can't rejoin it (the port lost this check)
+            if (!_adminManager.IsAdmin(player)
+                && EntityManager.System<Content.Server._ft14.JobSlotReclaim.MisfitsJobSlotReclaimSystem>()
+                    .IsCharacterLocked(player.UserId, character.Name))
+            {
+                var lockMessage = Loc.GetString("misfits-job-slot-reclaim-character-locked",
+                    ("character", character.Name));
+                var wrappedLockMessage = Loc.GetString("chat-manager-server-wrap-message", ("message", lockMessage));
+                _chatManager.ChatMessageToOne(Content.Shared.Chat.ChatChannel.Server, lockMessage, wrappedLockMessage,
+                    default, false, player.Channel, Color.Red);
+                return;
+            }
+
             // We raise this event to allow other systems to handle spawning this player themselves. (e.g. late-join wizard, etc)
             var bev = new PlayerBeforeSpawnEvent(player, character, jobId, lateJoin, station);
             RaiseLocalEvent(bev);

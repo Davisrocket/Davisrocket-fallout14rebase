@@ -11,6 +11,7 @@ using Content.Server.GameTicking;
 using Content.Server.Stack;
 using Content.Shared._ft14.Currency.Components;
 using Content.Shared._ft14.Trade.Market;
+using Content.Shared.Chemistry.Components.SolutionManager;
 using Content.Shared.Examine;
 using Content.Shared.GameTicking.Events; // #Cythisiax Edited - Wizden round start event
 using Content.Shared.Hands.EntitySystems;
@@ -221,7 +222,8 @@ public sealed partial class MarketSystem : EntitySystem // #Cythisiax Changed - 
             // #Cythisiax Fixed - read the container name from the list key, reading it off the container is blocked
             foreach (var (containerId, container) in manager.Containers)
             {
-                if (containerId.StartsWith("solution@"))
+                // #Cythisiax Fixed - Wizden keeps liquids in "solutions" now, no drink or med could be sold
+                if (containerId.StartsWith("solution@") || containerId == SolutionManagerComponent.DefaultContainerId)
                     continue;
                 if (container.ContainedEntities.Count == 0)
                     continue;

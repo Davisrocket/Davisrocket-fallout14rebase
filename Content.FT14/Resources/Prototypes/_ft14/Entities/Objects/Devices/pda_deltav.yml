@@ -36,13 +36,16 @@
   - type: Icon
     sprite: _ft14/Objects/Devices/pda.rsi
     state: pda-clerk
-  - type: CartridgeLoader
-    preinstalled:
-      - CrewManifestCartridge
-      - NotekeeperCartridge
-      - NewsReaderCartridge
-# pending-ref:       - CrimeAssistCartridge
-# pending-ref:       - NanoChatCartridge # DeltaV
+  # #Cythisiax Fixed - Wizden fills programs like this, the old preinstalled list was ignored
+  - type: EntityTableContainerFill
+    containers:
+      preinstalled-program-container: !type:AllSelector
+        children:
+        - id: CrewManifestCartridge
+        - id: NotekeeperCartridge
+        - id: NewsReaderCartridge
+# pending-ref:         - id: CrimeAssistCartridge
+# pending-ref:         - id: NanoChatCartridge # DeltaV
 
 - type: entity
   parent: BasePDA
@@ -79,13 +82,16 @@
   - type: Icon
     sprite: _ft14/Objects/Devices/pda.rsi
     state: pda-chiefjustice
-  - type: CartridgeLoader
-    preinstalled:
-      - CrewManifestCartridge
-      - NotekeeperCartridge
-      - NewsReaderCartridge
-# pending-ref:       - CrimeAssistCartridge
-# pending-ref:       - NanoChatCartridge
+  # #Cythisiax Fixed - Wizden fills programs like this, the old preinstalled list was ignored
+  - type: EntityTableContainerFill
+    containers:
+      preinstalled-program-container: !type:AllSelector
+        children:
+        - id: CrewManifestCartridge
+        - id: NotekeeperCartridge
+        - id: NewsReaderCartridge
+# pending-ref:         - id: CrimeAssistCartridge
+# pending-ref:         - id: NanoChatCartridge
 
 - type: entity
   parent: BasePDA
@@ -122,10 +128,13 @@
   - type: Icon
     sprite: _ft14/Objects/Devices/pda.rsi
     state: pda-prosecutor
-  - type: CartridgeLoader # DeltaV - Crime Assist
-    preinstalled:
-      - CrewManifestCartridge
-      - NotekeeperCartridge
-      - NewsReaderCartridge
-# pending-ref:       - CrimeAssistCartridge
-# pending-ref:       - NanoChatCartridge
+  # #Cythisiax Fixed - Wizden fills programs like this, the old preinstalled list was ignored
+  - type: EntityTableContainerFill
+    containers:
+      preinstalled-program-container: !type:AllSelector
+        children:
+        - id: CrewManifestCartridge
+        - id: NotekeeperCartridge
+        - id: NewsReaderCartridge
+# pending-ref:         - id: CrimeAssistCartridge
+# pending-ref:         - id: NanoChatCartridge

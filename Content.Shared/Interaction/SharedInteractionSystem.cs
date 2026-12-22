@@ -1,11 +1,13 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
+using Content.Shared._ft14.Barricade; // #Cythisiax Added
 using Content.Shared.ActionBlocker;
 using Content.Shared.Administration.Logs;
 using Content.Shared.CCVar;
 using Content.Shared.Chat;
 using Content.Shared.CombatMode;
 using Content.Shared.Database;
+using Content.Shared.Doors.Components; // #Cythisiax Added
 using Content.Shared.Ghost.Components;
 using Content.Shared.Hands;
 using Content.Shared.Hands.Components;
@@ -16,6 +18,7 @@ using Content.Shared.Interaction.Events;
 using Content.Shared.Inventory;
 using Content.Shared.Inventory.Events;
 using Content.Shared.Item;
+using Content.Shared.Mining.Components; // #Cythisiax Added
 using Content.Shared.Movement.Components;
 using Content.Shared.Movement.Pulling.Systems;
 using Content.Shared.Movement.Systems;
@@ -916,6 +919,20 @@ namespace Content.Shared.Interaction
                 if (ignoreAnchored && _map.TryFindGridAt(targetCoords, out var gridUid, out var grid))
                     ignored.UnionWith(_map.GetAnchoredEntities((gridUid, grid), targetCoords));
             }
+
+            // #Cythisiax Fixed - a barricade over a doorway can be hit first, the door on its tile no longer shields it
+            if (HasComp<F14DoorCoverComponent>(target) && _map.TryFindGridAt(targetCoords, out var coverGridUid, out var coverGrid))
+            {
+                foreach (var anchored in _map.GetAnchoredEntities((coverGridUid, coverGrid), targetCoords))
+                {
+                    if (HasComp<DoorComponent>(anchored))
+                        ignored.Add(anchored);
+                }
+            }
+
+            // #Cythisiax Fixed - the Vault mine has ore rocks sitting on rock walls, each shielded the other from picks and drills
+            if (HasComp<OreVeinComponent>(target) && _map.TryFindGridAt(targetCoords, out var rockGridUid, out var rockGrid))
+                ignored.UnionWith(_map.GetAnchoredEntities((rockGridUid, rockGrid), targetCoords));
 
             Ignored combinedPredicate = e => e == target || (predicate?.Invoke(e) ?? false) || ignored.Contains(e);
             return combinedPredicate;

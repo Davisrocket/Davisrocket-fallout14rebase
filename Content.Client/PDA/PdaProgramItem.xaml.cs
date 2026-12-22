@@ -70,6 +70,9 @@ public sealed partial class PdaProgramItem : ContainerButton
 
         if (TryGetStyleProperty<Color>(StylePropertyBgColor, out var bgColor))
             BackgroundColor = bgColor;
+
+        if (_pipBoy) // #Cythisiax Fixed - Pip-Boy look
+            BackgroundColor = DrawMode is DrawModeEnum.Hover or DrawModeEnum.Pressed ? PipBoyHoverColor : PipBoyNormalColor;
     }
 
     public void SetCartridge(Entity<CartridgeComponent> program)

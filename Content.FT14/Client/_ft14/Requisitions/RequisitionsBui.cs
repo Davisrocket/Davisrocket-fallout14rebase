@@ -3,6 +3,8 @@ using System.Numerics;
 using Content.Shared._ft14.Requisitions;
 using Content.Shared._ft14.Requisitions.Components;
 using Content.Shared.Chemistry.Reagent;
+using Content.Shared.Containers;
+using Content.Shared.EntityTable;
 using Content.Shared.Stacks;
 using Content.Shared.Storage.Components;
 using JetBrains.Annotations;
@@ -504,24 +506,45 @@ public sealed partial class RequisitionsBui : BoundUserInterface
 
     private Control? BuildCrateContentsChips(string crateProto)
     {
-        if (!_prototypes.TryIndex<EntityPrototype>(crateProto, out var proto) ||
-            !proto.TryGetComponent<StorageFillComponent>("StorageFill", out var fill) ||
-            fill.Contents.Count == 0)
-        {
-            return null;
-        }
-
         var wrap = BuildChipWrap();
-        foreach (var item in fill.Contents)
+        foreach (var (id, amount) in GetCrateContents(crateProto))
         {
-            if (item.PrototypeId is not { } pid)
-                continue;
-
-            var name = _prototypes.TryIndex<EntityPrototype>(pid, out var itemProto) ? itemProto.Name : pid.Id;
-            wrap.AddChild(BuildItemChip(pid.Id, false, $"{item.Amount}x {name}"));
+            var name = _prototypes.TryIndex<EntityPrototype>(id, out var itemProto) ? itemProto.Name : id;
+            wrap.AddChild(BuildItemChip(id, false, $"{amount}x {name}"));
         }
 
         return wrap.ChildCount > 0 ? wrap : null;
+    }
+
+    // crates are filled either by a StorageFill list or by an entity table
+    private List<(string Id, int Amount)> GetCrateContents(string crateProto)
+    {
+        var contents = new List<(string Id, int Amount)>();
+        if (!_prototypes.TryIndex<EntityPrototype>(crateProto, out var proto))
+            return contents;
+
+        if (proto.TryGetComponent<StorageFillComponent>("StorageFill", out var fill))
+        {
+            foreach (var item in fill.Contents)
+            {
+                if (item.PrototypeId is { } pid)
+                    contents.Add((pid.Id, item.Amount));
+            }
+        }
+
+        if (proto.TryGetComponent<EntityTableContainerFillComponent>("EntityTableContainerFill", out var tableFill))
+        {
+            var tables = _entities.System<EntityTableSystem>();
+            foreach (var table in tableFill.Containers.Values)
+            {
+                foreach (var (spawn, amount) in tables.AverageSpawns(table))
+                {
+                    contents.Add((spawn.Id, Math.Max(1, (int) Math.Round(amount))));
+                }
+            }
+        }
+
+        return contents;
     }
 
     private Control BuildCashRewardChip(int amount)
@@ -966,26 +989,16 @@ public sealed partial class RequisitionsBui : BoundUserInterface
 
     private Control? BuildCrateTooltip(string crateProto)
     {
-        if (!_prototypes.TryIndex<EntityPrototype>(crateProto, out var proto) ||
-            !proto.TryGetComponent<StorageFillComponent>("StorageFill", out var fill) ||
-            fill.Contents.Count == 0)
-        {
-            return null;
-        }
-
         var contents = new BoxContainer
         {
             Orientation = BoxContainer.LayoutOrientation.Vertical,
             Margin = new Thickness(6),
         };
 
-        foreach (var item in fill.Contents)
+        foreach (var (id, amount) in GetCrateContents(crateProto))
         {
-            if (item.PrototypeId is not { } pid)
-                continue;
-
-            var name = _prototypes.TryIndex<EntityPrototype>(pid, out var itemProto) ? itemProto.Name : pid.Id;
-            contents.AddChild(MakeIconRow(pid.Id, $"{item.Amount}x {name}"));
+            var name = _prototypes.TryIndex<EntityPrototype>(id, out var itemProto) ? itemProto.Name : id;
+            contents.AddChild(MakeIconRow(id, $"{amount}x {name}"));
         }
 
         if (contents.ChildCount == 0)

@@ -45,6 +45,7 @@ pa-frame-examine-slot-empty = The { $slot } slot is empty.
 pa-frame-examine-slot-fitted = The { $slot } slot holds { $part }.
 pa-frame-examine-slot-broken = The { $slot } slot holds { $part }, which is [color=red]broken[/color].
 pa-frame-examine-needs-training = It takes power armor training to use.
+pa-frame-examine-coreless = It is salvaged and runs without a fusion core.
 
 pa-frame-examine-part-slot = It fits the frame's { $slot } slot.
 pa-frame-examine-part-broken = It is [color=red]broken[/color].

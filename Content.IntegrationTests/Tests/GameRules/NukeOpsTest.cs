@@ -38,6 +38,7 @@ public sealed class NukeOpsTest : GameTest
 {
     private static readonly ProtoId<NpcFactionPrototype> SyndicateFaction = "Syndicate";
     private static readonly ProtoId<NpcFactionPrototype> NanotrasenFaction = "NanoTrasen";
+    private static readonly ProtoId<NpcFactionPrototype> WastelanderFaction = "Wastelander"; // #Cythisiax Added - default human faction here
     private static readonly ProtoId<AntagPrototype> Nukeops = "Nukeops";
     private static readonly ProtoId<AntagPrototype> NukeopsCommander = "NukeopsCommander";
     private static readonly ProtoId<AntagPrototype> NukeopsMedic = "NukeopsMedic";
@@ -158,7 +159,8 @@ public sealed class NukeOpsTest : GameTest
             Assert.That(_sRoleSystem.MindIsAntagonist(mindCrew), Is.False);
             Assert.That(_sRoleSystem.MindHasRole<NukeopsRoleComponent>(mindCrew), Is.False);
             Assert.That(_sFactionSystem.IsMember(ent, SyndicateFaction), Is.False);
-            Assert.That(_sFactionSystem.IsMember(ent, NanotrasenFaction), Is.True);
+            // #Cythisiax Fixed - Fallout14 humans spawn in the Wastelander faction, not NanoTrasen
+            Assert.That(_sFactionSystem.IsMember(ent, WastelanderFaction), Is.True);
             var nukeroles = new List<ProtoId<AntagPrototype>> { Nukeops, NukeopsMedic, NukeopsCommander };
             Assert.That(_sRoleSystem.MindGetAllRoleInfo(mindCrew), Has.None.Matches<RoleInfo>(x => nukeroles.Contains(x.Prototype)));
         }

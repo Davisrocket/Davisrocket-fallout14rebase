@@ -84,7 +84,7 @@
     back: N14ClothingBackpackMilitary
     shoes: N14ClothingBootsCombatMK2Filled
     outerClothing: MisfitsClothingOuterBrotherhoodElderBomber
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     pocket1: BoSBrotherhoodElderKits
     id: N14Elder_PipBoy # #Cythisiax Changed - Elders had no Pip-Boy, this one holds the same Elder holotags
     ears: N14ClothingHeadsetBrotherhoodOfSteel

@@ -73,7 +73,7 @@
             variation: 0.05
       - !type:SpawnEntitiesBehavior
         spawn:
-          Log:
+          N14FloraLogTimber: # #Cythisiax Fixed - trees drop wasteland timber, as on the old server
             min: 2
             max: 8
   - type: TypingIndicator # Add diona typing indicator here so that diona players keep the same typing bubble when polymorphed into a tree.

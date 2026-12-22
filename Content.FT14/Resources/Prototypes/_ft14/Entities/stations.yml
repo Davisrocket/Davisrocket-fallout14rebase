@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   id: FalloutStation
   parent:
     - BaseStation
@@ -12,4 +12,7 @@
     # - BaseStationAllEventsEligible
   categories: [ HideSpawnMenu ]
   components:
+    # #Cythisiax Added - each mail teleporter gets its own parcels, the two factions no longer share one batch
+    - type: CargoDeliveryData
+      distributeRandomly: false
     - type: Transform

@@ -8,6 +8,9 @@
   id: WeaponMailLake
   description: Rap(b?)id Parcel Delivery System
   components:
+  - type: SpeedModifiedOnWield # old wield slowdown
+    walkModifier: 0.9
+    sprintModifier: 0.9
   - type: Sprite
     sprite: _ft14/Objects/Weapons/Guns/Launchers/mail.rsi
     layers:

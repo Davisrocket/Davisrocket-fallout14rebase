@@ -1039,7 +1039,10 @@ public sealed class LoadoutSheet : BoxContainer
             // they count as melee weapons (1 heat when lit).
             var isWeapon = item.TryComp<GunComponent>(out _, _factory) || item.TryComp<MeleeWeaponComponent>(out _, _factory);
             // #Cythisiax Edited - Wizden loadouts have no category, anything that can hit and isn't a lighter takes a weapon spot
-            var weaponSlot = isWeapon && !IsLighter(item);
+            // #Cythisiax Fixed - a canteen, a guitar or olive oil can hit too and took the weapon's spot. Plain items never
+            // do now, and fist weapons go on the hands like the gloves they are
+            var gloves = item.TryComp<ClothingComponent>(out var worn, _factory) && (worn.Slots & SlotFlags.GLOVES) != 0;
+            var weaponSlot = isWeapon && !IsLighter(item) && !gloves && GroupOf(proto.ID)?.ID != "F14LoadoutItems";
             if (weaponSlot)
             {
                 var big = item.TryComp<ItemComponent>(out var itemComp, _factory)
@@ -1120,7 +1123,7 @@ public sealed class LoadoutSheet : BoxContainer
     // check the same thing the lobby does
     private RoleLoadout RoleFor(IEnumerable<Loadout> picks)
     {
-        var role = new RoleLoadout(F14RoleLoadoutExtensions.RoleIdFor(Job.ID)) { Points = _roleProto?.Points };
+        var role = new RoleLoadout(F14RoleLoadoutExtensions.RoleIdFor(Job.ID)) { Points = _roleProto?.PointsFor(_profile) }; // #Cythisiax Fixed - Charisma counts
         foreach (var pick in picks)
         {
             if (!_prototypes.TryIndex(pick.Prototype, out var proto))

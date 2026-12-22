@@ -56,3 +56,22 @@
   id: MisfitsLoadoutFollowerRechargerPistol
   items:
     - N14WeaponLaserPistolRecharger
+# #Cythisiax Fixed - fork loadout that was missing from the port
+- type: loadout
+  id: MisfitsLoadoutFollowerBeanbagShotgun
+  dummyEntity: N14WeaponShotgun
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - FollowerDirector
+        - FollowerHead
+        - FollowerDoctor
+        - FollowerGuard
+        - FollowerVolunteer
+- type: f14LoadoutGear
+  id: MisfitsLoadoutFollowerBeanbagShotgun
+  items:
+    - N14WeaponShotgun
+    - MisfitsMagazineBox12GaugeBeanbag

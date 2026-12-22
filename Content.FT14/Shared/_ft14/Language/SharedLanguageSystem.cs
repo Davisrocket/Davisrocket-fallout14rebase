@@ -216,6 +216,15 @@ public abstract partial class SharedLanguageSystem : EntitySystem
         RaiseLocalEvent(uid, ref changed);
     }
 
+    /// <summary>The language of what <paramref name="uid"/> is saying, or would say now.</summary>
+    public virtual ProtoId<LanguagePrototype> GetSpeakingLanguage(EntityUid uid) => GetCurrentLanguage(uid);
+
+    /// <summary>False while <paramref name="uid"/> is using a language that needs no voice (sign language).</summary>
+    public bool SpeakingRequiresSpeech(EntityUid uid)
+    {
+        return !Proto.TryIndex(GetSpeakingLanguage(uid), out var language) || language.Speech.RequireSpeech;
+    }
+
     private void OnSelectMessage(LanguageSelectMessage msg, EntitySessionEventArgs args)
     {
         if (args.SenderSession.AttachedEntity is { } uid && Proto.HasIndex<LanguagePrototype>(msg.Language))

@@ -35,12 +35,9 @@
     wallet: N14Wallet
     jumpsuit: N14ClothingUniformJumpsuitSettlerRags
     shoes: N14ClothingShoesRaider
-    hands: N14ClothingHandsGlovesCloth
+    gloves: N14ClothingHandsGlovesCloth
     bandage: NCClothingCollarBoSSerf
 
 
 - type: playTimeTracker
   id: BoSMidSerf
-
-
-

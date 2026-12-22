@@ -2074818,6 +2074818,8 @@ entities:
         - 0
         immutable: True
     - type: NavMap
+    - type: BecomesStation # #Cythisiax Fixed - no station grid without this
+      id: Mohave
     - type: RadiationGridResistance
     - type: DayNightCycle
 - proto: AltarConvertRed
@@ -3293411,7 +3293413,7 @@ entities:
     - type: Transform
       parent: 296539
     - type: Action
-      container: 78472
+      container: 296539
   - uid: 296542
     mapInit: true
     paused: true
@@ -3293419,7 +3293421,7 @@ entities:
     - type: Transform
       parent: 296541
     - type: Action
-      container: 78471
+      container: 296541
 - proto: ActionToggleLight
   entities:
   - uid: 271194
@@ -3293429,13 +3293431,13 @@ entities:
     - type: Transform
       parent: 271193
     - type: Action
-      container: 37614
+      container: 271193
   - uid: 300229
     components:
     - type: Transform
       parent: 300228
     - type: Action
-      container: 265
+      container: 300228
 - proto: ActionToggleMask
   entities:
   - uid: 265640
@@ -3293445,7 +3293447,7 @@ entities:
     - type: Transform
       parent: 265639
     - type: Action
-      container: 266712
+      container: 265639
 - proto: AltarConvertRed
   entities:
   - uid: 284501
@@ -3309409,7 +3309411,7 @@ entities:
       parent: 1
       pos: -224.75565,269.02255
     - type: HandheldLight
-      toggleActionEntity: 266
+      toggleActionEntity: 300229
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -3309554,7 +3309556,7 @@ entities:
     - type: Transform
       parent: 265629
     - type: Mask
-      toggleActionEntity: 266713
+      toggleActionEntity: 265640
     - type: Physics
       linearDamping: 0
       canCollide: False
@@ -3317315,7 +3317317,7 @@ entities:
       parent: 1
       pos: -249.61498,-169.98395
     - type: HandheldLight
-      toggleActionEntity: 2217
+      toggleActionEntity: 271194
     - type: ContainerContainer
       containers:
         cell_slot: !type:ContainerSlot
@@ -3449440,7 +3449442,7 @@ entities:
     - type: Transform
       parent: 296538
     - type: Blocking
-      blockingToggleActionEntity: 158688
+      blockingToggleActionEntity: 296540
     - type: Physics
       linearDamping: 0
       canCollide: False
@@ -3449457,7 +3449459,7 @@ entities:
     - type: Transform
       parent: 296538
     - type: Blocking
-      blockingToggleActionEntity: 158686
+      blockingToggleActionEntity: 296542
     - type: Physics
       linearDamping: 0
       canCollide: False

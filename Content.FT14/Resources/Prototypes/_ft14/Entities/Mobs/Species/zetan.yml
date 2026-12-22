@@ -5,6 +5,8 @@
   parent: [F14AppearanceZetan, BaseSpeciesMobOrganic]
   categories: [ HideSpawnMenu ]
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 0
   - type: Icon
     sprite: _ft14/Mobs/Species/Zetan/parts.rsi
     state: full

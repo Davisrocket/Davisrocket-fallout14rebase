@@ -185,6 +185,7 @@ public sealed partial class SideMapSystem : EntitySystem // #Cythisiax Edited - 
 
             _map.InitializeMap(sky.Value.Comp.MapId);
             AddSideMap(sky.Value.Owner, side, mainMap, ground);
+            _multiZ.FollowDay(sky.Value.Owner, ground); // #Cythisiax Added - the sky was pitch black
             // #Cythisiax Edited - upper building floors aren't the sky, so vertibirds cross over from the real one
             if (!HasComp<CMUZLevelInteriorComponent>(sky.Value.Owner))
                 groundComp.Sky ??= sky.Value.Owner;

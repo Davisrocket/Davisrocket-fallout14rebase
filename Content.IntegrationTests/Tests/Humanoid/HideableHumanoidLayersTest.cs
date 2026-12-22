@@ -26,6 +26,8 @@ public sealed class HideableHumanoidLayersTest : InteractionTest
         await SpawnTarget(ClothingMaskGas);
         await Pickup(); // equip mask
         await UseInHand();
+        // #Cythisiax Fixed - Fallout14 clothing has a 0.5s equip do-after, wait for it
+        await AwaitDoAfters();
 
         await Server.WaitAssertion(() =>
         {

@@ -41,6 +41,8 @@ public sealed partial class NPCRetaliationSystem : EntitySystem
 
     public bool TryRetaliate(Entity<NPCRetaliationComponent> ent, EntityUid target)
     {
+        target = _powerArmor.Occupant(target); // #Cythisiax Fixed - a punch from power armour is its pilot's doing
+
         // don't retaliate against inanimate objects.
         if (!HasComp<MobStateComponent>(target))
             return false;

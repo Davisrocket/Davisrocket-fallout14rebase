@@ -38,8 +38,10 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Appearance
   - type: ToolRefinable
+    tooltipQualityHint: null # #Cythisiax Fixed - every syringe said it can be refined by welding
     refineResult:
     - id: SheetPlastic1
   - type: Tag
@@ -89,6 +91,7 @@
   - type: TrashOnSolutionEmpty
     solution: injector
   - type: ToolRefinable
+    tooltipQualityHint: null # #Cythisiax Fixed - every syringe said it can be refined by welding
     refineResult:
     - id: SheetPlastic1
   - type: Tag
@@ -141,6 +144,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -241,6 +245,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -332,6 +337,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Construction # N14:TODO: Probably move this to lathe
     graph: N14JetInhaler
     node: jet
@@ -389,6 +395,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -445,6 +452,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -498,6 +506,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Construction
     graph: N14Hydra
     node: start
@@ -556,6 +565,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -610,6 +620,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -651,6 +662,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -688,6 +700,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -1087,6 +1100,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:

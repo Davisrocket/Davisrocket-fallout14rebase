@@ -1,3 +1,4 @@
+using Content.Shared._ft14.Language; // #Cythisiax Fixed - Mute lets sign language through
 using Content.Shared.Chat;
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.Popups;
@@ -11,6 +12,7 @@ namespace Content.Shared.Speech.Muting;
 public sealed partial class MutedStatusEffectSystem : EntitySystem
 {
     [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private SharedLanguageSystem _language = default!; // #Cythisiax Fixed - Mute lets sign language through
 
     /// <inheritdoc />
     public override void Initialize()
@@ -47,6 +49,10 @@ public sealed partial class MutedStatusEffectSystem : EntitySystem
             return;
 
         var target = args.Args.Uid;
+
+        // #Cythisiax Fixed - Mute only stops spoken languages, sign language still works
+        if (!_language.SpeakingRequiresSpeech(target))
+            return;
 
         _popup.PopupEntity(Loc.GetString(ent.Comp.SpeakPopup), target, target);
 

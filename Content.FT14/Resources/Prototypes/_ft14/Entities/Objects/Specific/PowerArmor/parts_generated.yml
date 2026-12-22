@@ -32,13 +32,24 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Enclave Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Enclave
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -181,13 +192,13 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -331,13 +342,24 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Enclave Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Enclave
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -481,13 +503,24 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Enclave Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Enclave
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -630,13 +663,24 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Enclave Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Enclave
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -779,13 +823,24 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Enclave Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Enclave
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -929,7 +984,18 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -1072,7 +1138,18 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -1215,7 +1292,18 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -1358,7 +1446,6 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
     offset: 0, .75
     color: '#ff0000'
   - type: SwitchableNightVision
@@ -1367,6 +1454,18 @@
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Enclave Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Enclave
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -1779,7 +1878,18 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -1922,13 +2032,24 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -2071,7 +2192,18 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -2215,9 +2347,9 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -2238,7 +2370,7 @@
         Heat: 0.6
         Radiation: 0.6
         Caustic: 0.6
-    speedMultiplier: 3.75
+    speedMultiplier: 0.83
     requiresProficiency: false
     wornRsi: /Textures/_ft14/Objects/Specific/PowerArmor/Parts/PowerArmor_NCR_ncr_heavy_trooper_lead_t51.rsi
     wornState: torso
@@ -2367,9 +2499,9 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -2390,7 +2522,7 @@
         Heat: 0.6
         Radiation: 0.6
         Caustic: 0.6
-    speedMultiplier: 3.75
+    speedMultiplier: 0.83
     requiresProficiency: false
     wornRsi: /Textures/_ft14/Objects/Specific/PowerArmor/Parts/PowerArmor_NCR_ncr_heavy_trooper_lead_t60.rsi
     wornState: torso
@@ -2519,7 +2651,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -2540,7 +2672,7 @@
         Heat: 0.7
         Radiation: 0.6
         Caustic: 0.7
-    speedMultiplier: 3.25
+    speedMultiplier: 0.72
     requiresProficiency: false
     wornRsi: /Textures/_ft14/Objects/Specific/PowerArmor/Parts/PowerArmor_NCR_ncr_heavy_trooper_t45.rsi
     wornState: torso
@@ -2669,7 +2801,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -2690,7 +2822,7 @@
         Heat: 0.7
         Radiation: 0.6
         Caustic: 0.7
-    speedMultiplier: 3.25
+    speedMultiplier: 0.72
     requiresProficiency: false
     wornRsi: /Textures/_ft14/Objects/Specific/PowerArmor/Parts/PowerArmor_NCR_ncr_heavy_trooper_t60.rsi
     wornState: torso
@@ -2818,13 +2950,13 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -2967,7 +3099,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -3111,7 +3243,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -3254,7 +3386,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -3397,7 +3529,18 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -3541,7 +3684,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -3562,7 +3705,7 @@
         Heat: 0.7
         Radiation: 0.6
         Caustic: 0.7
-    speedMultiplier: 3.25
+    speedMultiplier: 0.72
     requiresProficiency: false
     wornRsi: /Textures/_ft14/Objects/Specific/PowerArmor/Parts/PowerArmor_t45ncr.rsi
     wornState: torso
@@ -3690,7 +3833,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -3833,7 +3976,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -3976,7 +4119,18 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -4119,7 +4273,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -4262,7 +4416,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -4406,7 +4560,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -4427,7 +4581,7 @@
         Heat: 0.6
         Radiation: 0.6
         Caustic: 0.7
-    speedMultiplier: 3.5
+    speedMultiplier: 0.78
     requiresProficiency: false
     wornRsi: /Textures/_ft14/Objects/Specific/PowerArmor/Parts/PowerArmor_t51NCR_corvax.rsi
     wornState: torso
@@ -4555,7 +4709,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -4698,7 +4852,18 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -4841,7 +5006,7 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -4984,13 +5149,24 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: SwitchableNightVision
     isEquipment: true
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Enclave Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Enclave
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -5133,7 +5309,18 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso
@@ -5276,11 +5463,22 @@
     energy: 1
     mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
-    netsync: false
   - type: ThermalVision
     isEquipment: true
     pulseTime: 2
     toggleAction: PulseThermalVision
+  - type: EyeProtection
+  - type: WastelandMap
+    mapTexturePath: _ft14/Maps/wendover_map.png
+    mapTitle: Brotherhood Tactical HUD
+    worldBounds: "-220,-336,588,290"
+    tacticalFeed: Brotherhood
+    compactHud: true
+  - type: WastelandMapAction
+  - type: UserInterface
+    interfaces:
+      enum.WastelandMapUiKey.Key:
+        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso

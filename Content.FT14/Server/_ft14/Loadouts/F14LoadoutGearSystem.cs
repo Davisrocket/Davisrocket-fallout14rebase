@@ -18,6 +18,7 @@ using Content.Shared.Inventory;
 using Content.Shared.Item;
 using Content.Shared.Preferences.Loadouts;
 using Content.Shared.Roles;
+using Content.Shared.Silicons.Borgs.Components;
 using Content.Shared.Storage;
 using Content.Shared.Storage.EntitySystems;
 using Robust.Shared.Map;
@@ -62,6 +63,10 @@ public sealed partial class F14LoadoutGearSystem : EntitySystem
         if (roleProto.F14LoadoutSpecies != null && !HasComp<MisfitsC27Component>(ev.Mob))
             return;
 
+        // #Cythisiax Fixed - other robot bodies (Mr Gutsy, Eyebot) get no clothing on any role, only C-27s wear the sheet
+        if (HasComp<BorgChassisComponent>(ev.Mob) && !HasComp<MisfitsC27Component>(ev.Mob))
+            return;
+
         // #Cythisiax Fixed - a role whose Loadout was never saved got no gear at all, not even the defaults its groups
         // require (C-27 plating and helmet). Fill in the same defaults Wizden uses at spawn.
         if (!ev.Profile.Loadouts.TryGetValue(roleId, out var roleLoadout))
@@ -86,6 +91,15 @@ public sealed partial class F14LoadoutGearSystem : EntitySystem
         foreach (var proto in gear.Items)
         {
             var item = Spawn(proto, coords);
+
+            // #Cythisiax Fixed - a picked uniform or backpack taking over a worn one: the ID, pockets and bag contents move
+            // over with it. TryWear just deletes the old piece, which left the ID on the floor and lost what was in the bag
+            if (gear.Exclusive && TakesWornSpot(mob, item) && _loadoutKit.WearInstead(mob, item))
+            {
+                RunFunctions(mob, item, gear, null);
+                continue;
+            }
+
             if (_wear.TryWear(mob, item, gear.Exclusive))
             {
                 RunFunctions(mob, item, gear, jobGear);
@@ -105,6 +119,21 @@ public sealed partial class F14LoadoutGearSystem : EntitySystem
 
             RunFunctions(mob, item, gear, null);
         }
+    }
+
+    // #Cythisiax Added - true when the first spot this fits, the one TryWear goes for, already has something in it
+    private bool TakesWornSpot(EntityUid mob, EntityUid item)
+    {
+        if (!TryComp<ClothingComponent>(item, out var clothing) || !_inventory.TryGetSlots(mob, out var slots))
+            return false;
+
+        foreach (var slot in slots)
+        {
+            if (clothing.Slots.HasFlag(slot.SlotFlags))
+                return _inventory.TryGetSlotEntity(mob, slot.Name, out _);
+        }
+
+        return false;
     }
 
     // #Cythisiax Added - the fork's loadout functions, run for each item once it is placed

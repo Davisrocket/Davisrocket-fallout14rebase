@@ -1,9 +1,13 @@
 // #Cythisiax Added - ported from fork Content.Client/_Misfits/Holotape/HolotapeBoundUserInterface.cs
-// Overwatch and computer-desktop wiring are not ported (Overwatch UI state is not part of the Wizden-side state; the desktop needs the bunker computer messages).
+// Computer-desktop wiring is not ported (the desktop needs the bunker computer messages).
 // #Cythisiax Added - arcade-game wiring (SetGameProgram) is ported.
+using Content.Client._ft14.Overwatch;
+using Content.Client.Eye;
 using Content.Shared._ft14.Holotape;
+using Content.Shared._ft14.Overwatch;
 using JetBrains.Annotations;
 using Robust.Client.UserInterface;
+using Robust.Shared.Graphics;
 using Robust.Shared.GameObjects;
 
 // #Misfits Add - Client BUI for the holotape/terminal viewer.
@@ -21,9 +25,12 @@ namespace Content.Client._ft14.Holotape;
 public sealed class HolotapeBoundUserInterface : BoundUserInterface
 {
     private HolotapeWindow? _window;
+    private readonly EyeLerpingSystem _eyeLerpingSystem;
+    private EntityUid? _currentOverwatchTarget;
 
     public HolotapeBoundUserInterface(EntityUid owner, Enum uiKey) : base(owner, uiKey)
     {
+        _eyeLerpingSystem = EntMan.System<EyeLerpingSystem>();
     }
 
     protected override void Open()
@@ -52,6 +59,9 @@ public sealed class HolotapeBoundUserInterface : BoundUserInterface
         {
             SendMessage(new InvokeTerminalLinkPortMessage(portId));
         };
+
+        _window.OnOverwatchAction += (type, targetNumber) =>
+            SendMessage(new OverwatchConsoleMessage(type, targetNumber));
 
         // #Misfits Add - Wire database events to send BUI messages to server.
         _window.OnRequestDatabase += () =>
@@ -107,5 +117,47 @@ public sealed class HolotapeBoundUserInterface : BoundUserInterface
 
         // #Misfits Add - Update the DATABASE tab (faction-shared knowledge base)
         _window.UpdateDatabase(cast.Database);
+
+        var watch = EntMan.System<OverwatchConsoleSystem>().GetLocalWatch();
+        _window.UpdateOverwatch(cast.Overwatch, watch, ResolveOverwatchEye(watch));
+    }
+
+    private IEye? ResolveOverwatchEye(OverwatchWatchingComponent? watch)
+    {
+        var target = watch?.Watching;
+        if (target == null)
+        {
+            ClearOverwatchTarget();
+            return null;
+        }
+
+        if (_currentOverwatchTarget == null)
+        {
+            _eyeLerpingSystem.AddEye(target.Value);
+            _currentOverwatchTarget = target;
+        }
+        else if (_currentOverwatchTarget != target)
+        {
+            _eyeLerpingSystem.RemoveEye(_currentOverwatchTarget.Value);
+            _eyeLerpingSystem.AddEye(target.Value);
+            _currentOverwatchTarget = target;
+        }
+
+        return EntMan.TryGetComponent<EyeComponent>(target, out var eye) ? eye.Eye : null;
+    }
+
+    private void ClearOverwatchTarget()
+    {
+        if (_currentOverwatchTarget == null)
+            return;
+
+        _eyeLerpingSystem.RemoveEye(_currentOverwatchTarget.Value);
+        _currentOverwatchTarget = null;
+    }
+
+    protected override void Dispose(bool disposing)
+    {
+        ClearOverwatchTarget();
+        base.Dispose(disposing);
     }
 }

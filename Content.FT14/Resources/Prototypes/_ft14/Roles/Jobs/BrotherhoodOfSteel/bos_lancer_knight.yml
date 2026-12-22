@@ -53,7 +53,7 @@
     shoes: N14ClothingBootsCombatFilled
     head: N14ClothingHeadHatBrotherhoodBeret
     outerClothing: MisfitsClothingOuterBrotherhoodLancer
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     eyes: N14ClothingEyesGlassesPilot
     pocket1: BoSBrotherhoodKnightKits
     id: N14LancerKnight_PipBoy

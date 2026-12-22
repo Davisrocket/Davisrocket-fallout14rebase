@@ -50,6 +50,9 @@ namespace Content.Server.GameTicking.Commands
                 userId = located.UserId;
             }
 
+            // #Cythisiax Fixed - an admin respawn also frees the player's characters that died this round
+            EntityManager.System<Content.Server._ft14.JobSlotReclaim.MisfitsJobSlotReclaimSystem>().ClearLocksFor(userId);
+
             if (!_player.TryGetSessionById(userId, out var targetPlayer))
             {
                 if (!_player.TryGetPlayerData(userId, out var data))

@@ -75,6 +75,8 @@ public sealed class LanguageSystem : SharedLanguageSystem
             StringComparison.OrdinalIgnoreCase);
     }
 
+    public override ProtoId<LanguagePrototype> GetSpeakingLanguage(EntityUid uid) => GetMessageLanguage(uid).ID;
+
     /// <summary>The language of the message <paramref name="source"/> is sending, else its current one.</summary>
     public LanguagePrototype GetMessageLanguage(EntityUid source)
     {

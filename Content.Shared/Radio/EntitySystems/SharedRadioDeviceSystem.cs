@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Shared._ft14.Radio; // #Cythisiax Added
 using Content.Shared._ft14.StationRadio.Components; // #Cythisiax Added
 using Content.Shared.Chat;
 using Content.Shared.DeviceNetwork.Components; // #Cythisiax Added
@@ -226,12 +227,17 @@ public abstract partial class SharedRadioDeviceSystem : EntitySystem
         if (HasComp<StationRadioServerComponent>(ent) && TryComp<DeviceNetworkComponent>(ent, out var network) && network.ReceiveFrequency is { } tuned)
             frequency = tuned;
 
+        // #Cythisiax Fixed - a handheld radio says the number its window shows
+        var shown = frequency.ToString();
+        if (TryComp<HandheldRadioTuningComponent>(ent, out var tuning))
+            shown = (tuning.Frequency ?? frequency.FrequencyId).ToString();
+
         using (args.PushGroup(nameof(RadioMicrophoneComponent)))
         {
             args.PushMarkup(Loc.GetString("radio-microphone-component-examine",
                 ("color", proto.Color),
                 ("channel", proto.LocalizedName),
-                ("frequency", frequency)));
+                ("frequency", shown))); // #Cythisiax Edited - was frequency
         }
     }
 
@@ -364,4 +370,3 @@ public abstract partial class SharedRadioDeviceSystem : EntitySystem
         Dirty(ent);
     }
 }
-

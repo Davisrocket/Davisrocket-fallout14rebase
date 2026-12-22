@@ -69,6 +69,8 @@ public abstract partial class SharedWieldableSystem : EntitySystem
         SubscribeLocalEvent<SpeedModifiedOnWieldComponent, HeldRelayedEvent<RefreshMovementSpeedModifiersEvent>>(OnRefreshSpeedWielded);
 
         SubscribeLocalEvent<IncreaseDamageOnWieldComponent, GetMeleeDamageEvent>(OnGetMeleeDamage);
+
+        InitializeF14WieldSlowdown(); // #Cythisiax Fixed - restore the fork's wielded weapon slowdown
     }
 
     private void OnMeleeAttempt(EntityUid uid, MeleeRequiresWieldComponent component, ref AttemptMeleeEvent args)
@@ -142,7 +144,7 @@ public abstract partial class SharedWieldableSystem : EntitySystem
 
     private void OnRefreshSpeedWielded(EntityUid uid, SpeedModifiedOnWieldComponent component, ref HeldRelayedEvent<RefreshMovementSpeedModifiersEvent> args)
     {
-        if (TryComp<WieldableComponent>(uid, out var wield) && wield.Wielded)
+        if (TryComp<WieldableComponent>(uid, out var wield) && wield.Wielded && !F14IgnoresWieldSlowdown(uid)) // #Cythisiax Fixed - fork species exemptions
         {
             args.Args.ModifySpeed(component.WalkModifier, component.SprintModifier);
         }
@@ -409,6 +411,7 @@ public abstract partial class SharedWieldableSystem : EntitySystem
 
         var user = args.User;
         _virtualItem.DeleteInHandsMatching(user, uid);
+        _movementSpeedModifier.RefreshMovementSpeedModifiers(user); // #Cythisiax Fixed - drop the wield slowdown
 
         if (!args.Force) // don't play sound/popup if this was a forced unwield
         {

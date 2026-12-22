@@ -1,7 +1,7 @@
 ## Chronic pain self-emote messages — shown only to the player who has the chronic pain trait.
 ## Delivered as a private emote-channel message (no popup, invisible to others).
-## Keys are 0-indexed to match the localizedDataset prefix+count format (chronic-pain-0 through chronic-pain-9).
-chronic-pain-0 = You grimace as old wounds flare up without warning.
+## Keys start at 1 to match the localizedDataset prefix+count format (chronic-pain-1 through chronic-pain-10).
+chronic-pain-10 = You grimace as old wounds flare up without warning.
 chronic-pain-1 = A deep, familiar ache settles into your bones — it never truly left.
 chronic-pain-2 = You shift uncomfortably, your joints stiffening against their will.
 chronic-pain-3 = An old scar pulls tight, sending a sharp reminder down your side.

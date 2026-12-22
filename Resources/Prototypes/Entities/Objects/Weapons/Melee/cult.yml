@@ -11,6 +11,7 @@
     sprite: Objects/Weapons/Melee/cult_dagger.rsi
     state: icon
   - type: MeleeWeapon
+    heavyStaminaCost: 5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: -135
     attackRate: 1.5
     damage:
@@ -67,6 +68,7 @@
     sprite: Objects/Weapons/Melee/cult_halberd.rsi
     state: icon
   - type: MeleeWeapon
+    heavyStaminaCost: 7.5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: -135
     attackRate: 0.75
     damage:

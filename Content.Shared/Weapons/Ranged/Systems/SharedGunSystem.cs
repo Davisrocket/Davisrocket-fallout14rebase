@@ -269,6 +269,15 @@ public abstract partial class SharedGunSystem : EntitySystem
 
         var curTime = Timing.CurTime;
 
+        // #Cythisiax Fixed - a saved gun can carry two fire modes at once (an old map had one, bunkers keep it), which
+        // threw on every shot. Keep the first of them.
+        var selected = (int) gun.Comp.SelectedMode;
+        if ((selected & (selected - 1)) != 0)
+        {
+            gun.Comp.SelectedMode = (SelectiveFire) (selected & -selected);
+            DirtyField(gun.AsNullable(), nameof(GunComponent.SelectedMode));
+        }
+
         // check if anything wants to prevent shooting
         var prevention = new ShotAttemptedEvent
         {

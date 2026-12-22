@@ -5,6 +5,8 @@
   parent: [F14AppearanceRatFolk, BaseSpeciesMobOrganic]
   categories: [ HideSpawnMenu ]
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 0
   - type: Icon
     sprite: _ft14/Mobs/Species/Ratfolk/parts.rsi
     state: full
@@ -28,4 +30,3 @@
       0: Alive
       100: Critical
       200: Dead
-

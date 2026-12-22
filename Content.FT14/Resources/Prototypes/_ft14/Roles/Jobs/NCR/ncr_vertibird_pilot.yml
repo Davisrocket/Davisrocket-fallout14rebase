@@ -57,7 +57,7 @@
     jumpsuit: N14ClothingOfficerUniformNCRDesert
     outerClothing: MisfitsNCROfficerArmor
     shoes: N14ClothingBootsCombatFilled
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     belt: ClothingBeltNCR
     eyes: N14ClothingEyesGlassesPilot
     pocket1: NCRLTloadoutkits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away

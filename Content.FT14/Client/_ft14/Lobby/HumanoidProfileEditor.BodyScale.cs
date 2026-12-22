@@ -93,6 +93,12 @@ namespace Content.Client.Lobby.UI
                 BodyScaleSystem.Request(slot);
         }
 
+        /// <summary>Reset button: forget unsaved slider moves, so the reload asks the server for the saved size.</summary>
+        private void DiscardBodyScaleEdits()
+        {
+            _bodyScaleTouched = false;
+        }
+
         private void OnBodyScaleState(BodyScaleStateEvent ev)
         {
             if (ev.Slot != _bodyScaleSlot || Profile == null)

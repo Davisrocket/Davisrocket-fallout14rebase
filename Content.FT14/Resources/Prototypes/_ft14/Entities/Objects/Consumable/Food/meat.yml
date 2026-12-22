@@ -41,7 +41,6 @@
   - type: Construction
     graph: GraphSteakBrahdo
     node: SteakCooked
-    defaultTarget: SteakCooked
   - type: StaticPrice # Forge-Change
     price: 1 # PH
 
@@ -89,4 +88,3 @@
   - type: Construction
     graph: GraphCookAny
     node: CookNode
-    defaultTarget: start

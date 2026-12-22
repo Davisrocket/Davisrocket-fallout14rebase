@@ -19,6 +19,7 @@ public sealed partial class MarketSystem
     [Dependency] private IResourceManager _resources = default!;
     [Dependency] private MapLoaderSystem _loader = default!;
     [Dependency] private Content.Server._ft14.Saves.OldSaveRepairSystem _oldSaves = default!; // #Cythisiax Added
+    [Dependency] private Content.Shared.Chemistry.EntitySystems.SharedSolutionContainerSystem _solutions = default!; // #Cythisiax Added
 
     /// <summary>How long a listing stays up, across as many rounds as that takes.</summary>
     private static readonly TimeSpan ListingLifetime = TimeSpan.FromDays(3);
@@ -136,6 +137,7 @@ public sealed partial class MarketSystem
                 }
 
                 var item = loaded.Value.Owner;
+                _solutions.RestoreSavedSolutions(item); // #Cythisiax Fixed - chems and drinks from saves showed up empty
                 var host = GetOrCreateEscrowHost(terminal.Owner);
                 var slot = _container.EnsureContainer<ContainerSlot>(host, $"{ListingSlotPrefix}{saved.OrderId}");
                 if (!_container.Insert(item, slot))

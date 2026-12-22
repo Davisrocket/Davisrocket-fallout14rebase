@@ -158,6 +158,9 @@ public sealed partial class SkyViewOverlay : Overlay
         var height = _sky.SunHeight;
         GetSkyColors(height, _sky.Rising, out var zenith, out var horizon);
 
+        // the brighter ring around the edge looks like a coloured vignette while the sun is low, so it is only there in full day
+        horizon = Vector3.Lerp(zenith, horizon, Math.Clamp((height - 0.22f) / 0.33f, 0f, 1f));
+
         // clouds pull the sky toward a flat grey of the same brightness
         var grey = _cloud * 0.6f;
         zenith = Vector3.Lerp(zenith, ToGrey(zenith), grey);

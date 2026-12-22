@@ -6,6 +6,11 @@
   description: Delivers aid packages addressed to residents outside the vault.
   components:
   # #Cythisiax Added - spawn packages from the ported fork mail pool via Wizden DeliverySpawner (fork MailTeleporter component not ported)
+  # #Cythisiax Added - parcels drop on the tile and are addressed to the right faction, as before
+  - type: F14MailDrop
+    excludedDepartments:
+    - Vault
+    - Enclave
   - type: DeliverySpawner
     table: !type:NestedSelector
       tableId: WastelandMailDeliveryTable

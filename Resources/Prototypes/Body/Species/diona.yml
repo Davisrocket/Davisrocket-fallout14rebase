@@ -72,6 +72,8 @@
   id: MobDiona
   name: Urist McPlants
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 0
   - type: Respirator
     damage:
       types:

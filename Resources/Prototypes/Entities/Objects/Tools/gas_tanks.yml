@@ -50,6 +50,7 @@
     maxIntensity: 20
     tileBreakScale: 0.2
   - type: MeleeWeapon
+    heavyStaminaCost: 10 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: 45
     attackRate: 0.8
     damage:

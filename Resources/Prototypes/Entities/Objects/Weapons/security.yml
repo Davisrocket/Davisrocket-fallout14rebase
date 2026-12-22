@@ -34,6 +34,7 @@
       types:
         Blunt: 0
   - type: MeleeWeapon
+    heavyStaminaCost: 1 # #Cythisiax Fixed - wide swing stamina cost from the old server
     attackRate: 1.3
     wideAnimationRotation: -135
     damage:
@@ -112,6 +113,7 @@
     sprite: Objects/Weapons/Melee/truncheon.rsi
     state: icon
   - type: MeleeWeapon
+    heavyStaminaCost: 7.5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: -135
     damage:
       types:

@@ -380,6 +380,10 @@ public sealed partial class ScalingViewport
                     if (!_zLevels.TryMapOffset(viewXform.MapUid.Value, i, out var mapUidBelow, out var lowerMapComp))
                         continue;
 
+                    // #Cythisiax Added - from the open sky you see the streets, not the third storeys in between
+                    if (SkipFromOpenSky(viewXform.MapUid.Value, mapUidBelow.Value))
+                        continue;
+
                     var pass = _zRenderPlan.LowerPass(i);
                     pass.SetProjected(_zRenderPlan.LowerChain, lowerMapComp.MapId,
                         zRenderOffsetPerDepth * (i - chainDepth),
@@ -466,7 +470,11 @@ public sealed partial class ScalingViewport
                 }
                 else
                 {
-                    if (!_zLevels.TryMapOffset(viewXform.MapUid.Value, depth, out _, out var mapComp))
+                    if (!_zLevels.TryMapOffset(viewXform.MapUid.Value, depth, out var passMapUid, out var mapComp))
+                        continue;
+
+                    // #Cythisiax Added - left out above too
+                    if (depth < 0 && SkipFromOpenSky(viewXform.MapUid.Value, passMapUid.Value))
                         continue;
 
                     Angle rotation = fallbackEye.Rotation * -1;
@@ -580,6 +588,12 @@ public sealed partial class ScalingViewport
     private bool LowerRenderGracePending()
         => _zLowerRenderGraceLowestDepth < 0
             && _timing.CurTime <= _zLowerRenderGraceUntil;
+
+    // #Cythisiax Added - true for building upper floors when looking down from a level with no ground of its own
+    private bool SkipFromOpenSky(EntityUid baseMap, EntityUid lowerMap)
+        => _entityManager.HasComponent<CMUZLevelInteriorComponent>(lowerMap)
+            && !_entityManager.HasComponent<CMUZLevelInteriorComponent>(baseMap)
+            && !_entityManager.HasComponent<MapGridComponent>(baseMap);
 
     private void ResetLowerRenderGrace()
     {

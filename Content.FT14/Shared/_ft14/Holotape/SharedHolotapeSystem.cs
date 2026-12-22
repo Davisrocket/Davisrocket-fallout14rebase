@@ -1,4 +1,5 @@
 // #Cythisiax Added - ported from fork Content.Shared/_Misfits/Holotape/SharedHolotapeSystem.cs
+using Content.Shared._ft14.Overwatch;
 using System;
 using System.Collections.Generic;
 using Robust.Shared.Network;
@@ -65,6 +66,9 @@ public sealed class HolotapeBoundUserInterfaceState : BoundUserInterfaceState
     // TerminalDatabaseComponent or its prototype is missing — DATABASE tab stays hidden.
     public readonly TerminalDatabaseState? Database;
 
+    // Null when the terminal is not an overwatch console, the OVERWATCH tab stays hidden.
+    public readonly OverwatchConsoleState? Overwatch;
+
     public HolotapeBoundUserInterfaceState(
         string title,
         string content,
@@ -75,8 +79,10 @@ public sealed class HolotapeBoundUserInterfaceState : BoundUserInterfaceState
         List<string>? linkPorts = null,
         TerminalDatabaseState? database = null,
         bool commandPrompt = false,
-        string? gameProgram = null)
+        string? gameProgram = null,
+        OverwatchConsoleState? overwatch = null)
     {
+        Overwatch = overwatch;
         GameProgram = gameProgram;
         CommandPrompt = commandPrompt;
         Title = title;

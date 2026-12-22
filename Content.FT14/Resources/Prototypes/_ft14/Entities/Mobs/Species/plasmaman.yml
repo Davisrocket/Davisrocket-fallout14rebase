@@ -32,6 +32,7 @@
       Burn:
         sprite: Mobs/Effects/burn_damage.rsi
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     soundHit:
       collection: FirePunch
     damage:

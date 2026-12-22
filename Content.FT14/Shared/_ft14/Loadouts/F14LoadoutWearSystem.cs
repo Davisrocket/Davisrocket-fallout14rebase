@@ -34,19 +34,33 @@ public sealed partial class F14LoadoutWearSystem : EntitySystem
             if (!exclusive)
                 return false;
 
+            // #Cythisiax Fixed - taking a uniform off also drops the ID, wallet and pocket items hung on it, and they
+            // stayed on the floor. Remember them and put them back on afterwards
+            var hanging = new List<(string Slot, EntityUid Item)>();
+            foreach (var def in slots)
+            {
+                if (def.DependsOn == slot.Name && _inventory.TryGetSlotEntity(mob, def.Name, out var dependent))
+                    hanging.Add((def.Name, dependent.Value));
+            }
+
             // take the old piece off, and only throw it away when the new one really goes on
             if (!_inventory.TryUnequip(mob, slot.Name, out var removed, silent: true, force: true))
                 return false;
 
-            if (_inventory.TryEquip(mob, item, slot.Name, silent: true, force: true))
+            var worn = _inventory.TryEquip(mob, item, slot.Name, silent: true, force: true);
+            if (!worn && removed != null)
+                _inventory.TryEquip(mob, removed.Value, slot.Name, silent: true, force: true);
+
+            foreach (var (name, hung) in hanging)
             {
-                PredictedQueueDel(removed ?? old);
-                return true;
+                if (!TerminatingOrDeleted(hung) && !_inventory.TryGetSlotEntity(mob, name, out _))
+                    _inventory.TryEquip(mob, hung, name, silent: true, force: true);
             }
 
-            if (removed != null)
-                _inventory.TryEquip(mob, removed.Value, slot.Name, silent: true, force: true);
-            return false;
+            if (worn)
+                PredictedQueueDel(removed ?? old);
+
+            return worn;
         }
 
         return false;

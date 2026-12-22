@@ -13,6 +13,7 @@
     sprite: Objects/Weapons/Melee/fireaxe.rsi
     state: icon
   - type: MeleeWeapon
+    heavyStaminaCost: 10 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: 135
     swingLeft: true
     attackRate: 0.75

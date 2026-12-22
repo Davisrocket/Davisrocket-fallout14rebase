@@ -228,11 +228,7 @@
       persists: false
       effect: !type:PlantChangeTraits
         trait: PlantTraitLigneous
-    - name: Kudzufication
-      baseOdds: 0.036
-      persists: false
-      effect: !type:PlantChangeTraits
-        trait: PlantTraitKudzu
+    # #Cythisiax Removed - kudzu is disabled
     - name: ChangeScreaming
       baseOdds: 0.036
       persists: false
@@ -386,11 +382,7 @@
       persists: false
       effect: !type:PlantChangeTraits
         trait: PlantTraitLigneous
-    - name: Kudzufication
-      baseOdds: 0.03
-      persists: false
-      effect: !type:PlantChangeTraits
-        trait: PlantTraitKudzu
+    # #Cythisiax Removed - kudzu is disabled
     - name: ChangeScreaming
       baseOdds: 0.1
       persists: false

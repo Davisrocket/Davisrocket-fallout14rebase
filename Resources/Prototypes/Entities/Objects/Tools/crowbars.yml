@@ -46,6 +46,8 @@
   parent: BaseCrowbar
   id: Crowbar
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Sprite
     state: icon
   - type: Item
@@ -58,6 +60,8 @@
   parent: BaseCrowbar
   id: CrowbarRed
   components:
+  - type: MeleeWeapon # #Cythisiax Fixed - wide swing stamina cost from the old server
+    heavyStaminaCost: 5
   - type: Tag
     tags:
     - Crowbar

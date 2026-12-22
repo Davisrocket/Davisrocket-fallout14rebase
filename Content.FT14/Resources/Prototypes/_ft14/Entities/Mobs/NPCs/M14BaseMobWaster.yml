@@ -60,6 +60,7 @@
       VisionRadius: !type:Single 10.5
       MeleeRange: !type:Single 1.5
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     hidden: true
     soundHit:
       collection: Punch

@@ -85,6 +85,7 @@
     slots:
     - Belt
   - type: MeleeWeapon # Nyanotrasen - Bibles do Holy damage
+    heavyStaminaCost: 5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     damage:
       types:
         Blunt: 5

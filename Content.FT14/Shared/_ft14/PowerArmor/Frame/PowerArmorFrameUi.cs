@@ -25,7 +25,8 @@ public sealed class PowerArmorFrameUiState(
     bool docked,
     bool piloted,
     NetEntity? core,
-    float coreCharge) : BoundUserInterfaceState
+    float coreCharge,
+    bool coreless) : BoundUserInterfaceState
 {
     public readonly List<PowerArmorSlotState> Slots = slots;
     public readonly bool Docked = docked;
@@ -34,6 +35,9 @@ public sealed class PowerArmorFrameUiState(
 
     /// <summary>Core charge, 0 to 1.</summary>
     public readonly float CoreCharge = coreCharge;
+
+    /// <summary>The frame needs no core, so the core box only shows when one was left in it.</summary>
+    public readonly bool Coreless = coreless;
 }
 
 /// <summary>Clicked a part slot: removes the fitted part, or fits a matching part from the user's hands.</summary>

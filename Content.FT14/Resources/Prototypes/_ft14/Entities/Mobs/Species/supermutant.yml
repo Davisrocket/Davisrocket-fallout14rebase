@@ -162,6 +162,7 @@
     healCap: 540 # #Cythisiax Changed - 90 percent of the new 600 death mark, was 360
   # // #Cythisiax Fixed - base fist damage 15 becomes 18 with the 1.2x melee multiplier.
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     soundHit:
       collection: Punch
     angle: 30

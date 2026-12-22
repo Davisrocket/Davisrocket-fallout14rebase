@@ -1,0 +1,1247 @@
+# #Cythisiax Added - earrings, face markings, make-up, wrist pieces and cyber limbs that characters from the old server wear
+# Humans and ghouls share the Human markings group.
+
+- type: marking
+  id: CyberLimbsMarkingBishopLArm
+  bodyPart: LArm
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_arm-primary
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_arm-secondary
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_arm-tertiary
+
+- type: marking
+  id: CyberLimbsMarkingBishopLHand
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_hand
+
+- type: marking
+  id: CyberLimbsMarkingBishopLLeg
+  bodyPart: LLeg
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_leg-primary
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_leg-secondary
+
+- type: marking
+  id: CyberLimbsMarkingBishopLFoot
+  bodyPart: LFoot
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_foot
+
+- type: marking
+  id: CyberLimbsMarkingBishopRArm
+  bodyPart: RArm
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_arm-primary
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_arm-secondary
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_arm-tertiary
+
+- type: marking
+  id: CyberLimbsMarkingBishopRHand
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_hand
+
+- type: marking
+  id: CyberLimbsMarkingBishopRLeg
+  bodyPart: RLeg
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_leg-primary
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_leg-secondary
+
+- type: marking
+  id: CyberLimbsMarkingBishopRFoot
+  bodyPart: RFoot
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_foot
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosLArm
+  bodyPart: LArm
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_arm-1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosLHand
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_hand-1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_hand-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosLLeg
+  bodyPart: LLeg
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_leg-1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_leg-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosLFoot
+  bodyPart: LFoot
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_foot-1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: l_foot-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosRArm
+  bodyPart: RArm
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_arm-1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosRHand
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_hand-1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_hand-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosRLeg
+  bodyPart: RLeg
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_leg-1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_leg-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosRFoot
+  bodyPart: RFoot
+  groupWhitelist: [Human]
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_foot-1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: r_foot-2
+
+- type: marking
+  id: EarringsStudLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#303030"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: stud_l
+
+- type: marking
+  id: EarringsStudRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#303030"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: stud_r
+
+- type: marking
+  id: EarringsHeavyLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: heavy_l
+
+- type: marking
+  id: EarringsHeavyRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: heavy_r
+
+- type: marking
+  id: EarringsDropBasicLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_l
+
+- type: marking
+  id: EarringsDropBasicRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_r
+
+- type: marking
+  id: EarringsDropColoredLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_colored_tone_1_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_colored_tone_2_l
+
+- type: marking
+  id: EarringsDropColoredRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_colored_tone_1_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_colored_tone_2_r
+
+- type: marking
+  id: EarringsDropLongLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_long_tone_1_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_long_tone_2_l
+
+- type: marking
+  id: EarringsDropLongRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_long_tone_1_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: drop_long_tone_2_r
+
+- type: marking
+  id: EarringsCrescentLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f4f4f4"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crescent_l
+
+- type: marking
+  id: EarringsCrescentRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f4f4f4"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crescent_r
+
+- type: marking
+  id: EarringsBangleLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: bangle_l
+
+- type: marking
+  id: EarringsBangleRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: bangle_r
+
+- type: marking
+  id: EarringsHoopBasicLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: hoop_l
+
+- type: marking
+  id: EarringsHoopBasicRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: hoop_r
+
+- type: marking
+  id: EarringsHoopMiniLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: hoop_mini_l
+
+- type: marking
+  id: EarringsHoopMiniRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: hoop_mini_r
+
+- type: marking
+  id: EarringsCrossBasicLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: cross_l
+
+- type: marking
+  id: EarringsCrossBasicRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: cross_r
+
+- type: marking
+  id: EarringsCrossSaintPeterLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: cross_saint_peter_l
+
+- type: marking
+  id: EarringsCrossSaintPeterRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: cross_saint_peter_r
+
+- type: marking
+  id: EarringsGemstoneBasicLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_tone_1_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_tone_2_l
+
+- type: marking
+  id: EarringsGemstoneBasicRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_tone_1_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_tone_2_r
+
+- type: marking
+  id: EarringsGemstoneLongLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_long_tone_1_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_long_tone_2_l
+
+- type: marking
+  id: EarringsGemstoneLongRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_long_tone_1_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_long_tone_2_r
+
+- type: marking
+  id: EarringsGemstoneDoubleLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_double_tone_1_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_double_tone_2_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_double_tone_3_l
+
+- type: marking
+  id: EarringsGemstoneDoubleRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_double_tone_1_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_double_tone_2_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: gemstone_double_tone_3_r
+
+- type: marking
+  id: EarringsDangleBasicLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: dangle_tone_1_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: dangle_tone_2_l
+
+- type: marking
+  id: EarringsDangleBasicRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: dangle_tone_1_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: dangle_tone_2_r
+
+- type: marking
+  id: EarringsDangleLongLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: dangle_long_tone_1_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: dangle_long_tone_2_l
+
+- type: marking
+  id: EarringsDangleLongRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f3d052"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: dangle_long_tone_1_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: dangle_long_tone_2_r
+
+- type: marking
+  id: EarringsEightLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f4f4f4"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eight_l
+
+- type: marking
+  id: EarringsEightRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#f4f4f4"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eight_r
+
+- type: marking
+  id: EarringsCrystalBasicLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crystal_tone_1_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crystal_tone_2_l
+
+- type: marking
+  id: EarringsCrystalBasicRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crystal_tone_1_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crystal_tone_2_r
+
+- type: marking
+  id: EarringsCrystalLongLeft
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crystal_long_tone_1_l
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crystal_long_tone_2_l
+
+- type: marking
+  id: EarringsCrystalLongRight
+  bodyPart: HeadSide
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#9df4fa"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crystal_long_tone_1_r
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: crystal_long_tone_2_r
+
+- type: marking
+  id: FaceBindi
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#a12222"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: bindi
+
+- type: marking
+  id: FaceFullblush
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#e07e7e"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: fullblush
+
+- type: marking
+  id: FaceCheekspotRight
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: cheekspot_r
+
+- type: marking
+  id: FaceCheekspotLeft
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: cheekspot_l
+
+- type: marking
+  id: FaceChesireRight
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: chesire_r
+
+- type: marking
+  id: FaceChesireLeft
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: chesire_l
+
+- type: marking
+  id: FaceEarRight
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: ear_r
+
+- type: marking
+  id: FaceEarLeft
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: ear_l
+
+- type: marking
+  id: FaceEyebrowRight
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eyebrow_r
+
+- type: marking
+  id: FaceEyebrowLeft
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eyebrow_l
+
+- type: marking
+  id: FaceEyebrows
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eyebrows
+
+- type: marking
+  id: FaceEyecornerRight
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eyecorner_r
+
+- type: marking
+  id: FaceEyecornerLeft
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eyecorner_l
+
+- type: marking
+  id: FaceEyelashRight
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#141414"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eyelash_r
+
+- type: marking
+  id: FaceEyelashLeft
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#141414"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eyelash_l
+
+- type: marking
+  id: FaceEyestripe
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#a1a1a1"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: eyestripe
+
+- type: marking
+  id: FaceLipcornerRight
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: lipcorner_r
+
+- type: marking
+  id: FaceLipcornerLeft
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: lipcorner_l
+
+- type: marking
+  id: FaceGlabella
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: glabella
+
+- type: marking
+  id: FaceLowercheekRight
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: lowercheek_r
+
+- type: marking
+  id: FaceLowercheekLeft
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: lowercheek_l
+
+- type: marking
+  id: FaceNosetape
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: nosetape
+
+- type: marking
+  id: FaceNosetip
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: nosetip
+
+- type: marking
+  id: FaceNosestripe
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: nosestripe
+
+- type: marking
+  id: FaceUnibrow
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#242424"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: unibrow
+
+- type: marking
+  id: FaceNeckSlim
+  bodyPart: Head
+  groupWhitelist: [Human]
+  forcedColoring: true
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: neck_f
+
+- type: marking
+  id: FaceNeckWide
+  bodyPart: Head
+  groupWhitelist: [Human]
+  forcedColoring: true
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: neck_m
+
+- type: marking
+  id: FaceNeckSlimThick
+  bodyPart: Head
+  groupWhitelist: [Human]
+  forcedColoring: true
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: neck_thick_f
+
+- type: marking
+  id: FaceNeckWideThick
+  bodyPart: Head
+  groupWhitelist: [Human]
+  forcedColoring: true
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: neck_thick_m
+
+- type: marking
+  id: IronJaw
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff" # #Cythisiax Fixed - Wizden needs the color written out, white is what the fork used by default
+        negative: true
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: iron_jaw
+
+- type: marking
+  id: MakeupLips
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#7e2727"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: lips
+
+- type: marking
+  id: MakeupBlush
+  bodyPart: Head
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#d39394"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: blush
+
+- type: marking
+  id: MakeupNailPolishRight
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#702020"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: nail_polish_r
+
+- type: marking
+  id: MakeupNailPolishLeft
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#702020"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: nail_polish_l
+
+- type: marking
+  id: WristBraceletRight
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#cdcdcd"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: bracelet_r
+
+- type: marking
+  id: WristBraceletLeft
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#cdcdcd"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: bracelet_l
+
+- type: marking
+  id: WristBraceletArmRight
+  bodyPart: RArm
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#cdcdcd"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: bracelet_arm_r
+
+- type: marking
+  id: WristBraceletArmLeft
+  bodyPart: LArm
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#cdcdcd"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: bracelet_arm_l
+
+- type: marking
+  id: WristWatchRight
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_r
+
+- type: marking
+  id: WristWatchLeft
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_l
+
+- type: marking
+  id: WristWatchSilverRight
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_silver_r
+
+- type: marking
+  id: WristWatchSilverLeft
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_silver_l
+
+- type: marking
+  id: WristWatchGoldRight
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_gold_r
+
+- type: marking
+  id: WristWatchGoldLeft
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_gold_l
+
+- type: marking
+  id: WristWatchHoloRight
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_holo_r
+
+- type: marking
+  id: WristWatchHoloLeft
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_holo_l
+
+- type: marking
+  id: WristWatchLeatherRight
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_leather_r
+
+- type: marking
+  id: WristWatchLeatherLeft
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_leather_l
+
+- type: marking
+  id: WristWatchColorableRight
+  bodyPart: RHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#424242"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_colorable_r_tone_1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_colorable_r_tone_2
+
+- type: marking
+  id: WristWatchColorableLeft
+  bodyPart: LHand
+  groupWhitelist: [Human]
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#424242"
+  sprites:
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_colorable_l_tone_1
+  - sprite: _ft14/Mobs/Customization/old_markings.rsi
+    state: watch_colorable_l_tone_2

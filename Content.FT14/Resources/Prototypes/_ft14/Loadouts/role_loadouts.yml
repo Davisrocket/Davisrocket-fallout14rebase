@@ -23,6 +23,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBlueshieldOfficer
@@ -45,6 +46,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSArchivist
@@ -67,6 +69,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSEyebot
@@ -89,6 +92,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSHeadKnight
@@ -111,6 +115,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSHonorGuard
@@ -133,6 +138,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSInitiate
@@ -155,6 +161,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSKnight
@@ -177,6 +184,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSLancerKnight
@@ -199,6 +207,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSMidKnight
@@ -221,6 +230,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSMidPaladin
@@ -243,6 +253,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSMidPaladinCommander
@@ -266,6 +277,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSMidScribe
@@ -288,6 +300,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSMidSerf
@@ -302,6 +315,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSMidSquire
@@ -325,6 +339,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSOffDuty
@@ -347,6 +362,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSPaladin
@@ -369,6 +385,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSRobot
@@ -393,6 +410,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSScribe
@@ -415,6 +433,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSWestElderCommander
@@ -438,6 +457,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoSWestScribe
@@ -460,6 +480,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobBoxer
@@ -482,6 +503,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobC27
@@ -504,6 +526,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobC27BoS
@@ -526,6 +549,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobC27NCR
@@ -548,6 +572,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionAcolyteOfMars
@@ -570,6 +595,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionAuxilia
@@ -592,6 +619,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionCenturion
@@ -614,6 +643,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionCitizen
@@ -636,6 +667,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionDean
@@ -658,6 +690,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionExplorer
@@ -680,6 +714,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionForgemaster
@@ -702,6 +738,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionFrumentarii
@@ -724,6 +762,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionHoundmaster
@@ -746,6 +786,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionLegate
@@ -768,6 +809,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionLegionnaireRecruit
@@ -790,6 +833,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionLegionnaireVeteran
@@ -812,6 +857,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionLegionnaireWarrior
@@ -834,6 +881,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionOptio
@@ -856,6 +905,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionPraetorian
@@ -878,6 +929,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionPriestessOfMars
@@ -900,6 +952,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionPrimeDecanus
@@ -922,6 +976,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionServusMaster
@@ -944,6 +1000,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionSlave
@@ -957,6 +1014,7 @@
     - N14LoadoutAmmo
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionSpeculatore
@@ -979,6 +1037,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionTempleGuard
@@ -1001,6 +1061,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionTrader
@@ -1023,6 +1084,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionVeteranDecanus
@@ -1045,6 +1107,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobCaesarLegionVexillarius
@@ -1067,6 +1131,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobChiefJustice
@@ -1089,6 +1155,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobChiefKhan
@@ -1111,6 +1178,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobClerk
@@ -1133,6 +1201,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEightiesCylinders
@@ -1155,6 +1224,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEightiesOilers
@@ -1177,6 +1247,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEightiesPistons
@@ -1199,6 +1270,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEightiesPitChief
@@ -1221,6 +1293,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEightiesRoadRash
@@ -1243,6 +1316,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEightiesRobot
@@ -1265,6 +1339,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEightiesTheBlock
@@ -1287,6 +1362,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveCommander
@@ -1309,6 +1385,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveEnlisted
@@ -1331,6 +1408,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveEyebot
@@ -1353,6 +1431,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveHeadScientist
@@ -1375,6 +1454,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveJuniorOfficer
@@ -1397,6 +1477,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveJuniorScientist
@@ -1419,6 +1500,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveNCO
@@ -1441,6 +1523,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveRecruit
@@ -1463,6 +1546,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveReformer
@@ -1485,6 +1569,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveRobot
@@ -1507,6 +1592,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveRoboticsSentryBot
@@ -1529,6 +1615,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveScientist
@@ -1551,6 +1638,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveSeniorOfficer
@@ -1573,6 +1661,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobEnclaveVertibirdPilot
@@ -1595,6 +1684,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobFollowerDirector
@@ -1617,6 +1707,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobFollowerDoctor
@@ -1639,6 +1731,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobFollowerGuard
@@ -1661,6 +1755,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobFollowerHead
@@ -1683,6 +1779,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobFollowerMrHandy
@@ -1705,6 +1803,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobFollowerVolunteer
@@ -1727,6 +1826,8 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobFollowersRobot
@@ -1749,6 +1850,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobForensicMantis
@@ -1771,6 +1873,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobGladiator
@@ -1793,6 +1896,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobGreatKhan
@@ -1815,6 +1919,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobGreatKhansRobot
@@ -1837,6 +1942,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobMagistrate
@@ -1859,6 +1965,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobMartialArtist
@@ -1881,6 +1988,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobN14TrainConductor
@@ -1904,6 +2012,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRCadet
@@ -1927,6 +2036,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRChiefRanger
@@ -1950,6 +2060,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRCitizen
@@ -1973,6 +2084,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRCommander
@@ -1996,6 +2108,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRDagger
@@ -2018,6 +2131,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRDoctor
@@ -2041,6 +2155,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCREngineer
@@ -2064,6 +2179,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRExecutiveOfficer
@@ -2087,6 +2203,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRFieldRanger
@@ -2109,6 +2226,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRFirstSergeant
@@ -2131,6 +2249,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRHeavyTrooper
@@ -2154,6 +2273,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRHeavyTrooperLead
@@ -2176,6 +2296,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRLTCol
@@ -2198,6 +2319,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRMPinvestigator
@@ -2220,6 +2342,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRMajor
@@ -2242,6 +2365,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRMedic
@@ -2265,6 +2389,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRMilitaryPoliceCaptain
@@ -2288,6 +2413,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRMilitaryPoliceRecruit
@@ -2311,6 +2437,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRMilitaryPoliceSergeant
@@ -2334,6 +2461,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRNCO
@@ -2357,6 +2485,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRPatrolRanger
@@ -2379,6 +2508,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRPlatoonLeader
@@ -2402,6 +2532,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRPrisoner
@@ -2416,6 +2547,8 @@
     - N14LoadoutSmokeables
     - N14LoadoutAmmo
     - N14LoadoutMelee
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
+    - F14LoadoutRoles # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRPrivateFirstClass
@@ -2438,6 +2571,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRProvost
@@ -2460,6 +2594,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRRO
@@ -2483,6 +2618,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRRanger
@@ -2505,6 +2641,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRRangerMedic
@@ -2528,6 +2665,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRRangerRecruit
@@ -2551,6 +2689,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRRangerStandard
@@ -2574,6 +2713,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRRobot
@@ -2598,6 +2738,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRSoldier
@@ -2620,6 +2761,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRStaffSergeant
@@ -2642,6 +2784,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRTrader
@@ -2665,6 +2808,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRVertibirdPilot
@@ -2688,6 +2832,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRVeteranRanger
@@ -2711,6 +2856,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNCRWS
@@ -2734,6 +2880,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNanotrasenRepresentative
@@ -2756,6 +2903,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobNightkin
@@ -2779,6 +2927,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobOSIAgent
@@ -2801,6 +2950,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobOSIAssistant
@@ -2823,6 +2973,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobOSIChiefScientist
@@ -2845,6 +2996,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobOSIEyebot
@@ -2867,6 +3019,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobOSIRobot
@@ -2889,6 +3042,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobOSIScientist
@@ -2911,6 +3065,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobOutcast
@@ -2933,6 +3088,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobOverseer
@@ -2954,6 +3110,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobProsecutor
@@ -2976,6 +3133,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobRangerChief
@@ -2998,6 +3156,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobRobot
@@ -3020,6 +3179,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobRoboticist
@@ -3042,6 +3202,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSeniorResearcher
@@ -3064,6 +3225,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSentientDeathclaw
@@ -3086,6 +3248,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSentientDeathclawRegular
@@ -3108,6 +3271,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperElder
@@ -3130,6 +3294,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperMutant
@@ -3153,6 +3318,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperMutantEnclave
@@ -3175,6 +3341,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperMutantFollowerDoctor
@@ -3198,6 +3365,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperMutantGladiator
@@ -3221,6 +3389,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperMutantNCRRanger
@@ -3245,6 +3414,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperMutantNCRTrooper
@@ -3268,6 +3438,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperMutantRanger
@@ -3292,6 +3463,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperMutantTribal
@@ -3315,6 +3487,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSuperMutantTrooper
@@ -3338,6 +3511,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSurvivor
@@ -3360,6 +3534,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSyntheticAssaultron
@@ -3382,6 +3557,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSyntheticMrGutsy
@@ -3404,6 +3580,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSyntheticMrHandy
@@ -3426,6 +3603,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSyntheticProtectron
@@ -3448,6 +3626,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSyntheticProtectronTribal
@@ -3470,6 +3649,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSyntheticRobobrain
@@ -3492,6 +3672,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSyntheticSecuritron
@@ -3514,6 +3695,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobSyntheticSentryBot
@@ -3536,6 +3718,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownCourier
@@ -3558,6 +3741,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownDeputy
@@ -3581,6 +3765,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownDoctor
@@ -3603,6 +3788,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownMayor
@@ -3626,6 +3812,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownMechanic
@@ -3649,6 +3836,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownSheriff
@@ -3672,6 +3860,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownShopkeeper
@@ -3695,6 +3884,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownShopkeeperHelper
@@ -3718,6 +3908,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownsfolkRobot
@@ -3741,6 +3932,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTownsperson
@@ -3764,6 +3956,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTribal
@@ -3786,6 +3979,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTribalElder
@@ -3808,6 +4002,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTribalFarmer
@@ -3830,6 +4025,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTribalGreatShaman
@@ -3852,6 +4048,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTribalShaman
@@ -3874,6 +4071,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobTribeRobot
@@ -3896,6 +4094,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultCargoSpecialist
@@ -3917,6 +4116,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultCourier
@@ -3938,6 +4138,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultDoctor
@@ -3959,6 +4160,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultDweller
@@ -3980,6 +4182,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultEngineer
@@ -4001,6 +4204,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultManagement
@@ -4022,6 +4226,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultResearcher
@@ -4043,6 +4248,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultRobot
@@ -4064,6 +4270,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultSalvageSpecialist
@@ -4085,6 +4292,7 @@
     - N14LoadoutGuns
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobVaultSecurity
@@ -4107,6 +4315,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWastelandBartender
@@ -4130,6 +4339,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWastelandChaplain
@@ -4153,6 +4363,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWastelandFarmer
@@ -4176,6 +4387,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWastelandMusician
@@ -4198,6 +4410,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWastelandReporter
@@ -4221,6 +4434,7 @@
     - N14LoadoutMelee
     - F14LoadoutRoles
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWastelandScavenger
@@ -4243,6 +4457,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWastelander
@@ -4265,6 +4480,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWasterTrader
@@ -4287,6 +4503,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWhiteLegs
@@ -4309,6 +4526,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWhiteLegsBoneBreaker
@@ -4331,6 +4549,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWhiteLegsPainMaker
@@ -4353,6 +4572,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWhiteLegsStormDrummer
@@ -4375,6 +4595,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobWhiteLegsWarChief
@@ -4397,6 +4618,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobZetan
@@ -4419,6 +4641,7 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14
 - type: roleLoadout
   id: JobZookeeper
@@ -4441,4 +4664,5 @@
     - N14LoadoutGunsBig
     - N14LoadoutMelee
     - F14LoadoutBackpacks
+    - F14LoadoutWeapons # #Cythisiax Fixed - tab was missing for this job
   points: 14

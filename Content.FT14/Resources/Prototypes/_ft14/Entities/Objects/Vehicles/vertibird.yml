@@ -84,6 +84,8 @@
     bodyType: KinematicController
   - type: CMUZPhysics
     bounciness: 0.05
+    # #Cythisiax Fixed - the generic height effect stops the sprite turning, so the craft looked stuck facing one way
+    applySpriteElevation: false
   # #Misfits Add - co-pilot turret. Ammunition is the LimitedCharges below.
   # #Cythisiax Removed - Vertibird co-pilot turret disabled (unwanted feature; caused lag).
   # - type: VertibirdTurret

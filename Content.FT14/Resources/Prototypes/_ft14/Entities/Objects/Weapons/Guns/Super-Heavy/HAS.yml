@@ -4,6 +4,9 @@
   id: N14WeaponHAS
   description: A crew-served, belt-fed heavy automatic shotgun chambered in 20 gauge, built from a minigun chassis. Its bulk and recoil demand exceptional strength or a suit of power armor to control. The ammo belt is fed from a dedicated ammo backpack rather than stored inside the weapon.
   components:
+    - type: SpeedModifiedOnWield # old wield slowdown
+      walkModifier: 0.9
+      sprintModifier: 0.9
     - type: Tag
       tags:
         - N14HAS

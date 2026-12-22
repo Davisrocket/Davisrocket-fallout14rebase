@@ -7,6 +7,9 @@
   id: WeaponShotgunBulldogHoS
   description: This is a seemingly ordinary shotgun, no different from those issued as standard in the Republic of Biesel Navy. A close inspection reveals that this weapon's serial number is 000000013.
   components:
+    - type: SpeedModifiedOnWield # old wield slowdown
+      walkModifier: 0.9
+      sprintModifier: 0.9
     - type: StealTarget
       stealGroup:
         - HoSAntiqueWeapon

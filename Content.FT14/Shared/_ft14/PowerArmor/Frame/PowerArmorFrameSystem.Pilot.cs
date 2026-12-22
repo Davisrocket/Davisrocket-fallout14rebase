@@ -1,18 +1,25 @@
 // #Cythisiax Added - Power armour pilots act with their own hands, not through the frame.
+using Content.Shared._ft14.WastelandMap;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Components;
 using Content.Shared.Inventory.VirtualItem;
 using Content.Shared.Mech.Systems;
 using Content.Shared.Movement.Components;
+using Content.Shared.Movement.Pulling.Components;
+using Content.Shared.NPC.Systems;
 using Content.Shared.Projectiles;
 using Content.Shared.StatusEffectNew;
 using Content.Shared.Stunnable;
+using Content.Shared.Throwing;
 using Content.Shared.Weapons.Melee;
+using Robust.Shared.Physics.Events;
 
 namespace Content.Shared._ft14.PowerArmor.Frame;
 
 public sealed partial class PowerArmorFrameSystem
 {
+    [Dependency] private NpcFactionSystem _npcFaction = default!;
+
     // Wizden's Mech relays every click of the pilot to the mech body, which acts through mech equipment. A frame has
     // no hands or equipment, so that relay made the pilot unable to pick anything up. Instead the pilot keeps their
     // own hands: the relay is dropped, the world the frame can reach counts as reachable, and the pilot's own
@@ -22,6 +29,7 @@ public sealed partial class PowerArmorFrameSystem
     {
         SubscribeLocalEvent<PowerArmorPilotComponent, AccessibleOverrideEvent>(OnPilotAccessible);
         SubscribeLocalEvent<ProjectilePreventCollideEvent>(OnProjectilePreventCollide);
+        SubscribeLocalEvent<PowerArmorFrameComponent, PreventCollideEvent>(OnFramePreventCollide);
         SubscribeLocalEvent<PowerArmorPilotComponent, BeforeStatusEffectAddedEvent>(OnPilotStatusEffect);
         SubscribeLocalEvent<PowerArmorPilotComponent, KnockDownAttemptEvent>(OnPilotKnockDown);
         // MechSystem always answers with the mech body. Run after it and put the held weapon back.
@@ -33,6 +41,7 @@ public sealed partial class PowerArmorFrameSystem
         base.Update(frameTime);
 
         UpdateUi();
+        _thrownAt.Clear(); // a throw that did no damage must not scatter the next hit
 
         // Combat mode, aiming and interacting all turn the pilot, who is hidden inside the frame. Hand that turn to the
         // frame. The pilot's world rotation stays the same, so the mouse rotator keeps working from the right angle.
@@ -106,7 +115,13 @@ public sealed partial class PowerArmorFrameSystem
         {
             RemComp<PowerArmorPilotComponent>(old);
             RemComp<NoRotateOnMoveComponent>(frame);
+            DropPulled(frame);
+            _zLevels.EndLookUpCycle(old); // looking up does nothing in the frame, then showed only sky on the way out
         }
+
+        // NPCs see the frame, not the pilot inside it, so it takes the pilot's side while occupied.
+        if (_net.IsServer && !TerminatingOrDeleted(frame))
+            _npcFaction.CopyFactions(newPilot, frame);
 
         if (newPilot is not { } pilot)
             return;
@@ -119,6 +134,28 @@ public sealed partial class PowerArmorFrameSystem
         Dirty(pilot, pilotComp);
     }
 
+    /// <summary>An empty frame lets go of whatever its pilot was dragging.</summary>
+    private void DropPulled(EntityUid frame)
+    {
+        if (_timing.ApplyingState)
+            return;
+
+        if (TryComp<PullerComponent>(frame, out var puller) &&
+            puller.Pulling is { } pulled &&
+            TryComp<PullableComponent>(pulled, out var pullable))
+            _pulling.TryStopPull(pulled, pullable);
+    }
+
+    /// <summary>What the pilot throws starts inside the frame, so it has to pass through it.</summary>
+    private void OnFramePreventCollide(Entity<PowerArmorFrameComponent> ent, ref PreventCollideEvent args)
+    {
+        if (args.Cancelled || !TryComp<ThrownItemComponent>(args.OtherEntity, out var thrown) || thrown.Thrower is not { } thrower)
+            return;
+
+        if (IsOwnFrame(thrower, ent.Owner))
+            args.Cancelled = true;
+    }
+
     private void OnPilotAccessible(Entity<PowerArmorPilotComponent> ent, ref AccessibleOverrideEvent args)
     {
         // The pilot sits in the frame's pilot container, so by default only the frame itself is "accessible".
@@ -126,7 +163,12 @@ public sealed partial class PowerArmorFrameSystem
         if (args.Handled || args.User != ent.Owner || ent.Comp.Frame is not { } frame || args.Target == frame)
             return;
 
-        if (!_interaction.CanAccess(frame, args.Target))
+        // The fitted helmet's tactical map is a window on the part itself, which sits in one of the frame's containers.
+        var ownMap = TryComp<PowerArmorPartComponent>(args.Target, out var part) &&
+                     part.Frame == frame &&
+                     HasComp<WastelandMapComponent>(args.Target);
+
+        if (!ownMap && !_interaction.CanAccess(frame, args.Target))
             return;
 
         args.Handled = true;

@@ -68,7 +68,8 @@
         Blunt: 1
   - type: DamageOtherOnHit
     damage:
-      types: {}
+      types:
+        Blunt: 1 # #Cythisiax Edited - was empty; without a value the fork fills in the melee damage on spawn anyway
 
 - type: entity
   id: BookSpaceEncyclopedia

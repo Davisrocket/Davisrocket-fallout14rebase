@@ -26,6 +26,7 @@
     BoSMidPaladin: PowerArmorFrameT60BOSCore
     BoSMidPaladinCommander: PowerArmorFrameWashT51EliteCore
     BoSHonorGuard: PowerArmorFrameBoS509HonorGuardCore
+  frameArmor: N14ClothingOuterMBoSPaladinArmor # #Cythisiax Added - worn under the frame, gives the pilot a weapon slot
   parent: Default # #Cythisiax Edited - slots come from the Default kit
   sections:
   - name: Aspirants

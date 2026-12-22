@@ -6,6 +6,10 @@
   description: Supply packages addressed to vault residents.
   components:
   # #Cythisiax Added - spawn packages from the ported fork mail pool via Wizden DeliverySpawner (fork MailTeleporter component not ported)
+  # #Cythisiax Added - parcels drop on the tile and are addressed to the right faction, as before
+  - type: F14MailDrop
+    departments:
+    - Vault
   - type: DeliverySpawner
     table: !type:NestedSelector
       tableId: VaultMailDeliveryTable

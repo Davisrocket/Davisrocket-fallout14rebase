@@ -51,6 +51,14 @@ public sealed partial class PowerArmorFrameComponent : Component
     [DataField, AutoNetworkedField]
     public bool RequiresProficiency = true;
 
+    /// <summary>Salvaged frames: no fusion core is fitted or needed, and they are always powered.</summary>
+    [DataField, AutoNetworkedField]
+    public bool Coreless;
+
+    /// <summary>Highest walk and sprint multiplier of a coreless frame, whatever parts it wears. Below every cored set.</summary>
+    [DataField, AutoNetworkedField]
+    public float CorelessSpeedMultiplier = 0.72f;
+
     /// <summary>Walk and sprint multiplier with no core or an empty core. The frame barely moves.</summary>
     [DataField, AutoNetworkedField]
     public float UnpoweredSpeedMultiplier = 0.15f;

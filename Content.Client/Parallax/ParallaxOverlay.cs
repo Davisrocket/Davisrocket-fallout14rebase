@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Client.Parallax.Managers;
+using Content.Client.Viewport; // #Cythisiax Added
 using Content.Shared.CCVar;
 using Content.Shared.Parallax.Biomes;
 using Robust.Client.GameObjects;
@@ -35,6 +36,10 @@ public sealed partial class ParallaxOverlay : Overlay
     protected override bool BeforeDraw(in OverlayDrawArgs args)
     {
         if (args.MapId == MapId.Nullspace || _entManager.HasComponent<BiomeComponent>(_mapSystem.GetMapOrInvalid(args.MapId)))
+            return false;
+
+        // #Cythisiax Fixed - only the lowest level drawn gets stars, else they cover the ground seen from the sky
+        if (args.Viewport.Eye is ScalingViewport.ZEye zEye && zEye.Depth != zEye.LowestDepth)
             return false;
 
         return true;
@@ -115,4 +120,3 @@ public sealed partial class ParallaxOverlay : Overlay
         }
     }
 }
-

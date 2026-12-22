@@ -52,7 +52,7 @@
     wallet: N14Wallet
     ears: MisfitsClothingHeadsetNCRCommand
     back: N14ClothingBackpackNCR
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     jumpsuit: N14ClothingOfficerUniformNCRDesert
     shoes: N14ClothingBootsCombatFilled
     belt: ClothingBeltNCR

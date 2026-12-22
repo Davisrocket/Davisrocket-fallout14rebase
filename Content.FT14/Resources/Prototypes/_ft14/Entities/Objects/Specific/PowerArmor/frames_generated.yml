@@ -462,6 +462,8 @@
   components:
   - type: PowerArmorFrame
     requiresProficiency: false
+    coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -496,8 +498,6 @@
       - PowerArmorPartLegionLegLeft
       pa-part-leg-right:
       - PowerArmorPartLegionLegRight
-      mech-battery-slot:
-      - N14FusionCore
 
 # ---- LegionPrinceps (N14ClothingOuterPowerArmorLegionPrinceps)
 - type: entity
@@ -509,6 +509,8 @@
   components:
   - type: PowerArmorFrame
     requiresProficiency: false
+    coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -543,8 +545,6 @@
       - PowerArmorPartLegionPrincepsLegLeft
       pa-part-leg-right:
       - PowerArmorPartLegionPrincepsLegRight
-      mech-battery-slot:
-      - N14FusionCore
 
 # ---- Midwest (N14ClothingOuterPowerArmorMidwest)
 - type: entity
@@ -691,6 +691,8 @@
   components:
   - type: PowerArmorFrame
     requiresProficiency: false
+    coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -725,8 +727,6 @@
       - PowerArmorPartNCRHeavyTrooperLeadPowerArmorT51LegLeft
       pa-part-leg-right:
       - PowerArmorPartNCRHeavyTrooperLeadPowerArmorT51LegRight
-      mech-battery-slot:
-      - N14FusionCore
 
 # ---- NCRHeavyTrooperLeadT60PowerArmor (MisfitsNCRHeavyTrooperLeadT60PowerArmor)
 - type: entity
@@ -738,6 +738,8 @@
   components:
   - type: PowerArmorFrame
     requiresProficiency: false
+    coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -772,8 +774,6 @@
       - PowerArmorPartNCRHeavyTrooperLeadT60PowerArmorLegLeft
       pa-part-leg-right:
       - PowerArmorPartNCRHeavyTrooperLeadT60PowerArmorLegRight
-      mech-battery-slot:
-      - N14FusionCore
 
 # ---- NCRHeavyTrooperSalvagedPowerArmorT45 (MisfitsNCRHeavyTrooperSalvagedPowerArmorT45)
 - type: entity
@@ -785,6 +785,8 @@
   components:
   - type: PowerArmorFrame
     requiresProficiency: false
+    coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -819,8 +821,6 @@
       - PowerArmorPartNCRHeavyTrooperSalvagedPowerArmorT45LegLeft
       pa-part-leg-right:
       - PowerArmorPartNCRHeavyTrooperSalvagedPowerArmorT45LegRight
-      mech-battery-slot:
-      - N14FusionCore
 
 # ---- NCRHeavyTrooperT60PowerArmor (MisfitsNCRHeavyTrooperT60PowerArmor)
 - type: entity
@@ -832,6 +832,8 @@
   components:
   - type: PowerArmorFrame
     requiresProficiency: false
+    coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -866,8 +868,6 @@
       - PowerArmorPartNCRHeavyTrooperT60PowerArmorLegLeft
       pa-part-leg-right:
       - PowerArmorPartNCRHeavyTrooperT60PowerArmorLegRight
-      mech-battery-slot:
-      - N14FusionCore
 
 # ---- NCRX01PowerArmor (MisfitsNCRX01PowerArmor)
 - type: entity
@@ -1104,6 +1104,8 @@
   components:
   - type: PowerArmorFrame
     requiresProficiency: false
+    coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -1138,8 +1140,6 @@
       - PowerArmorPartT45NCRSalvagedLegLeft
       pa-part-leg-right:
       - PowerArmorPartT45NCRSalvagedLegRight
-      mech-battery-slot:
-      - N14FusionCore
 
 # ---- T45Sierra (N14ClothingOuterPowerArmorT45Sierra)
 - type: entity
@@ -1376,6 +1376,8 @@
   components:
   - type: PowerArmorFrame
     requiresProficiency: false
+    coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -1410,8 +1412,6 @@
       - PowerArmorPartT51NCRLegLeft
       pa-part-leg-right:
       - PowerArmorPartT51NCRLegRight
-      mech-battery-slot:
-      - N14FusionCore
 
 # ---- T60 (N14ClothingOuterPowerArmorT60)
 - type: entity

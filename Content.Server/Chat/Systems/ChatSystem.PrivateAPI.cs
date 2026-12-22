@@ -14,6 +14,15 @@ public sealed partial class ChatSystem
 {
     [Dependency] private Content.Server._ft14.Language.LanguageSystem _language = default!; // #Cythisiax Added - the port's language system
 
+    // #Cythisiax Added - speech blockers need to know which language is about to be used
+    private bool CanSpeakIn(EntityUid source, Content.Shared._ft14.Language.LanguagePrototype language, string message)
+    {
+        _language.BeginMessage(source, language, message);
+        var canSpeak = _actionBlocker.CanSpeak(source);
+        _language.EndMessage(source);
+        return canSpeak;
+    }
+
     private void SendEntitySpeak(
         EntityUid source,
         string originalMessage,
@@ -23,10 +32,11 @@ public sealed partial class ChatSystem
         bool ignoreActionBlocker = false
         )
     {
-        if (!_actionBlocker.CanSpeak(source) && !ignoreActionBlocker)
-            return;
-
+        // #Cythisiax Fixed - the language is picked first, so Mute can let sign language through
         var language = _language.ResolveLanguage(source, ref originalMessage); // #Cythisiax Added - %key picks the language
+
+        if (!CanSpeakIn(source, language, originalMessage) && !ignoreActionBlocker)
+            return;
 
         var message = TransformSpeech(source, originalMessage);
 
@@ -97,10 +107,11 @@ public sealed partial class ChatSystem
         bool ignoreActionBlocker = false
         )
     {
-        if (!_actionBlocker.CanSpeak(source) && !ignoreActionBlocker)
-            return;
-
+        // #Cythisiax Fixed - the language is picked first, so Mute can let sign language through
         var language = _language.ResolveLanguage(source, ref originalMessage); // #Cythisiax Added - %key picks the language
+
+        if (!CanSpeakIn(source, language, originalMessage) && !ignoreActionBlocker)
+            return;
 
         var message = TransformSpeech(source, FormattedMessage.RemoveMarkupOrThrow(originalMessage));
         if (message.Length == 0)

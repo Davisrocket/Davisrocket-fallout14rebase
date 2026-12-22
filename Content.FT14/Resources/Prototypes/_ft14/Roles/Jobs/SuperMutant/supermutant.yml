@@ -389,7 +389,7 @@
   id: SuperMutantTribalGear
   equipment:
     wallet: N14Wallet
-    hands: ClothingSuperMutantTribalGloves
+    gloves: ClothingSuperMutantTribalGloves # #Cythisiax Fixed - "hands" is not a slot, they never got them
     head: ClothingSuperMutantSkullHelmetTribal
     jumpsuit: ClothingSuperMutantTribalLoincloth
     shoes: ClothingSuperMutantGladiatorBoots

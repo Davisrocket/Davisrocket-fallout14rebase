@@ -144,7 +144,7 @@ namespace Content.Server.Preferences.Managers
                     markingsList.Add(parsed.Value);
                 }
 
-                if (Marking.ParseFromDbString($"{profile.HairName}@{profile.HairColor}") is { } facialMarking)
+                if (Marking.ParseFromDbString($"{profile.FacialHairName}@{profile.FacialHairColor}") is { } facialMarking) // #Cythisiax Fixed - it read the head hair twice and lost beards
                     markingsList.Add(facialMarking);
 
                 if (Marking.ParseFromDbString($"{profile.HairName}@{profile.HairColor}") is { } hairMarking)
@@ -242,7 +242,7 @@ namespace Content.Server.Preferences.Managers
 
             if (ShouldStorePrefs(message.MsgChannel.AuthType))
             {
-                await _db.SaveSelectedCharacterIndexAsync(message.MsgChannel.UserId, message.SelectedCharacterIndex);
+                await SaveInOrder(userId, () => _db.SaveSelectedCharacterIndexAsync(message.MsgChannel.UserId, message.SelectedCharacterIndex)); // #Cythisiax Edited - one save at a time per player
             }
         }
 
@@ -284,7 +284,7 @@ namespace Content.Server.Preferences.Managers
             prefsData.Prefs = new PlayerPreferences(profiles, slot, curPrefs.AdminOOCColor, curPrefs.ConstructionFavorites);
 
             if (ShouldStorePrefs(session.Channel.AuthType))
-                await _db.SaveCharacterSlotAsync(userId, profile, slot);
+                await SaveInOrder(userId, () => _db.SaveCharacterSlotAsync(userId, profile, slot)); // #Cythisiax Edited - one save at a time per player
         }
 
         public async Task SetConstructionFavorites(NetUserId userId, List<ProtoId<ConstructionPrototype>> favorites)
@@ -300,7 +300,7 @@ namespace Content.Server.Preferences.Managers
 
             var session = _playerManager.GetSessionById(userId);
             if (ShouldStorePrefs(session.Channel.AuthType))
-                await _db.SaveConstructionFavoritesAsync(userId, favorites);
+                await SaveInOrder(userId, () => _db.SaveConstructionFavoritesAsync(userId, favorites)); // #Cythisiax Edited - one save at a time per player
         }
 
         private async void HandleDeleteCharacterMessage(MsgDeleteCharacter message)
@@ -351,13 +351,13 @@ namespace Content.Server.Preferences.Managers
 
             if (ShouldStorePrefs(message.MsgChannel.AuthType))
             {
-                if (nextSlot != null)
+                if (nextSlot is { } newSlot)
                 {
-                    await _db.DeleteSlotAndSetSelectedIndex(userId, slot, nextSlot.Value);
+                    await SaveInOrder(userId, () => _db.DeleteSlotAndSetSelectedIndex(userId, slot, newSlot)); // #Cythisiax Edited - one save at a time per player
                 }
                 else
                 {
-                    await _db.SaveCharacterSlotAsync(userId, null, slot);
+                    await SaveInOrder(userId, () => _db.SaveCharacterSlotAsync(userId, null, slot)); // #Cythisiax Edited - one save at a time per player
                 }
             }
         }
@@ -393,7 +393,7 @@ namespace Content.Server.Preferences.Managers
 
             if (ShouldStorePrefs(message.MsgChannel.AuthType))
             {
-                await _db.SaveConstructionFavoritesAsync(userId, validatedList);
+                await SaveInOrder(userId, () => _db.SaveConstructionFavoritesAsync(userId, validatedList)); // #Cythisiax Edited - one save at a time per player
             }
         }
 

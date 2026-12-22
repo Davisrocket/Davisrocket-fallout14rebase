@@ -42,8 +42,9 @@ public sealed partial class ContainerFillSystem : EntitySystem
                 continue;
             }
 
-            // #Cythisiax Added - already-filled container (saved in the map) is not filled again, as the fork's StorageFill
-            if (container.ContainedEntities.Count > 0)
+            // #Cythisiax Fixed - a container saved with items is not filled again, but lockers and crates still are,
+            // as the fork's StorageFill did (the map's vault lockers hold a few things and take the fill on top)
+            if (container.ContainedEntities.Count > 0 && containerId != SharedEntityStorageSystem.ContainerName)
                 continue;
 
             foreach (var proto in prototypes)
@@ -82,9 +83,9 @@ public sealed partial class ContainerFillSystem : EntitySystem
                 continue;
             }
 
-            // #Cythisiax Added - as the fork's StorageFill: a container that already holds items (saved in the map)
-            // is not filled again, otherwise the fill fails to insert ("failed to insert") or doubles the contents
-            if (container.ContainedEntities.Count > 0)
+            // #Cythisiax Fixed - as the fork's StorageFill: a storage that already holds items (saved in the map) is not
+            // filled again (the fill fails to insert), lockers and crates take the fill on top of their saved items
+            if (container.ContainedEntities.Count > 0 && containerId != SharedEntityStorageSystem.ContainerName)
                 continue;
 
             EntityTableContext? ctx = null;

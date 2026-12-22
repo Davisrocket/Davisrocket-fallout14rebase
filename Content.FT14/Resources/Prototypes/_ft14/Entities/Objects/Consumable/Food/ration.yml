@@ -12,6 +12,7 @@
     sprite: _ft14/Objects/Consumable/Food/ration_nyano.rsi
     state: psb-trash
   - type: Item
+    heldPrefix: packet # #Cythisiax Fixed - wrapper was invisible in hand
 
 - type: entity
   name: prepacked sustenance bar

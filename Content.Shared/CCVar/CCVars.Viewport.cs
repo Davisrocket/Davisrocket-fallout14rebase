@@ -10,8 +10,10 @@ public sealed partial class CCVars
     public static readonly CVarDef<int> ViewportFixedScaleFactor =
         CVarDef.Create("viewport.fixed_scale_factor", 2, CVar.CLIENTONLY | CVar.ARCHIVE);
 
+    // #Cythisiax Fixed - 0 instead of 64. The leftover pixels around a snapped view are black, so fitting the view to the
+    // window gave borders by default. "Prefer integer scaling" in the graphics options still turns it on
     public static readonly CVarDef<int> ViewportSnapToleranceMargin =
-        CVarDef.Create("viewport.snap_tolerance_margin", 64, CVar.CLIENTONLY | CVar.ARCHIVE);
+        CVarDef.Create("viewport.snap_tolerance_margin", 0, CVar.CLIENTONLY | CVar.ARCHIVE);
 
     public static readonly CVarDef<int> ViewportSnapToleranceClip =
         CVarDef.Create("viewport.snap_tolerance_clip", 32, CVar.CLIENTONLY | CVar.ARCHIVE);

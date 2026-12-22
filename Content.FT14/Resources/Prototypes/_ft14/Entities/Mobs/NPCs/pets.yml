@@ -13,6 +13,21 @@
     - FootstepSound
     - DoorBumpOpener
     - CannotSuicide
+  - type: LanguageKnowledge # #Cythisiax Fixed - the old server's pets spoke Tau-Ceti Basic, not plain English
+    speaks:
+    - TauCetiBasic
+    understands:
+    - TauCetiBasic
+    - N14Dog
+    - N14Insect
+    - English
+    - Spanish
+    - Chinese
+    - Latin
+    - Tribal
+    - N14Robot
+    - N14BrotherBeep
+    - Sign
   - type: Temperature
   - type: TemperatureDamage
     heatDamageThreshold: 800
@@ -52,6 +67,21 @@
     - FootstepSound
     - DoorBumpOpener
     - CannotSuicide
+  - type: LanguageKnowledge # #Cythisiax Fixed - the old server's pets spoke Tau-Ceti Basic, not plain English
+    speaks:
+    - TauCetiBasic
+    understands:
+    - TauCetiBasic
+    - N14Dog
+    - N14Insect
+    - English
+    - Spanish
+    - Chinese
+    - Latin
+    - Tribal
+    - N14Robot
+    - N14BrotherBeep
+    - Sign
   - type: NpcFactionMember
     factions:
     - BrotherhoodOfSteel
@@ -74,6 +104,21 @@
     - FootstepSound
     - DoorBumpOpener
     - CannotSuicide
+  - type: LanguageKnowledge # #Cythisiax Fixed - the old server's pets spoke Tau-Ceti Basic, not plain English
+    speaks:
+    - TauCetiBasic
+    understands:
+    - TauCetiBasic
+    - N14Dog
+    - N14Insect
+    - English
+    - Spanish
+    - Chinese
+    - Latin
+    - Tribal
+    - N14Robot
+    - N14BrotherBeep
+    - Sign
   - type: NpcFactionMember
     factions:
     - BrotherhoodOfSteel

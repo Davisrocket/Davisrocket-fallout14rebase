@@ -175,7 +175,7 @@
   - type: Pullable
   - type: EncryptionKeyHolder
     keysExtractionMethod: Prying
-    keySlots: 10
+    keySlots: 16 # #Cythisiax Edited - was 10, the filled server holds the Vault keys too
   - type: TelecomServer
   - type: ContainerContainer
     containers:
@@ -200,6 +200,13 @@
       - EncryptionKeyService
       - EncryptionKeyCommand
       - EncryptionKeyLegion # #Cythisiax Added - fork: Legion headsets need telecom support for :l to relay
+      # #Cythisiax Added - the Vault's one server had none of the Vault keys, so its radios were silent
+      - EncryptionKeyVault
+      - EncryptionKeyVaultSecurity
+      - EncryptionKeyVaultCommand
+      - EncryptionKeyVaultMedical
+      - EncryptionKeyVaultScience
+      - EncryptionKeyVaultEngineering
 
 - type: entity
   parent: TelecomServer

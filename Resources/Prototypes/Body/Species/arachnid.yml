@@ -121,6 +121,7 @@
       - ReagentId: CopperBlood
         Quantity: 600
   - type: MeleeWeapon
+    heavyStaminaCost: 0 # #Cythisiax Fixed - wide swing stamina cost from the old server
     animation: WeaponArcBite
     soundHit:
       path: /Audio/Effects/bite.ogg

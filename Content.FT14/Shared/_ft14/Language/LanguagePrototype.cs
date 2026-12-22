@@ -64,10 +64,7 @@ public sealed partial class LanguageSpeech
     [DataField]
     public List<LocId>? SpeechVerbOverrides;
 
-    /// <summary>
-    ///     Read for the fork's YAML (EE sign language). Not acted on yet: Wizden's speech checks (muted, dead)
-    ///     run before the language is known.
-    /// </summary>
+    /// <summary>False: the language needs no voice, so Mute does not stop it and it makes no voice sounds.</summary>
     [DataField]
     public bool RequireSpeech = true;
 

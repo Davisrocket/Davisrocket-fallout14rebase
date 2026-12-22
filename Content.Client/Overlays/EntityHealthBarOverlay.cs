@@ -91,7 +91,10 @@ public sealed class EntityHealthBarOverlay : Overlay
 
             // we are all progressing towards death every day
             var testState = mobStateComponent.CurrentState > MobState.Alive ? MobState.Critical : MobState.Alive;
-            float severity = 1f - _severity.GetDamagePercent(
+            // #Cythisiax Fixed - mobs with no critical state (animals) showed a full green bar when dead
+            var severity = mobStateComponent.CurrentState == MobState.Dead
+                ? 0f
+                : 1f - _severity.GetDamagePercent(
                     (uid, mobStateComponent, mobThresholdsComponent, damageableComponent), testState);
 
             var worldPosition = _transform.GetWorldPosition(xform);

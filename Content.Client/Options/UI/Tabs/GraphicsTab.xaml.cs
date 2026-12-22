@@ -23,6 +23,7 @@ public sealed partial class GraphicsTab : Control
         var vSync = Control.AddOptionCheckBox(CVars.DisplayVSync, VSyncCheckBox);
         Control.AddOption(new OptionSliderIntInput(Control, _cfg, CVars.DisplayMaxFPS, MaxFpsInput, 0, 500));
         Control.AddOptionCheckBox(CCVars.AmbientOcclusion, AmbientOcclusionCheckBox);
+        Control.AddOptionCheckBox(CCVars.SunShadowsEnabled, SunShadowsCheckBox); // #Cythisiax Added - turns sun and moon shadows off
         Control.AddOption(new OptionFullscreen(Control, _cfg, FullscreenCheckBox));
         Control.AddOption(new OptionLightingQuality(Control, _cfg, DropDownLightingQuality));
 
@@ -273,11 +274,13 @@ public sealed partial class GraphicsTab : Control
 
     private sealed class OptionIntegerScaling : BaseOptionCVar<int>
     {
+        private const int SnapMargin = 64; // #Cythisiax Added - it used the setting's default, which is off now
+
         private readonly CheckBox _checkBox;
 
         protected override int Value
         {
-            get => _checkBox.Pressed ? CCVars.ViewportSnapToleranceMargin.DefaultValue : 0;
+            get => _checkBox.Pressed ? SnapMargin : 0; // #Cythisiax Edited
             set => _checkBox.Pressed = (value != 0);
         }
 

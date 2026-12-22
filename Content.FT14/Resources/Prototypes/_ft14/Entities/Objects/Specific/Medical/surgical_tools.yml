@@ -89,6 +89,7 @@
     - 0,0,1,0
     - 1,1,1,1
   - type: MeleeWeapon
+    heavyStaminaCost: 5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     attackRate: 0.75 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.3333 seconds per attack
     range: 1.4
     damage:
@@ -160,6 +161,7 @@
     sprite: _ft14/Objects/Specific/Medical/Surgery/scalpel.rsi
     storedRotation: 90
   - type: MeleeWeapon
+    heavyStaminaCost: 5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: 90
     swingLeft: true
     attackRate: 1.25 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used .8 seconds per attack
@@ -225,6 +227,7 @@
     sprite: _ft14/Objects/Specific/Medical/Surgery/retractor.rsi
     storedRotation: 90
   - type: MeleeWeapon
+    heavyStaminaCost: 4 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: 90
     attackRate: 0.8 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.25 seconds per attack
     range: 1.4
@@ -292,6 +295,7 @@
     sprite: _ft14/Objects/Specific/Medical/Surgery/hemostat.rsi
     storedRotation: 90
   - type: MeleeWeapon
+    heavyStaminaCost: 4.5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     wideAnimationRotation: 90
     attackRate: 0.8 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used 1.25 seconds per attack
     range: 1.4
@@ -413,6 +417,7 @@
     sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
     storedRotation: 90
   - type: MeleeWeapon
+    heavyStaminaCost: 10 # #Cythisiax Fixed - wide swing stamina cost from the old server
     attackRate: 1.1628 # #Cythisiax Fixed - Wizden attackRate is attacks per second, the fork used .86 seconds per attack
     range: 1.5
     bluntStaminaDamageFactor: 3.0
@@ -452,7 +457,7 @@
   - type: Item
     sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
     storedRotation: 90
-    
+
 # BoneGel
 - type: entity
   parent: BaseItem

@@ -18,6 +18,7 @@
     inHandsFillBaseName: -fill-
     inHandsMaxFillLevels: 2
   - type: MeleeWeapon
+    heavyStaminaCost: 7.5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     damage:
       types:
         Blunt: 10

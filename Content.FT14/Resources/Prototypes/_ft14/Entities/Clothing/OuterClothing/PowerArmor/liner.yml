@@ -1,0 +1,15 @@
+# #Cythisiax Added - worn by players who spawn in a power armor frame without armor picked (LoadoutKitPrototype.FrameArmor), so they
+# have the suit storage slot for a weapon. No armor or storage on purpose.
+- type: entity
+  parent: [Clothing, AllowSuitStorageClothing]
+  id: F14ClothingOuterPowerArmorLiner
+  name: power armor liner
+  description: A padded vest worn inside a power armor frame, with a sling for a weapon. Too thin to stop anything.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/OuterClothing/Armor/duravest.rsi
+    state: icon
+  - type: Clothing
+    sprite: _ft14/Clothing/OuterClothing/Armor/duravest.rsi
+    slots:
+    - outerClothing

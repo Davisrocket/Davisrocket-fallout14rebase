@@ -27,6 +27,7 @@ using Robust.Shared.ContentPack;
 using Robust.Shared.Containers;
 using Robust.Shared.EntitySerialization;
 using Robust.Shared.EntitySerialization.Systems;
+using Robust.Shared.GameStates; // #Cythisiax Added
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Timing;
@@ -61,6 +62,7 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
     [Dependency] private ITileDefinitionManager _tiles = default!;
     [Dependency] private MapLoaderSystem _loader = default!;
     [Dependency] private Content.Server._ft14.Saves.OldSaveRepairSystem _oldSaves = default!; // #Cythisiax Added
+    [Dependency] private Content.Shared.Chemistry.EntitySystems.SharedSolutionContainerSystem _solutions = default!; // #Cythisiax Added
     [Dependency] private AtmosphereSystem _atmosphere = default!;
     [Dependency] private SharedContainerSystem _containers = default!;
     [Dependency] private UserInterfaceSystem _ui = default!;
@@ -366,6 +368,8 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
                 // back fully working next round. This also only walks the room instead of the whole game
                 var loaded = new List<EntityUid>();
                 CollectRoomEntities(grid, loaded, skipLiving: true);
+                RepairFloorLooks(grid); // #Cythisiax Fixed - purple and black floors
+                RestoreLiquids(loaded); // #Cythisiax Fixed - chems, drinks and food from saves showed up empty
                 ScrubLoaded(loaded); // #Cythisiax Added - wipe banned items older saves still have
                 foreach (var item in loaded)
                     if (!TerminatingOrDeleted(item)) _displays.Decommission(item);
@@ -565,6 +569,33 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
         }
     }
 
+    // #Cythisiax Added - floors from the old server can ask for a look the tile no longer has (steel had 4, now 1),
+    // which draws as the purple and black missing picture
+    private void RepairFloorLooks(EntityUid grid)
+    {
+        if (!TryComp<MapGridComponent>(grid, out var gridComp))
+            return;
+
+        var broken = new List<(Vector2i, Tile)>();
+        var tiles = _maps.GetAllTilesEnumerator(grid, gridComp);
+        while (tiles.MoveNext(out var tileRef))
+        {
+            var tile = tileRef.Value.Tile;
+            var looks = _tiles[tile.TypeId].Variants;
+            if (looks > 0 && tile.Variant >= looks)
+                broken.Add((tileRef.Value.GridIndices, new Tile(tile.TypeId, tile.Flags, (byte) (tile.Variant % looks), tile.RotationMirroring)));
+        }
+
+        _maps.SetTiles(grid, gridComp, broken);
+    }
+
+    // #Cythisiax Added - only hooks up what is in the save, see RestoreSavedSolutions
+    private void RestoreLiquids(List<EntityUid> loaded)
+    {
+        foreach (var uid in loaded)
+            if (!TerminatingOrDeleted(uid)) _solutions.RestoreSavedSolutions(uid);
+    }
+
     // #Cythisiax Added - for the bunker computer, true if this person owns the room the entity is in
     public bool IsRoomOwner(EntityUid entity, EntityUid user)
     {
@@ -621,6 +652,9 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
 
     private void FilterSave(Entity<MetaDataComponent> ent, ref bool serializable)
     {
+        // #Cythisiax Fixed - dirt and paint on the floor is kept in objects that sit outside of the room, and refusing
+        // those stopped the whole bunker from saving
+        if (_savingGrid is {} own && TryComp<ChunkEntityComponent>(ent, out var chunk) && chunk.Root == own) return;
         if (_savingGrid is {} grid && !IsRoomBelonging(ent, grid)) serializable = false;
         // #Cythisiax Added - banned items and whatever is inside them are left out of the save
         else if (_savingGrid is {} saving && BannedOrInsideBanned(ent, saving)) serializable = false;

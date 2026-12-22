@@ -21,6 +21,7 @@ public sealed partial class BarkSystem : EntitySystem
     [Dependency] private IPrototypeManager _prototypeManager = default!;
     [Dependency] private IConfigurationManager _configurationManager = default!;
     [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private Content.Server._ft14.Language.LanguageSystem _language = default!; // #Cythisiax Added
 
     public override void Initialize()
     {
@@ -36,6 +37,10 @@ public sealed partial class BarkSystem : EntitySystem
             !_prototypeManager.TryIndex(voiceId, out var barkProto) ||
             barkProto.SoundFiles.Count == 0 ||
             !_configurationManager.GetCVar(CorvaxVars.BarksEnabled))
+            return;
+
+        // #Cythisiax Fixed - signing makes no voice sound
+        if (!_language.SpeakingRequiresSpeech(uid))
             return;
 
         var sourceEntity = GetNetEntity(uid);

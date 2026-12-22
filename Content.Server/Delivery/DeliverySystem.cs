@@ -52,7 +52,7 @@ public sealed partial class DeliverySystem : SharedDeliverySystem
         if (_station.GetStationInMap(Transform(ent).MapID) is not { } stationId)
             return;
 
-        if (!_records.TryGetRandomRecord<GeneralStationRecord>(stationId, out var entry, seedEntity: ent))
+        if (!TryPickRecipient(stationId, ent, out GeneralStationRecord? entry)) // #Cythisiax Fixed - fork mail teleporters only address their own faction
             return;
 
         ent.Comp.RecipientName = entry.Name;

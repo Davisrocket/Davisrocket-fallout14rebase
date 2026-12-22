@@ -48,7 +48,7 @@
     shoes: N14ClothingBootsCombatFilled
     outerClothing: MisfitsNCRMPCombatArmor
     pocket1: NCRMPinvestigatorKits
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     belt: ClothingBeltNCR
     id: N14IDNCRDogtagMPInvestigator
     eyes: ClothingEyesGlassesSunglasses

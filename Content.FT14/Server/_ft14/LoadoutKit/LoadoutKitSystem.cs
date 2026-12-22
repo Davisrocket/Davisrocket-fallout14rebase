@@ -231,6 +231,15 @@ public sealed partial class LoadoutKitSystem : EntitySystem
                 SwapWorn(mob, equipSlot, pick.Item);
         }
 
+        // #Cythisiax Added - jobs that used to spawn wearing power armour get their frame when no armour was picked
+        if (frames.Count == 0
+            && LoadoutKitFrames.FrameFor(_proto, _factory, kit, jobId, picks, FindProfile(player, characterName)) is { } defaultFrame)
+            frames.Add(defaultFrame);
+
+        // #Cythisiax Added - before the weapons go on, so the primary can hang in the suit storage spot
+        if (frames.Count > 0)
+            WearFrameArmor(mob, kit.FrameArmor);
+
         var weapons = new List<(string Item, bool Primary)>();
         var misc = new List<string>();
         foreach (var pick in picks)
@@ -267,11 +276,6 @@ public sealed partial class LoadoutKitSystem : EntitySystem
                 PlaceInPocket(mob, Spawn(item, _transform.GetMapCoordinates(mob)));
         }
 
-        // #Cythisiax Added - jobs that used to spawn wearing power armour get their frame when no armour was picked
-        if (frames.Count == 0
-            && LoadoutKitFrames.FrameFor(_proto, _factory, kit, jobId, picks, FindProfile(player, characterName)) is { } defaultFrame)
-            frames.Add(defaultFrame);
-
         // #Cythisiax Added - PA frame boarding: spawn the frame at the player and put them in as pilot, if that
         // fails the frame just stays where it spawned
         foreach (var frameId in frames)
@@ -282,6 +286,19 @@ public sealed partial class LoadoutKitSystem : EntitySystem
             var frame = Spawn(frameId, _transform.GetMapCoordinates(mob));
             _powerArmorFrame.TryForceBoard(frame, mob);
         }
+    }
+
+    // #Cythisiax Added - a frame takes the armour spot on the sheet, which left its pilot with nothing worn there and no
+    // suit storage spot for a weapon. The kit says what goes there instead. Anything already worn stays on.
+    private void WearFrameArmor(EntityUid mob, EntProtoId item)
+    {
+        if (!WearerCanUse(mob, LoadoutKitFrames.ArmorEquipSlot)
+            || _inventory.TryGetSlotEntity(mob, LoadoutKitFrames.ArmorEquipSlot, out _))
+            return;
+
+        var armor = Spawn(item, _transform.GetMapCoordinates(mob));
+        if (!_inventory.TryEquip(mob, armor, LoadoutKitFrames.ArmorEquipSlot, silent: true))
+            Del(armor);
     }
 
     // #Cythisiax Added - the character's saved profile, for the outer clothing picked from the normal loadouts

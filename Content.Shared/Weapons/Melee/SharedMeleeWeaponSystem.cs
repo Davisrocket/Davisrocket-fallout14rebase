@@ -166,6 +166,15 @@ public abstract partial class SharedMeleeWeaponSystem : EntitySystem
             return;
 
         _damageExamine.AddDamageExamine(args.Message, Damageable.ApplyUniversalAllModifiers(damageSpec), Loc.GetString("damage-melee"), stamina);
+
+        // #Cythisiax Added - show what a wide swing costs
+        if (component.HeavyStaminaCost > 0f)
+        {
+            args.Message.PushNewline();
+            args.Message.AddMarkupOrThrow(Loc.GetString("damage-stamina-cost",
+                ("type", Loc.GetString("damage-melee-heavy")),
+                ("cost", component.HeavyStaminaCost.ToString("0.##"))));
+        }
     }
     private void OnMeleeSelected(EntityUid uid, MeleeWeaponComponent component, HandSelectedEvent args)
     {
@@ -649,6 +658,18 @@ public abstract partial class SharedMeleeWeaponSystem : EntitySystem
 
         if (targetMap.MapId != userXform.MapID)
             return false;
+
+        // #Cythisiax Fixed - wide swings cost stamina again, refused when there isn't enough left
+        if (TryComp<StaminaComponent>(user, out var stamina))
+        {
+            if (stamina.CritThreshold - _stamina.GetStaminaDamage(user, stamina) <= component.HeavyStaminaCost)
+            {
+                PopupSystem.PopupClient(Loc.GetString("melee-heavy-no-stamina"), meleeUid, user);
+                return false;
+            }
+
+            _stamina.TakeStaminaDamage(user, component.HeavyStaminaCost, stamina, visual: false);
+        }
 
         var userPos = TransformSystem.GetWorldPosition(userXform);
         var direction = targetMap.Position - userPos;

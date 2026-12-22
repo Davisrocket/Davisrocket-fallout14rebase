@@ -48,7 +48,7 @@
     shoes: N14ClothingBootsCombatFilled
     head: N14ClothingHeadHatCapkhighBoS
     pocket1: BoSBrotherhoodSeniorKnightKits
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     id: N14IDBrotherhoodOfSteelHolotagSeniorKnight
     ears: N14ClothingHeadsetBrotherhoodOfSteel
     belt: ClothingBeltBoSWebbing

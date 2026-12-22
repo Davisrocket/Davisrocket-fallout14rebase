@@ -1,4 +1,5 @@
 // #Cythisiax Added - ported from fork Content.Server/_Misfits/Holotape/HolotapeSystem.cs
+using Content.Server._ft14.Overwatch;
 using Content.Shared.Containers.ItemSlots;
 using Robust.Shared.Containers;
 using System.Linq;
@@ -196,8 +197,8 @@ public sealed partial class HolotapeSystem : EntitySystem
         // #Misfits Add - Single state builder shared with RefreshTerminalState.
         var state = BuildTerminalState(uid, args.User, openDatabaseDocumentId: null);
         _ui.SetUiState(uid, HolotapeUiKey.Key, state);
-        
-        var target = uid; 
+
+        var target = uid;
         var user = args.User;
 
         // Delay 1 tick before refreshing UI state to ensure contents load on first open.
@@ -281,6 +282,10 @@ public sealed partial class HolotapeSystem : EntitySystem
             var dbSystem = EntityManager.System<TerminalDatabaseSystem>();
             databaseState = dbSystem.BuildState(uid, actor, openDatabaseDocumentId);
         }
+
+        // OVERWATCH tab, only for terminals that carry an overwatch console
+        var overwatchState = EntityManager.System<OverwatchConsoleSystem>().BuildUiState(uid);
+
         return new HolotapeBoundUserInterfaceState(
             title, content,
             notes, viewerId,
@@ -288,6 +293,7 @@ public sealed partial class HolotapeSystem : EntitySystem
             hasLinkSource: hasLinkSource,
             linkPorts: linkPorts,
             database: databaseState,
+            overwatch: overwatchState,
             commandPrompt: TryComp<TerminalDatabaseAccessComponent>(uid, out var access) && access.LocalDatabase,
             gameProgram: GetGameProgram(uid));
     }

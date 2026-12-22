@@ -93,7 +93,7 @@
           - id: GasLeak
           - id: GreytideVirus
           - id: IonStorm
-          - id: KudzuGrowth
+          # #Cythisiax Removed - kudzu is disabled
           - id: MassHallucinations
           - id: MouseMigration
           - id: PowerGridCheck
@@ -195,4 +195,3 @@
             min: 20
           - !type:RoundDurationCondition
             min: 2700 # 45 minutes
-

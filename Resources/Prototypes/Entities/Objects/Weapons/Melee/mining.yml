@@ -55,6 +55,7 @@
     sprite: Objects/Tools/handdrill.rsi
     state: handdrill
   - type: MeleeWeapon
+    heavyStaminaCost: 0.7 # #Cythisiax Fixed - wide swing stamina cost from the old server
     autoAttack: true
     angle: 0
     wideAnimationRotation: -90
@@ -76,6 +77,7 @@
     sprite: Objects/Tools/handdrilldiamond.rsi
     state: handdrill
   - type: MeleeWeapon
+    heavyStaminaCost: 0.55 # #Cythisiax Fixed - wide swing stamina cost from the old server
     damage:
       types:
         Piercing: 5
@@ -145,6 +147,7 @@
     capacity: 1
     count: 1
   - type: MeleeWeapon
+    heavyStaminaCost: 7.5 # #Cythisiax Fixed - wide swing stamina cost from the old server
     attackRate: 1
     wideAnimationRotation: -135
     damage:

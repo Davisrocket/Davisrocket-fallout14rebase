@@ -600,6 +600,17 @@
     Steel: 200
     N14Gunpowder: 20
     Plastic: 10
+- type: latheRecipe 
+  category: N14BlueprintEightiesAmmoT4
+  requiresBlueprint: true
+  applyMaterialDiscount: false
+  availableFaction:
+  - Eighties
+  completetime: 4
+  materials:
+    Lead: 10
+    N14Brass: 5
+    N14Gunpowder: 5
 
 # t1 armor
 

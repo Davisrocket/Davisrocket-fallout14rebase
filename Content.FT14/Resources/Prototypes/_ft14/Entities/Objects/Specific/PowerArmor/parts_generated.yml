@@ -199,17 +199,6 @@
     pulseTime: 2
     toggleAction: PulseThermalVision
   - type: EyeProtection
-  - type: WastelandMap
-    mapTexturePath: _ft14/Maps/wendover_map.png
-    mapTitle: Enclave Tactical HUD
-    worldBounds: "-220,-336,588,290"
-    tacticalFeed: Enclave
-    compactHud: true
-  - type: WastelandMapAction
-  - type: UserInterface
-    interfaces:
-      enum.WastelandMapUiKey.Key:
-        type: WastelandMapBoundUserInterface
 
 - type: entity
   parent: BasePowerArmorPartTorso

@@ -1,6 +1,7 @@
 using System.Linq;
 using Content.Shared._ft14.Special;
 using Content.Shared._ft14.Special.Components;
+using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.Components.SolutionManager;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Examine;
@@ -24,15 +25,30 @@ public sealed partial class ChemistTraitSystem : EntitySystem
     {
         base.Initialize();
         SubscribeLocalEvent<SolutionManagerComponent, ExaminedEvent>(OnExamineSolutionContainer);
+        SubscribeLocalEvent<SolutionComponent, ExaminedEvent>(OnExamineSolution);
     }
 
     private void OnExamineSolutionContainer(Entity<SolutionManagerComponent> entity, ref ExaminedEvent args)
+    {
+        PushReagents((entity.Owner, entity.Comp), ref args);
+    }
+
+    // #Cythisiax Fixed - food, pills, syringes and anything else with one liquid has it on the item itself, without a
+    // SolutionManagerComponent, so max Intelligence never read them
+    private void OnExamineSolution(Entity<SolutionComponent> entity, ref ExaminedEvent args)
+    {
+        // the handler above already lists this one too
+        if (!HasComp<SolutionManagerComponent>(entity))
+            PushReagents((entity.Owner, null), ref args);
+    }
+
+    private void PushReagents(Entity<SolutionManagerComponent?> entity, ref ExaminedEvent args)
     {
         if (_special.GetEffective(args.Examiner, SpecialStat.Intelligence) < IntelligenceChemExamineThreshold)
             return;
 
         var reagentLines = new List<string>();
-        foreach (var (_, solutionEntity) in _solutionSystem.EnumerateSolutions((entity.Owner, entity.Comp)))
+        foreach (var (_, solutionEntity) in _solutionSystem.EnumerateSolutions(entity))
         {
             var solution = solutionEntity.Comp.Solution;
             if (solution.Volume <= 0)

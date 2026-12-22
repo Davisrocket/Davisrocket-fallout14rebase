@@ -38,6 +38,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Appearance
   - type: ToolRefinable
     refineResult:
@@ -141,6 +142,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -241,6 +243,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -332,6 +335,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Construction # N14:TODO: Probably move this to lathe
     graph: N14JetInhaler
     node: jet
@@ -389,6 +393,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -445,6 +450,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -498,6 +504,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Construction
     graph: N14Hydra
     node: start
@@ -556,6 +563,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -610,6 +618,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -651,6 +660,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -688,6 +698,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:
@@ -1087,6 +1098,7 @@
     activeModeProtoId: N14HyposprayDynamicMode
     allowedModes:
     - N14HyposprayDynamicMode
+    - N14HyposprayInjectMode
   - type: Solution
     id: pen
     solution:

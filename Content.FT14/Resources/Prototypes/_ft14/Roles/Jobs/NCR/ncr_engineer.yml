@@ -53,7 +53,7 @@
     jumpsuit: N14ClothingUniformNCRDesert # Corvax-Change
     outerClothing: N14ClothingOuterNCREngineerVest # Forge-Change #Misfits Add - Added a sidegrade engineer vest to give the role some unique flair.
     shoes: N14ClothingBootsLeatherFilled
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     eyes: N14ClothingEyesGlassesWelding
     id: N14IDNCRDogtagEngineer
     pocket1: NCRengineerloadoutkits # #Cythisiax Fixed - rank kit back as the default gear, the req vendor is going away

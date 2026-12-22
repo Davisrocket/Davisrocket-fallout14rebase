@@ -54,7 +54,7 @@
     mask: N14ClothingMaskBrotherhoodHeadCover
     # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: N14ClothingOuterPowerArmorT60BOS # #Misfits Change - Senior Paladin now wears BOS T60 with Brotherhood tactical HUD helmet
     pocket1: BoSBrotherhoodSeniorPaladinKits
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     id: N14IDBrotherhoodOfSteelHolotagSeniorPaladin
     ears: N14ClothingHeadsetBrotherhoodOfSteel
     belt: MisfitsClothingBeltPaladinWebbing

@@ -57,7 +57,7 @@
     ears: MisfitsClothingHeadsetNCRCommand
     back: N14ClothingBackpackNCR
     jumpsuit: N14ClothingOfficerUniformNCRDesert
-    hands: N14ClothingHandsGlovesCombat # #Cythisiax Added - NCO kit
+    gloves: N14ClothingHandsGlovesCombat # #Cythisiax Added - NCO kit
     outerClothing: MisfitsNCRHeavyCombatArmor # #Cythisiax Edited - NCO armor instead of the officer dress jacket
     shoes: N14ClothingBootsCombatFilled
     belt: ClothingBeltNCR

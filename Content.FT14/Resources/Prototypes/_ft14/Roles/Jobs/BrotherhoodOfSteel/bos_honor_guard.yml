@@ -60,7 +60,7 @@
     head: N14ClothingPaladinBeret
     mask: N14ClothingMaskBrotherhoodHeadCover
     # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21); the PA frame is picked on the Loadout sheet: outerClothing: MisfitsClothingOuterPowerArmorBoS509HonorGuard
-    hands: N14ClothingHandsGlovesCombat
+    gloves: N14ClothingHandsGlovesCombat
     pocket1: BoSBrotherhoodHeadPaladinKits
     id: N14IDBrotherhoodOfSteelHolotagHonorGuard
     ears: N14ClothingHeadsetBrotherhoodOfSteel

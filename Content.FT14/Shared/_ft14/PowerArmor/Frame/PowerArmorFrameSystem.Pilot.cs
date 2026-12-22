@@ -111,6 +111,7 @@ public sealed partial class PowerArmorFrameSystem
             RemComp<PowerArmorPilotComponent>(old);
             RemComp<NoRotateOnMoveComponent>(frame);
             DropPulled(frame);
+            _zLevels.EndLookUpCycle(old); // looking up does nothing in the frame, then showed only sky on the way out
         }
 
         if (newPilot is not { } pilot)

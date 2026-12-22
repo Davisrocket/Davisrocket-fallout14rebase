@@ -137,7 +137,8 @@ public sealed partial class WarperSystem : EntitySystem
                 return false;
         }
 
-        var warpEntity = user;
+        // #Cythisiax Fixed - someone in power armour goes with their frame, moving only them pulled them out of it
+        var warpEntity = _pullingSystem.GetPullBody(user);
 
         if (TryComp(warpEntity, out PullerComponent? puller) && puller.Pulling != null)
         {

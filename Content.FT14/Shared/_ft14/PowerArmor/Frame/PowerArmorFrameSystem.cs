@@ -42,6 +42,7 @@ public sealed partial class PowerArmorFrameSystem : EntitySystem
     [Dependency] private SharedInteractionSystem _interaction = default!;
     [Dependency] private VehicleSystem _vehicle = default!;
     [Dependency] private SharedToolSystem _tools = default!;
+    [Dependency] private Content.Shared._ft14.ZLevels.Core.EntitySystems.CMUSharedZLevelsSystem _zLevels = default!;
     [Dependency] private INetManager _net = default!;
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IRobustRandom _random = default!;

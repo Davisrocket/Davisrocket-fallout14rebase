@@ -7,9 +7,19 @@
   - type: TelecomExempt
   - type: RadioMicrophone
     broadcastChannel: Handheld
+    toggleOnInteract: false # #Cythisiax Edited - the window has the switches
   - type: RadioSpeaker
+    toggleOnInteract: false # #Cythisiax Edited - the window has the switches
     channels:
     - Handheld
+  # #Cythisiax Fixed - the frequency window from the old server
+  - type: HandheldRadioTuning
+  - type: ActivatableUI
+    key: enum.HandheldRadioUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.HandheldRadioUiKey.Key:
+        type: HandheldRadioBoundUserInterface
   - type: Speech
     speechVerb: Robotic
   - type: Sprite

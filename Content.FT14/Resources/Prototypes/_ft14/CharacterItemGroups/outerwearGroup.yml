@@ -5,6 +5,9 @@
   minLimit: 0
   maxLimit: 1
   loadouts:
+    - LoadoutClothingOuterNCRVestpaddedWebDesert # #Cythisiax Added - missing old loadout
+    - LoadoutClothingOuterNCRVeteranArmorDesert # #Cythisiax Added - missing old loadout
+    - LoadoutClothingOuterNCRCombatVeteranArmorDesert # #Cythisiax Added - missing old loadout
     - LoadoutClothingOuterNCRPouchedVestDesert # #Cythisiax Fixed - missing fork loadout
     - N14LoadoutOuterGhostSheet
     - N14LoadoutOuterJacketLettermanRed

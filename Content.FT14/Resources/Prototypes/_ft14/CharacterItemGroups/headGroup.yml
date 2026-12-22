@@ -5,6 +5,7 @@
   minLimit: 0
   maxLimit: 1
   loadouts:
+    - LoadoutClothingNeckNCRMPBeret # #Cythisiax Added - missing old loadout
     - N14LoadoutHeadHatBaseball
     - N14LoadoutHeadHatTrucker
     - N14LoadoutHeadHatBeanie
@@ -104,6 +105,7 @@
     - LoadoutNCRBrownBoonie
     - LoadoutNCRGreenBoonie
     - LoadoutNCRStetson
+    - LoadoutNCRStetsonRanger # #Cythisiax Added - no Riding perk needed for rangers
     - LoadoutNCRWhiteBoonie
     - MisfitsLoadoutHeadNCRSlouch
     - MisfitsLoadoutHeadRedBandana

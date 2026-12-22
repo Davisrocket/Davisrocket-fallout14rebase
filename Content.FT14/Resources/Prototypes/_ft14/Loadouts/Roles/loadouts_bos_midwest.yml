@@ -142,3 +142,87 @@
 # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   items:
 # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):     - N14ClothingOuterPowerArmorMidwestSilver
 # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21):   exclusive: true
+
+# #Cythisiax Added - old loadouts whose clothing was never ported
+- type: loadout
+  id: LoadoutMaskBoSMidwestLiner
+  dummyEntity: N14ClothingMaskLiner
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidPaladinCommander
+        - BoSMidPaladin
+        - BoSMidKnight
+        - BoSMidSquire
+        - BoSWestElderCommander
+        - BoSHeadKnight
+        - BoSWestScribe
+        - BoSInitiate
+        - BoSKnight
+        - BoSPaladin
+        - BoSScribe
+        - BoSMidScribe
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: BoSMidSquire
+        time: 18000
+- type: f14LoadoutGear
+  id: LoadoutMaskBoSMidwestLiner
+  items:
+    - N14ClothingMaskLiner
+  exclusive: true
+  customColorTint: true
+- type: loadout
+  id: LoadoutMaskBoSMidwestLinerBlack
+  dummyEntity: N14ClothingMaskLinerBlack
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidPaladinCommander
+        - BoSMidPaladin
+        - BoSMidKnight
+        - BoSLancerKnight
+        - BoSWestElderCommander
+        - BoSHeadKnight
+        - BoSWestScribe
+        - BoSKnight
+        - BoSPaladin
+        - BoSScribe
+        - BoSMidScribe
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: BoSPaladin
+        time: 36000
+- type: f14LoadoutGear
+  id: LoadoutMaskBoSMidwestLinerBlack
+  items:
+    - N14ClothingMaskLinerBlack
+  exclusive: true
+  customColorTint: true
+- type: loadout
+  id: LoadoutMaskBoSMidwestLinerElite
+  dummyEntity: N14ClothingMaskLinerElite
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - BoSMidPaladinCommander
+        - BoSMidPaladin
+        - BoSWestElderCommander
+        - BoSHeadKnight
+        - BoSPaladin
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: BoSMidPaladin
+        time: 36000
+- type: f14LoadoutGear
+  id: LoadoutMaskBoSMidwestLinerElite
+  items:
+    - N14ClothingMaskLinerElite
+  exclusive: true
+  customColorTint: true

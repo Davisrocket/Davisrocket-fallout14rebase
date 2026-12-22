@@ -1,5 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
+using Content.Shared._ft14.Loadouts; // #Cythisiax Added
 using Content.Shared.CCVar;
 using Content.Shared.Humanoid.Prototypes;
 using Content.Shared.Random;
@@ -106,7 +107,7 @@ public sealed partial class RoleLoadout : IEquatable<RoleLoadout>
         }
 
         // Reset points to recalculate.
-        Points = roleProto.Points;
+        Points = roleProto.PointsFor(profile); // #Cythisiax Edited - Charisma changes how many points you get
 
         foreach (var (group, groupLoadouts) in SelectedLoadouts)
         {

@@ -13,6 +13,7 @@ using Content.Client._ft14.LoadoutKit;
 using Content.Client.Stylesheets;
 using Content.Shared._ft14.LoadoutKit;
 using Content.Shared.Preferences;
+using Content.Shared._ft14.Loadouts; // #Cythisiax Added
 using Content.Shared.Preferences.Loadouts;
 using Content.Shared.Roles;
 using Robust.Client.UserInterface;
@@ -212,7 +213,7 @@ namespace Content.Client.Lobby.UI
             var kit = LoadoutKitPrototype.ForJob(_prototypeManager, job.ID);
             var role = job.ID;
             var budget = _prototypeManager.TryIndex<RoleLoadoutPrototype>(F14RoleLoadoutExtensions.RoleIdFor(role), out var roleProto)
-                ? roleProto.Points ?? 0
+                ? roleProto.PointsFor(Profile) ?? 0 // #Cythisiax Fixed - Charisma counts
                 : 0;
 
             _sheet = new LoadoutSheet(job, Profile, layout, kit, true, budget);

@@ -560,6 +560,8 @@ namespace Content.Client.Lobby.UI
             Profile = Profile.WithSpecial(special);
             SetDirty();
             UpdateSpecialControls();
+            if (stat == SpecialStat.Charisma)
+                BuildLoadoutSheet(); // #Cythisiax Fixed - Charisma changes the loadout points
             ApplyBodyScalePreview(); // #Cythisiax Fixed - keep the preview size when SPECIAL changes
         }
 

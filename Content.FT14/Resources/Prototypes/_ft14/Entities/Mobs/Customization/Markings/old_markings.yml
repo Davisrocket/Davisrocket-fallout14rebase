@@ -996,6 +996,7 @@
   coloring:
     default:
       type: !type:SimpleColoring
+        color: "#ffffff" # #Cythisiax Fixed - Wizden needs the color written out, white is what the fork used by default
         negative: true
   sprites:
   - sprite: _ft14/Mobs/Customization/old_markings.rsi

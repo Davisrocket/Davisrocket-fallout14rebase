@@ -41,6 +41,7 @@
     - N14HyposprayInjectMode
   - type: Appearance
   - type: ToolRefinable
+    tooltipQualityHint: null # #Cythisiax Fixed - every syringe said it can be refined by welding
     refineResult:
     - id: SheetPlastic1
   - type: Tag
@@ -90,6 +91,7 @@
   - type: TrashOnSolutionEmpty
     solution: injector
   - type: ToolRefinable
+    tooltipQualityHint: null # #Cythisiax Fixed - every syringe said it can be refined by welding
     refineResult:
     - id: SheetPlastic1
   - type: Tag

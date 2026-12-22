@@ -6,6 +6,8 @@ using Content.Shared._ft14.Ghost;
 using Content.Shared.Chat;
 using Content.Shared.Database;
 using Content.Shared.Ghost.Components;
+using Content.Shared.Mind;
+using Content.Shared.Mobs;
 using Robust.Shared.Configuration;
 using Robust.Shared.Timing;
 
@@ -21,11 +23,26 @@ public sealed partial class GhostReturnToRoundSystem : EntitySystem
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private ServerGameTicker _ticker = default!;
+    [Dependency] private SharedMindSystem _mind = default!;
 
     public override void Initialize()
     {
         base.Initialize();
         SubscribeNetworkEvent<GhostReturnToRoundRequest>(OnReturnToRoundRequest);
+        SubscribeLocalEvent<MobStateChangedEvent>(OnMobStateChanged);
+    }
+
+    // Kept on the mind so returning to the body and ghosting again does not restart the timer.
+    // Each new ghost copies it from there.
+    private void OnMobStateChanged(MobStateChangedEvent args)
+    {
+        if (args.NewMobState is not (MobState.Dead or MobState.Alive)
+            || !_mind.TryGetMind(args.Target, out _, out var mind))
+        {
+            return;
+        }
+
+        mind.TimeOfDeath = args.NewMobState == MobState.Dead ? _timing.RealTime : null;
     }
 
     private void OnReturnToRoundRequest(GhostReturnToRoundRequest msg, EntitySessionEventArgs args)

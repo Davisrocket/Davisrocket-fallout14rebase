@@ -1,6 +1,8 @@
 using System.Numerics;
+using Content.Server._ft14.Weapons.Ranged.Flamer; // #Cythisiax Added
 using Content.Server.Cargo.Systems;
 using Content.Server.Weapons.Ranged.Components;
+using Content.Shared._ft14.Weapons.Ranged.Flamer; // #Cythisiax Added
 using Content.Shared.Cargo;
 using Content.Shared.Damage;
 using Content.Shared.Projectiles;
@@ -24,6 +26,7 @@ public sealed partial class GunSystem : SharedGunSystem
 {
     [Dependency] private PricingSystem _pricing = default!;
     [Dependency] private SharedMapSystem _map = default!;
+    [Dependency] private FlamerLineSystem _flamerLine = default!; // #Cythisiax Added
 
     private const float DamagePitchVariation = 0.05f;
 
@@ -156,6 +159,18 @@ public sealed partial class GunSystem : SharedGunSystem
 
                     Del(ent);
 
+                    Audio.PlayPredicted(gun.Comp.SoundGunshotModified, gun, user);
+                    break;
+                // #Cythisiax Fixed - flamers threw an error instead of firing
+                case FlamerShot flamerShot:
+                    if (flamerShot.ProjectileProto is { } projectileProto)
+                    {
+                        var projectile = Spawn(projectileProto, fromEnt);
+                        ShootOrThrow(projectile, mapDirection, gunVelocity, gun, user);
+                        shotProjectiles.Add(projectile);
+                    }
+
+                    _flamerLine.ShootLine(user ?? gun.Owner, gun.Owner, flamerShot, fromEnt, toCoordinates);
                     Audio.PlayPredicted(gun.Comp.SoundGunshotModified, gun, user);
                     break;
                 default:

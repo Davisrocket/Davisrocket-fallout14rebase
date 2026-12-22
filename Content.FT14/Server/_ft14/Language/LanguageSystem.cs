@@ -86,7 +86,7 @@ public sealed class LanguageSystem : SharedLanguageSystem
 
     /// <summary>
     ///     Chat markup for a message as heard: escaped text in the language's colour, prefixed with the language name
-    ///     when the listener follows it but is not speaking it themselves. <paramref name="heard"/> is plain text,
+    ///     when the language is a visible one and the listener follows it but is not speaking it themselves. <paramref name="heard"/> is plain text,
     ///     already translated for the listener.
     /// </summary>
     public string Markup(string heard, LanguagePrototype language, EntityUid? listener)
@@ -97,6 +97,7 @@ public sealed class LanguageSystem : SharedLanguageSystem
 
         if (listener is { } who
             && language.ID != Universal
+            && language.IsVisibleLanguage // The common tongue gets no tag, as in the fork.
             && TryComp<LanguageSpeakerComponent>(who, out var speaker)
             && speaker.CurrentLanguage != language.ID
             && Comprehension(who, language) > 0f)

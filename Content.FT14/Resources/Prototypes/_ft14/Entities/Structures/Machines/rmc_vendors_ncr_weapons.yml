@@ -48,6 +48,9 @@
     - NCRRO
     - NCRCommander
     - NCRLTCol
+    # #Cythisiax Fixed - NCR robots, C-27s included, were turned away
+    - NCRRobot
+    - C27NCR
     # Role authority is vendor-local: it does not grant corresponding physical door access.
     fullAllocationJobs: [ NCRRO, NCRCommander ]
     replenishmentJobs: [ NCRRO ]
@@ -73,6 +76,8 @@
       NCRRO: 3
       NCRCommander: 3
       NCRLTCol: 3
+      NCRRobot: 1 # #Cythisiax Fixed
+      C27NCR: 1 # #Cythisiax Fixed
     allocationCategories: [ Ballistic, Laser, Plasma, Energy, Melee, Explosives, Ammo, Magazines, Other weapons ]
     sharedEquipmentCategories: [ Ballistic, Laser, Plasma, Energy, Melee, Explosives, Other weapons ]
     defaultAllocationCategory: Other weapons
@@ -110,7 +115,7 @@
       - { id: LMGMagazine556Rifle, category: Magazines, tier: 2, amount: 3, maxAmount: 3, jobs: [ NCRHeavyTrooper, NCRHeavyTrooperLead, NCRNCO, NCRStaffSergeant ], requiredJob: Heavy Trooper or Squad Leader }
       - { id: N14MagazineMinigun5mm, category: Magazines, tier: 2, amount: 2, maxAmount: 2, jobs: [ NCRHeavyTrooperLead ], requiredJob: Heavy Trooper Lead }
     - name: Tier 1 - Standard Trooper allocation
-      jobs: [ NCRCadet, SuperMutantNCRTrooper ]
+      jobs: [ NCRCadet, SuperMutantNCRTrooper, NCRRobot, C27NCR ] # #Cythisiax Fixed - robots get the trooper stock
       entries:
       - { id: N14WeaponPistol9mm, category: Ballistic, tier: 1 }
       - { id: N14WeaponPistol45Colt, category: Ballistic, tier: 1 }

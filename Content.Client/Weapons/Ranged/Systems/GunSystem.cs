@@ -335,6 +335,11 @@ public sealed partial class GunSystem : SharedGunSystem
                     Audio.PlayPredicted(gun.Comp.SoundGunshotModified, gun, user);
                     Recoil(user, direction, gun.Comp.CameraRecoilScalarModified);
                     break;
+                // #Cythisiax Added - the shooter hears their own flamer, the server leaves them out of its sound
+                case Content.Shared._ft14.Weapons.Ranged.Flamer.FlamerShot:
+                    Audio.PlayPredicted(gun.Comp.SoundGunshotModified, gun, user);
+                    Recoil(user, direction, gun.Comp.CameraRecoilScalarModified);
+                    break;
             }
         }
     }

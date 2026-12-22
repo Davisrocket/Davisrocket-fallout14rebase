@@ -29,6 +29,7 @@ public sealed partial class PowerArmorFrameSystem
         SubscribeLocalEvent<PowerArmorFrameComponent, ExaminedEvent>(OnFrameExamined);
         SubscribeLocalEvent<PowerArmorFrameComponent, PowerArmorFitPartDoAfterEvent>(OnFitDoAfter);
         SubscribeLocalEvent<PowerArmorFrameComponent, PowerArmorRemovePartDoAfterEvent>(OnRemoveDoAfter);
+        SubscribeLocalEvent<PowerArmorFrameComponent, PowerArmorWeldDoAfterEvent>(OnWeldDoAfter);
 
         SubscribeLocalEvent<PowerArmorPartComponent, ComponentStartup>(OnPartStartup);
         SubscribeLocalEvent<PowerArmorPartComponent, DamageChangedEvent>(OnPartDamageChanged);
@@ -161,7 +162,24 @@ public sealed partial class PowerArmorFrameSystem
             !_tools.HasQuality(args.Used, repairable.QualityNeeded))
             return;
 
-        RaiseLocalEvent(damaged.Value.Owner, args);
+        // The do-after has to target the frame: a part sits in a container, where a do-after cannot reach it.
+        args.Handled = _tools.UseTool(args.Used, args.User, ent.Owner, repairable.DoAfterDelay,
+            repairable.QualityNeeded, new PowerArmorWeldDoAfterEvent(), repairable.FuelCost);
+    }
+
+    private void OnWeldDoAfter(Entity<PowerArmorFrameComponent> ent, ref PowerArmorWeldDoAfterEvent args)
+    {
+        if (args.Cancelled || args.Handled || !TryGetMostDamagedPart(ent.Owner, out var damaged))
+            return;
+
+        args.Handled = true;
+        _damageable.ClearAllDamage(damaged.Value.Owner);
+
+        if (args.Used is { } tool)
+        {
+            _popup.PopupClient(Loc.GetString("comp-repairable-repair", ("target", damaged.Value.Owner), ("tool", tool)),
+                ent.Owner, args.User);
+        }
     }
 
     private bool TryGetMostDamagedPart(EntityUid frame, [System.Diagnostics.CodeAnalysis.NotNullWhen(true)] out Entity<PowerArmorPartComponent>? result)

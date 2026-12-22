@@ -5,6 +5,7 @@ using Content.Shared.Interaction;
 using Content.Shared.Popups;
 using Content.Shared.Power.EntitySystems;
 using Content.Shared.Random.Helpers;
+using Content.Shared.Stacks; // #Cythisiax Added - stacked produce
 using Robust.Shared.Timing;
 
 namespace Content.Shared.Botany.Systems;
@@ -15,6 +16,7 @@ public sealed partial class SeedExtractorSystem : EntitySystem
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private SharedPowerReceiverSystem _powerReceiver = default!;
+    [Dependency] private SharedStackSystem _stack = default!; // #Cythisiax Added - stacked produce
 
     [Dependency] private EntityQuery<ProduceComponent> _produceQuery;
 
@@ -49,7 +51,8 @@ public sealed partial class SeedExtractorSystem : EntitySystem
         args.Handled = true;
 
         var random = SharedRandomExtensions.PredictedRandom(_timing, GetNetEntity(ent));
-        var amount = ent.Comp.BaseSeeds.Next(random);
+        // #Cythisiax Fixed - a stack of produce gives seeds for every item, not for one
+        var amount = ent.Comp.BaseSeeds.Next(random) * _stack.GetCount(args.Used);
         var coords = Transform(ent).Coordinates;
 
         for (var i = 0; i < amount; i++)

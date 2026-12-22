@@ -68,6 +68,10 @@
 
 - type: htnCompound
   id: SimpleRangedHostileCompound
+  # #Cythisiax Added - lets a charismatic player order this mob to follow
+  followerFollow: SimpleRangedFollowHostileCompound
+  followerPassive: SimpleRangedPassiveHostileCompound
+  followerNeutral: SimpleRangedNeutralHostileCompound
   branches:
     - tasks:
         - !type:HTNCompoundTask
@@ -81,6 +85,10 @@
 
 - type: htnCompound
   id: SimpleHumanoidHostileCompound
+  # #Cythisiax Added - lets a charismatic player order this mob to follow
+  followerFollow: SimpleHumanoidFollowHostileCompound
+  followerPassive: SimpleHumanoidPassiveHostileCompound
+  followerNeutral: SimpleHumanoidNeutralHostileCompound
   branches:
     - tasks:
         - !type:HTNCompoundTask

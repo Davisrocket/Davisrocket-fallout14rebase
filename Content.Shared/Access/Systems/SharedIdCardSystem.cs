@@ -226,6 +226,7 @@ public abstract partial class SharedIdCardSystem : EntitySystem
         if (!Resolve(uid, ref id))
             return false;
 
+        id.JobPrototype = job.ID; // #Cythisiax Fixed - tactical map sorts people by the job on the card
         id.JobDepartments.Clear();
         foreach (var department in ProtoMan.EnumeratePrototypes<DepartmentPrototype>())
         {

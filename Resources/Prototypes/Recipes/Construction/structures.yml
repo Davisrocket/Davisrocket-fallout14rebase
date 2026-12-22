@@ -143,6 +143,7 @@
 - type: construction
   parent: BaseWindow
   id: Window
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   targetNode: window
 
 - type: construction
@@ -154,6 +155,7 @@
 - type: construction
   parent: BaseWindow
   id: ReinforcedWindow
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   targetNode: reinforcedWindow
 
 - type: construction

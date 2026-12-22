@@ -778720,6 +778720,13 @@ entities:
       pos: -39.5,-260.5
     - type: FaxMachine
       name: NCR Rangers
+- proto: FT14MaterialReclaimer
+  entities:
+  - uid: 330000
+    components:
+    - type: Transform
+      parent: 1
+      pos: -43.5,197.5
 - proto: FenceMetalBroken
   entities:
   - uid: 12802

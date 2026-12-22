@@ -18,5 +18,5 @@
   - { id: Belt, name: loadout-kit-slot-belt, equipSlot: belt, column: Right, icon: belt }
   - { id: Boots, name: loadout-kit-slot-boots, equipSlot: shoes, column: Right, icon: shoes }
   # #Cythisiax Added - the extra bag, only with the Pack Mule perk, offers the same bags as the backpack. Right side, level with the backpack
-  - { id: ExtraBackpack, name: loadout-kit-slot-extra-backpack, equipSlot: back2, column: Right, icon: back, trait: MisfitsPackMule, itemsFrom: Backpack }
+  - { id: ExtraBackpack, name: loadout-kit-slot-extra-backpack, equipSlot: back2, column: Right, icon: back, trait: MisfitsPackMule, itemsFrom: Backpack, fallback: [N14ClothingBackpackExplorer, N14ClothingBackpackHiking, N14ClothingBackpackSatchelExplorer, N14ClothingBackpackDuffel] }
   - { id: Misc, name: loadout-kit-slot-misc, count: 5, column: Misc, icon: pocket }

@@ -1,5 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
+using Content.Shared._ft14.Actions; // #Cythisiax Added - mutation action routing
 using Content.Shared.ActionBlocker;
 using Content.Shared.Actions.Components;
 using Content.Shared.Actions.Events;
@@ -628,6 +629,10 @@ public abstract partial class SharedActionsSystem : EntitySystem
         if (action.Comp.RaiseOnAction)
             target = action;
 #pragma warning restore CS0618
+
+        // #Cythisiax Fixed - mutation abilities (chameleon and others) handle their event on the action itself
+        if (HasComp<MutationActionRoutingComponent>(action))
+            target = action;
 
         RaiseLocalEvent(target, (object)ev, broadcast: true);
         handled = ev.Handled;

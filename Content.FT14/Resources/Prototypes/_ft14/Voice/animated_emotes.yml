@@ -1,0 +1,26 @@
+# #Cythisiax Added - ported from fork Resources/Prototypes/Actions/emotes.yml
+- type: emote
+  id: Jump
+  name: chat-emote-name-jump
+  icon:
+    sprite: Interface/Actions/jump.rsi
+    state: icon
+  whitelist:
+    components:
+    - HumanoidProfile
+  chatMessages: ["chat-emote-msg-jump"]
+  chatTriggers:
+  - jump
+  - jumps
+
+- type: emote
+  id: Spin
+  name: chat-emote-name-spin
+  icon: Interface/VerbIcons/rotate_cw.svg.192dpi.png
+  whitelist:
+    components:
+    - HumanoidProfile
+  chatMessages: ["chat-emote-msg-spin"]
+  chatTriggers:
+  - spin
+  - spins

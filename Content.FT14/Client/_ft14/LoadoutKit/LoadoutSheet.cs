@@ -102,6 +102,9 @@ public sealed class LoadoutSheet : BoxContainer
     // every normal loadout that fits on the sheet and the slot it lands in, melee weapons are listed once per weapon slot
     private readonly List<(LoadoutPrototype Proto, string Slot)> _loadouts = new();
 
+    // #Cythisiax Added - the second weapon spot a melee loadout is also listed in
+    private readonly HashSet<(string Loadout, string Slot)> _otherHand = new();
+
     // older loadout picks with no room on the sheet, a full set of pockets and so on, kept so saving
     // doesn't quietly throw them away
     private readonly List<Loadout> _overflow = new();
@@ -364,6 +367,8 @@ public sealed class LoadoutSheet : BoxContainer
                 continue;
 
             var free = Array.IndexOf(spots, null);
+            if (free < 0)
+                free = MoveLoadoutAside(pick.Slot); // #Cythisiax Fixed - a melee loadout sat in the faction gun's spot and the gun fell off the sheet
             if (free >= 0)
                 spots[free] = new SheetPick(pick.Item, pick.Item, null);
         }
@@ -391,12 +396,40 @@ public sealed class LoadoutSheet : BoxContainer
             // #Cythisiax Edited - a melee weapon fits either weapon slot, so try every slot it is listed for
             // before it counts as having no room. An empty spot first, then one only a kit item is in the way of
             // (the kit item gives up its spot, the loadout pick was there first).
-            var fits = _loadouts.Where(l => l.Proto.ID == pick.Prototype.Id && _picks.ContainsKey(l.Slot)).ToList();
+            var fits = FitsFor(pick);
             if (!TryPlace(fits, pick, false) && !TryPlace(fits, pick, true))
                 _overflow.Add(pick);
         }
 
         RefreshAll();
+    }
+
+    // #Cythisiax Added - the spots a loadout pick can go in, its own weapon spot before the other one
+    private List<(LoadoutPrototype Proto, string Slot)> FitsFor(Loadout pick)
+    {
+        return _loadouts.Where(l => l.Proto.ID == pick.Prototype.Id && _picks.ContainsKey(l.Slot))
+            .OrderBy(l => _otherHand.Contains((l.Proto.ID, l.Slot)))
+            .ToList();
+    }
+
+    // #Cythisiax Added - moves a loadout pick out of this slot into another it fits, returns the freed spot or -1
+    private int MoveLoadoutAside(string slot)
+    {
+        var spots = _picks[slot];
+        for (var i = 0; i < spots.Length; i++)
+        {
+            if (spots[i] is not { Loadout: { } loadout })
+                continue;
+
+            var elsewhere = FitsFor(loadout).Where(l => l.Slot != slot).ToList();
+            if (!TryPlace(elsewhere, loadout, false))
+                continue;
+
+            spots[i] = null;
+            return i;
+        }
+
+        return -1;
     }
 
     // #Cythisiax Added
@@ -620,14 +653,16 @@ public sealed class LoadoutSheet : BoxContainer
                     continue;
 
                 // #Cythisiax Added - unless it's the one already picked from here
-                if (factionItems.Contains(ItemOf(proto)) && current?.Loadout?.Prototype.Id != proto.ID)
+                // #Cythisiax Fixed - or it's clothing that can be renamed or tinted, the free faction copy can't be
+                if (factionItems.Contains(ItemOf(proto)) && current?.Loadout?.Prototype.Id != proto.ID
+                    && !CustomisableClothing(proto))
                     continue;
 
                 var name = LoadoutName(proto);
                 if (filter.Length > 0 && !name.Contains(filter, StringComparison.OrdinalIgnoreCase))
                     continue;
 
-                var usable = role.IsValid(view, null, proto.ID, IoCManager.Instance!, out _);
+                var usable = role.IsValid(view, _players.LocalSession, proto.ID, IoCManager.Instance!, out _); // #Cythisiax Fixed - without the session hour requirements always passed, then the server dropped the pick on save
 
                 // same as the old tab, gear this role and character can't take isn't shown, other factions' stuff and so on
                 // #Cythisiax Edited - except gear that only needs more hours, that shows red with what it needs
@@ -652,6 +687,14 @@ public sealed class LoadoutSheet : BoxContainer
         }
     }
 
+    // #Cythisiax Added - a loadout for a worn spot with a name, description or tint the player can set
+    private bool CustomisableClothing(LoadoutPrototype proto)
+    {
+        return _layout.TryGetSlot(_selectedSlot, out var slotDef) && slotDef.EquipSlot != null
+            && _prototypes.TryIndex<F14LoadoutGearPrototype>(proto.ID, out var gear)
+            && (gear.CustomName || gear.CustomDescription || gear.CustomColorTint);
+    }
+
     // #Cythisiax Added - When a loadout fails only on hours played it can still be earned, so it's shown
     // locked with the reasons. Null when anything else blocks it, like the wrong faction or species.
     // #Cythisiax Edited - reads Wizden's job time requirement effect (JobRequirementLoadoutEffect) for the hours
@@ -660,7 +703,7 @@ public sealed class LoadoutSheet : BoxContainer
         var reasons = new List<string>();
         foreach (var effect in proto.Effects)
         {
-            if (effect.Validate(view, role, null, IoCManager.Instance!, out var why))
+            if (effect.Validate(view, role, _players.LocalSession, IoCManager.Instance!, out var why)) // #Cythisiax Fixed - check this player's hours
                 continue;
 
             if (effect is not JobRequirementLoadoutEffect || why == null)
@@ -1172,7 +1215,10 @@ public sealed class LoadoutSheet : BoxContainer
                 // kept throwing each other out. Melee weapons can go in the other weapon spot too.
                 var isGun = item.TryComp<GunComponent>(out _, _factory);
                 if (!isGun && _layout.WeaponSlot(big ? LoadoutKitWeapon.Secondary : LoadoutKitWeapon.Primary) is { } otherSlot)
+                {
                     _loadouts.Add((proto, otherSlot));
+                    _otherHand.Add((proto.ID, otherSlot));
+                }
             }
             else if (item.TryComp<ClothingComponent>(out var clothing, _factory))
             {

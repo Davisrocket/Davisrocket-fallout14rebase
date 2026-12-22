@@ -254,11 +254,7 @@ public sealed partial class MisfitsDiscordLinkManager
 
             if (args.NewStatus == SessionStatus.Connected)
             {
-                var discordId = await _db.GetPlayerDiscordIdAsync(args.Session.UserId);
-                // skip it if they already left while the database was answering
-                if (!string.IsNullOrWhiteSpace(discordId) && args.Session.Status != SessionStatus.Disconnected)
-                    _linked.Add(args.Session.UserId);
-
+                await LoadLink(args.Session);
                 Send(args.Session.UserId, IsLinked(args.Session.UserId));
                 return;
             }
@@ -268,6 +264,17 @@ public sealed partial class MisfitsDiscordLinkManager
                 && _cfg.GetCVar(CCVars.MisfitsDiscordLinkEnabled)
                 && !IsLinked(args.Session.UserId))
             {
+                // a player can get here before the load above has answered, so ask again before nagging
+                await LoadLink(args.Session);
+                if (args.Session.Status != SessionStatus.InGame)
+                    return;
+
+                if (IsLinked(args.Session.UserId))
+                {
+                    Send(args.Session.UserId, linked: true);
+                    return;
+                }
+
                 _chat.DispatchServerMessage(args.Session, Loc.GetString("discord-link-reminder-message", ("invite", InviteText())));
             }
         }
@@ -275,6 +282,14 @@ public sealed partial class MisfitsDiscordLinkManager
         {
             _sawmill.Error($"Failed to load Discord link for {args.Session.Name} ({args.Session.UserId}): {ex}");
         }
+    }
+
+    private async Task LoadLink(ICommonSession session)
+    {
+        var discordId = await _db.GetPlayerDiscordIdAsync(session.UserId);
+        // skip it if they already left while the database was answering
+        if (!string.IsNullOrWhiteSpace(discordId) && session.Status != SessionStatus.Disconnected)
+            _linked.Add(session.UserId);
     }
 
     private string InviteText()

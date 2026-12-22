@@ -368,6 +368,7 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
                 // back fully working next round. This also only walks the room instead of the whole game
                 var loaded = new List<EntityUid>();
                 CollectRoomEntities(grid, loaded, skipLiving: true);
+                RepairFloorLooks(grid); // #Cythisiax Fixed - purple and black floors
                 RestoreLiquids(loaded); // #Cythisiax Fixed - chems, drinks and food from saves showed up empty
                 ScrubLoaded(loaded); // #Cythisiax Added - wipe banned items older saves still have
                 foreach (var item in loaded)
@@ -566,6 +567,26 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
                 stack.Push(child);
             }
         }
+    }
+
+    // #Cythisiax Added - floors from the old server can ask for a look the tile no longer has (steel had 4, now 1),
+    // which draws as the purple and black missing picture
+    private void RepairFloorLooks(EntityUid grid)
+    {
+        if (!TryComp<MapGridComponent>(grid, out var gridComp))
+            return;
+
+        var broken = new List<(Vector2i, Tile)>();
+        var tiles = _maps.GetAllTilesEnumerator(grid, gridComp);
+        while (tiles.MoveNext(out var tileRef))
+        {
+            var tile = tileRef.Value.Tile;
+            var looks = _tiles[tile.TypeId].Variants;
+            if (looks > 0 && tile.Variant >= looks)
+                broken.Add((tileRef.Value.GridIndices, new Tile(tile.TypeId, tile.Flags, (byte) (tile.Variant % looks), tile.RotationMirroring)));
+        }
+
+        _maps.SetTiles(grid, gridComp, broken);
     }
 
     // #Cythisiax Added - only hooks up what is in the save, see RestoreSavedSolutions

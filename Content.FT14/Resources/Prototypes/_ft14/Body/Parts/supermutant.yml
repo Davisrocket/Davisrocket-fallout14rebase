@@ -1,6 +1,11 @@
 # Super Mutant body parts.
 # Update sprite paths once .dmi sprites are converted to .rsi.
 
+# #Cythisiax Fixed - they used the Human group, so hair from old characters showed up with no way to take it off
+- type: markingsGroup
+  id: SuperMutant
+  onlyGroupWhitelisted: true # nothing is whitelisted for super mutants, like the fork
+
 - type: entity
   id: MisfitsPartSuperMutant
   parent: OrganBaseOrganic
@@ -120,7 +125,7 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant
 - type: entity
   id: MisfitsHeadSuperMutant
   name: "super mutant head"
@@ -152,7 +157,7 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant
 - type: entity
   id: MisfitsLeftArmSuperMutant
   name: "left super mutant arm"
@@ -175,7 +180,7 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant
 - type: entity
   id: MisfitsRightArmSuperMutant
   name: "right super mutant arm"
@@ -198,7 +203,7 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant
 - type: entity
   id: MisfitsLeftHandSuperMutant
   name: "left super mutant hand"
@@ -217,7 +222,7 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant
 - type: entity
   id: MisfitsRightHandSuperMutant
   name: "right super mutant hand"
@@ -236,7 +241,7 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant
 - type: entity
   id: MisfitsLeftLegSuperMutant
   name: "left super mutant leg"
@@ -259,7 +264,7 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant
 - type: entity
   id: MisfitsRightLegSuperMutant
   name: "right super mutant leg"
@@ -282,7 +287,7 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant
 - type: entity
   id: MisfitsLeftFootSuperMutant
   name: "left super mutant foot"
@@ -301,7 +306,7 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant
 - type: entity
   id: MisfitsRightFootSuperMutant
   name: "right super mutant foot"
@@ -319,4 +324,4 @@
       sprite: _ft14/Mobs/Species/SuperMutant/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: Human
+      group: SuperMutant

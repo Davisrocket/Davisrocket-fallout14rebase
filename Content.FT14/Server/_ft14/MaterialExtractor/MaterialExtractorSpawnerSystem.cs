@@ -1,5 +1,6 @@
 // #Cythisiax Edited - ported onto Wizden: spawns on RoundStartingEvent (Wizden has no RoundStartedEvent), GameMapPrototype lives in Content.Shared.Maps,
 // prototype ids are ProtoId/EntProtoId fields, and the expedition entrance call is gone (N14ExpeditionEntranceSpawnerSystem runs on its own round-start handler)
+using Content.Server._ft14.WastelandMap;
 using Content.Server.GameTicking;
 using Content.Shared.GameTicking;
 using Content.Shared.GameTicking.Events;
@@ -20,7 +21,8 @@ public sealed partial class MaterialExtractorSpawnerSystem : EntitySystem
     // #Cythisiax Changed - Mohave Valley gets extractors and expedition entrances the same as Wendover
     private static readonly HashSet<string> WendoverGameMaps = ["Wendover", "Mohave"];
     private static readonly EntProtoId ExtractorPrototype = "N14SeismicMaterialExtractor";
-    private static readonly HashSet<EntProtoId> BoulderPrototypes = ["FloraRockSolid01", "FloraRockSolid02", "FloraRockSolid03"];
+    // #Cythisiax Fixed - migration.yml turns the numbered boulders on maps into FloraRockSolid, so the extractor never found one
+    private static readonly HashSet<EntProtoId> BoulderPrototypes = ["FloraRockSolid", "FloraRockSolid01", "FloraRockSolid02", "FloraRockSolid03"];
     private static readonly Vector2i[] AdjacentOffsets =
     [
         new(-1, -1), new(0, -1), new(1, -1), new(-1, 0),
@@ -29,8 +31,9 @@ public sealed partial class MaterialExtractorSpawnerSystem : EntitySystem
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private SharedMapSystem _map = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private WastelandMapSystem _tacticalMap = default!;
 
-    private readonly HashSet<MapId> _wendoverMaps = [];
+    private readonly Dictionary<MapId, string> _wendoverMaps = []; // #Cythisiax Edited - keeps the game map id for the tactical map edge check
     private ISawmill _log = default!;
 
     public override void Initialize()
@@ -45,7 +48,7 @@ public sealed partial class MaterialExtractorSpawnerSystem : EntitySystem
     private void OnPostGameMapLoad(PostGameMapLoad ev)
     {
         if (WendoverGameMaps.Contains(ev.GameMap.ID)) // #Cythisiax Changed - also Mohave Valley
-            _wendoverMaps.Add(ev.Map);
+            _wendoverMaps[ev.Map] = ev.GameMap.ID;
     }
 
     private void OnRoundRestart(RoundRestartCleanupEvent ev)
@@ -55,11 +58,11 @@ public sealed partial class MaterialExtractorSpawnerSystem : EntitySystem
 
     private void OnRoundStarting(RoundStartingEvent ev)
     {
-        foreach (var mapId in _wendoverMaps)
-            TrySpawnForMap(mapId);
+        foreach (var (mapId, gameMapId) in _wendoverMaps)
+            TrySpawnForMap(mapId, gameMapId);
     }
 
-    private void TrySpawnForMap(MapId mapId)
+    private void TrySpawnForMap(MapId mapId, string gameMapId)
     {
         if (!TryGetWendoverGrid(mapId, out var gridUid, out var grid))
         {
@@ -74,6 +77,10 @@ public sealed partial class MaterialExtractorSpawnerSystem : EntitySystem
         while (transforms.MoveNext(out var uid, out var xform, out var meta))
         {
             if (xform.GridUid != gridUid || meta.EntityPrototype is not { } proto || !BoulderPrototypes.Contains(proto.ID))
+                continue;
+
+            // #Cythisiax Fixed - boulders past the edge of the map picture put the extractor where no map shows it
+            if (!_tacticalMap.IsOnTacticalMap(gameMapId, _transform.GetWorldPosition(xform)))
                 continue;
 
             rockCandidates.Add(_map.CoordinatesToTile(gridUid, grid, xform.Coordinates));

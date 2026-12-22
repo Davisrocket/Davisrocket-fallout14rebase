@@ -1,3 +1,4 @@
+using Content.Server._ft14.WastelandMap;
 using Content.Server.GameTicking;
 using Content.Server.Maps;
 using Content.Shared.GameTicking;
@@ -44,8 +45,9 @@ public sealed partial class N14ExpeditionEntranceSpawnerSystem : EntitySystem
     [Dependency] private GameTicker _gameTicker = default!;
     [Dependency] private SharedMapSystem _map = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private WastelandMapSystem _tacticalMap = default!;
 
-    private readonly HashSet<MapId> _loadedGameMaps = [];
+    private readonly Dictionary<MapId, string> _loadedGameMaps = []; // #Cythisiax Edited - keeps the game map id for the tactical map edge check
     private readonly HashSet<MapId> _spawnedMaps = [];
     private bool _enabled;
     private ISawmill _log = default!;
@@ -61,7 +63,7 @@ public sealed partial class N14ExpeditionEntranceSpawnerSystem : EntitySystem
 
     private void OnPostGameMapLoad(PostGameMapLoad ev)
     {
-        _loadedGameMaps.Add(ev.Map);
+        _loadedGameMaps[ev.Map] = ev.GameMap.ID;
 
         // Some game maps finish loading after RoundStartingEvent. Handle both
         // event orders so every round map receives entrances exactly once.
@@ -71,7 +73,7 @@ public sealed partial class N14ExpeditionEntranceSpawnerSystem : EntitySystem
 
     private void OnRoundStarted(RoundStartingEvent ev)
     {
-        foreach (var mapId in _loadedGameMaps)
+        foreach (var mapId in _loadedGameMaps.Keys)
             EnsureEntrancesForMap(mapId);
     }
 
@@ -106,7 +108,7 @@ public sealed partial class N14ExpeditionEntranceSpawnerSystem : EntitySystem
             return false;
         }
 
-        var stumps = GetStumps(gridUid);
+        var stumps = GetStumps(gridUid, _loadedGameMaps.GetValueOrDefault(mapId));
         _random.Shuffle(stumps);
         // A landmark may anchor only one entrance. The cap keeps small maps from
         // reusing a stump solely to force the normal three-entrance target.
@@ -172,7 +174,7 @@ public sealed partial class N14ExpeditionEntranceSpawnerSystem : EntitySystem
         return placed > 0;
     }
 
-    private List<EntityUid> GetStumps(EntityUid gridUid)
+    private List<EntityUid> GetStumps(EntityUid gridUid, string? gameMapId)
     {
         var stumps = new List<EntityUid>();
         // #Cythisiax Fixed - the map is still paused this early and the plain query skips paused things, so nothing ever spawned
@@ -182,7 +184,11 @@ public sealed partial class N14ExpeditionEntranceSpawnerSystem : EntitySystem
             if (xform.GridUid != gridUid || MetaData(uid).EntityPrototype?.ID is not { } prototype)
                 continue;
 
-            if (StumpPrototypes.Contains(prototype))
+            if (!StumpPrototypes.Contains(prototype))
+                continue;
+
+            // #Cythisiax Fixed - stumps past the edge of the map picture put entrances where no map shows them
+            if (gameMapId == null || _tacticalMap.IsOnTacticalMap(gameMapId, _transform.GetWorldPosition(xform)))
                 stumps.Add(uid);
         }
         return stumps;

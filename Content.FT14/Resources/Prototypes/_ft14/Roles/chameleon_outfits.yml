@@ -97,6 +97,9 @@
   id: F14CaesarLegionFrumentariiChameleonOutfit
   job: CaesarLegionFrumentarii
 - type: chameleonOutfit
+  id: F14CaesarLegionHoundmasterChameleonOutfit
+  job: CaesarLegionHoundmaster
+- type: chameleonOutfit
   id: F14CaesarLegionLegateChameleonOutfit
   job: CaesarLegionLegate
 - type: chameleonOutfit

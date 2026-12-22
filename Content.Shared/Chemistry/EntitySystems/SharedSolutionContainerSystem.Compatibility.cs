@@ -16,6 +16,13 @@ public abstract partial class SharedSolutionContainerSystem
     [Obsolete("Uses obsolete SolutionContainerManagerComponent.")]
     private void OnSolutionContainerInit(Entity<SolutionContainerManagerComponent> container, ref MapInitEvent args)
     {
+        PortOldSolutions(container);
+    }
+
+    // #Cythisiax Added - split off from the event, items in player saves never get MapInit again and need this too
+    [Obsolete("Uses obsolete SolutionContainerManagerComponent.")]
+    private void PortOldSolutions(Entity<SolutionContainerManagerComponent> container)
+    {
         // Create the manager, this should also create a container, so we ensure it exists.
         EnsureComp<SolutionManagerComponent>(container, out var manager);
         var solutionContainer = ContainerSystem.EnsureContainer<Container>(container, manager.Container);
@@ -39,6 +46,9 @@ public abstract partial class SharedSolutionContainerSystem
             }
             else
             {
+                // #Cythisiax Fixed - old saves have no id on the solution entity, so two on one owner both came out as 'solution'
+                solution.Id = name;
+                Dirty(solutionUid, solution);
                 ContainerSystem.Insert(solutionUid, solutionContainer, force: true);
             }
 
@@ -48,7 +58,7 @@ public abstract partial class SharedSolutionContainerSystem
 
         if (container.Comp.Solutions == null)
         {
-            RemCompDeferred<SolutionManagerComponent>(container);
+            RemCompDeferred<SolutionContainerManagerComponent>(container); // #Cythisiax Fixed - it removed the new component instead, and every solution with it
             return;
         }
 
@@ -71,6 +81,6 @@ public abstract partial class SharedSolutionContainerSystem
 
         // Clear its data
         container.Comp.Solutions = null;
-        RemCompDeferred<SolutionManagerComponent>(container);
+        RemCompDeferred<SolutionContainerManagerComponent>(container); // #Cythisiax Fixed - it removed the new component instead, and every solution with it
     }
 }

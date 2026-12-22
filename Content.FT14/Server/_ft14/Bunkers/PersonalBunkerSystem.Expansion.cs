@@ -630,6 +630,7 @@ public sealed partial class PersonalBunkerSystem
 
                 var loaded = new List<EntityUid>();
                 CollectRoomEntities(floor.Grid, loaded, skipLiving: true);
+                RestoreLiquids(loaded); // #Cythisiax Fixed - chems, drinks and food from saves showed up empty
                 ScrubLoaded(loaded); // #Cythisiax Added - wipe banned items older saves still have
                 foreach (var item in loaded)
                     if (!TerminatingOrDeleted(item)) _displays.Decommission(item);

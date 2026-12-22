@@ -62,6 +62,7 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
     [Dependency] private ITileDefinitionManager _tiles = default!;
     [Dependency] private MapLoaderSystem _loader = default!;
     [Dependency] private Content.Server._ft14.Saves.OldSaveRepairSystem _oldSaves = default!; // #Cythisiax Added
+    [Dependency] private Content.Shared.Chemistry.EntitySystems.SharedSolutionContainerSystem _solutions = default!; // #Cythisiax Added
     [Dependency] private AtmosphereSystem _atmosphere = default!;
     [Dependency] private SharedContainerSystem _containers = default!;
     [Dependency] private UserInterfaceSystem _ui = default!;
@@ -367,6 +368,7 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
                 // back fully working next round. This also only walks the room instead of the whole game
                 var loaded = new List<EntityUid>();
                 CollectRoomEntities(grid, loaded, skipLiving: true);
+                RestoreLiquids(loaded); // #Cythisiax Fixed - chems, drinks and food from saves showed up empty
                 ScrubLoaded(loaded); // #Cythisiax Added - wipe banned items older saves still have
                 foreach (var item in loaded)
                     if (!TerminatingOrDeleted(item)) _displays.Decommission(item);
@@ -564,6 +566,13 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
                 stack.Push(child);
             }
         }
+    }
+
+    // #Cythisiax Added - only hooks up what is in the save, see RestoreSavedSolutions
+    private void RestoreLiquids(List<EntityUid> loaded)
+    {
+        foreach (var uid in loaded)
+            if (!TerminatingOrDeleted(uid)) _solutions.RestoreSavedSolutions(uid);
     }
 
     // #Cythisiax Added - for the bunker computer, true if this person owns the room the entity is in

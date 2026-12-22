@@ -45,7 +45,7 @@
         - id: NotekeeperCartridge
         - id: NewsReaderCartridge
 # pending-ref:         - id: CrimeAssistCartridge
-# pending-ref:         - id: NanoChatCartridge # DeltaV
+        - id: PipBoyMessengerCartridge
 
 - type: entity
   parent: BasePDA
@@ -91,7 +91,7 @@
         - id: NotekeeperCartridge
         - id: NewsReaderCartridge
 # pending-ref:         - id: CrimeAssistCartridge
-# pending-ref:         - id: NanoChatCartridge
+        - id: PipBoyMessengerCartridge
 
 - type: entity
   parent: BasePDA
@@ -137,4 +137,4 @@
         - id: NotekeeperCartridge
         - id: NewsReaderCartridge
 # pending-ref:         - id: CrimeAssistCartridge
-# pending-ref:         - id: NanoChatCartridge
+        - id: PipBoyMessengerCartridge

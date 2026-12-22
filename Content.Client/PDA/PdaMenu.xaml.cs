@@ -202,6 +202,9 @@ namespace Content.Client.PDA
 
         public void UpdateAvailablePrograms(List<(EntityUid, CartridgeComponent)> programs)
         {
+            if (!GatePipBoyPrograms(ref programs)) // #Cythisiax Added - Pip-Boys need an ID, and lock with its password
+                return;
+
             if (programs.Count == 0)
             {
                 ProgramList.RemoveAllChildren();

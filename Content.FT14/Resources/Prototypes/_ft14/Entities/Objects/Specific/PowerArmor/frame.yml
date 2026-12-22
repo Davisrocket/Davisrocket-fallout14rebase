@@ -76,6 +76,7 @@
   - type: Puller
     needsHands: false
   - type: Pullable
+  - type: Buckle # only to vertibird seats, see SharedVertibirdSystem.PowerArmor.cs
   - type: Physics
     bodyType: KinematicController
   - type: GravityAffected

@@ -3,6 +3,7 @@
 using System.Numerics;
 using Content.Server.Camera;
 using Content.Shared._ft14.PowerArmor;
+using Content.Shared._ft14.PowerArmor.Frame;
 using Content.Shared._ft14.Vertibird;
 using Content.Shared._ft14.ZLevels.Core.Components;
 using Content.Shared.Camera;
@@ -44,7 +45,7 @@ public sealed partial class VertibirdSystem
             return;
         }
 
-        if (!HasComp<PowerArmorWornComponent>(rider) || drop.DropActions.ContainsKey(rider))
+        if (!CanCombatDrop(rider) || drop.DropActions.ContainsKey(rider))
             return;
 
         EntityUid? action = null;
@@ -69,7 +70,7 @@ public sealed partial class VertibirdSystem
         }
 
         // The suit is what makes this survivable. Losing it mid-flight revokes the option.
-        if (!HasComp<PowerArmorWornComponent>(rider))
+        if (!CanCombatDrop(rider))
         {
             _popup.PopupEntity(Loc.GetString("vertibird-drop-needs-power-armor"), ent, rider);
             return;
@@ -87,8 +88,10 @@ public sealed partial class VertibirdSystem
 
         // The airborne unbuckle block exists to stop unarmoured passengers stepping out.
         // The suit is the exemption, so flag this one unbuckle as sanctioned.
-        _combatDropUnbuckling = rider;
-        var unbuckled = _buckle.TryUnbuckle(rider, user: null, popup: false);
+        // In a power armour frame it is the frame that sits in the seat and takes the drop, pilot inside
+        var seated = Seated(rider);
+        _combatDropUnbuckling = seated;
+        var unbuckled = _buckle.TryUnbuckle(seated, user: null, popup: false);
         _combatDropUnbuckling = null;
 
         // Still strapped in means something else refused the unbuckle; dropping a
@@ -103,11 +106,19 @@ public sealed partial class VertibirdSystem
         if (TryComp<CMUZLevelMapComponent>(Transform(ent).MapUid, out var currentLevel))
             dropOffset = belowMap.Comp.Depth - currentLevel.Depth;
 
-        if (!_zLevels.TryMove(rider, dropOffset, worldPosition: landingPosition))
+        if (!_zLevels.TryMove(seated, dropOffset, worldPosition: landingPosition))
             return;
 
         SendVertibirdEmote(ent.Owner, "vertibird-rp-combat-drop");
         DoImpact(ent, rider);
+    }
+
+    /// <summary>
+    /// Worn power armour or a power armour frame makes the drop survivable.
+    /// </summary>
+    private bool CanCombatDrop(EntityUid rider)
+    {
+        return HasComp<PowerArmorWornComponent>(rider) || HasComp<PowerArmorPilotComponent>(rider);
     }
 
     /// <summary>

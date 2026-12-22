@@ -22,16 +22,49 @@ public sealed class PipBoyHubUiMessageEvent : CartridgeMessageEvent
     /// <summary>Text content (group name, message text, password, etc.).</summary>
     public readonly string? Content;
 
+    /// <summary>Job title typed in the messenger's new and edit chat windows.</summary>
+    public readonly string? Job;
+
     public PipBoyHubUiMessageEvent(PipBoyHubMessageType type,
         uint? targetNumber = null,
         uint? groupId = null,
-        string? content = null)
+        string? content = null,
+        string? job = null)
     {
         Type = type;
         TargetNumber = targetNumber;
         GroupId = groupId;
         Content = content;
+        Job = job;
     }
+}
+
+/// <summary>
+/// The private half of the Pip-Boy screen. It is sent only to players who have the Pip-Boy open, never put in the
+/// PDA's UI state, because that state reaches every client nearby.
+/// </summary>
+[Serializable, NetSerializable]
+public sealed class PipBoyPrivateDataEvent : EntityEventArgs
+{
+    public NetEntity Loader;
+    public uint OwnNumber;
+    public List<PipBoyDirectMessage> Messages = new();
+    public Dictionary<uint, PipBoyChat> Chats = new();
+    public uint? CurrentChat;
+    public bool Muted;
+    /// <summary>The last thing the messenger tried did not reach anyone.</summary>
+    public bool SendFailed;
+    /// <summary>Set when the open chat's number now belongs to someone else.</summary>
+    public string? NewHolderName;
+}
+
+/// <summary>The number shown on the Pip-Boy's home screen, sent only to players who have the Pip-Boy open.</summary>
+[Serializable, NetSerializable]
+public sealed class PipBoyNumberEvent : EntityEventArgs
+{
+    public NetEntity Loader;
+    public NetEntity Card;
+    public uint Number;
 }
 
 [Serializable, NetSerializable]
@@ -98,4 +131,18 @@ public enum PipBoyHubMessageType : byte
     DeadDropCreate,
     /// <summary>Collect (read and remove) a nearby dead drop. Content = drop ID string.</summary>
     DeadDropCollect,
+
+    // ── Messenger ──
+    /// <summary>Start a chat with TargetNumber. Content = name, Job = job title.</summary>
+    ChatNew,
+    /// <summary>Open the chat with TargetNumber (null closes it).</summary>
+    ChatSelect,
+    /// <summary>Rename the chat with TargetNumber. Content = name, Job = job title.</summary>
+    ChatEdit,
+    /// <summary>Delete the chat with TargetNumber from this Pip-Boy.</summary>
+    ChatDelete,
+    /// <summary>Mute or unmute message pop-ups.</summary>
+    ChatMute,
+    /// <summary>Send Content to the chat with TargetNumber.</summary>
+    ChatSend,
 }

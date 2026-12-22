@@ -26,6 +26,28 @@
 #       state: pda
 #   - type: PipBoyHubCartridge
 
+# ── Messenger: the old NanoChat app, on the Pip-Boy network ──
+- type: entity
+  parent: BasePDACartridge
+  id: PipBoyMessengerCartridge
+  name: Pip-Boy messenger cartridge
+  description: Lets you message other people!
+  components:
+  - type: Sprite
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: Icon
+    sprite: _ft14/Objects/Devices/cartridge.rsi
+    state: cart-chat
+  - type: UIFragment
+    ui: !type:PipBoyMessengerUi
+  - type: Cartridge
+    programName: pipboy-messenger-program-name
+    icon:
+      sprite: _ft14/Objects/Misc/pipboy.rsi
+      state: pda
+  - type: PipBoyHubCartridge
+
 # ── Contacts: contact management, SOS beacon, quick messaging, notes ──
 - type: entity
   parent: BasePDACartridge # #Cythisiax Edited - was BaseItem, Wizden cartridges share this base

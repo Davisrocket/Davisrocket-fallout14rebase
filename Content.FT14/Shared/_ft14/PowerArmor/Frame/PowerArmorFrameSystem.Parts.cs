@@ -1,4 +1,6 @@
 // #Cythisiax Added - Power armour frame part fitting, removal, breakage and examine.
+using Content.Shared._ft14.Vertibird;
+using Content.Shared.Buckle.Components;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.DoAfter;
@@ -8,6 +10,7 @@ using Content.Shared.Ghost.Components;
 using Content.Shared.Interaction;
 using Content.Shared.Popups;
 using Content.Shared.Repairable;
+using Content.Shared.Vehicle.Components;
 using Content.Shared.Verbs;
 using Robust.Shared.Containers;
 
@@ -116,12 +119,32 @@ public sealed partial class PowerArmorFrameSystem
 
     private void OnPartRemoveAttempt(Entity<PowerArmorFrameComponent> ent, ref ContainerIsRemovingAttemptEvent args)
     {
-        if (!TryGetSlot(args.Container.ID, out _) || TerminatingOrDeleted(ent.Owner))
+        if (TerminatingOrDeleted(ent.Owner))
+            return;
+
+        // #Cythisiax Added - no climbing out while the frame is strapped into a vertibird seat
+        if (IsPilotHeldInSeat(ent.Owner, args.Container.ID))
+        {
+            args.Cancel();
+            _popup.PopupClient(Loc.GetString("vertibird-frame-unstrap-first"), ent.Owner, args.EntityUid);
+            return;
+        }
+
+        if (!TryGetSlot(args.Container.ID, out _))
             return;
 
         // No pulling pieces off a suit someone is wearing, except the pilot taking off their own helmet.
         if (_vehicle.HasOperator(ent.Owner) && _helmetComingOff != args.EntityUid)
             args.Cancel();
+    }
+
+    private bool IsPilotHeldInSeat(EntityUid frame, string containerId)
+    {
+        return !_timing.ApplyingState &&
+               TryComp<ContainerVehicleComponent>(frame, out var vehicle) &&
+               vehicle.ContainerId == containerId &&
+               TryComp<BuckleComponent>(frame, out var buckle) &&
+               HasComp<VertibirdComponent>(buckle.BuckledTo);
     }
 
     /// <summary>

@@ -1,0 +1,21 @@
+<!-- The messenger's new chat and edit contact window. -->
+<DefaultWindow xmlns="https://spacestation14.io"
+               xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+               x:Class="Content.Client._ft14.PipBoy.PipBoyChatPopup"
+               MinSize="300 200">
+    <BoxContainer Orientation="Vertical" Margin="4">
+        <Label Text="{Loc pipboy-messenger-number-label}" StyleClasses="LabelHeading" />
+        <LineEdit Name="NumberInput" PlaceHolder="{Loc pipboy-messenger-number-placeholder}" Margin="0 0 0 4" />
+        <Label Text="{Loc pipboy-messenger-name-label}" StyleClasses="LabelHeading" />
+        <LineEdit Name="NameInput" PlaceHolder="{Loc pipboy-messenger-name-placeholder}" Margin="0 0 0 4" />
+        <Label Text="{Loc pipboy-messenger-job-label}" StyleClasses="LabelHeading" />
+        <LineEdit Name="JobInput" PlaceHolder="{Loc pipboy-messenger-job-placeholder}" />
+        <BoxContainer Orientation="Horizontal" HorizontalAlignment="Right" Margin="0 8 0 0">
+            <Button Name="CancelButton"
+                    Text="{Loc pipboy-messenger-cancel}"
+                    StyleClasses="OpenRight"
+                    MinWidth="80" />
+            <Button Name="ConfirmButton" StyleClasses="OpenLeft" MinWidth="80" />
+        </BoxContainer>
+    </BoxContainer>
+</DefaultWindow>

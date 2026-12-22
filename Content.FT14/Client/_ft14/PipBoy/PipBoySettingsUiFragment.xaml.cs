@@ -13,28 +13,17 @@ public sealed partial class PipBoySettingsUiFragment : BoxContainer
 {
     public event Action<PipBoyHubMessageType, uint?, uint?, string?>? OnSendMessage;
 
+    private bool _unlockAttempted;
+
     public PipBoySettingsUiFragment()
     {
         RobustXamlLoader.Load(this);
         SetupStatusDropdown();
+        StatusDropdown.OnItemSelected += args => StatusDropdown.SelectId(args.Id);
 
         // Lock screen
-        UnlockButton.OnPressed += _ =>
-        {
-            if (!string.IsNullOrEmpty(PasswordInput.Text))
-            {
-                OnSendMessage?.Invoke(PipBoyHubMessageType.PasswordUnlock, null, null, PasswordInput.Text);
-                PasswordInput.Text = string.Empty;
-            }
-        };
-        PasswordInput.OnTextEntered += _ =>
-        {
-            if (!string.IsNullOrEmpty(PasswordInput.Text))
-            {
-                OnSendMessage?.Invoke(PipBoyHubMessageType.PasswordUnlock, null, null, PasswordInput.Text);
-                PasswordInput.Text = string.Empty;
-            }
-        };
+        UnlockButton.OnPressed += _ => TryUnlock();
+        PasswordInput.OnTextEntered += _ => TryUnlock();
 
         // Visibility
         VisibilityToggleBtn.OnPressed += _ =>
@@ -62,6 +51,17 @@ public sealed partial class PipBoySettingsUiFragment : BoxContainer
             OnSendMessage?.Invoke(PipBoyHubMessageType.Lock, null, null, null);
     }
 
+    private void TryUnlock()
+    {
+        if (string.IsNullOrWhiteSpace(PasswordInput.Text))
+            return;
+
+        _unlockAttempted = true;
+        LockErrorLabel.Visible = false;
+        OnSendMessage?.Invoke(PipBoyHubMessageType.PasswordUnlock, null, null, PasswordInput.Text);
+        PasswordInput.Text = string.Empty;
+    }
+
     private void SetupStatusDropdown()
     {
         StatusDropdown.AddItem(Loc.GetString("pipboy-hub-status-available"), (int) PipBoyPresenceStatus.Available);
@@ -80,9 +80,13 @@ public sealed partial class PipBoySettingsUiFragment : BoxContainer
 
         if (showLock)
         {
-            LockErrorLabel.Visible = false;
+            // Still locked after a try means the password was wrong
+            LockErrorLabel.Text = Loc.GetString("pipboy-hub-wrong-password");
+            LockErrorLabel.Visible = _unlockAttempted;
             return;
         }
+
+        _unlockAttempted = false;
 
         VisibilityToggleBtn.Text = state.IsVisible
             ? Loc.GetString("pipboy-hub-visible")

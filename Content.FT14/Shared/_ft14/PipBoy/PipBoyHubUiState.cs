@@ -1,5 +1,5 @@
 // #Misfits Add - PipBoy Hub cartridge UI state sent from server to client.
-// #Cythisiax Edited - promoted from F14Pending; Messages added (NanoChat replacement).
+// #Cythisiax Edited - promoted from F14Pending. Direct messages travel in PipBoyPrivateDataEvent, not in this state.
 using Robust.Shared.Serialization;
 
 namespace Content.Shared._ft14.PipBoy;
@@ -48,9 +48,6 @@ public sealed class PipBoyHubUiState : BoundUserInterfaceState
     // Radio relay
     public readonly bool HasRadioConnection;
 
-    // #Cythisiax Added - direct messages (was read through the NanoChat cartridge, which is not ported)
-    public readonly List<PipBoyDirectMessage> Messages;
-
     public PipBoyHubUiState(
         uint ownNumber,
         bool hasPassword,
@@ -68,8 +65,7 @@ public sealed class PipBoyHubUiState : BoundUserInterfaceState
         PipBoyPresenceStatus presenceStatus,
         string? statusMessage,
         List<PipBoyDeadDrop> nearbyDeadDrops,
-        bool hasRadioConnection,
-        List<PipBoyDirectMessage> messages) // #Cythisiax Added - direct message log
+        bool hasRadioConnection)
     {
         OwnNumber = ownNumber;
         HasPassword = hasPassword;
@@ -88,6 +84,5 @@ public sealed class PipBoyHubUiState : BoundUserInterfaceState
         StatusMessage = statusMessage;
         NearbyDeadDrops = nearbyDeadDrops;
         HasRadioConnection = hasRadioConnection;
-        Messages = messages;
     }
 }

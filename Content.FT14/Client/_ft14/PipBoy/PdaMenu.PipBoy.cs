@@ -2,7 +2,9 @@
 // readout on the home screen, green text-only program list. Only entities tagged as Pip-Boys get it.
 using System.Linq;
 using System.Numerics;
+using Content.Client._ft14.PipBoy;
 using Content.Client.Message;
+using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.Dataset;
@@ -27,6 +29,8 @@ namespace Content.Client.PDA
         private bool _pipBoy;
         private EntityUid _pipBoyUid;
         private string _pipBoyTip = string.Empty;
+        private RichTextLabel? _pipBoyNumber;
+        private uint? _pipBoyShownNumber;
         private RichTextLabel? _pipBoyHealth;
         private RichTextLabel? _pipBoyConditions;
 
@@ -50,6 +54,9 @@ namespace Content.Client.PDA
             {
                 _pipBoyHealth = new RichTextLabel { Margin = new Thickness(0, 10, 0, 0) };
                 _pipBoyConditions = new RichTextLabel { Margin = new Thickness(0, 2, 0, 0) };
+                _pipBoyNumber = new RichTextLabel();
+                _pipBoyNumber.SetMarkup(Loc.GetString("comp-pda-ui-pipboy-number-none"));
+                home.AddChild(_pipBoyNumber);
                 home.AddChild(_pipBoyHealth);
                 home.AddChild(_pipBoyConditions);
             }
@@ -60,6 +67,8 @@ namespace Content.Client.PDA
             if (!_pipBoy)
                 return;
 
+            // There are no stations here, the old Pip-Boy always named the town
+            _stationName = Loc.GetString("f14-pipboy-location-name");
             StationNameLabel.SetMarkup(Loc.GetString("f14-pipboy-location", ("station", _stationName)));
             StationAlertLevelLabel.SetMarkup(Loc.GetString("f14-pipboy-weather",
                 ("color", state.PdaOwnerInfo.StationAlertColor),
@@ -70,8 +79,33 @@ namespace Content.Client.PDA
             UpdatePipBoyHealth();
         }
 
+        private void UpdatePipBoyNumber()
+        {
+            if (_pipBoyNumber == null)
+                return;
+
+            var entMan = IoCManager.Resolve<IEntityManager>();
+            uint? number = null;
+            if (entMan.System<ItemSlotsSystem>().GetItemOrNull(_pipBoyUid, PdaComponent.PdaIdSlotId) is { } card &&
+                entMan.System<PipBoyNetworkSystem>().Numbers.TryGetValue(entMan.GetNetEntity(_pipBoyUid), out var known) &&
+                known.Card == entMan.GetNetEntity(card))
+            {
+                number = known.Number;
+            }
+
+            if (number == _pipBoyShownNumber)
+                return;
+
+            _pipBoyShownNumber = number;
+            _pipBoyNumber.SetMarkup(number is { } shown
+                ? Loc.GetString("comp-pda-ui-pipboy-number", ("number", $"{shown:D4}"))
+                : Loc.GetString("comp-pda-ui-pipboy-number-none"));
+        }
+
+        // Called every frame from PdaMenu.Draw, so the number is kept current here too
         private void UpdatePipBoyBattery()
         {
+            UpdatePipBoyNumber();
             var elapsed = _gameTiming.CurTime.Subtract(_gameTicker.RoundStartTimeSpan);
             var left = TimeSpan.FromHours(Math.Max(0, PipBoyBatteryHours - elapsed.TotalHours));
             StationTimeLabel.SetMarkup(Loc.GetString("f14-pipboy-battery",

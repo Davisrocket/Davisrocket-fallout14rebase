@@ -18,6 +18,9 @@ public sealed partial class PipBoyContactsUiFragment : BoxContainer
     private uint? _selectedContact;
     private uint? _selectedNoteContact;
 
+    /// <summary>The Pip-Boy this screen belongs to.</summary>
+    public NetEntity Loader;
+
     public PipBoyContactsUiFragment()
     {
         RobustXamlLoader.Load(this);
@@ -75,14 +78,28 @@ public sealed partial class PipBoyContactsUiFragment : BoxContainer
 
         UpdateSosAlerts(state);
         UpdateContacts(state);
-        UpdateMessages(state); // #Cythisiax Added
     }
 
-    // #Cythisiax Added - the direct message log. NanoChat is not ported, so received messages are read here.
+    protected override void EnteredTree()
+    {
+        base.EnteredTree();
+        IoCManager.Resolve<IEntityManager>().System<PipBoyNetworkSystem>().PrivateData += UpdateMessages;
+    }
+
+    protected override void ExitedTree()
+    {
+        base.ExitedTree();
+        IoCManager.Resolve<IEntityManager>().System<PipBoyNetworkSystem>().PrivateData -= UpdateMessages;
+    }
+
+    // #Cythisiax Added - the direct message log, the same one the messenger program shows.
     private const int MaxShownMessages = 30;
 
-    private void UpdateMessages(PipBoyHubUiState state)
+    private void UpdateMessages(PipBoyPrivateDataEvent state)
     {
+        if (state.Loader != Loader)
+            return;
+
         MessagesList.RemoveAllChildren();
         MessagesPanel.Visible = state.Messages.Count > 0;
 
@@ -90,13 +107,10 @@ public sealed partial class PipBoyContactsUiFragment : BoxContainer
         for (var i = start; i < state.Messages.Count; i++)
         {
             var message = state.Messages[i];
-            MessagesList.AddChild(new Label
-            {
-                Text = Loc.GetString(message.Outgoing ? "pipboy-hub-message-entry-out" : "pipboy-hub-message-entry-in",
-                    ("name", message.PeerName), ("number", $"{message.PeerNumber:D4}"), ("text", message.Content)),
-                ToolTip = message.Content,
-                ClipText = true,
-            });
+            var line = new RichTextLabel { HorizontalExpand = true };
+            line.SetMessage(Loc.GetString(message.Outgoing ? "pipboy-hub-message-entry-out" : "pipboy-hub-message-entry-in",
+                ("name", message.PeerName), ("number", $"{message.PeerNumber:D4}"), ("text", message.Content)));
+            MessagesList.AddChild(line);
         }
 
         // Scroll to the newest message
@@ -123,6 +137,19 @@ public sealed partial class PipBoyContactsUiFragment : BoxContainer
     private void UpdateContacts(PipBoyHubUiState state)
     {
         ContactList.RemoveAllChildren();
+
+        // Contact locations. Done first, so the panel also empties when the last contact goes.
+        var hasLocs = state.ContactLocations.Count > 0;
+        ContactLocationsPanel.Visible = hasLocs;
+        ContactLocationsList.RemoveAllChildren();
+        foreach (var loc in state.ContactLocations)
+        {
+            ContactLocationsList.AddChild(new Label
+            {
+                Text = $"{loc.Name} #{loc.Number:D4}: ({loc.X:F0}, {loc.Y:F0})",
+                StyleClasses = { "LabelSubText" },
+            });
+        }
 
         var hasContacts = state.Contacts.Count > 0;
         NoContactsLabel.Visible = !hasContacts;
@@ -231,19 +258,6 @@ public sealed partial class PipBoyContactsUiFragment : BoxContainer
             }
 
             ContactList.AddChild(row);
-        }
-
-        // Contact locations
-        var hasLocs = state.ContactLocations.Count > 0;
-        ContactLocationsPanel.Visible = hasLocs;
-        ContactLocationsList.RemoveAllChildren();
-        foreach (var loc in state.ContactLocations)
-        {
-            ContactLocationsList.AddChild(new Label
-            {
-                Text = $"{loc.Name} #{loc.Number:D4}: ({loc.X:F0}, {loc.Y:F0})",
-                StyleClasses = { "LabelSubText" },
-            });
         }
     }
 }

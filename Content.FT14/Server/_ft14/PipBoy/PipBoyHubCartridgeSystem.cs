@@ -1,13 +1,17 @@
 // #Misfits Add - PipBoy Hub Cartridge System.
 // Handles all UI messages for the PipBoy Hub cartridge (contacts, groups, directory, password,
 // SOS beacon, waypoints, dead drops, encrypted channels, status, radio relay).
-// #Cythisiax Edited - ported onto Wizden's shared CartridgeLoaderSystem. NanoChat is not ported, so messages go through
-// PipBoyNetworkSystem.SendDirectMessage, the PDA is found through the ID card's container (PipBoyNetworkSystem.TryGetPipBoy),
+// #Cythisiax Edited - ported onto Wizden's shared CartridgeLoaderSystem. Every direct message goes through
+// PipBoyNetworkSystem.SendDirectMessage (the messenger, contacts, directory and bunker computers share one log),
+// the PDA is found through the ID card's container (PipBoyNetworkSystem.TryGetPipBoy),
 // and pop-ups use CartridgeLoaderSystem.SendNotification (Wizden PdaSystem rings the PDA and prints the chat line).
+using Content.Server.Administration.Logs;
 using Content.Shared._ft14.PipBoy;
 using Content.Shared.CartridgeLoader;
+using Content.Shared.Database;
 using Content.Shared.PDA;
 using Robust.Shared.Timing;
+using Robust.Shared.Utility;
 
 namespace Content.Server._ft14.PipBoy;
 
@@ -17,9 +21,11 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
     [Dependency] private PipBoyNetworkSystem _network = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private SharedUserInterfaceSystem _ui = default!;
+    [Dependency] private IAdminLogManager _adminLogger = default!;
 
     private const int MaxNameLength = 42;
-    private const int MaxPasswordLength = 32;
+    private const uint MaxCustomGroupId = 999_999;
     private const int MaxNoteLength = 256;
     private const int MaxStatusLength = 64;
     private const int MaxWaypointLabelLength = 32;
@@ -38,7 +44,6 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
     private static readonly List<PipBoyDirectoryEntry> EmptyDirectory = new();
     private static readonly List<PipBoySosAlert> EmptySosAlerts = new();
     private static readonly List<PipBoyDeadDrop> EmptyDeadDrops = new();
-    private static readonly List<PipBoyDirectMessage> EmptyMessages = new(); // #Cythisiax Added
 
     public override void Initialize()
     {
@@ -46,6 +51,45 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
 
         SubscribeLocalEvent<PipBoyHubCartridgeComponent, CartridgeUiReadyEvent>(OnUiReady);
         SubscribeLocalEvent<PipBoyHubCartridgeComponent, CartridgeMessageEvent>(OnMessage);
+        SubscribeLocalEvent<CartridgeLoaderComponent, BoundUIOpenedEvent>(OnLoaderOpened);
+        SubscribeLocalEvent<PipBoyDirectMessageSentEvent>(OnDirectMessage);
+    }
+
+    private void OnLoaderOpened(Entity<CartridgeLoaderComponent> ent, ref BoundUIOpenedEvent args)
+    {
+        if (ent.Comp.UiKey.Equals(args.UiKey))
+            SendNumber(ent.Owner, args.Actor);
+    }
+
+    // The home screen's number. Sent to the viewer alone so a hidden Pip-Boy's number stays hidden.
+    private void SendNumber(EntityUid loader, EntityUid actor)
+    {
+        if (!TryComp<PdaComponent>(loader, out var pda) ||
+            pda.ContainedId is not { } card ||
+            _network.GetNumber(card) is not { } number)
+            return;
+
+        RaiseNetworkEvent(new PipBoyNumberEvent
+        {
+            Loader = GetNetEntity(loader),
+            Card = GetNetEntity(card),
+            Number = number,
+        }, actor);
+    }
+
+    private void SetCard(Entity<PipBoyHubCartridgeComponent> ent, EntityUid? card, Entity<CartridgeLoaderComponent> loader)
+    {
+        if (ent.Comp.Card == card)
+            return;
+
+        ent.Comp.Card = card;
+        ent.Comp.CurrentChat = null;
+        ent.Comp.SendFailed = false;
+
+        foreach (var actor in _ui.GetActors(loader.Owner, loader.Comp.UiKey))
+        {
+            SendNumber(loader.Owner, actor);
+        }
     }
 
     // Misfits Fix: card-reference sync only needs to run at low frequency;
@@ -70,14 +114,15 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
             if (cartridge.LoaderUid == null)
                 continue;
 
-            if (!TryComp<PdaComponent>(cartridge.LoaderUid, out var pda))
+            if (!TryComp<PdaComponent>(cartridge.LoaderUid, out var pda) ||
+                !TryComp<CartridgeLoaderComponent>(cartridge.LoaderUid, out var loader))
                 continue;
 
             var newCard = pda.ContainedId;
             if (newCard == hub.Card)
                 continue;
 
-            hub.Card = newCard;
+            SetCard((uid, hub), newCard, (cartridge.LoaderUid.Value, loader));
             UpdateUI((uid, hub), cartridge.LoaderUid.Value);
         }
     }
@@ -111,12 +156,13 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
 
         // #Cythisiax Edited - the number lives on PipBoyNetworkComponent now (was NanoChatCardComponent.Number)
         var ownNumber = _network.EnsureNumber(cardUid, netComp);
+        ent.Comp.SendFailed = false;
 
         switch (msg.Type)
         {
             // ── Contacts ──
             case PipBoyHubMessageType.ContactAdd:
-                HandleContactAdd(ownNumber, msg);
+                HandleContactAdd(cardUid, ownNumber, msg);
                 break;
             case PipBoyHubMessageType.ContactAccept:
                 HandleContactAccept(ownNumber, msg);
@@ -145,16 +191,16 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
                 HandleGroupToggleMapTracking(cardUid, netComp, msg);
                 break;
             case PipBoyHubMessageType.GroupSendMessage:
-                HandleGroupSendMessage(ownNumber, cardUid, msg, GetEntity(args.LoaderUid));
+                HandleGroupSendMessage(ownNumber, cardUid, msg);
                 break;
             case PipBoyHubMessageType.GroupSelect:
-                HandleGroupSelect(ent, msg);
+                HandleGroupSelect(ent, ownNumber, msg);
                 break;
             case PipBoyHubMessageType.GroupAddWaypoint:
                 HandleGroupAddWaypoint(cardUid, ownNumber, msg);
                 break;
             case PipBoyHubMessageType.GroupRemoveWaypoint:
-                HandleGroupRemoveWaypoint(msg);
+                HandleGroupRemoveWaypoint(ownNumber, msg);
                 break;
             case PipBoyHubMessageType.GroupSetPassword:
                 HandleGroupSetPassword(ownNumber, msg);
@@ -194,12 +240,32 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
                 HandleDeadDropCreate(cardUid, ownNumber, msg);
                 break;
             case PipBoyHubMessageType.DeadDropCollect:
-                HandleDeadDropCollect(ownNumber, msg);
+                HandleDeadDropCollect(cardUid, ownNumber, msg);
                 break;
 
             // ── Contact Notes ──
             case PipBoyHubMessageType.ContactSetNote:
                 HandleContactSetNote(ownNumber, msg);
+                break;
+
+            // ── Messenger ──
+            case PipBoyHubMessageType.ChatNew:
+                HandleChatNew(ent, netComp, ownNumber, msg);
+                break;
+            case PipBoyHubMessageType.ChatSelect:
+                HandleChatSelect(ent, netComp, msg);
+                break;
+            case PipBoyHubMessageType.ChatEdit:
+                HandleChatEdit(netComp, msg);
+                break;
+            case PipBoyHubMessageType.ChatDelete:
+                HandleChatDelete(ent, netComp, ownNumber, msg);
+                break;
+            case PipBoyHubMessageType.ChatMute:
+                netComp.MessagesMuted = !netComp.MessagesMuted;
+                break;
+            case PipBoyHubMessageType.ChatSend:
+                HandleChatSend(ent, cardUid, netComp, ownNumber, msg);
                 break;
         }
 
@@ -208,9 +274,9 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
 
     #region Handlers
 
-    private void HandleContactAdd(uint ownNumber, PipBoyHubUiMessageEvent msg)
+    private void HandleContactAdd(EntityUid cardUid, uint ownNumber, PipBoyHubUiMessageEvent msg)
     {
-        if (msg.TargetNumber == null)
+        if (msg.TargetNumber == null || !_network.TryCooldown(cardUid, PipBoyCooldown.ContactRequest))
             return;
 
         if (!_network.SendContactRequest(ownNumber, msg.TargetNumber.Value))
@@ -226,6 +292,8 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
                 Loc.GetString("pipboy-notif-contact-request-title"),
                 Loc.GetString("pipboy-notif-contact-request-body", ("sender", senderInfo.Name)));
         }
+
+        RefreshCardUi(msg.TargetNumber.Value);
     }
 
     private void HandleContactAccept(uint ownNumber, PipBoyHubUiMessageEvent msg)
@@ -233,7 +301,8 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
         if (msg.TargetNumber == null)
             return;
 
-        _network.AcceptContactRequest(ownNumber, msg.TargetNumber.Value);
+        if (_network.AcceptContactRequest(ownNumber, msg.TargetNumber.Value))
+            RefreshCardUi(msg.TargetNumber.Value);
     }
 
     private void HandleContactReject(uint ownNumber, PipBoyHubUiMessageEvent msg)
@@ -242,6 +311,7 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
             return;
 
         _network.RemoveContact(ownNumber, msg.TargetNumber.Value);
+        RefreshCardUi(msg.TargetNumber.Value);
     }
 
     private void HandleContactToggleLocation(uint ownNumber, PipBoyHubUiMessageEvent msg)
@@ -250,31 +320,145 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
             return;
 
         _network.ToggleLocationSharing(ownNumber, msg.TargetNumber.Value);
+        RefreshCardUi(msg.TargetNumber.Value);
     }
 
-    /// <summary>Send a quick message to a contact.</summary>
-    // #Cythisiax Edited - was stored through NanoChat, now through PipBoyNetworkSystem.SendDirectMessage
+    /// <summary>Send a direct message. Pop-ups and screen refreshes happen in OnDirectMessage.</summary>
     private void HandleContactSendMessage(EntityUid cardUid, uint ownNumber, PipBoyHubUiMessageEvent msg)
     {
-        if (msg.TargetNumber == null || string.IsNullOrWhiteSpace(msg.Content) || ownNumber == 0)
+        if (msg.TargetNumber == null || ownNumber == 0 ||
+            Cut(msg.Content, PipBoyDirectMessage.MaxContentLength) is not { } content ||
+            !_network.TryCooldown(cardUid, PipBoyCooldown.Message))
             return;
 
-        var content = msg.Content.Trim();
-        if (content.Length > PipBoyDirectMessage.MaxContentLength)
-            content = content[..PipBoyDirectMessage.MaxContentLength];
+        _network.SendDirectMessage(ownNumber, msg.TargetNumber.Value, content, msg.Actor);
+    }
 
-        if (!_network.SendDirectMessage(ownNumber, msg.TargetNumber.Value, content))
-            return;
-
-        // #Misfits Add - Notify recipient of incoming message
-        var targetCard = _network.FindCardByNumber(msg.TargetNumber.Value);
-        if (targetCard != null)
+    // Runs for every direct message, whichever program or bunker computer sent it.
+    private void OnDirectMessage(ref PipBoyDirectMessageSentEvent args)
+    {
+        if (TryComp<PipBoyNetworkComponent>(args.TargetCard, out var net))
         {
-            var senderInfo = _network.GetCardDisplayInfo(cardUid);
-            NotifyCardHolder(targetCard.Value,
-                Loc.GetString("pipboy-notif-message-title", ("sender", senderInfo.Name)),
-                Truncate(content, NotificationMaxLength));
+            if (!net.IsLocked && IsViewingChat(args.TargetCard, args.SenderNumber))
+            {
+                _network.MarkChatRead(net, args.SenderNumber);
+            }
+            else if (!net.MessagesMuted)
+            {
+                NotifyCardHolder(args.TargetCard,
+                    Loc.GetString("pipboy-notif-message-title", ("sender", FormattedMessage.EscapeText(args.SenderName))),
+                    Truncate(args.Content, NotificationMaxLength));
+            }
         }
+
+        RefreshCardUi(args.SenderNumber);
+        RefreshCardUi(args.TargetNumber);
+    }
+
+    private bool IsViewingChat(EntityUid card, uint peer)
+    {
+        return _network.TryGetPipBoy(card, out var pda) &&
+               TryComp<CartridgeLoaderComponent>(pda, out var loader) &&
+               TryComp<PipBoyHubCartridgeComponent>(loader.ActiveProgram, out var hub) &&
+               hub.Card == card &&
+               hub.CurrentChat == peer &&
+               _ui.IsUiOpen(pda, loader.UiKey);
+    }
+
+    /// <summary>Redraws the Pip-Boy holding this number, after someone else changed something it shows.</summary>
+    public void RefreshCardUi(uint number)
+    {
+        if (_network.FindCardByNumber(number) is not { } card ||
+            !_network.TryGetPipBoy(card, out var pda) ||
+            !TryComp<CartridgeLoaderComponent>(pda, out var loader) ||
+            loader.ActiveProgram is not { } program ||
+            !TryComp<PipBoyHubCartridgeComponent>(program, out var hub))
+            return;
+
+        UpdateUI((program, hub), pda);
+    }
+
+    private void RefreshGroupUi(uint groupId)
+    {
+        if (_network.GetGroup(groupId) is not { } group)
+            return;
+
+        foreach (var member in group.Members)
+        {
+            RefreshCardUi(member);
+        }
+    }
+
+    private void HandleChatNew(Entity<PipBoyHubCartridgeComponent> ent, PipBoyNetworkComponent netComp, uint ownNumber, PipBoyHubUiMessageEvent msg)
+    {
+        if (msg.TargetNumber is not { } number || number == ownNumber ||
+            Cut(msg.Content, PipBoyChat.MaxNameLength) is not { } name)
+            return;
+
+        if (_network.FindCardByNumber(number) == null)
+        {
+            ent.Comp.SendFailed = true;
+            return;
+        }
+
+        if (!_network.HasChat(netComp, number) && _network.GetChats(netComp).Count >= PipBoyChat.MaxChats)
+            return;
+
+        var chat = netComp.Chats.GetValueOrDefault(number);
+        chat.Name = name;
+        chat.JobTitle = Cut(msg.Job, PipBoyChat.MaxJobLength);
+        netComp.Chats[number] = chat;
+        ent.Comp.CurrentChat = number;
+    }
+
+    private void HandleChatSelect(Entity<PipBoyHubCartridgeComponent> ent, PipBoyNetworkComponent netComp, PipBoyHubUiMessageEvent msg)
+    {
+        ent.Comp.CurrentChat = null;
+        if (msg.TargetNumber is not { } number || !_network.HasChat(netComp, number))
+            return;
+
+        ent.Comp.CurrentChat = number;
+        _network.MarkChatRead(netComp, number);
+    }
+
+    private void HandleChatEdit(PipBoyNetworkComponent netComp, PipBoyHubUiMessageEvent msg)
+    {
+        if (msg.TargetNumber is not { } number || !_network.HasChat(netComp, number) ||
+            Cut(msg.Content, PipBoyChat.MaxNameLength) is not { } name)
+            return;
+
+        var chat = netComp.Chats.GetValueOrDefault(number);
+        chat.Name = name;
+        chat.JobTitle = Cut(msg.Job, PipBoyChat.MaxJobLength);
+        netComp.Chats[number] = chat;
+        _network.TrimChats(netComp, number);
+    }
+
+    private void HandleChatDelete(Entity<PipBoyHubCartridgeComponent> ent, PipBoyNetworkComponent netComp, uint ownNumber, PipBoyHubUiMessageEvent msg)
+    {
+        if (msg.TargetNumber is not { } number || !_network.HasChat(netComp, number))
+            return;
+
+        _network.DeleteChat(netComp, number);
+        if (ent.Comp.CurrentChat == number)
+            ent.Comp.CurrentChat = null;
+
+        _adminLogger.Add(LogType.Action, LogImpact.Low,
+            $"{ToPrettyString(msg.Actor):user} deleted the Pip-Boy chat between #{ownNumber} and #{number}");
+    }
+
+    private void HandleChatSend(Entity<PipBoyHubCartridgeComponent> ent, EntityUid cardUid, PipBoyNetworkComponent netComp, uint ownNumber, PipBoyHubUiMessageEvent msg)
+    {
+        if (msg.TargetNumber is not { } number || !_network.HasChat(netComp, number))
+            return;
+
+        if (_network.FindCardByNumber(number) == null)
+        {
+            ent.Comp.SendFailed = true;
+            return;
+        }
+
+        HandleContactSendMessage(cardUid, ownNumber, msg);
     }
 
     private void HandleGroupCreate(EntityUid cardUid, PipBoyNetworkComponent netComp, uint ownNumber, PipBoyHubUiMessageEvent msg)
@@ -293,9 +477,11 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
             content = content[..separatorIdx];
         }
 
-        var name = content.Trim();
-        if (name.Length > MaxNameLength)
-            name = name[..MaxNameLength];
+        if (customId > MaxCustomGroupId)
+            return;
+
+        if (Cut(content, MaxNameLength) is not { } name)
+            return;
 
         uint groupId;
         if (customId > 0)
@@ -318,7 +504,7 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
         if (msg.GroupId == null)
             return;
 
-        if (!_network.JoinGroup(msg.GroupId.Value, ownNumber, msg.Content))
+        if (!_network.JoinGroup(msg.GroupId.Value, ownNumber, PipBoyNetworkSystem.NormalizePassword(msg.Content)))
             return;
 
         var group = _network.GetGroup(msg.GroupId.Value);
@@ -327,6 +513,7 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
 
         netComp.Groups[msg.GroupId.Value] = new PipBoyGroupMembership(msg.GroupId.Value, group.GroupName);
         Dirty(cardUid, netComp);
+        RefreshGroupUi(msg.GroupId.Value);
     }
 
     private void HandleGroupLeave(Entity<PipBoyHubCartridgeComponent> ent, EntityUid cardUid, PipBoyNetworkComponent netComp, uint ownNumber, PipBoyHubUiMessageEvent msg)
@@ -341,6 +528,8 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
         // #Misfits Add - Clear selection if we left the currently selected group
         if (ent.Comp.SelectedGroupId == msg.GroupId)
             ent.Comp.SelectedGroupId = null;
+
+        RefreshGroupUi(msg.GroupId.Value);
     }
 
     private void HandleGroupToggleMapTracking(EntityUid cardUid, PipBoyNetworkComponent netComp, PipBoyHubUiMessageEvent msg)
@@ -350,11 +539,14 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
 
         netComp.Groups[msg.GroupId.Value] = membership with { MapTrackingEnabled = !membership.MapTrackingEnabled };
         Dirty(cardUid, netComp);
+        RefreshGroupUi(msg.GroupId.Value);
     }
 
-    private void HandleGroupSendMessage(uint ownNumber, EntityUid cardUid, PipBoyHubUiMessageEvent msg, EntityUid loaderUid)
+    private void HandleGroupSendMessage(uint ownNumber, EntityUid cardUid, PipBoyHubUiMessageEvent msg)
     {
-        if (msg.GroupId == null || string.IsNullOrWhiteSpace(msg.Content))
+        if (msg.GroupId == null || string.IsNullOrWhiteSpace(msg.Content) ||
+            !_network.IsGroupMember(msg.GroupId.Value, ownNumber) ||
+            !_network.TryCooldown(cardUid, PipBoyCooldown.Message))
             return;
 
         // Radio relay: log whether telecomm is available (informational, does not block messaging)
@@ -366,7 +558,7 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
 
         var info = _network.GetCardDisplayInfo(cardUid);
         var groupMsg = new PipBoyGroupMessage(_timing.CurTime, content, ownNumber, info.Name);
-        _network.AddGroupMessage(msg.GroupId.Value, groupMsg);
+        _network.AddGroupMessage(msg.GroupId.Value, groupMsg, msg.Actor);
 
         // #Misfits Add - Notify all other group members of the new message
         var group = _network.GetGroup(msg.GroupId.Value);
@@ -381,19 +573,19 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
                 if (memberCard != null)
                 {
                     NotifyCardHolder(memberCard.Value,
-                        Loc.GetString("pipboy-notif-group-message-title", ("group", group.GroupName)),
+                        Loc.GetString("pipboy-notif-group-message-title", ("group", FormattedMessage.EscapeText(group.GroupName))),
                         Loc.GetString("pipboy-notif-group-message-body", ("sender", info.Name), ("message", Truncate(content, NotificationMaxLength))));
                 }
             }
         }
 
         // Trigger UI update for all group members who have the hub open
-        UpdateUIForGroupMembers(msg.GroupId.Value);
+        RefreshGroupUi(msg.GroupId.Value);
     }
 
-    private void HandleGroupSelect(Entity<PipBoyHubCartridgeComponent> ent, PipBoyHubUiMessageEvent msg)
+    private void HandleGroupSelect(Entity<PipBoyHubCartridgeComponent> ent, uint ownNumber, PipBoyHubUiMessageEvent msg)
     {
-        ent.Comp.SelectedGroupId = msg.GroupId;
+        ent.Comp.SelectedGroupId = msg.GroupId is { } id && _network.IsGroupMember(id, ownNumber) ? id : null;
     }
 
     private void HandleToggleVisibility(EntityUid cardUid, PipBoyNetworkComponent netComp)
@@ -411,24 +603,21 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
 
     private void HandlePasswordSet(EntityUid cardUid, PipBoyNetworkComponent netComp, PipBoyHubUiMessageEvent msg)
     {
-        var password = msg.Content?.Trim();
-        if (password != null && password.Length > MaxPasswordLength)
-            password = password[..MaxPasswordLength];
-
-        _network.SetPassword((cardUid, netComp), string.IsNullOrEmpty(password) ? null : password);
+        _network.SetPassword((cardUid, netComp), PipBoyNetworkSystem.NormalizePassword(msg.Content));
     }
 
     private void HandlePasswordUnlock(EntityUid cardUid, PipBoyNetworkComponent netComp, PipBoyHubUiMessageEvent msg)
     {
-        if (string.IsNullOrEmpty(msg.Content))
+        if (PipBoyNetworkSystem.NormalizePassword(msg.Content) is not { } attempt)
             return;
 
-        _network.TryUnlock((cardUid, netComp), msg.Content);
+        _network.TryUnlock((cardUid, netComp), attempt);
     }
 
     private void HandleGroupAddWaypoint(EntityUid cardUid, uint ownNumber, PipBoyHubUiMessageEvent msg)
     {
-        if (msg.GroupId == null || string.IsNullOrWhiteSpace(msg.Content))
+        if (msg.GroupId == null || string.IsNullOrWhiteSpace(msg.Content) ||
+            !_network.IsGroupMember(msg.GroupId.Value, ownNumber))
             return;
 
         var label = msg.Content.Trim();
@@ -443,15 +632,17 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
         var pos = _transform.GetWorldPosition(pda);
         var info = _network.GetCardDisplayInfo(cardUid);
         _network.AddGroupWaypoint(msg.GroupId.Value, label, pos.X, pos.Y, info.Name);
+        RefreshGroupUi(msg.GroupId.Value);
     }
 
-    private void HandleGroupRemoveWaypoint(PipBoyHubUiMessageEvent msg)
+    private void HandleGroupRemoveWaypoint(uint ownNumber, PipBoyHubUiMessageEvent msg)
     {
-        if (msg.GroupId == null || string.IsNullOrEmpty(msg.Content))
+        if (msg.GroupId == null || string.IsNullOrEmpty(msg.Content) ||
+            !_network.IsGroupMember(msg.GroupId.Value, ownNumber))
             return;
 
-        if (int.TryParse(msg.Content, out var index))
-            _network.RemoveGroupWaypoint(msg.GroupId.Value, index);
+        if (int.TryParse(msg.Content, out var index) && _network.RemoveGroupWaypoint(msg.GroupId.Value, index))
+            RefreshGroupUi(msg.GroupId.Value);
     }
 
     private void HandleGroupSetPassword(uint ownNumber, PipBoyHubUiMessageEvent msg)
@@ -459,17 +650,14 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
         if (msg.GroupId == null)
             return;
 
-        var password = msg.Content?.Trim();
-        if (password != null && password.Length > MaxPasswordLength)
-            password = password[..MaxPasswordLength];
-
-        _network.SetGroupPassword(msg.GroupId.Value, ownNumber, string.IsNullOrEmpty(password) ? null : password);
+        if (_network.SetGroupPassword(msg.GroupId.Value, ownNumber, PipBoyNetworkSystem.NormalizePassword(msg.Content)))
+            RefreshGroupUi(msg.GroupId.Value);
     }
 
     private void HandleSosBeacon(EntityUid cardUid, uint ownNumber)
     {
         // #Cythisiax Edited - was NanoChatCard.PdaUid
-        if (!_network.TryGetPipBoy(cardUid, out var pda))
+        if (!_network.TryGetPipBoy(cardUid, out var pda) || !_network.TryCooldown(cardUid, PipBoyCooldown.Sos))
             return;
 
         var info = _network.GetCardDisplayInfo(cardUid);
@@ -490,6 +678,7 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
                     NotifyCardHolder(contactCard.Value,
                         Loc.GetString("pipboy-notif-sos-title"),
                         Loc.GetString("pipboy-notif-sos-body", ("sender", info.Name), ("x", $"{pos.X:F0}"), ("y", $"{pos.Y:F0}")));
+                    RefreshCardUi(contactNum);
                 }
             }
         }
@@ -535,16 +724,17 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
 
         var info = _network.GetCardDisplayInfo(cardUid);
         var pos = _transform.GetWorldPosition(pda);
-        _network.CreateDeadDrop(ownNumber, info.Name, content, pos.X, pos.Y, msg.TargetNumber);
+        _network.CreateDeadDrop(ownNumber, info.Name, content, Transform(pda).MapID, pos.X, pos.Y, msg.TargetNumber);
     }
 
-    private void HandleDeadDropCollect(uint ownNumber, PipBoyHubUiMessageEvent msg)
+    private void HandleDeadDropCollect(EntityUid cardUid, uint ownNumber, PipBoyHubUiMessageEvent msg)
     {
-        if (string.IsNullOrEmpty(msg.Content))
+        if (string.IsNullOrEmpty(msg.Content) || !_network.TryGetPipBoy(cardUid, out var pda))
             return;
 
+        var pos = _transform.GetWorldPosition(pda);
         if (uint.TryParse(msg.Content, out var dropId))
-            _network.CollectDeadDrop(dropId, ownNumber);
+            _network.CollectDeadDrop(dropId, ownNumber, Transform(pda).MapID, pos.X, pos.Y);
     }
 
     private void HandleContactSetNote(uint ownNumber, PipBoyHubUiMessageEvent msg)
@@ -563,30 +753,6 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
     #endregion
 
     #region UI
-
-    /// <summary>Update UI for all members of a group who have the hub cartridge active.</summary>
-    private void UpdateUIForGroupMembers(uint groupId)
-    {
-        var group = _network.GetGroup(groupId);
-        if (group == null)
-            return;
-
-        var query = EntityQueryEnumerator<PipBoyHubCartridgeComponent, CartridgeComponent>();
-        while (query.MoveNext(out var uid, out var hub, out var cartridge))
-        {
-            if (cartridge.LoaderUid == null || hub.Card == null)
-                continue;
-
-            // #Cythisiax Edited - was NanoChatCardComponent.Number
-            if (_network.GetNumber(hub.Card.Value) is not { } number)
-                continue;
-
-            if (!group.Members.Contains(number))
-                continue;
-
-            UpdateUI((uid, hub), cartridge.LoaderUid.Value);
-        }
-    }
 
     private bool GetCard(EntityUid loaderUid,
         out EntityUid cardUid,
@@ -633,42 +799,49 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
         List<PipBoyDeadDrop> nearbyDeadDrops = EmptyDeadDrops;
         var hasRadioConnection = false;
 
-        // #Misfits Fix - Resolve the card directly from the loader's PDA first so the
-        // lock/password state is correct even before the periodic card-sync tick has run
-        // (e.g. a friend opening the Settings program on a freshly handed-over locked
-        // Pip-Boy). Falls back to the cached Card reference kept in sync by Update(), and
-        // opportunistically refreshes that cache. Without this, a stale/null cache could
-        // push an IsLocked=false state and let the client render the unlocked Settings
-        // panel (with the Remove Password button) on a locked Pip-Boy.
-        var cardEntity = ent.Comp.Card;
-        if (TryComp<PdaComponent>(loader, out var pda) && pda.ContainedId is { } containedId)
-            cardEntity = containedId;
+        // #Misfits Fix - Resolve the card directly from the loader's PDA so the lock/password
+        // state is correct even before the periodic card-sync tick has run. Only the card in
+        // the slot counts, so a removed card's messages are never shown.
+        var cardEntity = TryComp<PdaComponent>(loader, out var pda) ? pda.ContainedId : null;
+        SetCard(ent, cardEntity, (loader, loaderComp));
 
-        var messages = EmptyMessages; // #Cythisiax Added
+        var data = new PipBoyPrivateDataEvent { Loader = GetNetEntity(loader) };
 
         if (cardEntity is { } resolvedCard &&
             TryComp<PipBoyNetworkComponent>(resolvedCard, out var net))
         {
-            // #Misfits Fix - Opportunistically refresh the cached card reference.
-            ent.Comp.Card = resolvedCard;
-
             // #Cythisiax Edited - the number lives on PipBoyNetworkComponent now (was NanoChatCardComponent.Number)
             ownNumber = _network.EnsureNumber(resolvedCard, net);
             hasPassword = net.Password != null;
             isLocked = net.IsLocked;
             isVisible = net.IsVisible;
-            contacts = net.Contacts;
             presenceStatus = net.PresenceStatus;
-            statusMessage = net.StatusMessage;
-            sosAlerts = net.SosAlerts;
+            data.OwnNumber = ownNumber;
 
+            // A locked Pip-Boy sends nothing about its owner's contacts or messages.
             if (!isLocked)
             {
-                contactLocs = _network.GetContactLocations((ent.Comp.Card.Value, net));
+                contacts = net.Contacts;
+                statusMessage = net.StatusMessage;
+                sosAlerts = net.SosAlerts;
+                contactLocs = _network.GetContactLocations((resolvedCard, net));
                 groups = _network.GetGroupsForMember(ownNumber, net.Groups);
                 directory = _network.GetDirectory(ownNumber);
                 hasRadioConnection = _network.HasTelecommAccess(loader);
-                messages = net.Messages; // #Cythisiax Added
+
+                if (ent.Comp.CurrentChat is { } open && _ui.IsUiOpen(loader, loaderComp.UiKey))
+                    _network.MarkChatRead(net, open);
+
+                data.Messages = new List<PipBoyDirectMessage>(net.Messages);
+                data.Chats = _network.GetChats(net);
+                data.CurrentChat = ent.Comp.CurrentChat;
+                data.Muted = net.MessagesMuted;
+                data.SendFailed = ent.Comp.SendFailed;
+                if (ent.Comp.CurrentChat is { } chat)
+                    data.NewHolderName = _network.GetNewHolderName(net, chat);
+
+                if (ent.Comp.SelectedGroupId is { } selected && !_network.IsGroupMember(selected, ownNumber))
+                    ent.Comp.SelectedGroupId = null;
 
                 // Group messages, tracking, and waypoints for the selected group
                 if (ent.Comp.SelectedGroupId != null)
@@ -686,14 +859,14 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
                 // #Cythisiax Edited - the loader is the Pip-Boy itself (was NanoChatCard.PdaUid)
                 {
                     var pos = _transform.GetWorldPosition(loader);
-                    nearbyDeadDrops = _network.GetNearbyDeadDrops(pos.X, pos.Y, ownNumber);
+                    nearbyDeadDrops = _network.GetNearbyDeadDrops(Transform(loader).MapID, pos.X, pos.Y, ownNumber);
 
                     // #Misfits Add - Notify player about newly detected dead drops
                     foreach (var drop in nearbyDeadDrops)
                     {
                         if (ent.Comp.NotifiedDeadDropIds.Add(drop.Id))
                         {
-                            NotifyCardHolder(ent.Comp.Card.Value,
+                            NotifyCardHolder(resolvedCard,
                                 Loc.GetString("pipboy-notif-dead-drop-title"),
                                 Loc.GetString("pipboy-notif-dead-drop-body", ("sender", drop.SenderName)));
                         }
@@ -719,10 +892,14 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
             presenceStatus,
             statusMessage,
             nearbyDeadDrops,
-            hasRadioConnection,
-            messages); // #Cythisiax Added - direct message log
+            hasRadioConnection);
 
         _cartridge.UpdateCartridgeUiState(loader, state);
+
+        foreach (var actor in _ui.GetActors(loader, loaderComp.UiKey))
+        {
+            RaiseNetworkEvent(data, actor);
+        }
     }
 
     // #Misfits Fix - Send a PDA notification directly to the player holding the PDA.
@@ -735,6 +912,16 @@ public sealed partial class PipBoyHubCartridgeSystem : EntitySystem
             return;
 
         _cartridge.SendNotification(pda, header, body);
+    }
+
+    // Trimmed and cut to length, or null if there is nothing left.
+    private static string? Cut(string? text, int maxLength)
+    {
+        text = text?.Trim();
+        if (string.IsNullOrEmpty(text))
+            return null;
+
+        return text.Length <= maxLength ? text : text[..maxLength];
     }
 
     // #Misfits Add - Truncate a string for notification display.

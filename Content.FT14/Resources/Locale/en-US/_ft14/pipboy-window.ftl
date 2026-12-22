@@ -1,6 +1,7 @@
 f14-pipboy-content-footer = RobCo Industries ™
 f14-pipboy-window-footer = Pip-Boy 3000 Mark IV
 f14-pipboy-location = Location: [color=white]{$station}[/color]
+f14-pipboy-location-name = Wendover, Utah
 f14-pipboy-weather = Weather: [color={ $color }]{ $level }[/color]
 f14-pipboy-tip = Tip: [color=white]{ $tip }[/color]
 f14-pipboy-battery = Battery Power: [color=white]{ $time }[/color]

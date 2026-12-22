@@ -150,9 +150,9 @@
     rotation: 0
     buckleOnInteractHand: false
     whitelist:
-      requireAll: true
       components:
       - HumanoidProfile
+      - PowerArmorFrame # piloted power armour takes a seat with the pilot inside
   - type: MovementSpeedModifier
     acceleration: 0
     friction: 5

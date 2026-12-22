@@ -170,6 +170,10 @@ namespace Content.Server.Preferences.Managers
                         groupLoadouts.Add(new Loadout()
                         {
                             Prototype = profLoadout.LoadoutName,
+                            // #Cythisiax Added - custom name, description and tint
+                            CustomName = profLoadout.CustomName,
+                            CustomDescription = profLoadout.CustomDescription,
+                            CustomColorTint = profLoadout.CustomColorTint,
                         });
                     }
                 }

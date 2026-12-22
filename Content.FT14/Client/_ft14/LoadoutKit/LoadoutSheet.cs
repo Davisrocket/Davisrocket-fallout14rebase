@@ -8,13 +8,14 @@
 // rank pin the character wears in that role. Loadout gear is the normal
 // loadout list, it costs points from the character's budget and checks the same requirements it always
 // has. Click a slot to see both lists for it, right click a slot to go back to the default. Picking a loadout item
-// shows its name, description, tint and heirloom options above the list when the item allows them.
+// shows its name, description and tint options above the list when the item allows them.
 // Gear they can't take yet but can earn, more rank or more hours, sits there as a red tile and the
 // mouse over says what it needs.
 // The sheet only holds the picks, whoever opens it decides how they get saved.
 
 using System.Linq;
 using System.Numerics;
+using Content.Client._ft14.Paint; // #Cythisiax Added - tint preview
 using Content.Client._ft14.UI;
 using Content.Client.Lobby;
 using Content.Client.Lobby.UI.ProfileEditorControls; // #Cythisiax Added - Wizden preview view
@@ -23,6 +24,7 @@ using Content.Client.Players.PlayTimeTracking;
 using Content.Client.UserInterface.Controls;
 using Content.Shared._ft14.LoadoutKit;
 using Content.Shared._ft14.Loadouts; // #Cythisiax Added - the fork gear list per loadout (F14LoadoutGearPrototype)
+using Content.Shared.CCVar; // #Cythisiax Added - description length
 using Content.Shared.Clothing;  // #Cythisiax Added - Wizden LoadoutSystem.GetJobPrototype
 using Content.Shared.Clothing.Components;
 using Content.Shared.Preferences.Loadouts; // #Cythisiax Edited - Wizden loadouts, the sheet picks Loadout entries
@@ -75,6 +77,7 @@ public sealed class LoadoutSheet : BoxContainer
 
     public event Action? KitChanged;
     public event Action? LoadoutChanged;
+    public event Action? CustomChanged; // #Cythisiax Added - a pick's name, description or tint was edited
 
     private readonly IEntityManager _entities;
     private readonly IPrototypeManager _prototypes;
@@ -383,8 +386,7 @@ public sealed class LoadoutSheet : BoxContainer
         foreach (var original in picks)
         {
             // own copy so the saved character isn't changed by the sheet
-            // #Cythisiax Edited - no custom name, description, tint or heirloom per pick yet, see RebuildExtras
-            var pick = new Loadout { Prototype = original.Prototype };
+            var pick = original.Clone(); // #Cythisiax Edited - keeps the custom name, description and tint
 
             // #Cythisiax Edited - a melee weapon fits either weapon slot, so try every slot it is listed for
             // before it counts as having no room. An empty spot first, then one only a kit item is in the way of
@@ -639,9 +641,11 @@ public sealed class LoadoutSheet : BoxContainer
                 var tooltip = timeLock != null ? $"{name}\n{timeLock}"
                     : affordable ? name : Loc.GetString("loadout-sheet-no-points");
                 var loadoutProto = proto;
+                // #Cythisiax Edited - clicking the one already picked keeps its custom name, description and tint
+                var kept = picked ? current?.Loadout : null;
                 grid.AddChild(BuildTile(ItemOf(proto), name, cost, usable && affordable, picked, tooltip,
                     () => SetSpot(new SheetPick(ItemOf(loadoutProto), null,
-                        new Loadout { Prototype = loadoutProto.ID })), timeLock));
+                        kept ?? new Loadout { Prototype = loadoutProto.ID })), timeLock));
             }
 
             AddSection(Loc.GetString("loadout-sheet-loadout-gear"), grid);
@@ -775,13 +779,125 @@ public sealed class LoadoutSheet : BoxContainer
 
     #region Extras
 
-    // name, description, tint and heirloom for the loadout item in the selected spot
-    // #Cythisiax Edited - disabled, these need the profile loadout columns (Wizden keeps no custom name, description,
-    // tint or heirloom per pick yet), so the extras row stays hidden
+    // name, description and tint for the loadout item in the selected spot, only what the item allows
     private void RebuildExtras()
     {
         _extras.RemoveAllChildren();
         _extras.Visible = false;
+
+        if (_selectedSlot.Length == 0
+            || _picks[_selectedSlot][_selectedIndex] is not { Loadout: { } loadout } pick
+            || !_prototypes.TryIndex<F14LoadoutGearPrototype>(loadout.Prototype.Id, out var gear))
+            return;
+
+        if (gear.CustomName)
+        {
+            var edit = new LineEdit
+            {
+                HorizontalExpand = true,
+                PlaceHolder = ItemName(pick.Entity),
+                IsValid = text => text.Length <= F14LoadoutCustomization.MaxNameLength,
+                Text = loadout.CustomName ?? string.Empty,
+            };
+            edit.OnTextChanged += args =>
+            {
+                loadout.CustomName = string.IsNullOrWhiteSpace(args.Text) ? null : args.Text;
+                CustomChanged?.Invoke();
+            };
+            _extras.AddChild(Row(Loc.GetString("loadout-sheet-custom-name"), edit));
+        }
+
+        if (gear.CustomDescription)
+        {
+            var max = _cfg.GetCVar(CCVars.MaxFlavorTextLength);
+            var edit = new LineEdit
+            {
+                HorizontalExpand = true,
+                PlaceHolder = Loc.GetString("loadout-sheet-custom-description-placeholder"),
+                IsValid = text => text.Length <= max,
+                Text = loadout.CustomDescription ?? string.Empty,
+            };
+            edit.OnTextChanged += args =>
+            {
+                loadout.CustomDescription = string.IsNullOrWhiteSpace(args.Text) ? null : args.Text;
+                CustomChanged?.Invoke();
+            };
+            _extras.AddChild(Row(Loc.GetString("loadout-sheet-custom-description"), edit));
+        }
+
+        if (gear.CustomColorTint)
+        {
+            var tinted = F14LoadoutCustomization.TryGetTint(gear, loadout, out var color);
+            var toggle = new Button
+            {
+                Text = Loc.GetString("loadout-sheet-tint"),
+                ToggleMode = true,
+                Pressed = tinted,
+                HorizontalAlignment = HAlignment.Left,
+            };
+            var sliders = new ColorSelectorSliders
+            {
+                HorizontalExpand = true,
+                Color = tinted ? color : Color.White,
+                Visible = tinted,
+            };
+
+            toggle.OnToggled += args =>
+            {
+                sliders.Visible = args.Pressed;
+                loadout.CustomColorTint = args.Pressed ? sliders.Color.ToHex() : null;
+                // the icons and the character are drawn fresh, so a tint taken off really goes away
+                RefreshSlots();
+                RefreshPreview();
+                CustomChanged?.Invoke();
+            };
+            sliders.OnColorChanged += picked =>
+            {
+                loadout.CustomColorTint = picked.ToHex();
+                // only repaint, this fires all the way along a slider drag
+                RefreshSlots();
+                TintPreview();
+                CustomChanged?.Invoke();
+            };
+
+            _extras.AddChild(toggle);
+            _extras.AddChild(sliders);
+        }
+
+        _extras.Visible = _extras.ChildCount > 0;
+    }
+
+    // #Cythisiax Added - shows a pick's tint on the things drawn for it
+    private void Tint(EntityUid uid, Loadout? loadout)
+    {
+        if (loadout != null
+            && _prototypes.TryIndex<F14LoadoutGearPrototype>(loadout.Prototype.Id, out var gear)
+            && F14LoadoutCustomization.TryGetTint(gear, loadout, out var color))
+            _entities.System<PaintedObjectVisualsSystem>().Tint(uid, color);
+    }
+
+    // #Cythisiax Added - the tinted picks on the preview character, found by what they are
+    private void TintPreview()
+    {
+        var inventory = _entities.System<InventorySystem>();
+        if (!inventory.TryGetSlots(_dummy, out var slots))
+            return;
+
+        foreach (var spots in _picks.Values)
+        {
+            foreach (var pick in spots)
+            {
+                if (pick?.Loadout is not { CustomColorTint: not null } loadout)
+                    continue;
+
+                foreach (var def in slots)
+                {
+                    if (inventory.TryGetSlotEntity(_dummy, def.Name, out var worn)
+                        && _entities.GetComponent<MetaDataComponent>(worn.Value).EntityPrototype?.ID == pick.Entity)
+                        Tint(worn.Value, loadout);
+                }
+            }
+        }
     }
 
     private static BoxContainer Row(string label, Control control)
@@ -911,6 +1027,7 @@ public sealed class LoadoutSheet : BoxContainer
             if (_picks[slot][index] is { } pick && _prototypes.HasIndex<EntityPrototype>(pick.Entity))
             {
                 var icon = _entities.SpawnEntity(pick.Entity, MapCoordinates.Nullspace);
+                Tint(icon, pick.Loadout); // #Cythisiax Added
                 _slotIcons[button] = icon;
                 button.SetEntity(icon);
             }
@@ -989,6 +1106,7 @@ public sealed class LoadoutSheet : BoxContainer
         }
 
         LoadoutKitPreviewDresser.Dress(_entities, _prototypes, _dummy, _layout, shown);
+        TintPreview(); // #Cythisiax Added
     }
 
     private void Rotate(int step)

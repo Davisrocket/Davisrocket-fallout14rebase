@@ -22,7 +22,7 @@ public sealed partial class F14LoadoutGearPrototype : IPrototype
     [DataField]
     public bool Exclusive;
 
-    /// <summary>The fork let players rename / re-describe / tint the item; kept for the profile columns port.</summary>
+    /// <summary>Whether players may rename, re-describe or tint the item on the Loadout sheet.</summary>
     [DataField]
     public bool CustomName = true;
 

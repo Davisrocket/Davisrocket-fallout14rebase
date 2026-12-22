@@ -293,6 +293,10 @@ namespace Content.Server.Database
                         profileGroup.Loadouts.Add(new ProfileLoadout()
                         {
                             LoadoutName = loadout.Prototype,
+                            // #Cythisiax Added - custom name, description and tint
+                            CustomName = loadout.CustomName,
+                            CustomDescription = loadout.CustomDescription,
+                            CustomColorTint = loadout.CustomColorTint,
                         });
                     }
 

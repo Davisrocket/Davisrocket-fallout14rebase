@@ -12,11 +12,37 @@ public sealed partial class Loadout : IEquatable<Loadout>
     [DataField]
     public ProtoId<LoadoutPrototype> Prototype;
 
+    // #Cythisiax Added - custom name, description and tint (#RRGGBBAA) of the item, null for the normal ones (issue 89)
+    [DataField]
+    public string? CustomName;
+
+    [DataField]
+    public string? CustomDescription;
+
+    [DataField]
+    public string? CustomColorTint;
+
+    // #Cythisiax Added - picks are editable now, so copies of a role need their own
+    public Loadout Clone()
+    {
+        return new Loadout
+        {
+            Prototype = Prototype,
+            CustomName = CustomName,
+            CustomDescription = CustomDescription,
+            CustomColorTint = CustomColorTint,
+        };
+    }
+
     public bool Equals(Loadout? other)
     {
         if (ReferenceEquals(null, other)) return false;
         if (ReferenceEquals(this, other)) return true;
-        return Prototype.Equals(other.Prototype);
+        // #Cythisiax Edited - the custom name, description and tint count too
+        return Prototype.Equals(other.Prototype)
+            && CustomName == other.CustomName
+            && CustomDescription == other.CustomDescription
+            && CustomColorTint == other.CustomColorTint;
     }
 
     public override bool Equals(object? obj)
@@ -26,6 +52,6 @@ public sealed partial class Loadout : IEquatable<Loadout>
 
     public override int GetHashCode()
     {
-        return Prototype.GetHashCode();
+        return HashCode.Combine(Prototype, CustomName, CustomDescription, CustomColorTint); // #Cythisiax Edited
     }
 }

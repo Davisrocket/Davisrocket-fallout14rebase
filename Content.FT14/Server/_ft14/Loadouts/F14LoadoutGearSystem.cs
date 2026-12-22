@@ -10,6 +10,7 @@ using Content.Server.NPC.HTN;
 using Content.Server.NPC.Systems;
 using Content.Shared._ft14.C27;
 using Content.Shared._ft14.Loadouts;
+using Content.Shared._ft14.Paint;
 using Content.Shared.Clothing.Components;
 using Content.Shared.Clothing;
 using Content.Shared.GameTicking;
@@ -36,6 +37,7 @@ public sealed partial class F14LoadoutGearSystem : EntitySystem
     [Dependency] private LoadoutKitSystem _loadoutKit = default!;
     [Dependency] private NPCSystem _npc = default!;
     [Dependency] private HTNSystem _htn = default!;
+    [Dependency] private MetaDataSystem _metaData = default!;
 
     // fork order: backpacks first, then hardsuit storage, then belts
     private static readonly string[] FallbackStorageSlots = { "back", "suitstorage", "belt" };
@@ -80,17 +82,19 @@ public sealed partial class F14LoadoutGearSystem : EntitySystem
             foreach (var pick in group.Value)
             {
                 if (_prototypes.TryIndex<F14LoadoutGearPrototype>(pick.Prototype.Id, out var gear))
-                    Apply(ev.Mob, gear, job?.StartingGear);
+                    Apply(ev.Mob, gear, job?.StartingGear, pick);
             }
         }
     }
 
-    public void Apply(EntityUid mob, F14LoadoutGearPrototype gear, ProtoId<StartingGearPrototype>? jobGear = null)
+    public void Apply(EntityUid mob, F14LoadoutGearPrototype gear, ProtoId<StartingGearPrototype>? jobGear = null, Loadout? pick = null)
     {
         var coords = Transform(mob).Coordinates;
         foreach (var proto in gear.Items)
         {
             var item = Spawn(proto, coords);
+            if (pick != null)
+                Customize(item, gear, pick);
 
             // #Cythisiax Fixed - a picked uniform or backpack taking over a worn one: the ID, pockets and bag contents move
             // over with it. TryWear just deletes the old piece, which left the ID on the floor and lost what was in the bag
@@ -119,6 +123,26 @@ public sealed partial class F14LoadoutGearSystem : EntitySystem
 
             RunFunctions(mob, item, gear, null);
         }
+    }
+
+    // #Cythisiax Added - the player's own name, description and tint from the Loadout sheet (issue 89). The tint
+    // is the same paint the spray cans use.
+    private void Customize(EntityUid item, F14LoadoutGearPrototype gear, Loadout pick)
+    {
+        if (gear.CustomName && !string.IsNullOrWhiteSpace(pick.CustomName))
+            _metaData.SetEntityName(item, pick.CustomName);
+
+        if (gear.CustomDescription && !string.IsNullOrWhiteSpace(pick.CustomDescription))
+            _metaData.SetEntityDescription(item, pick.CustomDescription);
+
+        if (!F14LoadoutCustomization.TryGetTint(gear, pick, out var color))
+            return;
+
+        EnsureComp<AppearanceComponent>(item);
+        var paint = EnsureComp<PaintedObjectComponent>(item);
+        paint.Color = color;
+        paint.Enabled = true;
+        Dirty(item, paint);
     }
 
     // #Cythisiax Added - true when the first spot this fits, the one TryWear goes for, already has something in it

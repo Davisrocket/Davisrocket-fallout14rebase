@@ -105,6 +105,8 @@ public sealed partial class ProfilePreviewSpriteView
                         var item = EntMan.SpawnEntity(itemProto, MapCoordinates.Nullspace);
                         if (!wear.TryWear(PreviewDummy, item, f14Gear.Exclusive))
                             EntMan.DeleteEntity(item);
+                        else if (Content.Shared._ft14.Loadouts.F14LoadoutCustomization.TryGetTint(f14Gear, loadout, out var tint)) // #Cythisiax Added - show the tint
+                            EntMan.System<Content.Client._ft14.Paint.PaintedObjectVisualsSystem>().Tint(item, tint);
                     }
                 }
             }

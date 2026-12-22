@@ -231,6 +231,19 @@ namespace Content.Client.Lobby.UI
                 ReloadPreview();
             };
 
+            // a renamed or tinted pick goes on the character too, without redrawing the big preview for every key press
+            _sheet.CustomChanged += () =>
+            {
+                if (Profile == null || _sheet == null)
+                    return;
+
+                Profile = Profile.WithRolePicks(role, _sheet.LoadoutPicks(), _prototypeManager);
+                SetDirty();
+                if (_pendingKits.Count > 0)
+                    IsDirty = true;
+                UpdateSheetSaveState();
+            };
+
             _sheet.KitChanged += () =>
             {
                 if (_sheet == null)

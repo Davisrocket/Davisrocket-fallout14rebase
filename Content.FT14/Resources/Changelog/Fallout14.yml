@@ -4,7 +4,175 @@ Order: -1
 Entries:
 - author: Cythisiax
   changes:
-  - message: Fallout14 Rebase on Wizden!
-    type: Add
+    - message: Fallout14 Rebase on Wizden!
+      type: Add
   id: 1
   time: '2026-12-21T23:30:00.0000000+00:00'
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Old power armor in bunkers no longer freezes your game or lags the
+        server.
+    - type: Fix
+      message: Bunkers with old power armor save again.
+    - type: Fix
+      message: Bunkers with dirt or paint on the floor save again.
+    - type: Fix
+      message: Stretching the view to fit the window no longer leaves black borders.
+    - type: Fix
+      message: You can drag and throw things while in power armor.
+    - type: Add
+      message: You can turn off sun and moon shadows in the Graphics settings.
+    - type: Fix
+      message: Chems, drinks and food in your bunker are no longer empty.
+    - type: Fix
+      message: Drinks and meds can be sold on the market again.
+    - type: Fix
+      message: Teleporters work in power armor.
+    - type: Fix
+      message: Getting out of power armor no longer leaves you looking at the sky.
+    - type: Fix
+      message: >-
+        Picking a uniform or backpack in your loadout no longer loses your ID
+        and pocket items.
+    - type: Fix
+      message: Charisma changes your loadout points again.
+    - type: Fix
+      message: Canteens, guitars and fist weapons no longer take your weapon slots.
+    - type: Fix
+      message: Vault radio works again.
+    - type: Fix
+      message: Pip-Boys stay open and have all their programs.
+    - type: Fix
+      message: Super mutants no longer get stuck with hair.
+    - type: Fix
+      message: Beards from old characters are back.
+    - type: Fix
+      message: Bunker floors no longer show purple and black squares.
+    - type: Fix
+      message: Flying a vertibird shows the ground below and daylight instead of space.
+    - type: Fix
+      message: Hairstyles and beards from the old server are back.
+    - type: Fix
+      message: Hostile creatures and raiders attack people in power armor.
+    - type: Fix
+      message: >-
+        Power armor speed is back to normal, and salvaged power armor no longer
+        needs a fusion core.
+    - type: Fix
+      message: >-
+        .50 cal and gauss rounds hurt people in power armor, and shots hit the
+        part you aim at.
+    - type: Fix
+      message: >-
+        Power armor can be repaired in the field with a welder, and its helmets
+        protect your eyes while welding.
+    - type: Fix
+      message: Power armor can use ladders and stairs.
+    - type: Remove
+      message: NCR power armor helmets no longer show the Enclave map.
+    - type: Fix
+      message: Holding a gun with both hands slows you down again.
+    - type: Fix
+      message: Guns stuck in two fire modes shoot again.
+    - type: Fix
+      message: Wide melee swings cost stamina again.
+    - type: Fix
+      message: Vertibirds turn when you steer them.
+    - type: Fix
+      message: Expedition entrances show up again.
+    - type: Fix
+      message: Character changes save in the right order.
+    - type: Fix
+      message: Torches burn until you put them out.
+    - type: Fix
+      message: Vault lockers and supply mail are filled and delivered again.
+    - type: Fix
+      message: Hovering over a crate shows what's inside.
+    - type: Fix
+      message: The Character window shows your SPECIAL, kills, deaths and rounds.
+    - type: Fix
+      message: Barricades on doors can be broken with melee weapons.
+    - type: Fix
+      message: >-
+        Ghosts can return to the round after 5 minutes. A character that died
+        can't rejoin the same round.
+    - type: Fix
+      message: Missing loadout tabs and items are back for many jobs.
+    - type: Fix
+      message: Your ID, Pip-Boy and tags no longer fall on the floor when you spawn.
+    - type: Fix
+      message: Reset in character setup also resets height and weight.
+    - type: Fix
+      message: >-
+        Pets and perks follow your top job, so you can't take another faction's
+        pets.
+    - type: Fix
+      message: Pip-Boys look like Pip-Boys again.
+    - type: Fix
+      message: Earrings, face markings, makeup, wrist pieces and cyber limbs are back.
+    - type: Fix
+      message: Detonators, stamps and some food show properly in your hands.
+    - type: Fix
+      message: Mute characters can use sign language again.
+    - type: Fix
+      message: Dr. Thumper, Timmy and Jimmy no longer speak English.
+    - type: Fix
+      message: Mr Gutsys and Eyebots no longer spawn with human clothes.
+    - type: Fix
+      message: The cryo pod shows the drugs in a patient again.
+    - type: Fix
+      message: Dead animals no longer show a full health bar on the medical HUD.
+    - type: Fix
+      message: Examining surgery tools no longer shows an error.
+    - type: Fix
+      message: Trees drop timber again.
+    - type: Fix
+      message: Chemical foam has its old look back.
+    - type: Fix
+      message: You no longer hear fights from the bunker under the Vault.
+    - type: Tweak
+      message: The sky no longer has a colored ring around it at dusk and dawn.
+    - type: Remove
+      message: Kudzu is disabled.
+    - type: Remove
+      message: No more announcement when someone enters cryo.
+    - type: Fix
+      message: The gladius, machetes and other blades show their own picture in bags.
+    - type: Fix
+      message: Wasteland animals no longer drop two stomachs.
+    - type: Fix
+      message: Med-X and other syringes can be emptied into a beaker again.
+    - type: Fix
+      message: >-
+        Power armor pilots now spawn with something worn under the frame, so
+        they have a weapon slot. Brotherhood palas get Paladin Armor, everyone
+        else gets a padded vest.
+    - type: Fix
+      message: The Pack Mule perk gives you your second bag slot again.
+    - type: Fix
+      message: >-
+        With 10 Intelligence, examining food, pills, syringes and other items
+        shows what chemicals are in them again.
+    - type: Fix
+      message: >-
+        Rocks in the Vault mine that sit on top of another rock wall can be
+        mined with picks and drills.
+    - type: Fix
+      message: >-
+        Stimpaks, chem syringes and inhalers can be switched to inject (right
+        click, Toggle Injector Mode) to pour into beakers and glasses.
+    - type: Fix
+      message: Syringes no longer say they can be refined by welding.
+    - type: Fix
+      message: Super mutant tribals spawn with their gloves.
+    - type: Fix
+      message: Brotherhood and NCR jobs that were missing their gloves spawn with them.
+    - type: Fix
+      message: >-
+        Handheld radios can be tuned to a frequency again. Use one to open its
+        window.
+  id: 2
+  time: '2026-12-22T06:46:02.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/84

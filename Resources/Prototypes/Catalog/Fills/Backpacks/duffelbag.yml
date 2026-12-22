@@ -9,11 +9,13 @@
       storagebase: !type:AllSelector
         children:
         - id: Hemostat
-        - id: Saw
+        - id: SawElectric # #Cythisiax Fixed - circular saw as on the old server, not the hand saw
         - id: Drill
         - id: Cautery
         - id: Retractor
         - id: Scalpel
+        - id: ClothingMaskSterile # #Cythisiax Fixed - in the old server's bag
+        - id: BoneGel # #Cythisiax Fixed - in the old server's bag, surgery needs it
 
 - type: entity
   parent: ClothingBackpackDuffelSyndicateMedicalBundle
@@ -33,6 +35,7 @@
         - id: ScalpelAdvanced
         - id: ClothingHandsGlovesNitrile
         - id: EmergencyRollerBedSpawnFolded
+        - id: BoneGel # #Cythisiax Fixed - in the old server's bag, surgery needs it
 
 - type: entity
   parent: ClothingBackpackDuffelSyndicateMedicalBundle

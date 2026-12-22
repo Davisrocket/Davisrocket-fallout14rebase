@@ -60,11 +60,13 @@ public sealed partial class HealingSystem : EntitySystem
 
         TryComp<BloodstreamComponent>(target, out var bloodstream);
 
+        var modifiers = GetModifiers(args.User); // #Cythisiax Added - SPECIAL changes topical strength and speed
+
         // Heal some bloodloss damage.
         if (healing.BloodlossModifier != 0 && bloodstream != null)
         {
             var isBleeding = bloodstream.BleedAmount > 0;
-            _bloodstreamSystem.TryModifyBleedAmount((target.Owner, bloodstream), healing.BloodlossModifier);
+            _bloodstreamSystem.TryModifyBleedAmount((target.Owner, bloodstream), healing.BloodlossModifier * modifiers.Healing); // #Cythisiax Edited - Intelligence
             if (isBleeding != bloodstream.BleedAmount > 0)
             {
                 var popup = (args.User == target.Owner)
@@ -76,9 +78,10 @@ public sealed partial class HealingSystem : EntitySystem
 
         // Restores missing blood
         if (healing.ModifyBloodLevel != 0 && bloodstream != null)
-            _bloodstreamSystem.TryModifyBloodLevel((target.Owner, bloodstream), healing.ModifyBloodLevel);
+            _bloodstreamSystem.TryModifyBloodLevel((target.Owner, bloodstream), healing.ModifyBloodLevel * modifiers.Healing); // #Cythisiax Edited - Intelligence
 
-        if (!_damageable.TryChangeDamage(target.Owner, healing.Damage * _damageable.UniversalTopicalsHealModifier, out var healed, true, origin: args.Args.User) && healing.BloodlossModifier != 0)
+        // #Cythisiax Edited - Intelligence
+        if (!_damageable.TryChangeDamage(target.Owner, healing.Damage * (_damageable.UniversalTopicalsHealModifier * modifiers.Healing), out var healed, true, origin: args.Args.User) && healing.BloodlossModifier != 0)
             return;
 
         var total = healed.GetTotal();
@@ -122,7 +125,7 @@ public sealed partial class HealingSystem : EntitySystem
 
         // Update our self heal delay so it shortens as we heal more damage.
         if (args.User == target.Owner)
-            args.Args.Delay = healing.Delay * GetScaledHealingPenalty(target.Owner, healing.SelfHealPenaltyMultiplier);
+            args.Args.Delay = healing.Delay * GetScaledHealingPenalty(target.Owner, healing.SelfHealPenaltyMultiplier) / modifiers.Speed; // #Cythisiax Edited - Intelligence
     }
 
     private bool HasDamage(Entity<HealingComponent> healing, Entity<DamageableComponent> target)
@@ -216,6 +219,8 @@ public sealed partial class HealingSystem : EntitySystem
             ? healing.Comp.Delay
             : healing.Comp.Delay * GetScaledHealingPenalty(target, healing.Comp.SelfHealPenaltyMultiplier);
 
+        delay /= GetModifiers(user).Speed; // #Cythisiax Added - Intelligence
+
         var doAfterEventArgs =
             new DoAfterArgs(EntityManager, user, delay, new HealingDoAfterEvent(), target, target: target, used: healing)
             {
@@ -228,6 +233,14 @@ public sealed partial class HealingSystem : EntitySystem
 
         _doAfter.TryStartDoAfter(doAfterEventArgs);
         return true;
+    }
+
+    // #Cythisiax Added - lets fork traits change topical strength and speed
+    private GetHealingModifiersEvent GetModifiers(EntityUid user)
+    {
+        var ev = new GetHealingModifiersEvent(1f, 1f);
+        RaiseLocalEvent(user, ref ev);
+        return ev;
     }
 
     /// <summary>

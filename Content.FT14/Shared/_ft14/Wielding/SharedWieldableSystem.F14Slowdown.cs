@@ -2,6 +2,7 @@
 using Content.Shared._ft14.Nightkin;
 using Content.Shared.Hands;
 using Content.Shared.Humanoid;
+using Content.Shared.Movement.Components;
 using Content.Shared.Movement.Systems;
 using Content.Shared.Weapons.Melee;
 using Content.Shared.Weapons.Ranged.Components;

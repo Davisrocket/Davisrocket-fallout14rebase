@@ -457,7 +457,7 @@
   - type: Item
     sprite: _ft14/Objects/Specific/Medical/Surgery/circular-saw.rsi
     storedRotation: 90
-    
+
 # BoneGel
 - type: entity
   parent: BaseItem

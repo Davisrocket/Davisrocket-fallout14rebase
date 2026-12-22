@@ -94,7 +94,7 @@
           nodeGroupID: MVPower
         low: !type:CableDeviceNode
           nodeGroupID: Apc
-              
+
 
 - type: entity
   id: N14WindowBars2

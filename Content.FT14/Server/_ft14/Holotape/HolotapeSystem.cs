@@ -197,8 +197,8 @@ public sealed partial class HolotapeSystem : EntitySystem
         // #Misfits Add - Single state builder shared with RefreshTerminalState.
         var state = BuildTerminalState(uid, args.User, openDatabaseDocumentId: null);
         _ui.SetUiState(uid, HolotapeUiKey.Key, state);
-        
-        var target = uid; 
+
+        var target = uid;
         var user = args.User;
 
         // Delay 1 tick before refreshing UI state to ensure contents load on first open.

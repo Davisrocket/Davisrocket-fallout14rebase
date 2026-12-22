@@ -9,6 +9,7 @@ using Content.IntegrationTests.Fixtures;
 using Content.Server._ft14.Bunkers;
 using Content.Server._ft14.Saves;
 using Content.Shared._ft14.Bunkers;
+using Content.Shared.Clothing.Components;
 using Content.Shared.Weapons.Melee;
 using Content.Shared.Weapons.Ranged.Components;
 using Robust.Shared;
@@ -54,6 +55,7 @@ public sealed class F14BunkerSaveTest : GameTest
         var failed = new List<string>();
         var missing = new Dictionary<string, int>();
         var usable = new List<string>();
+        var broken = new List<string>();
         var checkedItems = 0;
         var displaysChecked = 0;
         foreach (var file in files)
@@ -104,6 +106,14 @@ public sealed class F14BunkerSaveTest : GameTest
                             usable.Add($"{entMan.ToPrettyString(uid)} in {Path.GetFileName(file)}");
                     }
 
+                    // a suit pointing at pieces that are gone stops players near it from getting the world at all
+                    var suits = entMan.AllEntityQueryEnumerator<ToggleableClothingComponent>();
+                    while (suits.MoveNext(out var uid, out var suit))
+                    {
+                        if (suit.ClothingUids.Keys.Any(piece => !entMan.EntityExists(piece)))
+                            broken.Add($"{entMan.ToPrettyString(uid)} in {Path.GetFileName(file)}");
+                    }
+
                     entMan.DeleteEntity(loaded.Value);
                 }
                 catch (Exception e)
@@ -118,6 +128,7 @@ public sealed class F14BunkerSaveTest : GameTest
         {
             Assert.That(failed, Is.Empty, $"{failed.Count} of {files.Length} saves didn't open:\n{string.Join('\n', failed)}");
             Assert.That(usable, Is.Empty, $"display weapons that still work:\n{string.Join('\n', usable)}");
+            Assert.That(broken, Is.Empty, $"suits pointing at pieces that are gone:\n{string.Join('\n', broken)}");
             Assert.That(missing, Is.Empty, $"went missing:\n{string.Join('\n', missing.OrderByDescending(x => x.Value).Select(x => $"{x.Value} {x.Key}"))}");
         });
     }

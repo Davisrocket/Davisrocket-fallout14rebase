@@ -27,6 +27,7 @@ using Robust.Shared.ContentPack;
 using Robust.Shared.Containers;
 using Robust.Shared.EntitySerialization;
 using Robust.Shared.EntitySerialization.Systems;
+using Robust.Shared.GameStates; // #Cythisiax Added
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Timing;
@@ -621,6 +622,9 @@ public sealed partial class PersonalBunkerSystem : EntitySystem
 
     private void FilterSave(Entity<MetaDataComponent> ent, ref bool serializable)
     {
+        // #Cythisiax Fixed - dirt and paint on the floor is kept in objects that sit outside of the room, and refusing
+        // those stopped the whole bunker from saving
+        if (_savingGrid is {} own && TryComp<ChunkEntityComponent>(ent, out var chunk) && chunk.Root == own) return;
         if (_savingGrid is {} grid && !IsRoomBelonging(ent, grid)) serializable = false;
         // #Cythisiax Added - banned items and whatever is inside them are left out of the save
         else if (_savingGrid is {} saving && BannedOrInsideBanned(ent, saving)) serializable = false;

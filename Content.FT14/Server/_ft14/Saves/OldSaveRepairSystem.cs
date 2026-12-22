@@ -33,6 +33,7 @@ public sealed partial class OldSaveRepairSystem : EntitySystem
         var kept = new List<string>(lines.Length);
         EntityPrototype? proto = null;
         var removed = false;
+        var here = ItemsStillThere(lines, migration.DeletedPrototypes);
 
         for (var i = 0; i < lines.Length;)
         {
@@ -59,14 +60,14 @@ public sealed partial class OldSaveRepairSystem : EntitySystem
             while (end < lines.Length && Indent(lines[end]) > 4)
                 end++;
 
-            RepairPart(lines, i, end, line["    - type: ".Length..].Trim(), proto, removed, kept);
+            RepairPart(lines, i, end, line["    - type: ".Length..].Trim(), proto, removed, here, kept);
             i = end;
         }
 
         return string.Join('\n', kept);
     }
 
-    private void RepairPart(string[] lines, int start, int end, string type, EntityPrototype? proto, bool removed, List<string> kept)
+    private void RepairPart(string[] lines, int start, int end, string type, EntityPrototype? proto, bool removed, HashSet<string> here, List<string> kept)
     {
         // the item itself is gone from the game: the engine drops it, but only if it gets past reading it
         if (removed && type is not ("Transform" or "MetaData"))
@@ -87,6 +88,13 @@ public sealed partial class OldSaveRepairSystem : EntitySystem
             if (type == "Tag" && field == "tags:")
             {
                 KeepKnownTags(lines, i, next, kept);
+                i = next;
+                continue;
+            }
+
+            if (type == "ToggleableClothing" && field == "clothingUids:")
+            {
+                KeepPiecesStillThere(lines, i, next, here, kept);
                 i = next;
                 continue;
             }
@@ -116,6 +124,35 @@ public sealed partial class OldSaveRepairSystem : EntitySystem
 
         kept.Add(lines[start]);
         kept.AddRange(known);
+    }
+
+    // a suit that still points at a piece that's gone can't be sent to players: every try throws, and that player and
+    // the replay stop getting the world
+    private static void KeepPiecesStillThere(string[] lines, int start, int end, HashSet<string> here, List<string> kept)
+    {
+        var pieces = lines[(start + 1)..end].Where(l => here.Contains(l.Split(':')[0].Trim())).ToList();
+        if (pieces.Count == 0)
+            return;
+
+        kept.Add(lines[start]);
+        kept.AddRange(pieces);
+    }
+
+    // the numbers of the saved items that will exist once the save is loaded
+    private static HashSet<string> ItemsStillThere(string[] lines, HashSet<string> deleted)
+    {
+        var here = new HashSet<string>();
+        var gone = false;
+        foreach (var raw in lines)
+        {
+            var line = raw.TrimEnd('\r');
+            if (line.StartsWith("- proto: "))
+                gone = deleted.Contains(line["- proto: ".Length..].Trim().Trim('"', '\''));
+            else if (!gone && line.StartsWith("  - uid: "))
+                here.Add(line["  - uid: ".Length..].Trim());
+        }
+
+        return here;
     }
 
     private static bool IsUnreadable(string type, string field, string[] lines, int start, int end)

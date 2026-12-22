@@ -117,10 +117,6 @@
     - N14BrotherBeep
     - Sign
   - type: Body
-  - type: InitialBody
-    organs:
-      Stomach: OrganAnimalStomach
-      Heart: OrganAnimalHeart
   - type: Hands # #Misfits Add - allows player-controlled centaur pets to drag items
   - type: BaseGunHandling # F14: Centaurs are bad at recoil control
     angleIncreaseMod: 3

@@ -97,6 +97,7 @@
     state: icon
     netsync: false
   - type: Item
+    storedSprite: null # #Cythisiax Fixed - use the item's own picture in bags, not the stock one
     sprite: _ft14/Objects/Tools/wrench.rsi
     storedRotation: -90
   - type: MeleeWeapon

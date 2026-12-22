@@ -36,10 +36,6 @@
 
   # Body and medical
   - type: Body
-  - type: InitialBody
-    organs:
-      Stomach: OrganAnimalStomach
-      Heart: OrganAnimalHeart
   - type: RadiationReceiver
   - type: MobState
     allowedStates:

@@ -19,10 +19,6 @@
       - Gun
       - Melee
   - type: Body
-  - type: InitialBody
-    organs:
-      Stomach: OrganAnimalStomach
-      Heart: OrganAnimalHeart
   - type: MovementSpeedModifier
     baseWalkSpeed : 2.75
     baseSprintSpeed : 5.5

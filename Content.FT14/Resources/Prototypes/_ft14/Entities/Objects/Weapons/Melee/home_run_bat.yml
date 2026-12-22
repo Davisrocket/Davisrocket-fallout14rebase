@@ -30,6 +30,7 @@
     speed: 30
     lifetime: 5
   - type: Item
+    storedSprite: null # #Cythisiax Fixed - use the item's own picture in bags, not the stock one
     size: Large
     shape: # #Cythisiax Fixed - a Wizden parent now sets a shape; the fork's Large default
     - 0,0,3,1

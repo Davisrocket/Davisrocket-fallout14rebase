@@ -41,6 +41,7 @@ pa-frame-popup-part-repaired = The { $part } is working again.
 
 pa-frame-examine-docked = It is docked at a station.
 pa-frame-examine-undocked = It is not docked.
+pa-frame-examine-pilot = { $pilot } is inside.
 pa-frame-examine-slot-empty = The { $slot } slot is empty.
 pa-frame-examine-slot-fitted = The { $slot } slot holds { $part }.
 pa-frame-examine-slot-broken = The { $slot } slot holds { $part }, which is [color=red]broken[/color].

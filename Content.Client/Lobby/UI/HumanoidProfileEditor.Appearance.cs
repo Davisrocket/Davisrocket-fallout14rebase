@@ -146,7 +146,8 @@ public sealed partial class HumanoidProfileEditor
                         RgbSkinColorContainer.Visible = false;
                     }
 
-                    Skin.Value = strategy.ToUnary(Profile.Appearance.SkinColor);
+                    // #Cythisiax Fixed - setting Value rebuilt the colour from the slider on load, darkening it on every save
+                    Skin.SetValueWithoutEvent(strategy.ToUnary(Profile.Appearance.SkinColor));
 
                     break;
                 }

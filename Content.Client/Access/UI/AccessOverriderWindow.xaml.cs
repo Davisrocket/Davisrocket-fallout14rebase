@@ -73,9 +73,12 @@ namespace Content.Client.Access.UI
             {
                 var missingPrivileges = new List<string>();
 
-                foreach (string tag in state.MissingPrivilegesList)
+                foreach (var tag in state.MissingPrivilegesList)
                 {
-                    var privilege = Loc.GetString(protoManager.Index<AccessLevelPrototype>(tag)?.Name ?? "generic-unknown");
+                    // #Cythisiax Fixed - built doors carry a random key tag with no access level prototype, which crashed the window
+                    var privilege = protoManager.TryIndex(tag, out var level)
+                        ? level.GetAccessLevelName()
+                        : Loc.GetString("ft14-access-overrider-key-lock");
                     missingPrivileges.Add(privilege);
                 }
 

@@ -329,8 +329,8 @@ public sealed partial class PowerArmorFrameSystem
     {
         args.PushMarkup(Loc.GetString(ent.Comp.DockedStation != null ? "pa-frame-examine-docked" : "pa-frame-examine-undocked"));
 
-        // only ghosts (admins included) see through the armour
-        if (HasComp<GhostComponent>(args.Examiner) && _vehicle.GetOperatorOrNull(ent.Owner) is { } pilot)
+        // only admin ghosts see through the armour
+        if (TryComp<GhostComponent>(args.Examiner, out var ghost) && ghost.CanGhostInteract && _vehicle.GetOperatorOrNull(ent.Owner) is { } pilot)
             args.PushMarkup(Loc.GetString("pa-frame-examine-pilot", ("pilot", Name(pilot))));
 
         foreach (var slot in PowerArmorFrameComponent.AllSlots)

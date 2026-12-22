@@ -175,7 +175,8 @@ public sealed partial class N14ExpeditionEntranceSpawnerSystem : EntitySystem
     private List<EntityUid> GetStumps(EntityUid gridUid)
     {
         var stumps = new List<EntityUid>();
-        var query = EntityQueryEnumerator<TransformComponent>();
+        // #Cythisiax Fixed - the map is still paused this early and the plain query skips paused things, so nothing ever spawned
+        var query = AllEntityQuery<TransformComponent>();
         while (query.MoveNext(out var uid, out var xform))
         {
             if (xform.GridUid != gridUid || MetaData(uid).EntityPrototype?.ID is not { } prototype)
@@ -191,7 +192,7 @@ public sealed partial class N14ExpeditionEntranceSpawnerSystem : EntitySystem
     {
         // Match the material extractor exactly: the first grid belonging to
         // the requested game map is the surface grid to use.
-        var query = EntityQueryEnumerator<MapGridComponent, TransformComponent>();
+        var query = AllEntityQuery<MapGridComponent, TransformComponent>(); // #Cythisiax Fixed - the map is still paused
         while (query.MoveNext(out var candidate, out var candidateGrid, out var xform))
         {
             if (xform.MapID != mapId)

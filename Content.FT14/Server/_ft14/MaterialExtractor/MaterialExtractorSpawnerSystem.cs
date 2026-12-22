@@ -69,7 +69,8 @@ public sealed partial class MaterialExtractorSpawnerSystem : EntitySystem
 
         // No terrain gate: pick a real boulder and put the landmark beside it.
         var rockCandidates = new List<Vector2i>();
-        var transforms = EntityQueryEnumerator<TransformComponent, MetaDataComponent>();
+        // #Cythisiax Fixed - the map is still paused this early and the plain query skips paused things, so nothing ever spawned
+        var transforms = AllEntityQuery<TransformComponent, MetaDataComponent>();
         while (transforms.MoveNext(out var uid, out var xform, out var meta))
         {
             if (xform.GridUid != gridUid || meta.EntityPrototype is not { } proto || !BoulderPrototypes.Contains(proto.ID))
@@ -95,7 +96,7 @@ public sealed partial class MaterialExtractorSpawnerSystem : EntitySystem
 
     private bool TryGetWendoverGrid(MapId mapId, out EntityUid gridUid, out MapGridComponent grid)
     {
-        var query = EntityQueryEnumerator<MapGridComponent, TransformComponent>();
+        var query = AllEntityQuery<MapGridComponent, TransformComponent>(); // #Cythisiax Fixed - the map is still paused
         while (query.MoveNext(out var uid, out var candidate, out var xform))
         {
             if (xform.MapID != mapId)

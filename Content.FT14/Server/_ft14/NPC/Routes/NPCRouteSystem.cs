@@ -4,6 +4,7 @@ using Content.Server._ft14.NPC.Followers;
 using Content.Server.NPC.HTN;
 using Content.Server.NPC.Systems;
 using Content.Shared._ft14.NPC.Routes;
+using Content.Shared._ft14.PowerArmor.Frame;
 using Content.Shared.Administration;
 using Content.Shared.Damage;
 using Content.Shared.Database;
@@ -51,6 +52,7 @@ public sealed partial class NPCRouteSystem : EntitySystem
     [Dependency] private NPCSystem _npc = default!;
     [Dependency] private PvsOverrideSystem _pvs = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private PowerArmorTargetSystem _powerArmor = default!;
 
     /// <summary>
     /// AI memory slot holding the spot the mob is walking to. The HTN march step reads this.
@@ -639,7 +641,7 @@ public sealed partial class NPCRouteSystem : EntitySystem
 
         if (!CanAttack(target) ||
             Transform(target).MapID != xform.MapID ||
-            TryComp<MobStateComponent>(target, out var targetState) && targetState.CurrentState != MobState.Alive)
+            _powerArmor.TryGetTargetState(target, out var targetState) && targetState != MobState.Alive)
         {
             follower.AttackTarget = null;
             htn.Blackboard.Remove<EntityUid>(AttackKey);

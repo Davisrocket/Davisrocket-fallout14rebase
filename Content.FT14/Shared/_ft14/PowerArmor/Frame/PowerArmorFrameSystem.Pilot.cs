@@ -6,6 +6,7 @@ using Content.Shared.Inventory.VirtualItem;
 using Content.Shared.Mech.Systems;
 using Content.Shared.Movement.Components;
 using Content.Shared.Movement.Pulling.Components;
+using Content.Shared.NPC.Systems;
 using Content.Shared.Projectiles;
 using Content.Shared.StatusEffectNew;
 using Content.Shared.Stunnable;
@@ -17,6 +18,8 @@ namespace Content.Shared._ft14.PowerArmor.Frame;
 
 public sealed partial class PowerArmorFrameSystem
 {
+    [Dependency] private NpcFactionSystem _npcFaction = default!;
+
     // Wizden's Mech relays every click of the pilot to the mech body, which acts through mech equipment. A frame has
     // no hands or equipment, so that relay made the pilot unable to pick anything up. Instead the pilot keeps their
     // own hands: the relay is dropped, the world the frame can reach counts as reachable, and the pilot's own
@@ -115,6 +118,10 @@ public sealed partial class PowerArmorFrameSystem
             DropPulled(frame);
             _zLevels.EndLookUpCycle(old); // looking up does nothing in the frame, then showed only sky on the way out
         }
+
+        // NPCs see the frame, not the pilot inside it, so it takes the pilot's side while occupied.
+        if (_net.IsServer && !TerminatingOrDeleted(frame))
+            _npcFaction.CopyFactions(newPilot, frame);
 
         if (newPilot is not { } pilot)
             return;

@@ -2282591,7 +2282591,7 @@ entities:
           pitch: 1
           maxDistance: 5
           loop: False
-      selectedMode: SemiAuto, Burst
+      selectedMode: SemiAuto
       projectileSpeed: 50
       availableModes: SemiAuto, Burst, FullAuto
     - type: BallisticAmmoProvider

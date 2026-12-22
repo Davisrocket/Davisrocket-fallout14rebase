@@ -1,3 +1,4 @@
+using Content.Shared._ft14.PowerArmor.Frame; // #Cythisiax Fixed - NPCs target piloted power armour
 using Content.Shared._ft14.StealthBoy; // #Cythisiax Edited - Stealth Boy NPC detection
 using Content.Shared.NPC.Components;
 using Content.Shared.NPC.Prototypes;
@@ -19,6 +20,7 @@ public sealed partial class NpcFactionSystem : EntitySystem
     [Dependency] private SharedTransformSystem _xform = default!;
     [Dependency] private IGameTiming _timing = default!; // #Cythisiax Edited - Stealth Boy NPC detection
     [Dependency] private StealthSystem _stealth = default!; // #Cythisiax Edited - Stealth Boy NPC detection
+    [Dependency] private PowerArmorTargetSystem _powerArmor = default!; // #Cythisiax Fixed - NPCs target piloted power armour
 
     // #Cythisiax Edited - Stealth Boy NPC detection: cloaked users above this visibility stay visible to NPCs.
     private const float NpcDetectionVisibility = 0.15f;
@@ -198,8 +200,27 @@ public sealed partial class NpcFactionSystem : EntitySystem
         // ignore anything from enemy faction that we are explicitly friendly towards
         var faction = (ent.Owner, ent.Comp2);
         return hostiles
-            .Union(GetHostiles(faction))
-            .Where(target => !IsIgnored(faction, target));
+            .Union(GetHostiles(faction).Select(_powerArmor.Exposed)) // #Cythisiax Fixed - a grudge against a pilot is taken out on the frame
+            .Where(target => !IsIgnored(faction, _powerArmor.Occupant(target))); // #Cythisiax Fixed - ignoring a mob covers it in power armour too
+    }
+
+    // #Cythisiax Added - a piloted power armour frame counts as its pilot's side.
+    /// <summary>
+    /// Replaces the factions of <paramref name="to"/> with those of <paramref name="from"/>, or removes them all if
+    /// there is no source.
+    /// </summary>
+    public void CopyFactions(EntityUid? from, EntityUid to)
+    {
+        RemComp<NpcFactionMemberComponent>(to);
+
+        if (from is not { } source || !TryComp<NpcFactionMemberComponent>(source, out var member))
+            return;
+
+        var copy = EnsureComp<NpcFactionMemberComponent>(to);
+        copy.Factions.UnionWith(member.Factions);
+        copy.AddFriendlyFactions = member.AddFriendlyFactions?.ToHashSet();
+        copy.AddHostileFactions = member.AddHostileFactions?.ToHashSet();
+        RefreshFactions((to, copy));
     }
 
     public IEnumerable<EntityUid> GetNearbyFriendlies(Entity<NpcFactionMemberComponent?> ent, float range)
@@ -219,6 +240,10 @@ public sealed partial class NpcFactionSystem : EntitySystem
                 continue;
 
             if (!factions.Overlaps(ent.Comp.Factions))
+                continue;
+
+            // #Cythisiax Fixed - a pilot hidden in power armour can't be attacked, the frame is listed in their place
+            if (_powerArmor.IsHiddenPilot(ent.Owner))
                 continue;
 
             // #Cythisiax Edited - deeply cloaked Stealth Boy users don't show up on NPC senses,

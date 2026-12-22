@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Shared._ft14.PowerArmor.Frame; // #Cythisiax Fixed - NPCs target piloted power armour
 using Content.Server.Fluids.EntitySystems;
 using Content.Server.Hands.Systems;
 using Content.Server.NPC.Queries;
@@ -58,6 +59,7 @@ public sealed partial class NPCUtilitySystem : EntitySystem
     [Dependency] private StealthSystem _stealth = default!;
     [Dependency] private EntityQuery<PuddleComponent> _puddleQuery = default!;
     [Dependency] private HealthSeveritySystem _severity = default!;
+    [Dependency] private PowerArmorTargetSystem _powerArmor = default!; // #Cythisiax Fixed - NPCs target piloted power armour
 
     private ObjectPool<HashSet<EntityUid>> _entPool =
         new DefaultObjectPool<HashSet<EntityUid>>(new SetPolicy<EntityUid>(), 256);
@@ -160,6 +162,7 @@ public sealed partial class NPCUtilitySystem : EntitySystem
     private float GetScore(NPCBlackboard blackboard, EntityUid targetUid, UtilityConsideration consideration)
     {
         var owner = blackboard.GetValue<EntityUid>(NPCBlackboard.Owner);
+        var mob = _powerArmor.Occupant(targetUid); // #Cythisiax Fixed - health and state of a power armour frame are its pilot's
         switch (consideration)
         {
             case FoodValueCon foodValueConsideration:
@@ -215,7 +218,7 @@ public sealed partial class NPCUtilitySystem : EntitySystem
                 if (!blackboard.TryGetValue<EntityUid>(NPCBlackboard.CurrentOrderedTarget, out var orderedTarget, EntityManager))
                     return 0f;
 
-                if (targetUid != orderedTarget)
+                if (targetUid != _powerArmor.Exposed(orderedTarget)) // #Cythisiax Fixed - an order against a pilot means their frame
                     return 0f;
 
                 return 1f;
@@ -309,9 +312,9 @@ public sealed partial class NPCUtilitySystem : EntitySystem
             case TargetHealthCon con:
             {
                 if (con.TargetState == MobState.Invalid)
-                    return 1f - _severity.GetDamagePercent(targetUid, MobState.Alive, failurePercent: 1);
+                    return 1f - _severity.GetDamagePercent(mob, MobState.Alive, failurePercent: 1);
 
-                return 1f - _severity.GetDamagePercent(targetUid, con.TargetState, failurePercent: 1, severityWithinBand: false);
+                return 1f - _severity.GetDamagePercent(mob, con.TargetState, failurePercent: 1, severityWithinBand: false);
             }
             case TargetInLOSCon:
             {
@@ -339,19 +342,19 @@ public sealed partial class NPCUtilitySystem : EntitySystem
             }
             case TargetIsAliveCon:
             {
-                return _mobState.IsAlive(targetUid) ? 1f : 0f;
+                return _mobState.IsAlive(mob) ? 1f : 0f;
             }
             case RecentAttackerCon: // #Cythisiax Added - prefer whoever hit us recently
             {
-                return _retaliation.IsRecentAttacker(owner, targetUid) ? 1f : 0f;
+                return _retaliation.IsRecentAttacker(owner, mob) ? 1f : 0f;
             }
             case TargetIsCritCon:
             {
-                return _mobState.IsCritical(targetUid) ? 1f : 0f;
+                return _mobState.IsCritical(mob) ? 1f : 0f;
             }
             case TargetIsDeadCon:
             {
-                return _mobState.IsDead(targetUid) ? 1f : 0f;
+                return _mobState.IsDead(mob) ? 1f : 0f;
             }
             case TargetMeleeCon:
             {

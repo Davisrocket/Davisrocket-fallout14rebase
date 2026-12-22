@@ -1,6 +1,7 @@
 // #Cythisiax Added - live fork aggro: packmates join in, hits with no origin get blamed, recent attackers are preferred
 using Content.Server.NPC.Components;
 using Content.Server.NPC.HTN;
+using Content.Shared._ft14.PowerArmor.Frame;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
@@ -38,8 +39,8 @@ namespace Content.Server.NPC.Systems
     public sealed partial class NPCRetaliationSystem
     {
         [Dependency] private HTNSystem _htn = default!;
-        [Dependency] private MobStateSystem _mobState = default!;
         [Dependency] private SharedTransformSystem _transform = default!;
+        [Dependency] private PowerArmorTargetSystem _powerArmor = default!;
 
         private const float NoOriginBlameRange = 7f;
         private const float NoOriginMinDamage = 2f;
@@ -50,7 +51,7 @@ namespace Content.Server.NPC.Systems
             if (!TryComp<NPCRetaliationComponent>(npc, out var retaliation))
                 return false;
 
-            return retaliation.AttackMemories.TryGetValue(target, out var expiry) && _timing.CurTime < expiry;
+            return retaliation.AttackMemories.TryGetValue(_powerArmor.Occupant(target), out var expiry) && _timing.CurTime < expiry;
         }
 
         [SubscribeLocalEvent]
@@ -81,7 +82,7 @@ namespace Content.Server.NPC.Systems
 
             foreach (var hostile in _npcFaction.GetNearbyHostiles((uid, faction, null), NoOriginBlameRange))
             {
-                if (!HasComp<MobStateComponent>(hostile) || !_mobState.IsAlive(hostile))
+                if (!_powerArmor.TryGetTargetState(hostile, out var state) || state != MobState.Alive)
                     continue;
 
                 var distance = (_transform.GetWorldPosition(hostile) - ourPos).LengthSquared();

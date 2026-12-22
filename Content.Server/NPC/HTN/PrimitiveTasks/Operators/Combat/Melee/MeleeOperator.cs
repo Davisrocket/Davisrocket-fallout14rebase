@@ -1,9 +1,9 @@
+using Content.Shared._ft14.PowerArmor.Frame; // #Cythisiax Fixed - NPCs target piloted power armour
 using System.Threading;
 using System.Threading.Tasks;
 using Content.Server.NPC.Components;
 using Content.Shared.CombatMode;
 using Content.Shared.Mobs;
-using Content.Shared.Mobs.Components;
 
 namespace Content.Server.NPC.HTN.PrimitiveTasks.Operators.Combat.Melee;
 
@@ -57,8 +57,8 @@ public sealed partial class MeleeOperator : HTNOperator, IHtnConditionalShutdown
             return (false, null);
         }
 
-        if (_entManager.TryGetComponent<MobStateComponent>(target, out var mobState) &&
-            mobState.CurrentState > TargetState)
+        if (_entManager.System<PowerArmorTargetSystem>().TryGetTargetState(target, out var state) && // #Cythisiax Fixed - power armour
+            state > TargetState)
         {
             return (false, null);
         }
@@ -100,8 +100,8 @@ public sealed partial class MeleeOperator : HTNOperator, IHtnConditionalShutdown
             combat.Target = target;
 
             // Success
-            if (_entManager.TryGetComponent<MobStateComponent>(target, out var mobState) &&
-                mobState.CurrentState > TargetState)
+            if (_entManager.System<PowerArmorTargetSystem>().TryGetTargetState(target, out var state) && // #Cythisiax Fixed - power armour
+                state > TargetState)
             {
                 status = HTNOperatorStatus.Finished;
             }

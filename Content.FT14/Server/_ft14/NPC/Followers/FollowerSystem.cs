@@ -17,6 +17,7 @@ using Content.Shared._ft14.Mountable;
 using Content.Shared._ft14.Mountable.Components;
 using Content.Shared._ft14.NPC;
 using Content.Shared._ft14.NPC.Components;
+using Content.Shared._ft14.PowerArmor.Frame;
 using Content.Shared._ft14.Special;
 using Content.Shared._ft14.Special.Prototypes;
 using Content.Shared.Chat;
@@ -43,6 +44,7 @@ namespace Content.Server._ft14.NPC.Followers;
 /// </summary>
 public sealed partial class FollowerSystem : EntitySystem
 {
+    [Dependency] private PowerArmorTargetSystem _powerArmor = default!;
     [Dependency] private ChatSystem _chat = default!;
     [Dependency] private HTNSystem _htn = default!;
     [Dependency] private IPrototypeManager _prototypeManager = default!;
@@ -648,7 +650,7 @@ public sealed partial class FollowerSystem : EntitySystem
             return;
 
         // Hitscan damage names the gun as its origin; walk up to whoever is holding it.
-        var attacker = origin;
+        var attacker = _powerArmor.Occupant(origin); // a punch from power armour is its pilot's
         if (!HasComp<MobStateComponent>(attacker) && Transform(attacker).ParentUid is { Valid: true } holder)
             attacker = holder;
 
@@ -682,6 +684,7 @@ public sealed partial class FollowerSystem : EntitySystem
 
     private void IssueNeutralEscortTarget(EntityUid commander, EntityUid target)
     {
+        target = _powerArmor.Occupant(target); // pointing at a frame means whoever is in it
         if (!HasComp<MobStateComponent>(target))
             return;
 

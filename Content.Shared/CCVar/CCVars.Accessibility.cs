@@ -13,7 +13,7 @@ public sealed partial class CCVars
 
     public static readonly CVarDef<bool> ChatEnableColorName =
         CVarDef.Create("accessibility.enable_color_name",
-            true,
+            false, // #Cythisiax Edited - was true, names are white and only ranks are colored
             CVar.CLIENTONLY | CVar.ARCHIVE,
             "Toggles displaying names with individual colors.");
 

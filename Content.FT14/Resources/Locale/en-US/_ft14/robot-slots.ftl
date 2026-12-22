@@ -5,7 +5,6 @@ robot-slot-picker-hint = Pick the robot body you serve your faction in and give 
 robot-slot-picker-name = Name
 robot-slot-picker-name-placeholder = Robot name
 robot-slot-picker-random-name = Random
-robot-slot-picker-callsign = This robot is named by a call sign when it comes online.
 robot-slot-picker-join = Join as this robot
 robot-slot-picker-error-gone = That robot isn't on offer anymore, pick another one.
 robot-slot-picker-error-whitelist = You aren't whitelisted for that robot.

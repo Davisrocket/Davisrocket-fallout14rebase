@@ -26,6 +26,7 @@
 - type: construction
   parent: BaseMachine
   id: MachineFrame
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: Machine
   targetNode: machine
 # endregion Machines
@@ -34,6 +35,7 @@
 - type: construction
   parent: BaseMachine
   id: TwoWayLeverRecipe
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: LeverGraph
   targetNode: LeverNode
   placementMode: PlaceFree
@@ -55,6 +57,7 @@
 - type: construction
   parent: BaseSwitch
   id: SignalButtonRecipe
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: SignalButtonGraph
   targetNode: SignalButtonNode
 

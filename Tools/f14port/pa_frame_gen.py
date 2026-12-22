@@ -61,7 +61,7 @@ GEN_HEADER = (
 
 # part slot table: (key, container id, base prototype suffix, part id suffix, wornState, integrity share, sprite state)
 SLOTS = [
-    ("Helmet", "pa-part-helmet", "Helmet", "Helmet", None, 0.10, "icon"),
+    ("Helmet", "pa-part-helmet", "Helmet", "Helmet", None, 0.30, "icon"),
     ("Torso", "pa-part-torso", "Torso", "Torso", "torso", 0.35, "icon-torso"),
     ("LeftArm", "pa-part-arm-left", "ArmLeft", "ArmLeft", "arm-left", 0.125, "icon-arm"),
     ("RightArm", "pa-part-arm-right", "ArmRight", "ArmRight", "arm-right", 0.125, "icon-arm"),
@@ -770,7 +770,7 @@ def write_doc(models, entries, lo_changes, helmet_final, gear_final, not_migrate
     for key in sorted(models):
         md = models[key]
         mx = md["max"]
-        split = f"{num(mx*0.35)} / {num(mx*0.15)} / {num(mx*0.125)} / {num(mx*0.10)} (of {num(mx)})"
+        split = f"{num(mx*0.35)} / {num(mx*0.15)} / {num(mx*0.125)} / {num(mx*0.30)} (of {num(mx)}, helmet extra)"
         co = (md["mods"] or {}).get("coefficients") or {}
         cs = " ".join(f"{k[:3]}{num(co[k])}" for k in ("Blunt", "Slash", "Piercing", "Heat") if k in co) or "none"
         w = ", ".join(md["walkers"]) or "-"

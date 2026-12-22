@@ -745,14 +745,12 @@
         - NCRMilitaryPoliceSergeant
         - NCRMilitaryPoliceCaptain
         - NCRRangerRecruit
-        - NCRRangerStandard
         - NCRChiefRanger
         - NCRRO
         - NCRCitizen
         - NCRMilitaryPoliceCaptain
         - NCRMilitaryPoliceSergeant
         - NCRMilitaryPoliceRecruit
-        - NCRRangerMedic
     - !type:JobRequirementLoadoutEffect
       requirement: !type:DepartmentTimeRequirement
         department: NCR
@@ -762,6 +760,28 @@
         - N14RidingPerk
 - type: f14LoadoutGear
   id: LoadoutNCRStetson
+  items:
+    - N14ClothingHeadHatNCRStetson
+  exclusive: true
+  customColorTint: true
+# #Cythisiax Fixed - rangers get Riding from their job, so no Riding perk gate on their stetson
+- type: loadout
+  id: LoadoutNCRStetsonRanger
+  dummyEntity: N14ClothingHeadHatNCRStetson
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 1
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRRangerStandard
+        - NCRRangerMedic
+        - NCRVeteranRanger
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:DepartmentTimeRequirement
+        department: NCR
+        time: 144000
+- type: f14LoadoutGear
+  id: LoadoutNCRStetsonRanger
   items:
     - N14ClothingHeadHatNCRStetson
   exclusive: true
@@ -1487,5 +1507,144 @@
   id: LoadoutClothingOuterNCRPouchedVestDesert
   items:
     - N14ClothingOuterNCRPouchedVestDesert
+  exclusive: true
+  customColorTint: true
+
+# #Cythisiax Added - old loadouts whose clothing was never ported
+- type: loadout
+  id: LoadoutClothingOuterNCRVestpaddedWebDesert
+  dummyEntity: N14ClothingOuterNCRVestpaddedWebDesert
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCadet
+        - NCRSoldier
+        - NCRPrivateFirstClass
+        - NCRWS
+        - NCREngineer
+        - NCRMedic
+        - NCRNCO
+        - NCRFirstSergeant
+        - NCRHeavyTrooper
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRCommander
+        - NCRMajor
+        - NCRDoctor
+        - NCRRO
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: NCRSoldier
+        time: 36000
+- type: f14LoadoutGear
+  id: LoadoutClothingOuterNCRVestpaddedWebDesert
+  items:
+    - N14ClothingOuterNCRVestpaddedWebDesert
+  exclusive: true
+  customColorTint: true
+- type: loadout
+  id: LoadoutClothingOuterNCRVeteranArmorDesert
+  dummyEntity: N14ClothingOuterNCRVeteranArmorDesert
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 6
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRCadet
+        - NCRSoldier
+        - NCRPrivateFirstClass
+        - NCRWS
+        - NCREngineer
+        - NCRMedic
+        - NCRNCO
+        - NCRFirstSergeant
+        - NCRHeavyTrooper
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRCommander
+        - NCRMajor
+        - NCRDoctor
+        - NCRRO
+        - NCRRangerStandard
+        - NCRChiefRanger
+        - NCRRangerMedic
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: NCRSoldier
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutClothingOuterNCRVeteranArmorDesert
+  items:
+    - N14ClothingOuterNCRVeteranArmorDesert
+  exclusive: true
+  customColorTint: true
+- type: loadout
+  id: LoadoutClothingOuterNCRCombatVeteranArmorDesert
+  dummyEntity: N14ClothingOuterNCRCombatVeteranArmorDesert
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRNCO
+        - NCRFirstSergeant
+        - NCRExecutiveOfficer
+        - NCRPlatoonLeader
+        - NCRVertibirdPilot
+        - NCRCommander
+        - NCRMajor
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: NCRSquadLeader
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutClothingOuterNCRCombatVeteranArmorDesert
+  items:
+    - N14ClothingOuterNCRCombatVeteranArmorDesert
+  exclusive: true
+  customColorTint: true
+- type: loadout
+  id: LoadoutClothingNeckNCRMPCoat
+  dummyEntity: N14ClothingNeckNCRMPCoat
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 4
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRMilitaryPoliceCaptain
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: NCRMilitaryPoliceCaptain
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutClothingNeckNCRMPCoat
+  items:
+    - N14ClothingNeckNCRMPCoat
+  exclusive: true
+  customColorTint: true
+- type: loadout
+  id: LoadoutClothingNeckNCRMPBeret
+  dummyEntity: N14ClothingHeadHatNCRMPBeret
+  effects:
+    - !type:PointsCostLoadoutEffect
+      cost: 2
+    - !type:F14JobLoadoutEffect
+      jobs:
+        - NCRMilitaryPoliceCaptain
+    - !type:JobRequirementLoadoutEffect
+      requirement: !type:RoleTimeRequirement
+        role: NCRMilitaryPoliceCaptain
+        time: 72000
+- type: f14LoadoutGear
+  id: LoadoutClothingNeckNCRMPBeret
+  items:
+    - N14ClothingHeadHatNCRMPBeret
   exclusive: true
   customColorTint: true

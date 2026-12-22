@@ -13,7 +13,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/x01.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 56
+    maxIntegrity: 168
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -173,7 +173,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/x01NCR_corvax.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 56
+    maxIntegrity: 168
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -323,7 +323,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/x02.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 58.5
+    maxIntegrity: 175.5
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -484,7 +484,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/hellfire.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 62
+    maxIntegrity: 186
     modifiers:
       coefficients:
         Blunt: 0.6
@@ -644,7 +644,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/hellfire_apa_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 62
+    maxIntegrity: 186
     modifiers:
       coefficients:
         Blunt: 0.6
@@ -804,7 +804,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/x02Tesla_corvax.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 58.5
+    maxIntegrity: 175.5
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -965,7 +965,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51bc.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 59
+    maxIntegrity: 177
     modifiers:
       coefficients:
         Blunt: 0.575
@@ -1119,7 +1119,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51bc.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 59
+    maxIntegrity: 177
     modifiers:
       coefficients:
         Blunt: 0.575
@@ -1273,7 +1273,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51bc.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 59
+    maxIntegrity: 177
     modifiers:
       coefficients:
         Blunt: 0.575
@@ -1427,7 +1427,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/mutant_pa_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 50
+    maxIntegrity: 150
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -1589,7 +1589,7 @@
     sprite: _ft14/Clothing/CaesarLegion/legionpahelmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 30
+    maxIntegrity: 90
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -1724,7 +1724,7 @@
     sprite: _ft14/Clothing/CaesarLegion/Principes/principes_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 37.5
+    maxIntegrity: 112.5
     modifiers:
       coefficients:
         Slash: 0.65
@@ -1859,7 +1859,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/midwest.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 50
+    maxIntegrity: 150
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -2013,7 +2013,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/midwestcommander.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 58.5
+    maxIntegrity: 175.5
     modifiers:
       coefficients:
         Blunt: 0.575
@@ -2173,7 +2173,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/midwest_silver_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 54.5
+    maxIntegrity: 163.5
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -2327,7 +2327,7 @@
     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_lead_t51_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 52
+    maxIntegrity: 156
     modifiers:
       coefficients:
         Blunt: 0.6
@@ -2479,7 +2479,7 @@
     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t60_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 52
+    maxIntegrity: 156
     modifiers:
       coefficients:
         Blunt: 0.6
@@ -2631,7 +2631,7 @@
     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t45_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 38.5
+    maxIntegrity: 115.5
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -2781,7 +2781,7 @@
     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_heavy_trooper_t60_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 38.5
+    maxIntegrity: 115.5
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -2931,7 +2931,7 @@
     sprite: _ft14/Clothing/OuterClothing/PowerArmor/NCR/ncr_x01_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 56
+    maxIntegrity: 168
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -3080,7 +3080,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t45.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 40
+    maxIntegrity: 120
     modifiers:
       coefficients:
         Blunt: 0.75
@@ -3224,7 +3224,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/ranger_pa_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 52.5
+    maxIntegrity: 157.5
     modifiers:
       coefficients:
         Blunt: 0.675
@@ -3367,7 +3367,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t45.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 50
+    maxIntegrity: 150
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -3510,7 +3510,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t45.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 50
+    maxIntegrity: 150
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -3664,7 +3664,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t45ncr.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 38.5
+    maxIntegrity: 115.5
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -3814,7 +3814,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/T45Siera_corvax.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 50
+    maxIntegrity: 150
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -3957,7 +3957,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 58
+    maxIntegrity: 174
     modifiers:
       coefficients:
         Blunt: 0.6
@@ -4100,7 +4100,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51bc.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 59
+    maxIntegrity: 177
     modifiers:
       coefficients:
         Blunt: 0.575
@@ -4254,7 +4254,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 58
+    maxIntegrity: 174
     modifiers:
       coefficients:
         Blunt: 0.675
@@ -4397,7 +4397,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51china.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 58
+    maxIntegrity: 174
     modifiers:
       coefficients:
         Blunt: 0.6
@@ -4540,7 +4540,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51NCR_corvax.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 45
+    maxIntegrity: 135
     modifiers:
       coefficients:
         Blunt: 0.6
@@ -4690,7 +4690,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t60.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 54.5
+    maxIntegrity: 163.5
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -4833,7 +4833,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t60.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 54.5
+    maxIntegrity: 163.5
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -4987,7 +4987,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t60.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 54.5
+    maxIntegrity: 163.5
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -5130,7 +5130,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/tribal_apa_helmet.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 56
+    maxIntegrity: 168
     modifiers:
       coefficients:
         Blunt: 0.65
@@ -5290,7 +5290,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51wash.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 40
+    maxIntegrity: 120
     modifiers:
       coefficients:
         Blunt: 0.7
@@ -5444,7 +5444,7 @@
     sprite: _ft14/Clothing/Head/PowerArmorHelmets/t51wash.rsi
     state: icon
   - type: PowerArmorPart
-    maxIntegrity: 58.5
+    maxIntegrity: 175.5
     modifiers:
       coefficients:
         Blunt: 0.575

@@ -20,7 +20,7 @@
     CaesarLegionPraetorian: 8 # #Cythisiax Added - Legion rep role, same rank as a Centurion
     CaesarLegionLegate: 9
     CaesarLegionExplorer: 2
-    # CaesarLegionHoundmaster: 2 # #Cythisiax Commented - that job is not in the port yet, its lists below come back with it
+    CaesarLegionHoundmaster: 2
     CaesarLegionSpeculatore: 1
     CaesarLegionFrumentarii: 1
     CaesarLegionAuxilia: 1
@@ -31,7 +31,7 @@
   sections:
   # everything every Legion role spawns with
   - name: Legion issue
-    jobs: [CaesarLegionLegionnaireRecruit, CaesarLegionLegionnaireWarrior, CaesarLegionLegionnaireVeteran, CaesarLegionVexillarius, CaesarLegionForgemaster, CaesarLegionDean, CaesarLegionPrimeDecanus, CaesarLegionVeteranDecanus, CaesarLegionOptio, CaesarLegionCenturion, CaesarLegionPraetorian, CaesarLegionLegate, CaesarLegionExplorer, CaesarLegionSpeculatore, CaesarLegionFrumentarii, CaesarLegionAuxilia, CaesarLegionTempleGuard, CaesarLegionAcolyteOfMars, CaesarLegionPriestessOfMars]
+    jobs: [CaesarLegionLegionnaireRecruit, CaesarLegionLegionnaireWarrior, CaesarLegionLegionnaireVeteran, CaesarLegionVexillarius, CaesarLegionForgemaster, CaesarLegionDean, CaesarLegionPrimeDecanus, CaesarLegionVeteranDecanus, CaesarLegionOptio, CaesarLegionCenturion, CaesarLegionPraetorian, CaesarLegionLegate, CaesarLegionExplorer, CaesarLegionHoundmaster, CaesarLegionSpeculatore, CaesarLegionFrumentarii, CaesarLegionAuxilia, CaesarLegionTempleGuard, CaesarLegionAcolyteOfMars, CaesarLegionPriestessOfMars]
     entries:
     - { id: N14ClothingUniformJumpsuitLegionnaire, slot: Uniform, tier: 1 }
     # #Cythisiax Fixed - the legionnaire tunic variant, it was only a loadout pick that never replaced the role's uniform
@@ -224,7 +224,7 @@
     - { id: MisfitsSpecExecHand, slot: Gloves, tier: 1 }
     - { id: MisfitsSpecExecBoots, slot: Boots, tier: 1 }
   - name: Houndmasters
-    jobs: [CaesarLegionLegate]
+    jobs: [CaesarLegionHoundmaster, CaesarLegionLegate]
     entries:
     - { id: N14WeaponSniper45-70BrushGun, slot: Primary, tier: 1 }
     - { id: N14WeaponRifleSKS, slot: Primary, tier: 1 }

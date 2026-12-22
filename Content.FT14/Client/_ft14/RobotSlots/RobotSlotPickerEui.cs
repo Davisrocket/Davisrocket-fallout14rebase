@@ -20,7 +20,6 @@ public sealed partial class RobotSlotPickerEui : BaseEui
     private readonly LineEdit _nameEdit;
     private readonly Button _randomButton;
     private readonly Button _joinButton;
-    private readonly Label _nameNote;
 
     private List<RobotSlotPickerEntry> _entries = new();
     private int? _selected;
@@ -77,13 +76,6 @@ public sealed partial class RobotSlotPickerEui : BaseEui
         nameRow.AddChild(_nameEdit);
         nameRow.AddChild(_randomButton);
 
-        _nameNote = new Label
-        {
-            Text = Loc.GetString("robot-slot-picker-callsign"),
-            Visible = false,
-            Margin = new Thickness(0, 4, 0, 0),
-        };
-
         _joinButton = new Button
         {
             Text = Loc.GetString("robot-slot-picker-join"),
@@ -113,7 +105,6 @@ public sealed partial class RobotSlotPickerEui : BaseEui
             Children = { _grid },
         });
         box.AddChild(nameRow);
-        box.AddChild(_nameNote);
         box.AddChild(_joinButton);
 
         _window = new DefaultWindow
@@ -157,12 +148,10 @@ public sealed partial class RobotSlotPickerEui : BaseEui
         var entry = _entries.FirstOrDefault(e => e.Index == _selected);
         _joinButton.Disabled = entry == null;
 
-        var canName = entry?.CanName ?? false;
-        _nameEdit.Editable = canName;
-        _randomButton.Disabled = !canName;
-        _nameNote.Visible = entry != null && !canName;
+        _nameEdit.Editable = entry != null;
+        _randomButton.Disabled = entry == null;
 
-        if (entry == null || !canName)
+        if (entry == null)
         {
             _nameEdit.Text = string.Empty;
             return;

@@ -110,6 +110,7 @@
 - type: construction
   parent: BaseTool
   id: makeshifthandcuffs
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: makeshifthandcuffs
   targetNode: cuffscable
 
@@ -154,6 +155,7 @@
 - type: construction
   parent: BaseItemMisc
   id: CottonWovenCloth
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: CottonObjects
   targetNode: cottoncloth
   category: construction-category-materials

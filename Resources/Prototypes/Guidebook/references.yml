@@ -130,5 +130,6 @@
 - type: guideEntry
   id: Lawsets
   name: guide-entry-lawsets
+  hideInMenu: true # #Cythisiax Added - stock space station page
   text: "/ServerInfo/Guidebook/ReferenceTables/Lawsets.xml"
   filterEnabled: True

@@ -58,6 +58,26 @@
     - WhistleVault
     - d6Dice
     - N14LoadoutBeltMedical
+    # #Cythisiax Fixed - old server offered these to everyone, they were in no group
+    - LoadoutItemClothingMaskBreath
+    - LoadoutItemsEmergencyCrowbar
+    - LoadoutItemFireExtinguisher
+    - LoadoutItemFlashlightLantern
+    - LoadoutItemFlare
+    - LoadoutEmergencyMedipen
+    - LoadoutSpaceMedipen
+    - LoadoutDrinkWaterBottleFull
+    - LoadoutItemLunchboxGenericFilledRandom
+    - LoadoutItemDrinkMREFlask
+    - LoadoutItemPAI
+    - LoadoutItemCrayonBox
+    - LoadoutHandLabeler
+    - LoadoutItemHandheldStationMap
+    - LoadoutItemLantern
+    - LoadoutItemDrinkShinyFlask
+    - LoadoutItemDrinkLithiumFlask
+    - LoadoutItemDrinkVacuumFlask
+    - LoadoutItemCaneBlind
 - type: loadoutGroup
   id: F14LoadoutUncategorized
   name: f14-loadout-group-F14LoadoutUncategorized

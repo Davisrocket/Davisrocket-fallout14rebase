@@ -6,7 +6,7 @@
     mask: N14ClothingMaskBrownMask
     outerClothing: N14ClothingOuterLightMetalArmor
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol2Gear
@@ -15,7 +15,7 @@
     shoes: N14ClothingShoesRaider
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol3Gear
@@ -25,7 +25,7 @@
     mask: N14ClothingMaskBrownMask
     outerClothing: N14ClothingOuterRaiderBadlands # #Cythisiax Edited - regular raiders shouldn't wear armor this heavy, keeping that for the bosses. Was N14ClothingOuterMetalArmor
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol4Gear
@@ -34,7 +34,7 @@
     shoes: N14ClothingShoesBrown
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol5Gear
@@ -44,7 +44,7 @@
     mask: ClothingMaskGasFire
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol6Gear
@@ -54,7 +54,7 @@
     head: ClothingHeadHatWelding
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol7Gear
@@ -65,7 +65,7 @@
     mask: N14ClothingMaskBreather
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol8Gear
@@ -75,7 +75,7 @@
     mask: N14ClothingMaskHockey
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol22lr1Gear
@@ -85,7 +85,7 @@
     mask: N14ClothingMaskBrownMask
     outerClothing: N14ClothingOuterLightMetalArmor
     belt: M14ClothingBeltRaider22lrPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol22lr2Gear
@@ -94,7 +94,7 @@
     shoes: N14ClothingShoesRaider
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider22lrPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol22lr3Gear
@@ -104,7 +104,7 @@
     head: N14ClothingHeadHatVaultBlueprintHelmetMetal
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider22lrPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol22lr4Gear
@@ -113,7 +113,7 @@
     shoes: N14ClothingShoesBrown
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider22lrPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol22lr5Gear
@@ -123,7 +123,7 @@
     mask: ClothingMaskGasFire
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider22lrPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol22lr6Gear
@@ -133,7 +133,7 @@
     head: ClothingHeadHatWelding
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider22lrPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol22lr7Gear
@@ -144,7 +144,7 @@
     mask: N14ClothingMaskBreather
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider22lrPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol22lr8Gear
@@ -154,7 +154,7 @@
     mask: N14ClothingMaskHockey
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider22lrPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol9Rounds1Gear
@@ -164,7 +164,7 @@
     mask: N14ClothingMaskBrownMask
     outerClothing: N14ClothingOuterLightMetalArmor
     belt: M14ClothingBeltRaider9mmPistolRoundsRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol9Rounds2Gear
@@ -173,7 +173,7 @@
     shoes: N14ClothingShoesRaider
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider9mmPistolRoundsRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol9Rounds3Gear
@@ -183,7 +183,7 @@
     head: N14ClothingHeadHatVaultBlueprintHelmetMetal
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider9mmPistolRoundsRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol9Rounds4Gear
@@ -192,7 +192,7 @@
     shoes: N14ClothingShoesBrown
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider9mmPistolRoundsRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol9Rounds5Gear
@@ -202,7 +202,7 @@
     mask: ClothingMaskGasFire
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider9mmPistolRoundsRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol9Rounds6Gear
@@ -212,7 +212,7 @@
     head: ClothingHeadHatWelding
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider9mmPistolRoundsRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol9Rounds7Gear
@@ -223,7 +223,7 @@
     mask: N14ClothingMaskBreather
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider9mmPistolRoundsRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol9Rounds8Gear
@@ -233,7 +233,7 @@
     mask: N14ClothingMaskHockey
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider9mmPistolRoundsRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol91Gear
@@ -243,7 +243,7 @@
     mask: N14ClothingMaskBrownMask
     outerClothing: N14ClothingOuterLightMetalArmor
     belt: M14ClothingBeltRaider9mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol92Gear
@@ -252,7 +252,7 @@
     shoes: N14ClothingShoesRaider
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider9mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol93Gear
@@ -262,7 +262,7 @@
     head: N14ClothingHeadHatVaultBlueprintHelmetMetal
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider9mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol94Gear
@@ -271,7 +271,7 @@
     shoes: N14ClothingShoesBrown
     mask: N14ClothingMaskBrownMask
     belt: M14ClothingBeltRaider9mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol95Gear
@@ -281,7 +281,7 @@
     mask: ClothingMaskGasFire
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider9mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol96Gear
@@ -291,7 +291,7 @@
     head: ClothingHeadHatWelding
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider9mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol97Gear
@@ -302,7 +302,7 @@
     mask: N14ClothingMaskBreather
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider9mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderPistol98Gear
@@ -312,7 +312,7 @@
     mask: N14ClothingMaskHockey
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider9mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunter1Gear
@@ -323,7 +323,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider308RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunter2Gear
@@ -334,7 +334,7 @@
     mask: N14ClothingMaskDesertMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider308RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunter3Gear
@@ -344,7 +344,7 @@
     head: N14ClothingHeadHatHelmetFirefighterHelmet
     outerClothing: N14ClothingOuterPainspike
     belt: M14ClothingBeltRaider308RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunter4Gear
@@ -355,7 +355,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: M14ClothingOuterArmorKitPunk
     belt: M14ClothingBeltRaider308RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunter5Gear
@@ -366,7 +366,7 @@
     head: ClothingHeadHatWelding
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider308RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunter6Gear
@@ -376,7 +376,7 @@
     mask: ClothingMaskGasFire
     outerClothing: M14ClothingOuterArmorKit
     belt: M14ClothingBeltRaider308RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunter7Gear
@@ -387,7 +387,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: M14ClothingOuterArmorKitPunk
     belt: M14ClothingBeltRaider308RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunter8Gear
@@ -398,7 +398,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider308RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunterMark1Gear
@@ -409,7 +409,7 @@
     head: ClothingHeadHatWelding
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider308MarkRifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunterMark2Gear
@@ -420,7 +420,7 @@
     mask: N14ClothingMaskDesertMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider308MarkRifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunterMark3Gear
@@ -430,7 +430,7 @@
     head: N14ClothingHeadHatHelmetFirefighterHelmet
     outerClothing: N14ClothingOuterPainspike
     belt: M14ClothingBeltRaider308MarkRifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunterMark4Gear
@@ -441,7 +441,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: M14ClothingOuterArmorKitPunk
     belt: M14ClothingBeltRaider308MarkRifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunterMark5Gear
@@ -452,7 +452,7 @@
     head: ClothingHeadHatWelding
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider308MarkRifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunterMark6Gear
@@ -462,7 +462,7 @@
     mask: ClothingMaskGasFire
     outerClothing: M14ClothingOuterArmorKit
     belt: M14ClothingBeltRaider308MarkRifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunterMark7Gear
@@ -473,7 +473,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: M14ClothingOuterArmorKitPunk
     belt: M14ClothingBeltRaider308MarkRifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderHunterMark8Gear
@@ -484,7 +484,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider308MarkRifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderSkrimisher1Gear
@@ -495,7 +495,7 @@
     mask: N14ClothingMaskPlate
     outerClothing: N14ClothingOuterRaiderBlastmaster
     belt: M14ClothingBeltRaider12gShotgunRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderSkrimisher2Gear
@@ -506,7 +506,7 @@
     mask: N14ClothingMaskBlackMask
     outerClothing: N14ClothingOuterPainspike
     belt: M14ClothingBeltRaider12gShotgunRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderSkrimisher3Gear
@@ -517,7 +517,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider12gShotgunRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderSkrimisher4Gear
@@ -530,7 +530,7 @@
     mask: N14ClothingMaskBrownBalaclava
     outerClothing: N14ClothingOuterVestLeather
     belt: M14ClothingBeltRaider12gShotgunRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderSkrimisher5Gear
@@ -540,7 +540,7 @@
     mask: N14ClothingMaskPlate
     outerClothing: N14ClothingOuterLightMetalArmor
     belt: M14ClothingBeltRaider12gShotgunRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderSkrimisher6Gear
@@ -550,7 +550,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider12gShotgunRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderSkrimisher7Gear
@@ -561,7 +561,7 @@
     mask: ClothingMaskGasFire
     outerClothing: N14ClothingOuterRaiderBlastmaster
     belt: M14ClothingBeltRaider12gShotgunRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderSkrimisher8Gear
@@ -572,7 +572,7 @@
     mask: N14ClothingMaskPlate
     outerClothing: N14ClothingOuterRaiderBadlands # #Cythisiax Edited - regular raiders shouldn't wear armor this heavy, keeping that for the bosses. Was N14ClothingOuterCombatRaider
     belt: M14ClothingBeltRaider12gShotgunRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss1Gear
@@ -585,7 +585,7 @@
     outerClothing: N14ClothingOuterRaiderCombat1
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider10mmSMGRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss2Gear
@@ -598,7 +598,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider10mmSMGRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss3Gear
@@ -610,7 +610,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider10mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss4Gear
@@ -621,7 +621,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider10mmSMGRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss5Gear
@@ -632,7 +632,7 @@
     outerClothing: N14ClothingOuterCombatPainspike
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider10mmSMGRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss6Gear
@@ -644,7 +644,7 @@
     outerClothing: N14ClothingOuterCombatTribal
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider10mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss7Gear
@@ -655,7 +655,7 @@
     outerClothing: N14ClothingOuterCombatRaider
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider10mmSMGRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss8Gear
@@ -666,7 +666,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider10mmSMGRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBossRifle1Gear
@@ -679,7 +679,7 @@
     outerClothing: N14ClothingOuterRaiderCombat1
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider545RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBossRifle2Gear
@@ -692,7 +692,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider545RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBossRifle3Gear
@@ -704,7 +704,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider545RiflePouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBossRifle4Gear
@@ -715,7 +715,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider545RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBossRifle5Gear
@@ -726,7 +726,7 @@
     outerClothing: N14ClothingOuterCombatPainspike
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider545RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBossRifle6Gear
@@ -738,7 +738,7 @@
     outerClothing: N14ClothingOuterCombatTribal
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider545RiflePouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBossRifle7Gear
@@ -749,7 +749,7 @@
     outerClothing: N14ClothingOuterCombatRaider
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider545RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBossRifle8Gear
@@ -760,7 +760,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider545RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss762Rifle1Gear
@@ -773,7 +773,7 @@
     outerClothing: N14ClothingOuterRaiderCombat1
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider762RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss762Rifle2Gear
@@ -786,7 +786,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider762RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss762Rifle3Gear
@@ -798,7 +798,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider762RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss762Rifle4Gear
@@ -809,7 +809,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider762RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss762Rifle5Gear
@@ -820,7 +820,7 @@
     outerClothing: N14ClothingOuterCombatPainspike
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider762RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss762Rifle6Gear
@@ -832,7 +832,7 @@
     outerClothing: N14ClothingOuterCombatTribal
     back: N14ClothingBackpackRandomFill
     belt: M14ClothingBeltRaider762RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss762Rifle7Gear
@@ -843,7 +843,7 @@
     outerClothing: N14ClothingOuterCombatRaider
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider762RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: RaiderBoss762Rifle8Gear
@@ -854,7 +854,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider762RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercPrivate1Gear
@@ -865,7 +865,7 @@
     mask: N14ClothingMaskPatriotMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider556RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercPrivate2Gear
@@ -875,7 +875,7 @@
     mask: N14ClothingMaskPatriotMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider556RiflePouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercPrivate3Gear
@@ -886,7 +886,7 @@
     mask: N14ClothingMaskPatriotMask
     outerClothing: N14ClothingOuterLightLeatherArmor
     belt: M14ClothingBeltRaider556RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercPrivate4Gear
@@ -896,7 +896,7 @@
     mask: N14ClothingMaskBrownMask
     outerClothing: N14ClothingOuterRaiderBadlands
     belt: M14ClothingBeltRaider556RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercPrivate5Gear
@@ -906,7 +906,7 @@
     mask: ClothingMaskGasExplorer
     outerClothing: N14ClothingOuterLightLeatherArmor
     belt: M14ClothingBeltRaider556RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercPrivate6Gear
@@ -916,7 +916,7 @@
     mask: N14ClothingMaskPatriotMask
     outerClothing: N14ClothingOuterLeatherArmor
     belt: M14ClothingBeltRaider556RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercPrivate7Gear
@@ -928,7 +928,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: N14ClothingOuterVestLeather
     belt: M14ClothingBeltRaider556RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercPrivate8Gear
@@ -939,7 +939,7 @@
     mask: N14ClothingMaskPatriotMask
     outerClothing: N14ClothingOuterLeatherArmor
     belt: M14ClothingBeltRaider556RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercPrivate9Gear
@@ -950,7 +950,7 @@
     mask: N14ClothingMaskRedMask
     outerClothing: N14ClothingOuterLightMetalArmor
     belt: M14ClothingBeltRaider556RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear #10!
   id: FernMercPrivate10Gear
@@ -960,7 +960,7 @@
     head: N14ClothingHeadHatPrewarMilitaryHelmet
     mask: N14ClothingMaskPatriotMask
     belt: M14ClothingBeltRaider556RifleRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercRecruit1Gear
@@ -972,7 +972,7 @@
     gloves: N14ClothingHandsGlovesBlackBiker
     head: N14ClothingHeadHatArmyCap
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercRecruit2Gear
@@ -985,7 +985,7 @@
     head: N14ClothingHeadHatPrewarMilitaryHelmet
     outerClothing: M14ClothingOuterArmorKitPunk
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercRecruit3Gear
@@ -998,7 +998,7 @@
     head: N14ClothingHeadHatArmyCap
     outerClothing: N14ClothingOuterReinforcedLeatherArmor
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercRecruit4Gear
@@ -1009,7 +1009,7 @@
     outerClothing: N14ClothingOuterLightLeatherArmor
     head: N14ClothingHeadHatArmyCap
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercRecruit5Gear
@@ -1020,7 +1020,7 @@
     head: N14ClothingHeadHatCombatHelmet
     outerClothing: N14ClothingOuterVestLeather
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercRecruit6Gear
@@ -1032,7 +1032,7 @@
     outerClothing: N14ClothingOuterReinforcedLeatherArmor
     head: N14ClothingHeadHatCombatHelmet
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercRecruit7Gear
@@ -1042,7 +1042,7 @@
     shoes: N14ClothingBootsLeather
     gloves: N14ClothingHandsGlovesBlackBiker
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercRecruit8Gear
@@ -1053,7 +1053,7 @@
     outerClothing: N14ClothingOuterLeatherArmor
     head: N14ClothingHeadHatArmyCap
     belt: M14ClothingBeltRaider10mmPistolRope
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercSergeantGear
@@ -1065,7 +1065,7 @@
     eyes: N14ClothingEyesGlassesWelding
     outerClothing: N14ClothingOuterCombatArmor
     belt: ClothingBeltMilitary
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernMercLieutenantGear
@@ -1077,7 +1077,7 @@
     eyes: N14ClothingEyesSunGlasses
     outerClothing: N14ClothingOuterCombatArmorMK2
     back: N14ClothingBackpackRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper1Gear
@@ -1087,7 +1087,7 @@
     head: ClothingHeadHatWarden
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider9mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper2Gear
@@ -1098,7 +1098,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing:  N14ClothingOuterPoliceVest
     belt: M14ClothingBeltRaider9mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper3Gear
@@ -1107,7 +1107,7 @@
     shoes: N14ClothingBootsBlack
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider9mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper4Gear
@@ -1117,7 +1117,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing: N14ClothingOuterPoliceVest
     belt: M14ClothingBeltRaider9mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper5Gear
@@ -1129,7 +1129,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing: M14ClothingOuterHighwayPatrolJacket
     belt: M14ClothingBeltRaider9mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper6Gear
@@ -1139,7 +1139,7 @@
     gloves: N14ClothingHandsGlovesCloth
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider9mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper7Gear
@@ -1150,7 +1150,7 @@
     head: ClothingHeadHatWarden
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider9mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper8Gear
@@ -1160,7 +1160,7 @@
     gloves: N14ClothingHandsGlovesCloth
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider9mmSMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper451Gear
@@ -1170,7 +1170,7 @@
     head: ClothingHeadHatWarden
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45SMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper452Gear
@@ -1181,7 +1181,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing:  N14ClothingOuterPoliceVest
     belt: M14ClothingBeltRaider45SMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper453Gear
@@ -1190,7 +1190,7 @@
     shoes: N14ClothingBootsBlack
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45SMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper454Gear
@@ -1200,7 +1200,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing: N14ClothingOuterPoliceVest
     belt: M14ClothingBeltRaider45SMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper455Gear
@@ -1212,7 +1212,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing: M14ClothingOuterHighwayPatrolJacket
     belt: M14ClothingBeltRaider45SMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper456Gear
@@ -1222,7 +1222,7 @@
     gloves: N14ClothingHandsGlovesCloth
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45SMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper457Gear
@@ -1233,7 +1233,7 @@
     head: ClothingHeadHatWarden
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45SMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper458Gear
@@ -1243,7 +1243,7 @@
     gloves: N14ClothingHandsGlovesCloth
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45SMGPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper45Pistol1Gear
@@ -1253,7 +1253,7 @@
     head: ClothingHeadHatWarden
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45PistolPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper45Pistol2Gear
@@ -1264,7 +1264,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing:  N14ClothingOuterPoliceVest
     belt: M14ClothingBeltRaider45PistolPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper45Pistol3Gear
@@ -1273,7 +1273,7 @@
     shoes: N14ClothingBootsBlack
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45PistolPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper45Pistol4Gear
@@ -1283,7 +1283,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing: N14ClothingOuterPoliceVest
     belt: M14ClothingBeltRaider45PistolPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper45Pistol5Gear
@@ -1295,7 +1295,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing: M14ClothingOuterHighwayPatrolJacket
     belt: M14ClothingBeltRaider45PistolPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper45Pistol6Gear
@@ -1305,7 +1305,7 @@
     gloves: N14ClothingHandsGlovesCloth
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45PistolPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper45Pistol7Gear
@@ -1316,7 +1316,7 @@
     head: ClothingHeadHatWarden
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45PistolPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerTrooper45Pistol8Gear
@@ -1326,7 +1326,7 @@
     gloves: N14ClothingHandsGlovesCloth
     mask: N14ClothingMaskBlueMask
     belt: M14ClothingBeltRaider45PistolPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerWarden1Gear
@@ -1336,7 +1336,7 @@
     mask: N14ClothingMaskGrill
     outerClothing: N14ClothingOuterPoliceVest
     belt: M14ClothingBeltRaider20gDrumShotgunPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerWarden2Gear
@@ -1347,7 +1347,7 @@
     mask: N14ClothingMaskGrill
     outerClothing: N14ClothingOuterPoliceVest
     belt: M14ClothingBeltRaider20gDrumShotgunPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerWarden3Gear
@@ -1359,7 +1359,7 @@
     mask: N14ClothingMaskBlackMask
     outerClothing: N14ClothingOuterPoliceCombat
     belt: M14ClothingBeltRaider20gDrumShotgunPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerWarden4Gear
@@ -1369,7 +1369,7 @@
     mask: ClothingMaskNeckGaiter
     outerClothing: M14ClothingOuterHighwayPatrolJacket
     belt: M14ClothingBeltRaider20gDrumShotgunPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerWarden5Gear
@@ -1381,7 +1381,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing: N14ClothingOuterPoliceOfficer
     belt: M14ClothingBeltRaider20gDrumShotgunPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerWarden6Gear
@@ -1393,7 +1393,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing: N14ClothingOuterPoliceCombat
     belt: M14ClothingBeltRaider20gDrumShotgunPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerWarden7Gear
@@ -1405,7 +1405,7 @@
     mask: N14ClothingMaskGrill
     outerClothing: N14ClothingOuterVaultSecVest
     belt: M14ClothingBeltRaider20gDrumShotgunPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerWarden8Gear
@@ -1417,7 +1417,7 @@
     mask: N14ClothingMaskBlueMask
     outerClothing: N14ClothingOuterPoliceVest
     belt: M14ClothingBeltRaider20gDrumShotgunPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief1Gear
@@ -1430,7 +1430,7 @@
     outerClothing: N14ClothingOuterPoliceChief
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider545RifleMilitary
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief2Gear
@@ -1443,7 +1443,7 @@
     outerClothing: N14ClothingOuterMBoSKnightArmor
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider545RifleMilitary
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief3Gear
@@ -1456,7 +1456,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider545RifleMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief4Gear
@@ -1469,7 +1469,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider545RifleMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief5Gear
@@ -1482,7 +1482,7 @@
     outerClothing: N14ClothingOuterCoatCombatDuster
     belt: M14ClothingBeltRaider545RifleMilitary
     back: N14WeaponShotgunLever
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief6Gear
@@ -1495,7 +1495,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider545RifleMilitary
     back: N14WeaponShotgunLever
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief7Gear
@@ -1508,7 +1508,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     belt: M14ClothingBeltRaider545RifleMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief8Gear
@@ -1521,7 +1521,7 @@
     outerClothing: N14ClothingOuterBoSCombatArmor
     belt: M14ClothingBeltRaider545RifleMilitary
     back: N14ClothingBackpackDuffelSalvage
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBAR1Gear
@@ -1534,7 +1534,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider308ShortMagMilitary
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBAR2Gear
@@ -1547,7 +1547,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     belt: M14ClothingBeltRaider308ShortMagMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBAR3Gear
@@ -1560,7 +1560,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider308ShortMagMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBAR4Gear
@@ -1573,7 +1573,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider308ShortMagMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBAR5Gear
@@ -1586,7 +1586,7 @@
     outerClothing: N14ClothingOuterCoatCombatDuster
     belt: M14ClothingBeltRaider308ShortMagMilitary
     back: N14WeaponShotgunLever
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBAR6Gear
@@ -1599,7 +1599,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider308ShortMagMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBAR7Gear
@@ -1612,7 +1612,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     belt: M14ClothingBeltRaider308ShortMagMilitary
     back: N14WeaponShotgunLever
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBAR8Gear
@@ -1625,7 +1625,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     belt: M14ClothingBeltRaider308ShortMagMilitary
     back: N14ClothingBackpackDuffelSalvage
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief3571Gear
@@ -1638,7 +1638,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider357RevolverMountie
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief3572Gear
@@ -1651,7 +1651,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider357RevolverMountie
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief3573Gear
@@ -1664,7 +1664,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider357RevolverMountie
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief3574Gear
@@ -1677,7 +1677,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     belt: M14ClothingBeltRaider357RevolverMountie
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief3575Gear
@@ -1691,7 +1691,7 @@
     outerClothing: N14ClothingOuterTownHeavyCoat
     belt: M14ClothingBeltRaider357RevolverMountie
     back: N14WeaponShotgunLever
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief3576Gear
@@ -1704,7 +1704,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider357RevolverHolster
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief3577Gear
@@ -1717,7 +1717,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     belt: M14ClothingBeltRaider357RevolverHolster
     back: N14WeaponShotgunLever
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChief3578Gear
@@ -1730,7 +1730,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     belt: M14ClothingBeltRaider357RevolverHolster
     back: N14ClothingBackpackDuffelSalvage
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBren1Gear
@@ -1743,7 +1743,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider308LongMagMilitary
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBren2Gear
@@ -1756,7 +1756,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     back: M14ClothingSatchelRandomFill
     belt: M14ClothingBeltRaider308LongMagMilitary
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBren3Gear
@@ -1769,7 +1769,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider308LongMagMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBren4Gear
@@ -1782,7 +1782,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider308LongMagMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBren5Gear
@@ -1795,7 +1795,7 @@
     outerClothing: N14ClothingOuterCoatCombatDuster
     belt: M14ClothingBeltRaider308LongMagMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBren6Gear
@@ -1808,7 +1808,7 @@
     outerClothing: N14ClothingOuterVestRCMP
     belt: M14ClothingBeltRaider308LongMagMilitary
     back: M14ClothingSatchelRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBren7Gear
@@ -1821,7 +1821,7 @@
     outerClothing: N14ClothingOuterRaiderCombat2
     belt: M14ClothingBeltRaider308LongMagMilitary
     back: N14WeaponShotgunLever
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerChiefBren8Gear
@@ -1834,7 +1834,7 @@
     outerClothing: N14ClothingOuterCombatArmorChinese
     belt: M14ClothingBeltRaider308LongMagMilitary
     back: M14ClothingDuffelbagRandomFill
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 #MARK: Melee
 
@@ -1848,7 +1848,7 @@
     head: ClothingHeadHelmetBasic
     mask: N14ClothingMaskGrill
     outerClothing: N14ClothingOuterPoliceVest
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerBeatcop1Gear
@@ -1858,11 +1858,11 @@
     mask: N14ClothingMaskBlackMask
     head: ClothingHeadHelmetBasic
     outerClothing: N14ClothingOuterPoliceVest
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14PoliceBaton
 
-- type: startingGear        
+- type: startingGear
   id: EnforcerBeatcop2Gear
   equipment:
     jumpsuit: ClothingUniformJumpsuitSecBlue
@@ -1870,7 +1870,7 @@
     mask: N14ClothingMaskBlackMask
     head: ClothingHeadHatWarden
     outerClothing: N14ClothingOuterPoliceVest
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14PoliceBaton
 
@@ -1882,7 +1882,7 @@
     head: MisfitsClothingHeadAHPhelmet
     mask: N14ClothingMaskHockey
     outerClothing: M14ClothingOuterHighwayPatrolJacket
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14TrenchClub
 
@@ -1893,7 +1893,7 @@
     shoes: N14ClothingShoesBlack
     mask: N14ClothingMaskBlackMask
     outerClothing: M14ClothingOuterHighwayPatrolJacket
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14PoliceBaton
 
@@ -1905,7 +1905,7 @@
     gloves: ClothingHandsGlovesFingerless
     mask: N14ClothingMaskBlackBalaclava
     outerClothing: N14ClothingOuterPoliceVest
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerBeatcop6Gear
@@ -1915,7 +1915,7 @@
     head: ClothingHeadHatWarden
     mask: N14ClothingMaskBlackBalaclava
     outerClothing: N14ClothingOuterPoliceVest
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14TrenchClub
 
@@ -1926,7 +1926,7 @@
     shoes: N14ClothingShoesBlack
     mask: N14ClothingMaskBlackBalaclava
     outerClothing: M14ClothingOuterHighwayPatrolJacket
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14PoliceBaton
 
@@ -1939,7 +1939,7 @@
     gloves: ClothingHandsGlovesFingerless
     mask: N14ClothingMaskBlackBalaclava
     outerClothing: N14ClothingOuterPoliceVest
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerBeatcop9Gear
@@ -1948,7 +1948,7 @@
     shoes: N14ClothingBootsBlack
     mask: N14ClothingMaskBreather
     outerClothing: N14ClothingOuterPoliceVest
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: EnforcerBeatcop10Gear
@@ -1959,7 +1959,7 @@
     gloves: ClothingHandsGlovesFingerless
     mask: N14ClothingMaskBreather
     outerClothing: N14ClothingOuterPoliceVest
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
 
 - type: startingGear
   id: FernConscript1Gear
@@ -1970,7 +1970,7 @@
     shoes: N14ClothingBootsLeather
     gloves: N14ClothingHandsGlovesBlackBiker
     head: N14ClothingHeadHatArmyCap
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14TrenchClub
 
@@ -1985,7 +1985,7 @@
     head: N14ClothingHeadHatPrewarMilitaryHelmet
     outerClothing: M14ClothingOuterArmorKitPunk
     belt: N14ClothingBeltLeatherPouches
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14TrenchClub
 
@@ -1999,7 +1999,7 @@
     gloves: N14ClothingHandsGlovesBlackBiker
     head: N14ClothingHeadHatArmyCap
     outerClothing: N14ClothingOuterReinforcedLeatherArmor
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14ScrapMachete
 
@@ -2011,7 +2011,7 @@
     shoes: N14ClothingBootsLeather
     outerClothing: N14ClothingOuterLightLeatherArmor
     head: N14ClothingHeadHatArmyCap
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14CombatKnife
 
@@ -2023,7 +2023,7 @@
     shoes: N14ClothingBootsLeather
     head: N14ClothingHeadHatCombatHelmet
     outerClothing: N14ClothingOuterVestLeather
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14CombatKnife
 
@@ -2036,7 +2036,7 @@
     gloves: N14ClothingHandsGlovesNCR
     outerClothing: N14ClothingOuterReinforcedLeatherArmor
     head: N14ClothingHeadHatCombatHelmet
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14TrenchClub
 
@@ -2047,7 +2047,7 @@
     mask: N14ClothingMaskPatriotMask
     shoes: N14ClothingBootsLeather
     gloves: N14ClothingHandsGlovesBlackBiker
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14TrenchClub
 
@@ -2059,7 +2059,7 @@
     shoes: N14ClothingBootsLeather
     outerClothing: N14ClothingOuterLeatherArmor
     head: N14ClothingHeadHatArmyCap
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14CombatKnife
 
@@ -2070,7 +2070,7 @@
     mask: ClothingMaskGasExplorer
     shoes: N14ClothingBootsLeather
     outerClothing: N14ClothingOuterVestLeather
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14CombatKnife
 
@@ -2082,7 +2082,7 @@
     shoes: N14ClothingBootsLeather
     outerClothing: N14ClothingOuterVestLeather
     head: N14ClothingHeadHatArmyCap
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
   inhand:
   - N14TrenchClub
 
@@ -2094,7 +2094,7 @@
     gloves: N14ClothingHandsGlovesCloth
     mask: N14ClothingMaskBrownBalaclava
     outerClothing: N14ClothingOuterRaiderBadlands
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14KitchenKnife
@@ -2107,7 +2107,7 @@
     gloves: N14ClothingHandsGlovesCloth
     outerClothing: N14ClothingOuterRaiderBlastmaster
     head: ClothingHeadHatWelding
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14CombatKnife
@@ -2120,7 +2120,7 @@
     gloves: N14ClothingHandsGlovesBlackLeather
     head: N14ClothingHeadHatHelmetFirefighterHelmet
     outerClothing: N14ClothingOuterPainspike
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14BrokenPipe
@@ -2134,7 +2134,7 @@
     head: N14ClothingHeadHatVaultBlueprintHelmetMetal
     mask: N14ClothingMaskBrownMask
     outerClothing: N14ClothingOuterLeatherArmor
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14BaseBallBat
@@ -2147,7 +2147,7 @@
     gloves: N14ClothingHandsGlovesBrownBiker
     head: N14ClothingHeadHatHeadscarf
     outerClothing: ClothingOuterVestFlak
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14Hatchet
@@ -2159,7 +2159,7 @@
     shoes: N14ClothingShoesBrown
     mask: ClothingMaskGasFire
     outerClothing: M14ClothingOuterArmorKit
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14BrassKnife
@@ -2171,7 +2171,7 @@
     shoes: N14ClothingShoesRaider
     mask: ClothingMaskGas
     outerClothing: N14ClothingOuterRaiderBadlands
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14KitchenKnife
@@ -2182,7 +2182,7 @@
     jumpsuit: N14ClothingUniformJumpsuitMechanic
     shoes: N14ClothingShoesBrown
     mask: N14ClothingMaskWhiteBalaclava
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14GolfClub
@@ -2194,7 +2194,7 @@
     shoes: N14ClothingBootsLeather
     mask: N14ClothingMaskBrownBalaclava
     outerClothing: ClothingOuterVestFlak
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14NailBoard
@@ -2206,7 +2206,7 @@
     shoes: N14ClothingShoesRaider
     gloves: N14ClothingHandsGlovesBrownBiker
     head: N14ClothingHeadHatHeadscarf
-# pending-ref:     pocket1: N14RaiderStash
+    pocket1: N14RaiderStash
     pocket2: Brutepack1 # Corvax-Change
   inhand:
   - N14KitchenKnife

@@ -41,6 +41,8 @@
       - !type:MovementSpeedModifier
         walkSpeedModifier: 1.1
         sprintSpeedModifier: 1.1
+        type: Add # #Cythisiax Fixed - boost time stacks each tick, as on the old server
+        effectProto: F14DrugSpeedBoostStatusEffect
       - !type:GenericStatusEffect
         key: SeeingRainbows
         component: SeeingRainbows
@@ -105,6 +107,8 @@
       - !type:MovementSpeedModifier
         walkSpeedModifier: 1.15
         sprintSpeedModifier: 1.15
+        type: Add # #Cythisiax Fixed - boost time stacks each tick, as on the old server
+        effectProto: F14DrugSpeedBoostStatusEffect
       - !type:Drunk
       - !type:HealthChange
         damage:
@@ -197,6 +201,8 @@
       - !type:MovementSpeedModifier
         walkSpeedModifier: 1.05
         sprintSpeedModifier: 1.05
+        type: Add # #Cythisiax Fixed - boost time stacks each tick, as on the old server
+        effectProto: F14DrugSpeedBoostStatusEffect
       - !type:HealthChange #Misfits Change /Add:/ Overdose — suffocates the player when stacking too much Psycho
         conditions:
         - !type:ReagentCondition
@@ -401,6 +407,8 @@
       - !type:MovementSpeedModifier
         walkSpeedModifier: 1.1
         sprintSpeedModifier: 1.1
+        type: Add # #Cythisiax Fixed - boost time stacks each tick, as on the old server
+        effectProto: F14DrugSpeedBoostStatusEffect
       - !type:Addicting #Misfits Change
         reagent: Buffjet
         time: 10

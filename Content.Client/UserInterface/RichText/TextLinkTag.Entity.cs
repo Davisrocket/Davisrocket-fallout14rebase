@@ -46,13 +46,13 @@ public sealed partial class TextLinkTag
         var chatUi = _ui.GetUIController<ChatUIController>();
 
         if (!chatUi.ChatNameColorsEnabled)
-            return null;
+            return Color.White; // #Cythisiax Edited - was null, which gave the blue link color
 
         if (!_entity.TryGetEntity(netEntity, out var uid) || !_entity.EntityExists(uid))
-            return null;
+            return Color.White; // #Cythisiax Edited - was null, which gave the blue link color
 
         if (!_entity.TryGetComponent<GrammarComponent>(uid, out var grammar) || grammar.ProperNoun != true)
-            return Color.LightGray; // return default name color
+            return Color.White; // return default name color // #Cythisiax Edited - was LightGray
 
         var name = _entity.GetComponent<MetaDataComponent>(uid.Value).EntityName;
         return Color.FromHex(chatUi.GetNameColor(name));

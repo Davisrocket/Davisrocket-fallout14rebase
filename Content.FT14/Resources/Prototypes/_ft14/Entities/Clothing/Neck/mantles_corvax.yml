@@ -22,3 +22,15 @@
     sprite: _ft14/Clothing/Neck/sheriffmantle_corvax.rsi
   - type: Clothing
     sprite: _ft14/Clothing/Neck/sheriffmantle_corvax.rsi
+
+# #Cythisiax Added - old loadout clothing that was never ported
+- type: entity
+  parent: ClothingNeckBase
+  id: N14ClothingNeckNCRMPCoat
+  name: NCR military police coat
+  description: A coat worn over the shoulders by NCR military police officers.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Neck/ncr_mp_coat.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Neck/ncr_mp_coat.rsi

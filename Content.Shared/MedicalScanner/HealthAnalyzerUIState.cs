@@ -1,3 +1,8 @@
+// #Cythisiax Added - damage of each limb
+using Content.Shared._ft14.Medical.Targeting;
+using Content.Shared.Damage.Prototypes;
+using Content.Shared.FixedPoint;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 
 namespace Content.Shared.MedicalScanner;
@@ -14,6 +19,8 @@ public sealed class HealthAnalyzerUiState : BoundUserInterfaceState
     public bool ScanMode;
     public bool Bleeding;
     public bool Unrevivable;
+    // #Cythisiax Added - damage of each hurt limb, only the server fills this in
+    public Dictionary<F14TargetZone, Dictionary<ProtoId<DamageTypePrototype>, FixedPoint2>>? Limbs;
 
     public HealthAnalyzerUiState() {}
 

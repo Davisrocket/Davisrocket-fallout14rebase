@@ -157,7 +157,7 @@
     - CaesarLegionLegionnaireVeteran
     - CaesarLegionLegionnaireWarrior
     - CaesarLegionLegionnaireRecruit
-# pending-ref:     - CaesarLegionHoundmaster
+    - CaesarLegionHoundmaster
     - CaesarLegionAuxilia
     - Overseer
     - VaultSecurity

@@ -10,6 +10,7 @@ namespace Content.Client.Doors;
 /// <inheritdoc/>
 public sealed partial class AirlockSystem : SharedAirlockSystem
 {
+    [Dependency] private AnimationPlayerSystem _animation = default!; // #Cythisiax Added - see OnAppearanceChange
     [Dependency] private SpriteSystem _sprite = default!;
 
     [Dependency] private EntityQuery<DoorComponent> _doorQuery;
@@ -130,6 +131,13 @@ public sealed partial class AirlockSystem : SharedAirlockSystem
                     _sprite.LayerSetRsiState((ent, args.Sprite), DoorVisualLayers.BaseUnlit, ent.Comp.ClosedSpriteState);
                     break;
             }
+        }
+        // #Cythisiax Fixed - doors without an open light kept the opening light when you lost sight of them mid-move
+        else if (state == DoorState.Closed
+                 && !_animation.HasRunningAnimation(ent, DoorComponent.OpenKey)
+                 && !_animation.HasRunningAnimation(ent, DoorComponent.CloseKey))
+        {
+            _sprite.LayerSetRsiState((ent, args.Sprite), DoorVisualLayers.BaseUnlit, ent.Comp.ClosedSpriteState);
         }
     }
 }

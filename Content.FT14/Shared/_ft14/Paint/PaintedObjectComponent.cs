@@ -5,7 +5,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._ft14.Paint;
 
 /// Component applied to target entity when painted
-[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState(true)]
 public sealed partial class PaintedObjectComponent : Component
 {
     [DataField, AutoNetworkedField]

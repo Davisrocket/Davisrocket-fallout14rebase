@@ -38,6 +38,7 @@ loadout-sheet-no-points = Not enough points left
 loadout-sheet-custom-name = Name
 loadout-sheet-custom-description = Description
 loadout-sheet-tint = Tint
+loadout-sheet-custom-description-placeholder = The normal description
 loadout-sheet-heirloom = Heirloom
 loadout-sheet-overflow = Also picked, no room on the sheet. {$items}
 loadout-sheet-role = Loadout for

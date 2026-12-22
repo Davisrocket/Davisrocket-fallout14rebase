@@ -157,6 +157,8 @@
       - !type:MovementSpeedModifier
         walkSpeedModifier: 1.10
         sprintSpeedModifier: 1.10
+        type: Add # #Cythisiax Fixed - boost time stacks each tick, as on the old server
+        effectProto: F14DrugSpeedBoostStatusEffect
       - !type:HealthChange
         damage:
           types:
@@ -628,6 +630,8 @@
       - !type:MovementSpeedModifier
         walkSpeedModifier: 1.05
         sprintSpeedModifier: 1.05
+        type: Add # #Cythisiax Fixed - boost time stacks each tick, as on the old server
+        effectProto: F14DrugSpeedBoostStatusEffect
 
 - type: reagent
   id: SkeetoSpit
@@ -1096,6 +1100,8 @@
       - !type:MovementSpeedModifier
         walkSpeedModifier: 1.15
         sprintSpeedModifier: 1.15
+        type: Add # #Cythisiax Fixed - boost time stacks each tick, as on the old server
+        effectProto: F14DrugSpeedBoostStatusEffect
       - !type:SpecialStatBoostEffect
         perceptionBoost: -1
         charismaBoost: -2

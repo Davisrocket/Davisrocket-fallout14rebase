@@ -9,3 +9,15 @@
     sprite: _ft14/Clothing/Head/FalloutHats/ncrsidecap.rsi
   - type: Clothing
     sprite: _ft14/Clothing/Head/FalloutHats/ncrsidecap.rsi
+
+# #Cythisiax Added - old loadout clothing that was never ported
+- type: entity
+  parent: ClothingHeadBase
+  id: N14ClothingHeadHatNCRMPBeret
+  name: NCR military police beret
+  description: The beret of an NCR military police officer.
+  components:
+  - type: Sprite
+    sprite: _ft14/Clothing/Head/FalloutHats/ncrberetofficer.rsi
+  - type: Clothing
+    sprite: _ft14/Clothing/Head/FalloutHats/ncrberetofficer.rsi

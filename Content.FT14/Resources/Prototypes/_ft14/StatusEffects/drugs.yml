@@ -18,3 +18,9 @@
   - type: NightVision
     relayOverlay: true
     lightingColor: "#98FB98AA"
+
+# #Cythisiax Added - drug speed boosts, kept apart from slowdowns so their stacked time never stretches a slowdown
+- type: entity
+  parent: StatusEffectSpeed
+  id: F14DrugSpeedBoostStatusEffect
+  name: drug speed boost

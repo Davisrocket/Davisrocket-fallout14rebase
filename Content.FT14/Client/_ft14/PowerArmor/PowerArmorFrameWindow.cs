@@ -103,14 +103,17 @@ public sealed class PowerArmorFrameWindow : FancyWindow
         _frame.SetEntity(frame);
     }
 
-    public void ShowState(PowerArmorFrameUiState state, IEntityManager entities, HashSet<PowerArmorPartSlot> held)
+    public void ShowState(PowerArmorFrameUiState state, IEntityManager entities, HashSet<PowerArmorPartSlot> held, bool isPilot)
     {
-        var canChange = state is { Docked: true, Piloted: false };
+        var docked = state is { Docked: true, Piloted: false };
 
         foreach (var slot in state.Slots)
         {
             if (!_cards.TryGetValue(slot.Slot, out var card))
                 continue;
+
+            // The helmet comes off anywhere, also for the pilot from inside.
+            var canChange = slot.Slot == PowerArmorPartSlot.Helmet ? !state.Piloted || isPilot : docked;
 
             if (slot.Part is not { } part)
             {

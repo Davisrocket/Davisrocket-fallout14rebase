@@ -139,7 +139,7 @@ namespace Content.Client.UserInterface.Controls
             ButtonRect.OnKeyBindDown += OnButtonPressed;
             ButtonRect.OnKeyBindUp += OnButtonUnpressed;
 
-            AddChild(SpriteView = new SpriteView
+            AddChild(SpriteView = new Content.Client._ft14.UserInterface.GuardedSpriteView // #Cythisiax Edited - a failing icon must not blank the HUD
             {
                 Scale = new Vector2(2, 2),
                 SetSize = new Vector2(DefaultButtonSize, DefaultButtonSize),
@@ -153,7 +153,7 @@ namespace Content.Client.UserInterface.Controls
                 OverrideDirection = Direction.South
             });
 
-            AddChild(HoverSpriteView = new SpriteView
+            AddChild(HoverSpriteView = new Content.Client._ft14.UserInterface.GuardedSpriteView // #Cythisiax Edited - a failing icon must not blank the HUD
             {
                 Scale = new Vector2(2, 2),
                 SetSize = new Vector2(DefaultButtonSize, DefaultButtonSize),

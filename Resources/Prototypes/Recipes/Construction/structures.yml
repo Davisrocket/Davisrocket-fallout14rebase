@@ -329,6 +329,7 @@
 - type: construction
   parent: BaseShutters
   id: BlastDoor
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: BlastDoor
   targetNode: blastdoor
 # endregion Shutters
@@ -353,12 +354,14 @@
 - type: construction
   parent: BaseStructureFullTile
   id: Barricade
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: Barricade
   targetNode: barricadefull
 
 - type: construction
   parent: BaseStructureFullTileDirectional
   id: BarricadeDirectional
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-barricade-directional
   graph: BarricadeDirectional
   targetNode: barricadefull
@@ -368,6 +371,7 @@
 - type: construction
   parent: BaseStructureFullTileDirectional
   id: Railing
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: Railing
   targetNode: railing
 
@@ -420,6 +424,7 @@
 - type: construction
   parent: BaseStructureFullTileDirectional
   id: FenceWood
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: FenceWood
   targetNode: straight
 
@@ -628,6 +633,7 @@
 - type: construction
   parent: BaseStructureFullTileDirectional
   id: ConveyorBelt
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: ConveyorGraph
   targetNode: conveyor
 

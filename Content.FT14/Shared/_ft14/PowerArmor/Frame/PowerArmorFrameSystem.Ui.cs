@@ -114,10 +114,8 @@ public sealed partial class PowerArmorFrameSystem
 
         if (TryGetPart(ent.Owner, args.Slot, out _))
         {
-            if (_vehicle.HasOperator(ent.Owner))
-                _popup.PopupClient(Loc.GetString("pa-frame-popup-piloted"), ent.Owner, args.Actor);
-            else if (ent.Comp.DockedStation == null)
-                _popup.PopupClient(Loc.GetString("pa-frame-popup-not-docked"), ent.Owner, args.Actor);
+            if (GetPartChangeProblem(ent, args.Actor, args.Slot) is { } problem)
+                _popup.PopupClient(Loc.GetString(problem), ent.Owner, args.Actor);
             else
                 StartRemove(ent, args.Actor, args.Slot);
 

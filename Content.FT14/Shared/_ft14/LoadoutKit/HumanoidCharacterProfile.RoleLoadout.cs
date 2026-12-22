@@ -2,6 +2,7 @@
 // The fork's own per-role store (hidden marker pick, RoleLoadouts/ForRoleLoadout/WithRoleLoadout) is gone; these
 // are thin helpers over Wizden's RoleLoadout so the Loadout sheet and the kit system read the same data.
 // Patreon picks are not per role on Wizden either, so they are not handled here.
+using System.Linq; // #Cythisiax Added
 using Content.Shared.Preferences;
 using Content.Shared.Preferences.Loadouts;
 using Content.Shared.Clothing;
@@ -61,8 +62,10 @@ public static class F14RoleLoadoutExtensions
                 if (!role.SelectedLoadouts.TryGetValue(groupId, out var groupPicks))
                     role.SelectedLoadouts[groupId] = groupPicks = new List<Loadout>();
 
-                if (!groupPicks.Contains(pick))
-                    role.AddLoadout(groupId, pick.Prototype, prototypes);
+                // #Cythisiax Edited - matched by prototype, and the pick keeps its custom name, description and tint
+                if (groupPicks.All(p => p.Prototype != pick.Prototype)
+                    && role.AddLoadout(groupId, pick.Prototype, prototypes))
+                    role.SelectedLoadouts[groupId][^1] = pick.Clone();
                 break;
             }
         }

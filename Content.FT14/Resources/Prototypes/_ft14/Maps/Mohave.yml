@@ -154,7 +154,7 @@
           CaesarLegionPriestessOfMars: [ 1, 1 ] # Misfits-Legion — Priestess of Mars late-join slot
           CaesarLegionAcolyteOfMars: [ 3, 3 ] # Misfits-Legion — Acolyte of Mars late-join slot
           CaesarLegionTempleGuard: [ 4, 4 ]
-          # CaesarLegionHoundmaster: [ 2, 2 ] # Forge-Legion # #Cythisiax Commented - job still pending (F14Pending), an unknown job id fails prototype load
+          CaesarLegionHoundmaster: [ 2, 2 ] # Forge-Legion
           CaesarLegionServusMaster: [ 1, 1 ] # #Cythisiax Added - Legion rep proposal, one slave master
           # #Misfits Change: CaesarLegionRecruit slot removed — CaesarLegionLegionnaireRecruit (line 103) already covers entry-level.
           CaesarLegionAuxilia: [ 4, 4 ] # #Misfits Change - activated

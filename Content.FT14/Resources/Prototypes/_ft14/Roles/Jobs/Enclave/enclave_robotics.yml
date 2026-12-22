@@ -1,5 +1,5 @@
 # #Cythisiax Added - Enclave Robotics jobs. Three playable Enclave robots in their own lobby slider.
-# Any character can take these, the body comes from jobEntity. Each one gets a random callsign on spawn
+# Any character can take these, the body comes from jobEntity. Each one starts with a random callsign the player can change
 # and the enlisted Enclave door access on the robot itself.
 
 # #Cythisiax Edited - the Mr Gutsy and Eyebot are one picker job now, like every other faction robot.
@@ -91,8 +91,16 @@
       tags:
       - Enclave
       - EnclaveRoleAll
-    - type: RobotCallsign
-      format: "###-@-##" # like 129-TANGO-01
 
 - type: playTimeTracker
   id: EnclaveRoboticsSentryBot
+
+# #Cythisiax Added - only one body, the popup is there to pick a name
+- type: robotSlot
+  id: EnclaveRoboticsSentryBot
+  job: EnclaveRoboticsSentryBot
+  choices:
+  - entity: MisfitsPlayerEnclaveSentryBot
+    components:
+    - type: RobotCallsign
+      format: "###-@-##" # like 129-TANGO-01

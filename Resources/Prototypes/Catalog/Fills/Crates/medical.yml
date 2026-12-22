@@ -63,9 +63,10 @@
         - id: Retractor
         - id: Cautery
         - id: Drill
-        - id: Saw
+        - id: SawElectric # #Cythisiax Fixed - circular saw as on the old server
         - id: Hemostat
         - id: ClothingMaskSterile
+        - id: BoneGel # #Cythisiax Fixed - in the old server's crate, surgery needs it
 
 - type: entity
   parent: CrateMedical

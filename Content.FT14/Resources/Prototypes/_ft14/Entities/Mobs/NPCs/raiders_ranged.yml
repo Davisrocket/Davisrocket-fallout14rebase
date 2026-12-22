@@ -454,7 +454,7 @@
       angleIncrease: 2
       angleDecay: 2
       fireRate: 2.6 # #Cythisiax Edited - slowed down, they were shredding people, was 3.0
-      soundGunshot: 
+      soundGunshot:
         collection: N14ChineseRifleGunshot
       useKey: false
       selectedMode: FullAuto
@@ -897,7 +897,7 @@
       maxAngle: 104
       angleIncrease: 8
       angleDecay: 16
-      fireRate: 1.5 # #Cythisiax Edited - slowed down, they were shredding people, was 3.0
+      fireRate: 1 # #Cythisiax Edited - both barrels came out too fast, was 1.5
       soundGunshot:
         collection: N14DoubleBarrelShotgunGunshot
       useKey: false
@@ -986,7 +986,7 @@
       maxAngle: 104
       angleIncrease: 8
       angleDecay: 16
-      fireRate: 1.5 # #Cythisiax Edited - slowed down, they were shredding people, was 3.0
+      fireRate: 1 # #Cythisiax Edited - both barrels came out too fast, was 1.5
       soundGunshot:
         collection: N14DoubleBarrelShotgunGunshot
       useKey: false

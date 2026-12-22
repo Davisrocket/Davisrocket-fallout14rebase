@@ -80,7 +80,7 @@ public sealed class ActionButton : Control, IEntityControl
             MinSize = new Vector2(32, 32),
             Visible = false
         };
-        _bigActionIcon = new SpriteView
+        _bigActionIcon = new Content.Client._ft14.UserInterface.GuardedSpriteView // #Cythisiax Edited - a failing icon must not blank the HUD
         {
             Name = "Big Action Icon",
             HorizontalExpand = true,
@@ -90,7 +90,7 @@ public sealed class ActionButton : Control, IEntityControl
             Visible = false,
             OverrideDirection = Direction.South,
         };
-        _smallActionIcon = new SpriteView
+        _smallActionIcon = new Content.Client._ft14.UserInterface.GuardedSpriteView // #Cythisiax Edited - a failing icon must not blank the HUD
         {
             Name = "Small Action Icon",
             HorizontalAlignment = HAlignment.Right,
@@ -105,7 +105,7 @@ public sealed class ActionButton : Control, IEntityControl
             VerticalAlignment = VAlignment.Top,
             Margin = new Thickness(5, 0, 0, 0)
         };
-        _bigItemSpriteView = new SpriteView
+        _bigItemSpriteView = new Content.Client._ft14.UserInterface.GuardedSpriteView // #Cythisiax Edited - a failing icon must not blank the HUD
         {
             Name = "Big Sprite",
             HorizontalExpand = true,
@@ -115,7 +115,7 @@ public sealed class ActionButton : Control, IEntityControl
             Visible = false,
             OverrideDirection = Direction.South,
         };
-        _smallItemSpriteView = new SpriteView
+        _smallItemSpriteView = new Content.Client._ft14.UserInterface.GuardedSpriteView // #Cythisiax Edited - a failing icon must not blank the HUD
         {
             Name = "Small Sprite",
             HorizontalAlignment = HAlignment.Right,

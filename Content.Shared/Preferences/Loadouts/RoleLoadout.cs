@@ -48,7 +48,7 @@ public sealed partial class RoleLoadout : IEquatable<RoleLoadout>
 
         foreach (var selected in SelectedLoadouts)
         {
-            weh.SelectedLoadouts.Add(selected.Key, new List<Loadout>(selected.Value));
+            weh.SelectedLoadouts.Add(selected.Key, selected.Value.Select(l => l.Clone()).ToList()); // #Cythisiax Edited - own copy of each pick
         }
 
         weh.EntityName = EntityName;
@@ -153,6 +153,8 @@ public sealed partial class RoleLoadout : IEquatable<RoleLoadout>
                     continue;
                 }
 
+                F14LoadoutCustomization.EnsureValid(loadout, protoManager, configManager); // #Cythisiax Added - never trust the client's custom text
+
                 Apply(loadoutProto);
             }
 
@@ -174,7 +176,7 @@ public sealed partial class RoleLoadout : IEquatable<RoleLoadout>
                         Prototype = loadoutProto.ID,
                     };
 
-                    if (loadouts.Contains(defaultLoadout))
+                    if (loadouts.Any(l => l.Prototype == defaultLoadout.Prototype)) // #Cythisiax Edited - a renamed pick is still that pick
                         continue;
 
                     // Not valid so don't default to it anyway.

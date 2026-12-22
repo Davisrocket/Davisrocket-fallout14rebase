@@ -354,8 +354,8 @@
   id: MisfitsSpawnPointCaesarLegionHoundmaster
   name: Legion Houndmaster
   components:
-# pending-ref:   - type: SpawnPoint
-# pending-ref:     job_id: CaesarLegionHoundmaster
+  - type: SpawnPoint
+    job_id: CaesarLegionHoundmaster
   - type: Sprite
     layers:
       - state: green

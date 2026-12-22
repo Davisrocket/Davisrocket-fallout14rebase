@@ -278,7 +278,7 @@ namespace Content.Server.GameTicking
             character = robotSlots.BeginSpawn(player.UserId, jobId, character);
 
             DoSpawn(player, character, station, jobId, silent, out var mob, out var jobPrototype, out var jobName);
-            robotSlots.FinishSpawn(mob); // #Cythisiax Added - the picked robot's own gear, extras and faction badge
+            robotSlots.FinishSpawn(mob, jobPrototype, station); // #Cythisiax Added - the picked robot's own gear, extras and faction badge
 
             // #Cythisiax Removed - no arrival announcements in Fallout14, for normal jobs or the JoinNotifyCrew ones
 

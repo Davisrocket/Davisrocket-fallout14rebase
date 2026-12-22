@@ -215,7 +215,7 @@ public sealed partial class RobotSlotSystem : EntitySystem
     /// <summary>
     /// Called by the game ticker once the body exists, puts on the picked body's own gear, extras and faction badge.
     /// </summary>
-    public void FinishSpawn(EntityUid mob)
+    public void FinishSpawn(EntityUid mob, JobPrototype job, EntityUid station)
     {
         if (_finishing is not { } finishing)
             return;
@@ -223,7 +223,11 @@ public sealed partial class RobotSlotSystem : EntitySystem
         _finishing = null;
 
         if (finishing.Choice.StartingGear is { } gear)
+        {
             _spawning.EquipStartingGear(mob, gear);
+            // #Cythisiax Fixed - this gear's ID tag comes after the job's tags were named, so it stayed blank (bug 201)
+            _spawning.SetPdaAndIdCardData(mob, finishing.Name, job, station);
+        }
 
         ApplyChoiceExtras(mob, finishing.Slot, finishing.Choice);
 
@@ -351,7 +355,7 @@ public sealed partial class RobotSlotSystem : EntitySystem
 
     private HumanoidCharacterProfile MakeRobotProfile(HumanoidCharacterProfile character, ProtoId<SpeciesPrototype> species, string name)
     {
-        // Faction robots are stock bodies, the only personal thing they keep is the name they typed.
+        // Faction robots are stock bodies, the only personal things they keep are the name they typed and their pronouns.
         // Their look, size, flavor text and custom species name all reset to the robot's defaults.
         // Personal robot looks are only for the wastelander robot jobs picked in character setup.
         var robotDefaults = HumanoidCharacterProfile.DefaultWithSpecies(species);
@@ -360,7 +364,6 @@ public sealed partial class RobotSlotSystem : EntitySystem
             .WithCharacterAppearance(robotDefaults.Appearance)
             .WithSex(robotDefaults.Sex)
             .WithVoice(_proto.Index(species).DefaultSoundsBySex[(int) robotDefaults.Sex]) // #Cythisiax Fixed - the robot kept the character's human voice
-            .WithGender(robotDefaults.Gender)
             .WithFlavorText(string.Empty)
             .WithName(name); // #Cythisiax Edited - Wizden profiles have no height, width or custom species name
     }

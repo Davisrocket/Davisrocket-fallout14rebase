@@ -1,0 +1,470 @@
+# #Cythisiax Added - hair and beards characters from the old server wear, without these they went bald
+
+- type: marking
+  id: HumanHairShortBedhead
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: short_bedhead
+
+- type: marking
+  id: HumanHairBobClassic
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: classic_bob
+
+- type: marking
+  id: HumanHairMessyClassic
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: classic_messy
+
+- type: marking
+  id: HumanHairClassicNoFade
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: classic_nofade
+
+- type: marking
+  id: HumanHairClassicGentle
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: classic_gentle
+
+- type: marking
+  id: HumanHairClassicLowFade
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: classic_lowfade
+
+- type: marking
+  id: HumanHairClassicMedFade
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: classic_medfade
+
+- type: marking
+  id: HumanHairClassicOmbre
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: classic_ombre
+
+- type: marking
+  id: HumanHairClassicCrewcut
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: classic_crewcut
+
+- type: marking
+  id: HumanHairClassicLong
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: classic_long
+
+- type: marking
+  id: HumanHairShoulderLengthOverEye
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: shoulderlengthovereye
+
+- type: marking
+  id: HumanFacialHairChin2
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: beard-beardchin
+
+- type: marking
+  id: HumanFacialHairSuperLong
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: beard-beardlong
+
+- type: marking
+  id: HumanFacialHairShort
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: beard-beardshort
+
+- type: marking
+  id: HumanFacialHairThick
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: beard-beardthick
+
+- type: marking
+  id: HumanFacialHairViking
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: beard-beardviking
+
+- type: marking
+  id: HumanFacialHairBristle
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: beard-bristle
+
+- type: marking
+  id: HumanFacialHairMoustacheWithStubble
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: beard-mustachewithstubble
+
+- type: marking
+  id: HumanFacialHairThickBristle
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: beard-thickbristle
+
+- type: marking
+  id: HumanFacialHairHandlebar
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: handlebar
+
+- type: marking
+  id: HumanFacialHairHandlebar2
+  bodyPart: FacialHair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: handlebar2
+
+- type: marking
+  id: HumanHairArabicGathered
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hair-arabicgatheredhair
+
+- type: marking
+  id: HumanHairClassicHair
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hair-classichairmale
+
+- type: marking
+  id: HumanHairSideComb
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hair-combedfromside
+
+- type: marking
+  id: HumanHairLong4
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hair-longhair
+
+- type: marking
+  id: HumanHairManbun2
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hair-manbunold
+
+- type: marking
+  id: HumanHairPigtailTajaran
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hair-pigtailtajaran
+
+- type: marking
+  id: HumanHairShavedSide
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hair-shavedside
+
+- type: marking
+  id: HumanHairShorthair8
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hair-shorthaired
+
+- type: marking
+  id: HumanFembun
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hair-womenbun
+
+- type: marking
+  id: HumanHairAfricanPigtails
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: africanpigtails
+
+- type: marking
+  id: HumanHairAfropuffDouble
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: afropuffdouble
+
+- type: marking
+  id: HumanHairAfropuffLeft
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: afropuffleft
+
+- type: marking
+  id: HumanHairAfropuffRight
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: afropuffright
+
+- type: marking
+  id: HumanHairBraidedExtension
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: braidedExtensions
+
+- type: marking
+  id: HumanHairCometTail
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: cometTail
+
+- type: marking
+  id: HumanHairFantasyHair
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: fantasyHair
+
+- type: marking
+  id: HumanHairFlatTwistsUpdo
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: flatTwistsUpdo
+
+- type: marking
+  id: HumanHairFloorlengthBraid
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: floorlengthBraid
+
+- type: marking
+  id: HumanHairFloorlengthWavy
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: floorlengthWavy
+
+- type: marking
+  id: HumanHairFrontBraidsLong
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: frontBraidsLong
+
+- type: marking
+  id: HumanHairFrontBraidsMedium
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: frontBraidsMedium
+
+- type: marking
+  id: HumanHairFrontBraidsShort
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: frontBraidsShort
+
+- type: marking
+  id: HumanHairHairnet
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: hairnet
+
+- type: marking
+  id: HumanHairJellyfish
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: jellyfish
+
+- type: marking
+  id: HumanHairKazuyaMishima
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: kazuyaMishima
+
+- type: marking
+  id: HumanHairLongBraids
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: longBraids
+
+- type: marking
+  id: HumanHairLongCurvy
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: longCurvy
+
+- type: marking
+  id: HumanHairLongPompadour
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: longPompadour
+
+- type: marking
+  id: HumanHairMediumCurls
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: mediumCurls
+
+- type: marking
+  id: HumanHairMullet
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: mullet
+
+- type: marking
+  id: HumanHairPelvicLengthBraid
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: pelvicLengthBraid
+
+- type: marking
+  id: HumanHairPlateau
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: plateau
+
+- type: marking
+  id: HumanHairQueenBee
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: queenBee
+
+- type: marking
+  id: HumanHairSaggedMohawk
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: saggedMohawk
+
+- type: marking
+  id: HumanHairSharpMohawk
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: sharpMohawk
+
+- type: marking
+  id: HumanHairShortAndPoofy
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: shortAndPoofy
+
+- type: marking
+  id: HumanHairShortCurls
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: shortCurls
+
+- type: marking
+  id: HumanHairShoulderLengthBraid
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: shoulderLengthBraid
+
+- type: marking
+  id: HumanHairSideSpike
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: sideSpike
+
+- type: marking
+  id: HumanHairSpaceLoops
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: spaceLoops
+
+- type: marking
+  id: HumanHairStar
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: star
+
+- type: marking
+  id: HumanHairStarFro
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: starFro
+
+- type: marking
+  id: HumanHairStyledCurls
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: styledCurls
+
+- type: marking
+  id: HumanHairUnkemptScientist
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: unkemptScientist
+
+- type: marking
+  id: HumanHairFrizzyBraid
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: frizzyBraid
+
+- type: marking
+  id: HumanHairWispy
+  bodyPart: Hair
+  sprites:
+    - sprite: _ft14/Mobs/Customization/old_hair.rsi
+      state: wispy

@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "classic_bob, classic_crewcut, classic_gentle, classic_long, classic_lowfade, classic_medfade, classic_messy, classic_nofade, classic_ombre, short_bedhead: Taken from https://github.com/tgstation/tgstation/blob/05ec94e46349c35e29ca91e5e97d0c88ae26ad44/icons/mob/species/human/human_face.dmi modified by Adrian16199 | shoulderlengthovereye: Taken from https://github.com/tgstation/tgstation/blob/05ec94e46349c35e29ca91e5e97d0c88ae26ad44/icons/mob/species/human/human_face.dmi ,resprited by Alekshhh, a modified by potato1234x, uneven and tailed is drawn by Ubaser, doublebun_long by Emisse, longbundled and bob5 sprited by github:DreamlyJack, pulato.png made by DreamlyJack for SS14 | beard-beardchin, beard-beardlong, beard-beardshort, beard-beardthick, beard-beardviking, beard-bristle, beard-mustachewithstubble, beard-thickbristle, hair-arabicgatheredhair, hair-classichairmale, hair-combedfromside, hair-longhair, hair-manbunold, hair-pigtailtajaran, hair-shavedside, hair-shorthaired, hair-womenbun: Created by discord:prazat911 | handlebar, handlebar2: Taken from Skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/ad654e76b4c5dd3972cd2a07eb2d4f9658965807 | africanpigtails, afropuffdouble, afropuffleft, afropuffright: Taken from Skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/ad654e76b4c5dd3972cd2a07eb2d4f9658965807 | braidedExtensions, cometTail, fantasyHair, flatTwistsUpdo, floorlengthBraid, floorlengthWavy, frizzyBraid, frontBraidsLong, frontBraidsMedium, frontBraidsShort, hairnet, jellyfish, kazuyaMishima, longBraids, longCurvy, longPompadour, mediumCurls, mullet, pelvicLengthBraid, plateau, queenBee, saggedMohawk, sharpMohawk, shortAndPoofy, shortCurls, shoulderLengthBraid, sideSpike, spaceLoops, star, starFro, styledCurls, unkemptScientist, wispy: Sprited by Bloomyex and implemented by RobynTheWarcrime, FrizzyBraid by Renee - https://discord.com/channels/1202734573247795300/1288192265319223387/1288887697917607936 | flatTwistsUpdo edited by Skubman",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "africanpigtails",
+      "directions": 4
+    },
+    {
+      "name": "afropuffdouble",
+      "directions": 4
+    },
+    {
+      "name": "afropuffleft",
+      "directions": 4
+    },
+    {
+      "name": "afropuffright",
+      "directions": 4
+    },
+    {
+      "name": "beard-beardchin",
+      "directions": 4
+    },
+    {
+      "name": "beard-beardlong",
+      "directions": 4
+    },
+    {
+      "name": "beard-beardshort",
+      "directions": 4
+    },
+    {
+      "name": "beard-beardthick",
+      "directions": 4
+    },
+    {
+      "name": "beard-beardviking",
+      "directions": 4
+    },
+    {
+      "name": "beard-bristle",
+      "directions": 4
+    },
+    {
+      "name": "beard-mustachewithstubble",
+      "directions": 4
+    },
+    {
+      "name": "beard-thickbristle",
+      "directions": 4
+    },
+    {
+      "name": "braidedExtensions",
+      "directions": 4
+    },
+    {
+      "name": "classic_bob",
+      "directions": 4
+    },
+    {
+      "name": "classic_crewcut",
+      "directions": 4
+    },
+    {
+      "name": "classic_gentle",
+      "directions": 4
+    },
+    {
+      "name": "classic_long",
+      "directions": 4
+    },
+    {
+      "name": "classic_lowfade",
+      "directions": 4
+    },
+    {
+      "name": "classic_medfade",
+      "directions": 4
+    },
+    {
+      "name": "classic_messy",
+      "directions": 4
+    },
+    {
+      "name": "classic_nofade",
+      "directions": 4
+    },
+    {
+      "name": "classic_ombre",
+      "directions": 4
+    },
+    {
+      "name": "cometTail",
+      "directions": 4
+    },
+    {
+      "name": "fantasyHair",
+      "directions": 4
+    },
+    {
+      "name": "flatTwistsUpdo",
+      "directions": 4
+    },
+    {
+      "name": "floorlengthBraid",
+      "directions": 4
+    },
+    {
+      "name": "floorlengthWavy",
+      "directions": 4
+    },
+    {
+      "name": "frizzyBraid",
+      "directions": 4
+    },
+    {
+      "name": "frontBraidsLong",
+      "directions": 4
+    },
+    {
+      "name": "frontBraidsMedium",
+      "directions": 4
+    },
+    {
+      "name": "frontBraidsShort",
+      "directions": 4
+    },
+    {
+      "name": "hair-arabicgatheredhair",
+      "directions": 4
+    },
+    {
+      "name": "hair-classichairmale",
+      "directions": 4
+    },
+    {
+      "name": "hair-combedfromside",
+      "directions": 4
+    },
+    {
+      "name": "hair-longhair",
+      "directions": 4
+    },
+    {
+      "name": "hair-manbunold",
+      "directions": 4
+    },
+    {
+      "name": "hair-pigtailtajaran",
+      "directions": 4
+    },
+    {
+      "name": "hair-shavedside",
+      "directions": 4
+    },
+    {
+      "name": "hair-shorthaired",
+      "directions": 4
+    },
+    {
+      "name": "hair-womenbun",
+      "directions": 4
+    },
+    {
+      "name": "hairnet",
+      "directions": 4
+    },
+    {
+      "name": "handlebar",
+      "directions": 4
+    },
+    {
+      "name": "handlebar2",
+      "directions": 4
+    },
+    {
+      "name": "jellyfish",
+      "directions": 4
+    },
+    {
+      "name": "kazuyaMishima",
+      "directions": 4
+    },
+    {
+      "name": "longBraids",
+      "directions": 4
+    },
+    {
+      "name": "longCurvy",
+      "directions": 4
+    },
+    {
+      "name": "longPompadour",
+      "directions": 4
+    },
+    {
+      "name": "mediumCurls",
+      "directions": 4
+    },
+    {
+      "name": "mullet",
+      "directions": 4
+    },
+    {
+      "name": "pelvicLengthBraid",
+      "directions": 4
+    },
+    {
+      "name": "plateau",
+      "directions": 4
+    },
+    {
+      "name": "queenBee",
+      "directions": 4
+    },
+    {
+      "name": "saggedMohawk",
+      "directions": 4
+    },
+    {
+      "name": "sharpMohawk",
+      "directions": 4
+    },
+    {
+      "name": "shortAndPoofy",
+      "directions": 4
+    },
+    {
+      "name": "shortCurls",
+      "directions": 4
+    },
+    {
+      "name": "short_bedhead",
+      "directions": 4
+    },
+    {
+      "name": "shoulderLengthBraid",
+      "directions": 4
+    },
+    {
+      "name": "shoulderlengthovereye",
+      "directions": 4
+    },
+    {
+      "name": "sideSpike",
+      "directions": 4
+    },
+    {
+      "name": "spaceLoops",
+      "directions": 4
+    },
+    {
+      "name": "star",
+      "directions": 4
+    },
+    {
+      "name": "starFro",
+      "directions": 4
+    },
+    {
+      "name": "styledCurls",
+      "directions": 4
+    },
+    {
+      "name": "unkemptScientist",
+      "directions": 4
+    },
+    {
+      "name": "wispy",
+      "directions": 4
+    }
+  ]
+}

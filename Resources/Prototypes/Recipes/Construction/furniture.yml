@@ -274,18 +274,21 @@
 - type: construction
   parent: BaseCurtains
   id: Curtains
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-cloth
   targetNode: Curtains
 
 - type: construction
   parent: BaseCurtains
   id: CurtainsBlack
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-black
   targetNode: CurtainsBlack
 
 - type: construction
   parent: BaseCurtains
   id: CurtainsBlue
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-blue
   targetNode: CurtainsBlue
 
@@ -298,42 +301,49 @@
 - type: construction
   parent: BaseCurtains
   id: CurtainsCyan
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-cyan
   targetNode: CurtainsCyan
 
 - type: construction
   parent: BaseCurtains
   id: CurtainsGreen
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-green
   targetNode: CurtainsGreen
 
 - type: construction
   parent: BaseCurtains
   id: CurtainsOrange
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-orange
   targetNode: CurtainsOrange
 
 - type: construction
   parent: BaseCurtains
   id: CurtainsPink
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-pink
   targetNode: CurtainsPink
 
 - type: construction
   parent: BaseCurtains
   id: CurtainsPurple
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-purple
   targetNode: CurtainsPurple
 
 - type: construction
   parent: BaseCurtains
   id: CurtainsRed
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-red
   targetNode: CurtainsRed
 
 - type: construction
   parent: BaseCurtains
   id: CurtainsWhite
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   name: construction-recipe-curtains-white
   targetNode: CurtainsWhite
 
@@ -388,6 +398,7 @@
 - type: construction
   parent: BaseFurniture
   id: Mannequin
+  hide: false # #Cythisiax Fixed - shown on the old server, was hidden by the fork default
   graph: Mannequin
   targetNode: mannequin
   canRotate: true

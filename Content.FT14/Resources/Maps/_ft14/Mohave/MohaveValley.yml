@@ -3293431,13 +3293431,13 @@ entities:
     - type: Transform
       parent: 271193
     - type: Action
-      container: 37614
+      container: 271193
   - uid: 300229
     components:
     - type: Transform
       parent: 300228
     - type: Action
-      container: 265
+      container: 300228
 - proto: ActionToggleMask
   entities:
   - uid: 265640

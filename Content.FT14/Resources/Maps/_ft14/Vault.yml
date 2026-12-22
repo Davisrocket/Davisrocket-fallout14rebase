@@ -52239,8 +52239,8 @@ entities:
         - ClothingSpeedModifier
     - type: ContainerContainer
       containers:
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
         actions: !type:Container

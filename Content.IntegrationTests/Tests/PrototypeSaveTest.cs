@@ -87,7 +87,7 @@ public sealed class PrototypeSaveTest : GameTest
             Assert.That(!mapSystem.IsInitialized(mapId));
             var testLocation = grid.Owner.ToCoordinates();
 
-            Assert.Multiple(() =>
+            var failures = new List<string>(); // #Cythisiax Edited - one short list, the full report was too long for the test log to show
             {
                 //Iterate list of prototypes to spawn
                 foreach (var prototype in prototypes)
@@ -112,7 +112,7 @@ public sealed class PrototypeSaveTest : GameTest
                     }
                     catch (Exception e)
                     {
-                        Assert.Fail($"Failed to convert prototype {prototype.ID} into yaml. Exception: {e.Message}");
+                        failures.Add($"Failed to convert prototype {prototype.ID} into yaml. Exception: {e.Message}");
                         continue;
                     }
 
@@ -135,7 +135,7 @@ public sealed class PrototypeSaveTest : GameTest
                         }
                         catch (Exception e)
                         {
-                            Assert.Fail($"Failed to serialize {compName} component of entity prototype {prototype.ID}. Exception: {e.Message}");
+                            failures.Add($"Failed to serialize {compName} component of entity prototype {prototype.ID}. Exception: {e.Message}");
                             continue;
                         }
 
@@ -144,24 +144,28 @@ public sealed class PrototypeSaveTest : GameTest
                             var diff = compMapping.Except(protoMapping);
 
                             if (diff != null && diff.Children.Count != 0)
-                                Assert.Fail($"Prototype {prototype.ID} modifies component on spawn: {compName}. Modified yaml:\n{diff}");
+                                failures.Add($"Prototype {prototype.ID} modifies component on spawn: {compName}. Modified yaml:\n{diff}");
                         }
                         else
                         {
-                            Assert.Fail($"Prototype {prototype.ID} gains a component on spawn: {compName}");
+                            failures.Add($"Prototype {prototype.ID} gains a component on spawn: {compName}");
                         }
                     }
 
                     // An entity may also remove components on init -> check no components are missing.
                     foreach (var (compType, comp) in prototype.Components)
                     {
-                        Assert.That(compNames, Does.Contain(compType), $"Prototype {prototype.ID} removes component {compType} on spawn.");
+                        if (!compNames.Contains(compType))
+                            failures.Add($"Prototype {prototype.ID} removes component {compType} on spawn.");
                     }
 
                     if (!entityMan.Deleted(uid))
                         entityMan.DeleteEntity(uid);
                 }
-            });
+            }
+
+            var shown = failures.Take(40).Select(f => f.Length > 400 ? f[..400] : f);
+            Assert.That(failures.Count, Is.Zero, $"{failures.Count} problems, first ones:\n{string.Join("\n", shown)}");
         });
     }
 

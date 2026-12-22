@@ -126,6 +126,7 @@
       pa-part-leg-right: !type:ContainerSlot
         occludes: false
         showEnts: false
+      mech-battery-slot: !type:ContainerSlot
   - type: PowerCellSlot
     cellSlotId: mech-battery-slot
     fitsInCharger: false
@@ -154,7 +155,7 @@
         Blunt: 0.9
         Slash: 0.9
         Piercing: 0.9
-  # Agent B: extra frame-level components (energy / climate) go here, or on the part prototypes.
+  - type: PowerArmorEnergyState
   - type: Sprite
     drawdepth: Mobs
     noRot: true

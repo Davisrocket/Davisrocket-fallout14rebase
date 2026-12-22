@@ -463,6 +463,7 @@
   - type: PowerArmorFrame
     requiresProficiency: false
     coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -509,6 +510,7 @@
   - type: PowerArmorFrame
     requiresProficiency: false
     coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -690,6 +692,7 @@
   - type: PowerArmorFrame
     requiresProficiency: false
     coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -736,6 +739,7 @@
   - type: PowerArmorFrame
     requiresProficiency: false
     coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -782,6 +786,7 @@
   - type: PowerArmorFrame
     requiresProficiency: false
     coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -828,6 +833,7 @@
   - type: PowerArmorFrame
     requiresProficiency: false
     coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -1099,6 +1105,7 @@
   - type: PowerArmorFrame
     requiresProficiency: false
     coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:
@@ -1370,6 +1377,7 @@
   - type: PowerArmorFrame
     requiresProficiency: false
     coreless: true
+    powered: true
   - type: ContainerFill
     containers:
       pa-part-helmet:

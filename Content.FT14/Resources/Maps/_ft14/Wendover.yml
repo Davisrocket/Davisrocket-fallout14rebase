@@ -764182,8 +764182,8 @@ entities:
       pos: 20.275297,213.59941
     - type: ContainerContainer
       containers:
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
 - proto: ClothingNeckBlackStar
   entities:
   - uid: 77
@@ -1519670,8 +1519670,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
   - uid: 84017
@@ -1519685,8 +1519685,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
   - uid: 84018
@@ -1519700,8 +1519700,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
   - uid: 306395
@@ -1520416,8 +1520416,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
 - proto: N14ClothingOuterLegionnaireRecruitArmor
@@ -1520457,8 +1520457,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
     - type: Physics
@@ -1520476,8 +1520476,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
     - type: Physics
@@ -1520495,8 +1520495,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
     - type: Physics

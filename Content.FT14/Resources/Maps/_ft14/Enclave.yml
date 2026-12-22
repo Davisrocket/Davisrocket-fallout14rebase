@@ -38612,8 +38612,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
     - type: Physics
@@ -38631,8 +38631,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
     - type: Physics
@@ -38772,8 +38772,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
     - type: Physics
@@ -38791,8 +38791,8 @@ entities:
           ents: []
           showEnts: False
           occludes: True
-        toggleable-clothing: !type:Container
-          ents: []
+        toggleable-clothing: !type:ContainerSlot
+          ent: null
           showEnts: False
           occludes: True
     - type: Physics

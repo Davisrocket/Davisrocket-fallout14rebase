@@ -3293413,7 +3293413,7 @@ entities:
     - type: Transform
       parent: 296539
     - type: Action
-      container: 78472
+      container: 296539
   - uid: 296542
     mapInit: true
     paused: true
@@ -3293421,7 +3293421,7 @@ entities:
     - type: Transform
       parent: 296541
     - type: Action
-      container: 78471
+      container: 296541
 - proto: ActionToggleLight
   entities:
   - uid: 271194
@@ -3293447,7 +3293447,7 @@ entities:
     - type: Transform
       parent: 265639
     - type: Action
-      container: 266712
+      container: 265639
 - proto: AltarConvertRed
   entities:
   - uid: 284501

@@ -11,6 +11,7 @@
   - type: Item
     size: Large
   - type: Damageable
+  - type: Injurable # what keeps the damage; the part system adds it anyway
   - type: Repairable
     fuelCost: 10
     doAfterDelay: 6

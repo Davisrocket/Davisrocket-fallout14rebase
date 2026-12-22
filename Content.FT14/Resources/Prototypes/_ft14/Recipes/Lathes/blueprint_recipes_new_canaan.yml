@@ -230,18 +230,6 @@
     N14FloraProduceWildCarrot: 4
 
 - type: latheRecipe
-  id: MisfitsBPNewCanaanShemaghMask
-  result: MisfitsClothingMaskNewCanaanShemagh
-  categories: [MisfitsBlueprintNewCanaan]
-  completetime: 5
-  requiresBlueprint: true
-  availableFaction:
-  - NewCanaan # #Cythisiax Edited - move New Canaanite exclusive recipe off Townsfolk onto NewCanaan
-  materials:
-    Cloth: 200
-    N14Silver: 100
-
-- type: latheRecipe
   id: MisfitsBPNewCanaanHolster
   result: MisfitsClothingBeltNewCanaanHolster
   categories: [MisfitsBlueprintNewCanaan]
@@ -250,5 +238,5 @@
   availableFaction:
   - NewCanaan # #Cythisiax Edited - move New Canaanite exclusive recipe off Townsfolk onto NewCanaan
   materials:
-    Leather: 3000
-    Thread: 800
+    Leather: 500 # #PortuGooseDev Edited - holster is 5 leather and 5 cloth, was 30 leather and 8 thread
+    Cloth: 500 # #PortuGooseDev Edited - holster is 5 leather and 5 cloth, was 30 leather and 8 thread

@@ -1,0 +1,95 @@
+- type: loadout
+  id: MisfitsLoadoutNewCanaanCrucifix
+  dummyEntity: ClothingNeckCrucifix
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - NewCanaan
+- type: f14LoadoutGear
+  id: MisfitsLoadoutNewCanaanCrucifix
+  items:
+    - ClothingNeckCrucifix
+
+- type: loadout
+  id: MisfitsLoadoutNewCanaanScapular
+  dummyEntity: ClothingNeckScapular
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - NewCanaan
+- type: f14LoadoutGear
+  id: MisfitsLoadoutNewCanaanScapular
+  items:
+    - ClothingNeckScapular
+
+- type: loadout
+  id: MisfitsLoadoutNewCanaanChaplainStole
+  dummyEntity: ClothingNeckStoleChaplain
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - NewCanaan
+- type: f14LoadoutGear
+  id: MisfitsLoadoutNewCanaanChaplainStole
+  items:
+    - ClothingNeckStoleChaplain
+
+- type: loadout
+  id: MisfitsLoadoutNewCanaanNunRobe
+  dummyEntity: ClothingOuterNunRobe
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - NewCanaan
+- type: f14LoadoutGear
+  id: MisfitsLoadoutNewCanaanNunRobe
+  items:
+    - ClothingOuterNunRobe
+
+- type: loadout
+  id: MisfitsLoadoutNewCanaanChaplainHoodie
+  dummyEntity: ClothingOuterHoodieChaplain
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - NewCanaan
+- type: f14LoadoutGear
+  id: MisfitsLoadoutNewCanaanChaplainHoodie
+  items:
+    - ClothingOuterHoodieChaplain
+
+- type: loadout
+  id: MisfitsLoadoutNewCanaanChaplainHood
+  dummyEntity: ClothingHeadHatHoodChaplainHood
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - NewCanaan
+- type: f14LoadoutGear
+  id: MisfitsLoadoutNewCanaanChaplainHood
+  items:
+    - ClothingHeadHatHoodChaplainHood
+
+- type: loadout
+  id: MisfitsLoadoutNewCanaanMonasticRobeDark
+  dummyEntity: ClothingUniformJumpsuitMonasticRobeDark
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - NewCanaan
+- type: f14LoadoutGear
+  id: MisfitsLoadoutNewCanaanMonasticRobeDark
+  items:
+    - ClothingUniformJumpsuitMonasticRobeDark
+
+- type: loadout
+  id: MisfitsLoadoutNewCanaanMonasticRobeLight
+  dummyEntity: ClothingUniformJumpsuitMonasticRobeLight
+  effects:
+    - !type:F14DepartmentLoadoutEffect
+      departments:
+        - NewCanaan
+- type: f14LoadoutGear
+  id: MisfitsLoadoutNewCanaanMonasticRobeLight
+  items:
+    - ClothingUniformJumpsuitMonasticRobeLight

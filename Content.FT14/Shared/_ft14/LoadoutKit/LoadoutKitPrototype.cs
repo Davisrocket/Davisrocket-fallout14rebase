@@ -44,6 +44,11 @@ public sealed partial class LoadoutKitPrototype : IPrototype, IInheritingPrototy
     [DataField]
     public Dictionary<ProtoId<JobPrototype>, EntProtoId> DefaultFrames = new();
 
+    // #Cythisiax Added - worn by anyone who spawns in a power armour frame with nothing in the armour spot, so they have
+    // the suit storage spot for a weapon
+    [DataField]
+    public EntProtoId FrameArmor = "F14ClothingOuterPowerArmorLiner";
+
     // taken from the parent when the kit doesn't list its own
     [DataField]
     public List<LoadoutKitSlot> Slots = new();

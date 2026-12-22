@@ -90,7 +90,6 @@ public sealed partial class LoadoutKitSystem : EntitySystem
 
     private static readonly string[] PocketSlots = { "pocket1", "pocket2" };
     private static readonly string[] PrimarySlots = { "suitstorage", "back" };
-    private static readonly EntProtoId FrameLiner = "F14ClothingOuterPowerArmorLiner"; // #Cythisiax Added
 
     public override void Initialize()
     {
@@ -239,7 +238,7 @@ public sealed partial class LoadoutKitSystem : EntitySystem
 
         // #Cythisiax Added - before the weapons go on, so the primary can hang in the suit storage spot
         if (frames.Count > 0)
-            WearFrameLiner(mob);
+            WearFrameArmor(mob, kit.FrameArmor);
 
         var weapons = new List<(string Item, bool Primary)>();
         var misc = new List<string>();
@@ -290,16 +289,16 @@ public sealed partial class LoadoutKitSystem : EntitySystem
     }
 
     // #Cythisiax Added - a frame takes the armour spot on the sheet, which left its pilot with nothing worn there and no
-    // suit storage spot for a weapon. The liner has no protection, it only opens that spot. Anything already worn stays on.
-    private void WearFrameLiner(EntityUid mob)
+    // suit storage spot for a weapon. The kit says what goes there instead. Anything already worn stays on.
+    private void WearFrameArmor(EntityUid mob, EntProtoId item)
     {
         if (!WearerCanUse(mob, LoadoutKitFrames.ArmorEquipSlot)
             || _inventory.TryGetSlotEntity(mob, LoadoutKitFrames.ArmorEquipSlot, out _))
             return;
 
-        var liner = Spawn(FrameLiner, _transform.GetMapCoordinates(mob));
-        if (!_inventory.TryEquip(mob, liner, LoadoutKitFrames.ArmorEquipSlot, silent: true))
-            Del(liner);
+        var armor = Spawn(item, _transform.GetMapCoordinates(mob));
+        if (!_inventory.TryEquip(mob, armor, LoadoutKitFrames.ArmorEquipSlot, silent: true))
+            Del(armor);
     }
 
     // #Cythisiax Added - the character's saved profile, for the outer clothing picked from the normal loadouts

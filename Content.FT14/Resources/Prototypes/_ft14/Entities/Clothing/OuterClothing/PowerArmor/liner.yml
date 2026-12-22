@@ -1,4 +1,4 @@
-# #Cythisiax Added - worn by players who spawn in a power armor frame without armor picked (LoadoutKitSystem), so they
+# #Cythisiax Added - worn by players who spawn in a power armor frame without armor picked (LoadoutKitPrototype.FrameArmor), so they
 # have the suit storage slot for a weapon. No armor or storage on purpose.
 - type: entity
   parent: [Clothing, AllowSuitStorageClothing]

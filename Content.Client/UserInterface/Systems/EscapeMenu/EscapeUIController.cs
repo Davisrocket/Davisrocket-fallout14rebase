@@ -118,9 +118,7 @@ public sealed partial class EscapeUIController : UIController, IOnStateEntered<G
             _guidebook.ToggleGuidebook();
         };
 
-        // Hide wiki button if we don't have a link for it.
-        _escapeWindow.WikiButton.Visible = _cfg.GetCVar(CCVars.InfoLinksWiki) != "";
-        _escapeWindow.GuidebookButton.Visible = false; // #Cythisiax Added - fork: the Wiki button is the guide
+        _escapeWindow.WikiButton.Visible = false; // #Cythisiax Edited - the Guidebook button takes its place
 
         _cfg.OnValueChanged(CCVars.SeeOwnNotes, OnSeeOwnNotesChanged, true);
 

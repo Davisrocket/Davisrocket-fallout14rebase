@@ -32,18 +32,17 @@ namespace Content.Client.Info
 
             AddInfoButton("server-info-discord-button", CCVars.InfoLinksDiscord);
             AddInfoButton("server-info-website-button", CCVars.InfoLinksWebsite);
-            AddInfoButton("server-info-wiki-button", CCVars.InfoLinksWiki);
+            // #Cythisiax Edited - the Guidebook button takes the Wiki button's place
+            // AddInfoButton("server-info-wiki-button", CCVars.InfoLinksWiki);
+            var guidebookController = UserInterfaceManager.GetUIController<GuidebookUIController>();
+            var guidebookButton = new Button() { Text = Loc.GetString("server-info-guidebook-button") };
+            guidebookButton.OnPressed += _ =>
+            {
+                guidebookController.ToggleGuidebook();
+            };
+            buttons.AddChild(guidebookButton);
             AddInfoButton("server-info-forum-button", CCVars.InfoLinksForum);
             AddInfoButton("server-info-telegram-button", CCVars.InfoLinksTelegram);
-
-            // #Cythisiax Commented - fork: no Guidebook button in the lobby; the Wiki button above is the guide
-            // var guidebookController = UserInterfaceManager.GetUIController<GuidebookUIController>();
-            // var guidebookButton = new Button() { Text = Loc.GetString("server-info-guidebook-button") };
-            // guidebookButton.OnPressed += _ =>
-            // {
-            //     guidebookController.ToggleGuidebook();
-            // };
-            // buttons.AddChild(guidebookButton);
 
             var changelogButton = new ChangelogButton();
             changelogButton.OnPressed += args => UserInterfaceManager.GetUIController<ChangelogUIController>().ToggleWindow();

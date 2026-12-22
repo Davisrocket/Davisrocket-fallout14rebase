@@ -6,6 +6,7 @@ using Content.Server._ft14.Maps; // #Cythisiax Added - MapPreloadSystem
 using Content.Server._ft14.ZLevels.Weather;
 using Content.Server.Station.Systems;
 // #Cythisiax Commented - CMU ZLevelBuilding (ZAuthoredLevelComponent) is not ported
+using Content.Shared._ft14.DayNightCycle; // #Cythisiax Added
 using Content.Shared._ft14.ZLevels.Core;
 using Content.Shared._ft14.ZLevels.Core.Components;
 using Content.Shared._ft14.ZLevels.Core.EntitySystems;
@@ -160,11 +161,32 @@ public sealed partial class CMUZLevelsSystem : CMUSharedZLevelsSystem
             {
                 // #Cythisiax Fixed - only floors above ground copy the weather, it was snowing in the Vault and the Enclave bunker
                 if (mapDepth > 0)
+                {
                     _weather.FollowMap(map, mainMap);
+                    FollowDay(map, mainMap); // #Cythisiax Added
+                }
 
                 _map.InitializeMap(Comp<MapComponent>(map).MapId);
             }
         }
+    }
+
+    /// <summary>
+    /// #Cythisiax Added - gives a sky level the same daylight as the ground under it. The sky maps have no light of
+    /// their own, so anything flying in them was pitch black. Levels that already have a day keep theirs.
+    /// </summary>
+    public void FollowDay(EntityUid sky, EntityUid ground)
+    {
+        if (HasComp<DayNightCycleComponent>(sky) || !TryComp<DayNightCycleComponent>(ground, out var day))
+            return;
+
+        EnsureComp<MapLightComponent>(sky);
+        var copy = Factory.GetComponent<DayNightCycleComponent>();
+        copy.CycleDurationMinutes = day.CycleDurationMinutes;
+        copy.StartOffset = day.StartOffset;
+        copy.Tint = day.Tint;
+        copy.TimeEntries = new List<TimeEntry>(day.TimeEntries);
+        AddComp(sky, copy);
     }
 
     private void AddZLevelGridsToStations(

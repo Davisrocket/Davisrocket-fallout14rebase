@@ -836,6 +836,21 @@ public sealed partial class CMUZLevelsSystem
         }
 
         var lowerDepth = Math.Min(_maxRenderDepth, MaxZLevelsBelowRendering);
+
+        // #Cythisiax Fixed - from the open sky send the streets. The one view we can afford went to the building floor
+        // right below, so people in a vertibird over town never got the ground
+        if (remainingProbes > 0 && !HasComp<MapGridComponent>(map)
+            && TryComp<CMUZLevelMapComponent>(map, out var skyLevel) && !HasComp<CMUZLevelInteriorComponent>(map)
+            && TryMapDownView((map, skyLevel), out var ground))
+        {
+            var groundDepth = ground.Value.Comp.Depth - skyLevel.Depth;
+            if (groundDepth < -1 && -groundDepth <= lowerDepth)
+            {
+                depths.Add(groundDepth);
+                return;
+            }
+        }
+
         var checkingMap = map;
 
         for (var i = 1; i <= lowerDepth && remainingProbes > 0; i++)

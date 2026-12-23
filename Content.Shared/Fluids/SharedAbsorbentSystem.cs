@@ -51,8 +51,15 @@ public abstract partial class SharedAbsorbentSystem : EntitySystem
 
     private void OnAfterInteract(Entity<AbsorbentComponent> ent, ref AfterInteractEvent args)
     {
-        if (!args.CanReach || args.Handled || args.Target is not { } target)
+        if (!args.CanReach || args.Handled)
             return;
+
+        // #Cythisiax Added - stains have no entity to click, so wipe them where the floor was clicked
+        if (args.Target is not { } target)
+        {
+            args.Handled = TryMopDecals(ent, args.User, args.ClickLocation);
+            return;
+        }
 
         Mop(ent, args.User, target);
         args.Handled = true;
@@ -105,12 +112,21 @@ public abstract partial class SharedAbsorbentSystem : EntitySystem
 
         // Try to slurp up the puddle.
         // We're then done if our mop doesn't use absorber solutions, since those don't need refilling.
-        if (TryPuddleInteract((absorbEnt.Owner, absorbEnt.Comp, useDelay), absorberSoln.Value, user, target)
-            || !absorbEnt.Comp.UseAbsorberSolution)
+        // #Cythisiax Edited - split up so stains get wiped too, both under a puddle and around anything else that isn't a bucket
+        if (TryPuddleInteract((absorbEnt.Owner, absorbEnt.Comp, useDelay), absorberSoln.Value, user, target))
+        {
+            TryCleanDecals(Transform(target).Coordinates);
             return;
+        }
 
         // If it's refillable try to transfer
-        TryRefillableInteract((absorbEnt.Owner, absorbEnt.Comp, useDelay), absorberSoln.Value, user, target);
+        if (absorbEnt.Comp.UseAbsorberSolution && HasComp<RefillableSolutionComponent>(target))
+        {
+            TryRefillableInteract((absorbEnt.Owner, absorbEnt.Comp, useDelay), absorberSoln.Value, user, target);
+            return;
+        }
+
+        TryMopDecals(absorbEnt, user, Transform(target).Coordinates);
     }
 
     /// <summary>

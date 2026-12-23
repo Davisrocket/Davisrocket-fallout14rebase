@@ -86,17 +86,18 @@ public sealed class LanguageSystem : SharedLanguageSystem
 
     /// <summary>
     ///     Chat markup for a message as heard: escaped text in the language's colour, prefixed with the language name
-    ///     when the listener follows it but is not speaking it themselves. <paramref name="heard"/> is plain text,
-    ///     already translated for the listener.
+    ///     when the language is a visible one and the listener follows it but is not speaking it themselves. <paramref name="heard"/> is plain text,
+    ///     already translated for the listener. On the <paramref name="radio"/> the common tongue keeps the channel's colour.
     /// </summary>
-    public string Markup(string heard, LanguagePrototype language, EntityUid? listener)
+    public string Markup(string heard, LanguagePrototype language, EntityUid? listener, bool radio = false)
     {
         var text = FormattedMessage.EscapeText(heard);
-        if (language.Speech.Color is { } color)
+        if (language.Speech.Color is { } color && (!radio || language.IsVisibleLanguage))
             text = $"[color={color.ToHex()}]{text}[/color]";
 
         if (listener is { } who
             && language.ID != Universal
+            && language.IsVisibleLanguage // The common tongue gets no tag, as in the fork.
             && TryComp<LanguageSpeakerComponent>(who, out var speaker)
             && speaker.CurrentLanguage != language.ID
             && Comprehension(who, language) > 0f)
@@ -115,7 +116,8 @@ public sealed class LanguageSystem : SharedLanguageSystem
     public Func<EntityUid?, (string Heard, string Wrapped)> PerListener(
         string message,
         LanguagePrototype language,
-        Func<string, string, string> wrap)
+        Func<string, string, string> wrap,
+        bool radio = false)
     {
         var cache = new Dictionary<(string, bool), (string, string)>();
         return listener =>
@@ -124,7 +126,7 @@ public sealed class LanguageSystem : SharedLanguageSystem
             var tagged = listener is { } l && TryComp<LanguageSpeakerComponent>(l, out var s) && s.CurrentLanguage != language.ID;
             if (cache.TryGetValue((heard, tagged), out var hit))
                 return hit;
-            var built = (heard, wrap(heard, Markup(heard, language, listener)));
+            var built = (heard, wrap(heard, Markup(heard, language, listener, radio)));
             cache[(heard, tagged)] = built;
             return built;
         };

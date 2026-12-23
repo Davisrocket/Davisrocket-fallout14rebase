@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Shared._ft14.PowerArmor.Frame; // #Cythisiax Added
 using Content.Shared.Administration.Logs;
 using Content.Shared.CombatMode;
 using Content.Shared.Cuffs;
@@ -36,6 +37,7 @@ public abstract partial class SharedStrippableSystem : EntitySystem
     [Dependency] private SharedMindSystem _mindSystem = default!;
 
     [Dependency] private ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] private PowerArmorFrameSystem _paFrame = default!; // #Cythisiax Added - own frame lookup for pilots
 
     public override void Initialize()
     {
@@ -668,7 +670,7 @@ public abstract partial class SharedStrippableSystem : EntitySystem
     private void OnDragDrop(EntityUid uid, StrippableComponent component, ref DragDropDraggedEvent args)
     {
         // If the user drags a strippable thing onto themselves.
-        if (args.Handled || args.Target != args.User)
+        if (args.Handled || args.Target != args.User && !_paFrame.IsOwnFrame(args.User, args.Target)) // #Cythisiax Fixed - a pilot drags onto their frame
             return;
 
         if (TryOpenStrippingUi(args.User, (uid, component)))
@@ -699,7 +701,7 @@ public abstract partial class SharedStrippableSystem : EntitySystem
 
     private void OnCanDrop(EntityUid uid, StrippableComponent component, ref CanDropDraggedEvent args)
     {
-        args.CanDrop |= args.Target == args.User &&
+        args.CanDrop |= (args.Target == args.User || _paFrame.IsOwnFrame(args.User, args.Target)) && // #Cythisiax Fixed - a pilot drags onto their frame
                         HasComp<StrippingComponent>(args.User) &&
                         HasComp<HandsComponent>(args.User);
 

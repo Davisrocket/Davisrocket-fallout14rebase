@@ -26,6 +26,7 @@ public sealed partial class PipBoyContactsUi : UIFragment
 
         _owner = userInterface;
         _fragment = userInterface.CreateDisposableControl<PipBoyContactsUiFragment>();
+        _fragment.Loader = IoCManager.Resolve<IEntityManager>().GetNetEntity(userInterface.Owner);
 
         _fragment.OnSendMessage += (type, targetNumber, groupId, content) =>
         {

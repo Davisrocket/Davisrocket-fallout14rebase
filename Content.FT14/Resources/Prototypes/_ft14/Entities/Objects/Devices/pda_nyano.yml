@@ -63,5 +63,5 @@
         - id: NotekeeperCartridge
         - id: NewsReaderCartridge
 # pending-ref:         - id: GlimmerMonitorCartridge
-# pending-ref:         - id: NanoChatCartridge
+        - id: PipBoyMessengerCartridge
 # pending-ref:         - id: PsiWatchCartridge

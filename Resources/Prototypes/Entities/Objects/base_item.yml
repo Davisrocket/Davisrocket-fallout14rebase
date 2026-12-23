@@ -5,6 +5,7 @@
   components:
   - type: Item
     size: Small
+  - type: Engravable # #Cythisiax Fixed - no item was engravable after the port, the old server had this on every item
   - type: Animateable
   - type: Clickable
   - type: InteractionOutline

@@ -39,7 +39,7 @@ public abstract partial class MicrowaveSystem
     private void AddItemIngredients(EntityUid item, ref CookingIngredients ingredients)
     {
         if (TryGetSolidId(item, out var solidId))
-            ingredients.AddSolid(solidId.Value);
+            ingredients.AddSolid(solidId.Value, _stack.GetCount(item)); // #Cythisiax Fixed - every item in a stack counts
 
         if (StackQuery.TryComp(item, out var stack) && TryGetStackId(item, out var stackId))
             ingredients.AddStack(stackId.Value, stack.Count);
@@ -127,10 +127,20 @@ public abstract partial class MicrowaveSystem
         Container container,
         CookingIngredients ingredientsToSpend)
     {
-        if (!ingredientsToSpend.Solids.ContainsKey(itemProto))
+        // #Cythisiax Edited - a stack only loses what the recipe needs
+        if (!ingredientsToSpend.Solids.TryGetValue(itemProto, out var needed))
             return;
 
-        ingredientsToSpend.AddSolid(itemProto, -1);
+        var available = _stack.GetCount(item);
+        var spent = Math.Min(available, needed);
+        ingredientsToSpend.AddSolid(itemProto, -spent);
+
+        if (spent < available)
+        {
+            _stack.ReduceCount(item, spent);
+            return;
+        }
+
         Container.Remove(item, container);
         QueueDel(item);
     }

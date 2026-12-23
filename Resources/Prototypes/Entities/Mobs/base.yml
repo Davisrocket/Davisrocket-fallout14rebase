@@ -287,7 +287,7 @@
       types:
         Bloodloss: -0.25 # #Cythisiax Edited - fork value (was -1)
     # #Cythisiax Added - fork bleed/blood regen values: wounds close faster, fewer instant puddles, slower regen, so hits don't spill excess blood or oscillate the blood level
-    bloodRefreshAmount: 0.5
+    bloodRefreshAmount: 1 # #Cythisiax Fixed - bodies hold twice the fork's blood (600, was 300), so 0.5 came back half as fast and the low blood blur hung around
     bleedReductionAmount: 0.4
     maxBleedAmount: 8.0
     bleedPuddleThreshold: 3.0

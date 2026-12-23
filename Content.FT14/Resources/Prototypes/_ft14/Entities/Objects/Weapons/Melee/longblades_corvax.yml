@@ -113,9 +113,12 @@
             Structural: 150 # Can-opener. KILL THOSE FUCKING PA CHUDS RIP THEM OPEN AND GORE THEM!
   # Misfits Fix - WelderComponent restores fuel quantity display when held
   - type: Welder
+    fuelSolutionName: Welder # #Cythisiax Fixed - Wizden looks for "welder", so the tank read 0/0
     fuelConsumption: 1
     fuelLitCost: 0.5
   - type: RefillableSolution
+    solution: Welder
+  - type: DrainableSolution # #Cythisiax Fixed - the wrong liquid in the tank could never be poured out
     solution: Welder
   - type: Solution
     id: Welder
@@ -224,7 +227,10 @@
             Heat: 50
   # Misfits Fix - WelderComponent restores fuel quantity display when held
   - type: Welder
+    fuelSolutionName: Welder # #Cythisiax Fixed - Wizden looks for "welder", so the tank read 0/0
   - type: RefillableSolution
+    solution: Welder
+  - type: DrainableSolution # #Cythisiax Fixed - the wrong liquid in the tank could never be poured out
     solution: Welder
   - type: Solution
     id: Welder
@@ -333,7 +339,10 @@
             Heat: 55
   # Misfits Fix - WelderComponent restores fuel quantity display when held
   - type: Welder
+    fuelSolutionName: Welder # #Cythisiax Fixed - Wizden looks for "welder", so the tank read 0/0
   - type: RefillableSolution
+    solution: Welder
+  - type: DrainableSolution # #Cythisiax Fixed - the wrong liquid in the tank could never be poured out
     solution: Welder
   - type: Solution
     id: Welder

@@ -133,6 +133,29 @@ public partial struct PipBoyDirectMessage
 }
 
 /// <summary>
+/// What the messenger program remembers about one conversation. The messages themselves stay in the direct message log.
+/// </summary>
+[Serializable, NetSerializable, DataRecord]
+public partial struct PipBoyChat
+{
+    /// <summary>How many conversations one Pip-Boy remembers.</summary>
+    public const int MaxChats = 50;
+    public const int MaxNameLength = 42;
+    public const int MaxJobLength = 30;
+
+    public string Name;
+    public string? JobTitle;
+    public bool Unread;
+
+    public PipBoyChat(string name, string? jobTitle = null, bool unread = false)
+    {
+        Name = name;
+        JobTitle = jobTitle;
+        Unread = unread;
+    }
+}
+
+/// <summary>
 /// A world-position entry for a tracked entity shown on the map or coordinate readout.
 /// </summary>
 [Serializable, NetSerializable, DataRecord]

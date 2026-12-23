@@ -57,6 +57,11 @@ public sealed partial class PassiveDamageSystem : EntitySystem
             // Set the next time they can take damage
             // #Cythisiax Fixed - use the component's interval (default 1s) as the fork did, instead of a fixed 1s
             comp.NextDamage = curTime + comp.Interval;
+
+            // #Cythisiax Fixed - the fork skipped healing anybody who isn't hurt
+            if (_damageable.CanSkipHeal((uid, damage), comp.Damage))
+                continue;
+
             Dirty(uid, comp);
 
             // Damage them

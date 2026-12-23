@@ -58,6 +58,8 @@ public sealed partial class SharedVertibirdSystem : EntitySystem
         // #Cythisiax Added - has to run before the seat rule that unstraps you when you click your own seat
         SubscribeLocalEvent<VertibirdComponent, InteractHandEvent>(OnCraftClicked,
             before: new[] { typeof(SharedBuckleSystem) });
+
+        InitializePowerArmor(); // #Cythisiax Added - power armour frames take seats
     }
 
     // #Cythisiax Fixed - clicking the craft you're strapped into counts as getting up, that's the normal seat
@@ -66,7 +68,13 @@ public sealed partial class SharedVertibirdSystem : EntitySystem
     // Getting out on purpose still works through the unbuckle option, and on the ground nothing changes
     private void OnCraftClicked(Entity<VertibirdComponent> ent, ref InteractHandEvent args)
     {
-        if (args.Handled || ent.Comp.State is VertibirdFlightState.Grounded or VertibirdFlightState.Starting)
+        if (args.Handled || TryFramePilotClick(ent, args.User))
+        {
+            args.Handled = true;
+            return;
+        }
+
+        if (ent.Comp.State is VertibirdFlightState.Grounded or VertibirdFlightState.Starting)
             return;
 
         if (!TryComp<BuckleComponent>(args.User, out var buckle) || buckle.BuckledTo != ent.Owner)

@@ -40,7 +40,7 @@ public sealed partial class ScopeSystem : SharedScopeSystem
         if (!TryComp(user, out ActorComponent? actor))
             return;
 
-        var relay = SpawnAtPosition(null, Transform(user).Coordinates.Offset(offset));
+        var relay = SpawnAtPosition(null, Transform(_pulling.GetPullBody(user)).Coordinates.Offset(offset)); // from the frame, inside it the offset would turn with it
         scope.Comp.RelayEntity = relay;
         _viewSubscriber.AddViewSubscriber(relay, actor.PlayerSession);
     }
@@ -76,7 +76,7 @@ public sealed partial class ScopeSystem : SharedScopeSystem
         if (scope.Comp.RelayEntity is not { } relay || scope.Comp.User is not { } user)
             return;
 
-        _transform.SetCoordinates(relay, Transform(user).Coordinates.Offset(newOffset));
+        _transform.SetCoordinates(relay, Transform(_pulling.GetPullBody(user)).Coordinates.Offset(newOffset));
     }
 
     // Rangefinder readings go into the user's own chat.

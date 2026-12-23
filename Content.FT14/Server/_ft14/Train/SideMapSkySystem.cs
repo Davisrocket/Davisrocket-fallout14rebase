@@ -433,6 +433,7 @@ public sealed partial class SideMapSkySystem : EntitySystem
             // #Cythisiax Added - the place it was headed for got deleted or never had edges, tell the riders and send it back
             if (TerminatingOrDeleted(hop.SkyMap))
             {
+                Log.Warning($"Trip for {ToPrettyString(uid)} called off, the sky map {hop.SkyMap} was deleted"); // #Cythisiax Added - say why in the log
                 _recover.Add(uid);
                 continue;
             }
@@ -443,6 +444,7 @@ public sealed partial class SideMapSkySystem : EntitySystem
             {
                 if (GetGroundBounds(hop.GroundMap) is not { } bounds)
                 {
+                    Log.Warning($"Trip for {ToPrettyString(uid)} called off, no bounds for ground map {ToPrettyString(hop.GroundMap)}"); // #Cythisiax Added - say why in the log
                     _recover.Add(uid); // #Cythisiax Edited - used to just vanish and leave the craft stuck
                     continue;
                 }

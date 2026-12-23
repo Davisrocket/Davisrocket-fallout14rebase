@@ -1,7 +1,7 @@
 // #Misfits Add - PipBoy Groups program code-behind (split from PipBoy Hub).
 // #Cythisiax Edited - promoted from F14Pending. Wizden style classes: LabelDanger -> negative (red label).
 // Handles group creation/joining, group chat, waypoints, encryption, and map tracking.
-// Collapsible group panels with red flash notification on new activity.
+// Collapsible group panels.
 using System.Linq;
 using System.Numerics;
 using Content.Client._ft14.UI;
@@ -20,9 +20,8 @@ public sealed partial class PipBoyGroupsUiFragment : BoxContainer
 
     private uint? _currentGroupId;
 
-    // #Misfits Add - Track collapsed state per group and last-seen message count for flash notifications
+    // #Misfits Add - Track collapsed state per group
     private readonly HashSet<uint> _collapsedGroups = new();
-    private readonly Dictionary<uint, int> _lastSeenMessageCount = new();
 
     public PipBoyGroupsUiFragment()
     {
@@ -119,21 +118,6 @@ public sealed partial class PipBoyGroupsUiFragment : BoxContainer
 
         foreach (var group in state.Groups)
         {
-            // #Misfits Add - Detect new activity for flash notification
-            var hasNewActivity = false;
-            if (_lastSeenMessageCount.TryGetValue(group.GroupId, out var lastCount))
-            {
-                // If this group is selected, update the seen count; otherwise, check for new msgs
-                if (state.SelectedGroupId == group.GroupId)
-                    _lastSeenMessageCount[group.GroupId] = state.GroupMessages.Count;
-                else if (state.Groups.FirstOrDefault(g => g.GroupId == group.GroupId).MemberCount != lastCount)
-                    hasNewActivity = true; // member count changed = proxy for activity in non-selected groups
-            }
-            else
-            {
-                _lastSeenMessageCount[group.GroupId] = 0;
-            }
-
             var isCollapsed = _collapsedGroups.Contains(group.GroupId);
             var isSelected = state.SelectedGroupId == group.GroupId;
             var encryptedTag = group.IsEncrypted ? " 🔒" : "";
@@ -150,7 +134,7 @@ public sealed partial class PipBoyGroupsUiFragment : BoxContainer
             {
                 Text = $"{(isCollapsed ? "▶" : "▼")} {group.GroupName}{encryptedTag} (ID:{group.GroupId}) [{group.MemberCount}]",
                 HorizontalExpand = true,
-                Modulate = hasNewActivity ? UiTheme.Bad : (isSelected ? UiTheme.Good : Color.White), // #Cythisiax Changed - moved to the shared theme colours
+                Modulate = isSelected ? UiTheme.Good : Color.White, // #Cythisiax Changed - moved to the shared theme colours
             };
             var capturedGid = group.GroupId;
             toggleBtn.OnPressed += _ =>
@@ -185,11 +169,7 @@ public sealed partial class PipBoyGroupsUiFragment : BoxContainer
                     Margin = new Thickness(0, 0, 2, 0),
                 };
                 selectBtn.OnPressed += _ =>
-                {
-                    // Clear new-activity flash when selecting
-                    _lastSeenMessageCount[capturedGid] = 0;
                     OnSendMessage?.Invoke(PipBoyHubMessageType.GroupSelect, null, capturedGid, null);
-                };
                 controlsRow.AddChild(selectBtn);
 
                 var trackBtn = new Button
@@ -290,7 +270,9 @@ public sealed partial class PipBoyGroupsUiFragment : BoxContainer
                 Margin = new Thickness(0, 1),
             };
             bubble.AddChild(new Label { Text = $"{msg.SenderName}:", StyleClasses = { "LabelSubText" } });
-            bubble.AddChild(new Label { Text = msg.Content, HorizontalExpand = true });
+            var text = new RichTextLabel { HorizontalExpand = true };
+            text.SetMessage(msg.Content);
+            bubble.AddChild(text);
             GroupMessageList.AddChild(bubble);
         }
 

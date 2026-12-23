@@ -336,6 +336,10 @@ public sealed partial class ServerFlammableSystem : FlammableSystem
         }
         _fireEvents.Clear();
 
+        // #Cythisiax Fixed - every flammable thing was checked every tick. NextUpdate still keeps the one second rate.
+        if (_timing.CurTick.Value % 6 != 2)
+            return;
+
         var curTime = _timing.CurTime;
 
         // TODO: This needs cleanup to take off the crust from TemperatureComponent and shit.

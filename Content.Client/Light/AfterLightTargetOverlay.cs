@@ -55,6 +55,6 @@ public sealed partial class AfterLightTargetOverlay : Overlay
 
                 worldHandle.SetTransform(localMatrix);
                 worldHandle.DrawTextureRectRegion(lightRes.EnlargedLightTarget.Texture, bounds, subRegion: subRegion);
-            }, Color.Transparent);
+            }, null); // #Cythisiax Fixed - was Color.Transparent, which left the outdoors black when this copy failed
     }
 }

@@ -159,6 +159,7 @@
 
                 <!-- Group messages -->
                 <ScrollContainer Name="GroupMessagesScroll"
+                                 HScrollEnabled="False"
                                  VerticalExpand="True"
                                  HorizontalExpand="True"
                                  Visible="False">

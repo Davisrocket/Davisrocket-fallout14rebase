@@ -159,6 +159,8 @@
   alwaysUseSpawner: true
   accessGroups:
   - EnclaveNCO
+  access: # #Cythisiax Fixed - the officer quarters the ISO spawns in were locked to them
+  - EnclaveRoleJuniorOfficer
   special:
   - !type:AddComponentSpecial
     components:

@@ -495,16 +495,19 @@ public sealed partial class OverwatchConsoleSystem : EntitySystem
         target = sourceUid;
         var current = sourceUid;
 
+        // #Cythisiax Fixed - stop at the first mob, a pilot's frame is not the person
         while (_container.TryGetContainingContainer((current, null, null), out var container))
         {
             current = container.Owner;
-            target = current;
+
+            if (!Deleted(current) && (HasComp<MobStateComponent>(current) || HasComp<ActorComponent>(current)))
+            {
+                target = current;
+                return true;
+            }
         }
 
-        if (target == sourceUid || Deleted(target))
-            return false;
-
-        return HasComp<MobStateComponent>(target) || HasComp<ActorComponent>(target);
+        return false;
     }
 
     private void AddWatchViewSubscription(ICommonSession subscriber, EntityUid? watched)

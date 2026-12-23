@@ -27,7 +27,7 @@
   - type: SolutionTransfer
     transferAmount: 120
     maxTransferAmount: 360
-    minTransferAmount: 60
+    minTransferAmount: 10 # #Cythisiax Fixed - was 60, the fork let buckets pour as little as 10u
   - type: SpillWhenWorn
     solution: drink
   - type: SolutionContainerVisuals

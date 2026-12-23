@@ -37,6 +37,9 @@
     - NCRRO
     - NCRCommander
     - NCRLTCol
+    # #Cythisiax Fixed - NCR robots, C-27s included, were turned away
+    - NCRRobot
+    - C27NCR
     # Role authority is vendor-local: it does not grant corresponding physical door access.
     fullAllocationJobs: [ NCRRO, NCRCommander ]
     replenishmentJobs: [ NCRRO ]
@@ -62,6 +65,8 @@
       NCRRO: 3
       NCRCommander: 3
       NCRLTCol: 3
+      NCRRobot: 1 # #Cythisiax Fixed
+      C27NCR: 1 # #Cythisiax Fixed
     allocationCategories: [ Helmet, Armor, Uniform, Mask, Gloves, Belt, Boots, Backpack, Neck, Eyes, Radio, Medical, Utility, Other equipment ]
     sharedEquipmentCategories: [ Helmet, Armor, Uniform, Mask, Gloves, Belt, Boots, Backpack, Neck, Eyes, Radio, Medical, Utility, Other equipment ]
     defaultAllocationCategory: Other equipment
@@ -82,7 +87,7 @@
       entries:
       - { id: SprayPaintDesertTan, category: Utility, tier: 1 }
     - name: Tier 1 - Standard Trooper allocation
-      jobs: [ NCRCadet ]
+      jobs: [ NCRCadet, NCRRobot, C27NCR ] # #Cythisiax Fixed - robots get the trooper stock
       entries:
       - { id: ClothingBeltNCR, category: Belt, tier: 1 }
       - { id: ClothingBeltNCRShotgunner, category: Belt, tier: 1 }

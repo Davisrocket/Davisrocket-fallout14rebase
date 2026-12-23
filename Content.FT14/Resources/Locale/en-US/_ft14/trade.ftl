@@ -76,7 +76,8 @@ nc-store-contract-goals-header = Order goals:
 nc-store-contract-reward-header = Reward:
 nc-store-contract-items-header = Items:
 nc-store-contract-action-claim = Complete contract
-nc-store-contract-action-claim-progress = Submit part ({ $progress }/{ $required })
+# #Cythisiax Fixed - the button said "Submit part" but parts cannot be handed in, the contract needs everything at once
+nc-store-contract-action-claim-progress = Not done yet ({ $progress }/{ $required })
 nc-store-contract-action-can-claim = Ready to turn in
 nc-store-contract-action-not-done = Not completed
 nc-store-contract-claim-tooltip-single = Complete a one-time contract and receive the full reward.

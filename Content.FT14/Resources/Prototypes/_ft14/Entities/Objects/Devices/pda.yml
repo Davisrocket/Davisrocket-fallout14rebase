@@ -90,7 +90,7 @@
         - id: CrewManifestCartridge
         - id: NotekeeperCartridge
         - id: NewsReaderCartridge
-# pending-ref:         - id: NanoChatCartridge
+        - id: PipBoyMessengerCartridge
         - id: PipBoyContactsCartridge   # #Misfits Add - PipBoy Contacts: contact management, SOS beacon
         - id: PipBoyGroupsCartridge     # #Misfits Add - PipBoy Groups: group chat, waypoints, map tracking
         - id: PipBoyDirectoryCartridge  # #Misfits Add - PipBoy Directory: network listing, dead drops
@@ -260,7 +260,7 @@
         - id: CrewManifestCartridge
         - id: NotekeeperCartridge
         - id: NewsReaderCartridge
-# pending-ref:         - id: NanoChatCartridge
+        - id: PipBoyMessengerCartridge
         - id: PipBoyContactsCartridge
         - id: PipBoyGroupsCartridge
         - id: PipBoyDirectoryCartridge
@@ -294,7 +294,7 @@
         - id: CrewManifestCartridge
         - id: NotekeeperCartridge
         - id: NewsReaderCartridge
-# pending-ref:         - id: NanoChatCartridge
+        - id: PipBoyMessengerCartridge
         - id: PipBoyContactsCartridge
         - id: PipBoyGroupsCartridge
         - id: PipBoyDirectoryCartridge

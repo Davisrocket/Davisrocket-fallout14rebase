@@ -86,36 +86,44 @@ public sealed partial class OfferItemSystem : EntitySystem
 
     private void OnInteractUsing(Entity<OfferItemComponent> ent, ref InteractUsingEvent args)
     {
-        if (args.Handled ||
-            args.User == ent.Owner ||
+        if (!args.Handled)
+            args.Handled = TryOffer(ent, args.User, args.Used);
+    }
+
+    /// <summary>
+    /// Offers the item <paramref name="user"/> has picked to give away to this mob. Also used by power armour frames for their pilot.
+    /// </summary>
+    public bool TryOffer(Entity<OfferItemComponent> ent, EntityUid user, EntityUid used)
+    {
+        if (user == ent.Owner ||
             ent.Comp.OfferedBy != null ||
-            !TryComp<OfferItemComponent>(args.User, out var giver) ||
-            giver.Item != args.Used ||
+            !TryComp<OfferItemComponent>(user, out var giver) ||
+            giver.Item != used ||
             giver.Target != null ||
             _mobState.IsIncapacitated(ent) ||
-            !InRange((args.User, giver), ent))
+            !InRange((user, giver), ent))
         {
-            return;
+            return false;
         }
 
         giver.Target = ent;
-        ent.Comp.OfferedBy = args.User;
-        Dirty(args.User, giver);
+        ent.Comp.OfferedBy = user;
+        Dirty(user, giver);
         Dirty(ent);
         _alerts.ShowAlert(ent.Owner, ent.Comp.OfferAlert);
 
         _popup.PopupEntity(Loc.GetString("offer-item-try-give",
-                ("item", Identity.Entity(args.Used, EntityManager)),
+                ("item", Identity.Entity(used, EntityManager)),
                 ("target", Identity.Entity(ent, EntityManager))),
-            args.User,
-            args.User);
+            user,
+            user);
         _popup.PopupEntity(Loc.GetString("offer-item-try-give-target",
-                ("user", Identity.Entity(args.User, EntityManager)),
-                ("item", Identity.Entity(args.Used, EntityManager))),
-            args.User,
+                ("user", Identity.Entity(user, EntityManager)),
+                ("item", Identity.Entity(used, EntityManager))),
+            user,
             ent);
 
-        args.Handled = true;
+        return true;
     }
 
     private void OnAccept(Entity<OfferItemComponent> ent, ref AcceptOfferAlertEvent args)

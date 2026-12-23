@@ -51,6 +51,10 @@ public abstract partial class BaseSatiationEffectSystem<TComp, T> : EntitySystem
     // Updates maintained values when reaching the projected threshold time.
     public override void Update(float frameTime)
     {
+        // #Cythisiax Fixed - thresholds are minutes apart, so a few checks a second is enough
+        if (_timing.CurTick.Value % 6 != 1)
+            return;
+
         var query = EntityQueryEnumerator<TComp, SatiationComponent>();
         while (query.MoveNext(out var ent, out var comp, out var satiation))
         {

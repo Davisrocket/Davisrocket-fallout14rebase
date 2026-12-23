@@ -41,6 +41,10 @@ public abstract partial class SharedIgnitionSourceSystem : EntitySystem
         if (!Resolve(ent, ref ent.Comp, false))
             return;
 
+        // #Cythisiax Added - burning things call this every second, don't resend what hasn't changed
+        if (ent.Comp.Ignited == ignited)
+            return;
+
         ent.Comp.Ignited = ignited;
         Dirty(ent, ent.Comp);
     }

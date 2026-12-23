@@ -47,7 +47,8 @@ public sealed partial class PlanetLightSystem : EntitySystem
         _overlayMan.AddOverlay(new BeforeLightTargetOverlay());
         _overlayMan.AddOverlay(new RoofOverlay(EntityManager));
         _overlayMan.AddOverlay(new TileEmissionOverlay(EntityManager));
-        _overlayMan.AddOverlay(new LightBlurOverlay());
+        // #Cythisiax Removed - the daylight blur stays off, as on the old server. It is suspected of blacking out the outdoors on some graphics cards
+        // _overlayMan.AddOverlay(new LightBlurOverlay());
         _overlayMan.AddOverlay(new SunShadowOverlay());
         _overlayMan.AddOverlay(new AfterLightTargetOverlay());
     }
@@ -58,15 +59,16 @@ public sealed partial class PlanetLightSystem : EntitySystem
         _overlayMan.RemoveOverlay<BeforeLightTargetOverlay>();
         _overlayMan.RemoveOverlay<RoofOverlay>();
         _overlayMan.RemoveOverlay<TileEmissionOverlay>();
-        _overlayMan.RemoveOverlay<LightBlurOverlay>();
+        // _overlayMan.RemoveOverlay<LightBlurOverlay>(); // #Cythisiax Removed - see Initialize
         _overlayMan.RemoveOverlay<SunShadowOverlay>();
         _overlayMan.RemoveOverlay<AfterLightTargetOverlay>();
         _overlayMan.RemoveOverlay<AmbientOcclusionOverlay>();
     }
 
-    [SubscribeLocalEvent]
-    private void OnClearColor(ref GetClearColorEvent ev)
-    {
-        ev.Color = Color.Transparent;
-    }
+    // #Cythisiax Removed - the light starts out in the map's own colour now, so daylight stays even if copying it in fails
+    // [SubscribeLocalEvent]
+    // private void OnClearColor(ref GetClearColorEvent ev)
+    // {
+    //     ev.Color = Color.Transparent;
+    // }
 }

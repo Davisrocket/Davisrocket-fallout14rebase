@@ -1093,6 +1093,10 @@
 - type: muzzlePointTable
   id: _ft14/Objects/Weapons/Guns/Rifles/t60heavyrifle
   guns: [N14WeaponRifle556HeavyAssault]
+  # #Cythisiax Fixed - the aim pose art comes from the icon rsi, without it the gun stayed side on while aiming
+  iconState: icon
+  iconRsi: _ft14/Objects/Weapons/Guns/Rifles/t60heavyrifleicon
+  icon: [0, 0.75, -0.047, -0.118, -0.04, 0.547]
   points:
     inhand-left: [0.312, 0.062, 1, -0.344, 0.031, -1, 0.438, -0.359, 1, -0.344, -0.359, -1]
     inhand-right: [-0.344, 0.062, -1, 0.312, 0.031, 1, 0.344, -0.359, 1, -0.438, -0.359, -1]

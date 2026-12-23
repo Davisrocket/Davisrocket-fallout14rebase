@@ -559,7 +559,7 @@
   - type: SatiationProduction
     delay: 60
     satiationUsage: 0
-    minimumSatiationThreshold: Okay
+    minimumSatiationThreshold: Peckish # #Cythisiax Fixed - fork made milk while above Peckish, unfed animals never passed Okay
   - type: SolutionProducer
     generated:
       reagents:
@@ -655,7 +655,7 @@
   - type: SatiationProduction
     delay: 90
     satiationUsage: 7.5
-    minimumSatiationThreshold: Okay
+    minimumSatiationThreshold: Peckish # #Cythisiax Fixed - fork made milk while above Peckish, unfed animals never passed Okay
   - type: SolutionProducer
     generated:
       reagents:
@@ -754,7 +754,7 @@
   - type: SatiationProduction
     delay: 40
     satiationUsage: 5
-    minimumSatiationThreshold: Okay
+    minimumSatiationThreshold: Peckish # #Cythisiax Fixed - fork made milk while above Peckish, unfed animals never passed Okay
   - type: SolutionProducer
     generated:
       reagents:

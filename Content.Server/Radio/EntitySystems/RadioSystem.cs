@@ -91,7 +91,7 @@ public sealed partial class RadioSystem : SharedRadioSystem
             ("channel", $"\\[{channel.LocalizedName}\\]"),
             ("name", name),
             ("message", body));
-        var wrappedMessage = Wrap(escapeMarkup ? _language.Markup(message, language, null) : content);
+        var wrappedMessage = Wrap(escapeMarkup ? _language.Markup(message, language, null, radio: true) : content);
 
         // most radios are relayed to chat, so lets parse the chat message beforehand
         var chat = new ChatMessage(
@@ -104,7 +104,7 @@ public sealed partial class RadioSystem : SharedRadioSystem
 
         // #Cythisiax Added - per-listener copies, cached by what is heard (Content.FT14 RadioSystem.F14.cs)
         var chatMsgFor = escapeMarkup
-            ? CacheRadioCopies(_language.PerListener(message, language, (_, markup) => Wrap(markup)))
+            ? CacheRadioCopies(_language.PerListener(message, language, (_, markup) => Wrap(markup), radio: true))
             : null;
 
         var ev = new RadioReceiveEvent(message, messageSource, channel, radioSource, chatMsg, chatMsgFor); // #Cythisiax Edited - added chatMsgFor

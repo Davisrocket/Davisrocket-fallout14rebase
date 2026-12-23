@@ -157,7 +157,7 @@ public sealed partial class PlantTraySystem : EntitySystem
         var contents = trayComp.SoilSolution.Value.Comp.Solution.Contents.ToArray();
         foreach (var entry in contents)
         {
-            if (entry.Quantity.Float() >= 1f)
+            if (entry.Quantity > FixedPoint2.Zero) // #Cythisiax Fixed - was >= 1u, smaller amounts were used up without doing anything
             {
                 var reagentProto = ProtoMan.Index(entry.Reagent.Prototype);
                 _entityEffects.ApplyEffects(trayUid, [.. reagentProto.PlantMetabolisms], entry.Quantity.Float());

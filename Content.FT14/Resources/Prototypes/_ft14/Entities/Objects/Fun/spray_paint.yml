@@ -19,6 +19,8 @@
   - type: Paint
     consumptionUnit: 10
     blacklist:
+      components: # #Cythisiax Added - guns lose their paint when aimed, so they cannot be painted
+        - Gun
       tags:
         - NoPaint
   - type: Item

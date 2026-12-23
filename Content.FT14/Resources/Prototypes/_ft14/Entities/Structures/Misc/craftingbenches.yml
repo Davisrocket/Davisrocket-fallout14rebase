@@ -182,6 +182,7 @@
       - Sheet
       - RawMaterial
       - Ingot
+      - Scrap # #Cythisiax Fixed - the fork counted scrap stored in the bench
   - type: Lathe
     idleState: icon
     runningState: icon # change this
@@ -308,6 +309,7 @@
       - Sheet
       - RawMaterial
       - Ingot
+      - Scrap # #Cythisiax Fixed - the fork counted scrap stored in the bench
       - RawLeather # move it to the tanning machine
   - type: Lathe
     idleState: icon
@@ -643,6 +645,7 @@
       - Sheet
       - RawMaterial
       - Ingot
+      - Scrap # #Cythisiax Fixed - the fork counted scrap stored in the bench
   - type: Lathe
     idleState: icon
     runningState: icon # change this

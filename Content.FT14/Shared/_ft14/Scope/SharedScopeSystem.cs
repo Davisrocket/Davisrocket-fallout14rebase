@@ -6,6 +6,7 @@ using Content.Shared.DoAfter;
 using Content.Shared.Hands;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction;
+using Content.Shared.Movement.Components;
 using Content.Shared.Movement.Pulling.Systems;
 using Content.Shared.Movement.Systems;
 using Content.Shared.Popups;
@@ -25,7 +26,7 @@ public abstract partial class SharedScopeSystem : EntitySystem
     [Dependency] private SharedEyeSystem _eye = default!;
     [Dependency] private SharedHandsSystem _hands = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
-    [Dependency] private PullingSystem _pulling = default!;
+    [Dependency] protected PullingSystem _pulling = default!;
     [Dependency] protected SharedTransformSystem _transform = default!;
 
     public override void Initialize()
@@ -57,6 +58,15 @@ public abstract partial class SharedScopeSystem : EntitySystem
         var query = EntityQueryEnumerator<ScopingComponent>();
         while (query.MoveNext(out var user, out var scoping))
         {
+            // A pilot's walking goes to their power armour frame, so OnMoveInput never hears about it.
+            var body = _pulling.GetPullBody(user);
+            if (body != user && !scoping.AllowMovement &&
+                TryComp<InputMoverComponent>(body, out var mover) && mover.HasDirectionalMovement)
+            {
+                UserStopScoping((user, scoping));
+                continue;
+            }
+
             if (scoping.Scope is not { } scopeUid ||
                 !TryComp<ScopeComponent>(scopeUid, out var scopeComp) ||
                 scopeComp.ScopingDirection is not { } oldDirection)
@@ -311,10 +321,13 @@ public abstract partial class SharedScopeSystem : EntitySystem
         if (!_hands.TryGetActiveItem(user, out var held) || held != scope)
             return Fail(user, "n14-action-popup-scoping-user-must-hold", scope, popup);
 
-        if (_pulling.IsPulled(user))
+        // Inside power armour it is the frame that stands in the world.
+        var body = _pulling.GetPullBody(user);
+
+        if (_pulling.IsPulled(body))
             return Fail(user, "n14-action-popup-scoping-user-must-not-pulled", scope, popup);
 
-        if (_container.IsEntityInContainer(user))
+        if (_container.IsEntityInContainer(body))
             return Fail(user, "n14-action-popup-scoping-user-must-not-contained", scope, popup);
 
         if (scope.Comp.RequireWielding &&

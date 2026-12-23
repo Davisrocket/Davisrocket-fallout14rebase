@@ -235,3 +235,10 @@ Entries:
   id: 6
   time: '2026-12-23T00:04:11.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/199
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: Bug fixes
+  id: 7
+  time: '2026-12-23T00:12:04.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/175

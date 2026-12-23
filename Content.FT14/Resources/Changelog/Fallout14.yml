@@ -242,3 +242,74 @@ Entries:
   id: 7
   time: '2026-12-23T00:12:04.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/175
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        The material reclaimer's sound stops when it finishes, instead of
+        looping forever for whoever used it.
+    - type: Fix
+      message: Mops clean blood stains and dirt off the floor again, not just puddles.
+    - type: Fix
+      message: >-
+        Healing powder haze, Med-X, Hydra and other chem effects wear off on
+        time instead of stacking up.
+    - type: Fix
+      message: Wide swings can chop logs again.
+    - type: Tweak
+      message: >-
+        Cutting, mining and chopping things drops stacks instead of loose single
+        pieces.
+    - type: Tweak
+      message: Capturing a territory region takes 1:30 instead of 5 minutes.
+    - type: Fix
+      message: Trauma packs can be used again, once each.
+    - type: Fix
+      message: You can slowly crawl while in critical condition again.
+    - type: Fix
+      message: >-
+        Planters and hydroponics trays show their warning lights again, and
+        other machines and items update their sprites again.
+    - type: Fix
+      message: >-
+        Bodies take 30 minutes to start rotting instead of 10, and rot no longer
+        adds genetic or brute damage.
+    - type: Fix
+      message: Blood loss blur creeps in slowly instead of hitting at full strength.
+    - type: Fix
+      message: Walking through snow should cause less rubberbanding.
+    - type: Fix
+      message: >-
+        Strength affects how fast you drag things again, and super mutants are
+        not slowed by dragging bodies.
+    - type: Fix
+      message: Super mutants and nightkin can no longer be picked up and carried.
+    - type: Fix
+      message: >-
+        Burgers and other rad meat dishes can be cooked with other raw meats
+        again.
+    - type: Fix
+      message: Ore processors accept wasteland ores again.
+    - type: Fix
+      message: Carpets can be crafted from cloth again.
+    - type: Fix
+      message: >-
+        Intelligence changes workbench and lathe speed again. High is faster,
+        low is slower.
+    - type: Fix
+      message: >-
+        Rank pins can be pinned to clothes again, and Enclave pins fit back in
+        the neck slot.
+    - type: Fix
+      message: Constructron and tribal builder RCDs have their full build menus again.
+    - type: Fix
+      message: The M7 Spear with the scope on it is now the one that zooms.
+    - type: Fix
+      message: >-
+        NCR Heavy Troopers have their own salvaged T-45 frame again, and spawn
+        in it by default.
+    - type: Fix
+      message: Headset, helmet and robot lights work again.
+  id: 8
+  time: '2026-12-23T17:45:19.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/218

@@ -120,6 +120,7 @@
     - Bible
     - N14WeaponPistolM1911
     - N14HealingPowder # #Cythisiax Added - healing powder for all New Canaanite members
+    - N14BoxPlasticFilledWastelander # #PortuGooseDev Added - same starter box as Wastelanders and Townsfolk
 
 - type: startingGear
   id: NewCanaaniteCitizenGear
@@ -135,6 +136,7 @@
     back:
     - N14WeaponPistolM1911
     - N14HealingPowder # #Cythisiax Added - healing powder for all New Canaanite members
+    - N14BoxPlasticFilledWastelander # #PortuGooseDev Added - same starter box as Wastelanders and Townsfolk
 
 - type: startingGear
   id: NewCanaaniteConvertGear
@@ -148,6 +150,7 @@
   storage:
     back:
     - N14HealingPowder # #Cythisiax Added - healing powder for all New Canaanite members
+    - N14BoxPlasticFilledWastelander # #PortuGooseDev Added - same starter box as Wastelanders and Townsfolk
 
 - type: playTimeTracker
   id: NewCanaanitePriest

@@ -17,8 +17,8 @@
         - N14FloraProduceWildAgave
     - type: Plant
       lifespan: 25
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 5
       potency: 10
       growthStages: 3
@@ -46,8 +46,8 @@
         - N14FloraProduceWildBananaYucca
     - type: Plant
       lifespan: 25
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 5
       potency: 10
       growthStages: 4
@@ -76,7 +76,7 @@
     - type: Plant
       lifespan: 25
       maturation: 6
-      production: 2
+      production: 3
       yield: 5
       potency: 10
       growthStages: 4
@@ -105,7 +105,7 @@
     - type: Plant
       lifespan: 25
       maturation: 6
-      production: 2
+      production: 3
       yield: 5
       potency: 10
       growthStages: 4
@@ -133,8 +133,8 @@
         - N14FloraProduceWildBrocFlower
     - type: Plant
       lifespan: 25
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 5
       potency: 10
       growthStages: 3
@@ -162,8 +162,8 @@
         - N14FloraProduceWildBuffaloGourd
     - type: Plant
       lifespan: 25
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 5
       potency: 10
       growthStages: 3
@@ -192,7 +192,7 @@
     - type: Plant
       lifespan: 25
       maturation: 6
-      production: 2
+      production: 3
       yield: 5
       potency: 10
       growthStages: 3
@@ -221,7 +221,7 @@
     - type: Plant
       lifespan: 25
       maturation: 6
-      production: 2
+      production: 3
       yield: 5
       potency: 10
       growthStages: 3
@@ -250,7 +250,7 @@
     - type: Plant
       lifespan: 25
       maturation: 6
-      production: 2
+      production: 3
       yield: 5
       potency: 10
       growthStages: 4
@@ -279,7 +279,7 @@
     - type: Plant
       lifespan: 25
       maturation: 6
-      production: 2
+      production: 3
       yield: 5
       potency: 10
       growthStages: 4
@@ -307,8 +307,8 @@
         - N14FloraProduceWildDaturaFlower
     - type: Plant
       lifespan: 25
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 5
       potency: 10
       growthStages: 3
@@ -336,8 +336,8 @@
         - N14FloraProduceWildGlowpepper
     - type: Plant
       lifespan: 25
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 5
       potency: 10
       growthStages: 4
@@ -366,7 +366,7 @@
     - type: Plant
       lifespan: 25
       maturation: 5
-      production: 2
+      production: 6
       yield: 3
       potency: 20
       growthStages: 3
@@ -404,7 +404,7 @@
     - type: Plant
       lifespan: 25
       maturation: 5
-      production: 2
+      production: 6
       yield: 9
       potency: 20
       growthStages: 5
@@ -433,7 +433,7 @@
     - type: Plant
       lifespan: 25
       maturation: 5
-      production: 2
+      production: 6
       yield: 3
       potency: 20
       growthStages: 4
@@ -462,7 +462,7 @@
     - type: Plant
       lifespan: 25
       maturation: 5
-      production: 2
+      production: 6
       yield: 2
       potency: 20
       growthStages: 5
@@ -490,8 +490,8 @@
         - N14FloraProduceWildOnion
     - type: Plant
       lifespan: 30
-      maturation: 5
-      production: 2
+      maturation: 9
+      production: 6
       yield: 4
       potency: 10
       growthStages: 3
@@ -527,8 +527,8 @@
         - N14FloraProduceWildPinyonNuts
     - type: Plant
       lifespan: 25
-      maturation: 5
-      production: 2
+      maturation: 9
+      production: 6
       yield: 3
       potency: 20
       growthStages: 3
@@ -561,7 +561,7 @@
     - type: Plant
       lifespan: 25
       maturation: 5
-      production: 6
+      production: 12
       yield: 3
       potency: 20
       growthStages: 4
@@ -590,7 +590,7 @@
     - type: Plant
       lifespan: 25
       maturation: 5
-      production: 2
+      production: 6
       yield: 4
       potency: 5
       growthStages: 3
@@ -619,8 +619,8 @@
         - N14FloraProduceWildStarlightBerries
     - type: Plant
       lifespan: 30
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 4
       potency: 10
       growthStages: 3
@@ -652,8 +652,8 @@
         - N14FloraProduceWildTarberries
     - type: Plant
       lifespan: 30
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 4
       potency: 10
       growthStages: 3
@@ -682,7 +682,7 @@
     - type: Plant
       lifespan: 30
       maturation: 6
-      production: 2
+      production: 3
       yield: 4
       potency: 10
       growthStages: 3
@@ -710,8 +710,8 @@
         - N14FloraProduceWildWhiteHorsenettle
     - type: Plant
       lifespan: 30
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 4
       potency: 10
       growthStages: 3
@@ -739,8 +739,8 @@
         - N14FloraProduceWildXander
     - type: Plant
       lifespan: 30
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 4
       potency: 10
       growthStages: 3
@@ -770,8 +770,8 @@
         - N14WildCaveFungusRadPlants
     - type: Plant
       lifespan: 25
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 3
       potency: 10
       growthStages: 3
@@ -799,8 +799,8 @@
         - N14FloraProduceWildCaveFungusRad
     - type: Plant
       lifespan: 25
-      maturation: 6
-      production: 2
+      maturation: 9
+      production: 6
       yield: 3
       potency: 10
       growthStages: 3

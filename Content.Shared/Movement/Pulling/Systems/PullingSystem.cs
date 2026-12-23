@@ -1,3 +1,5 @@
+using Content.Shared._ft14.Carrying; // #Cythisiax Added
+using Content.Shared._ft14.SpecialStats; // #Cythisiax Added
 using Content.Shared.ActionBlocker;
 using Content.Shared.Administration.Logs;
 using Content.Shared.Alert;
@@ -14,6 +16,7 @@ using Content.Shared.Interaction;
 using Content.Shared.Inventory.VirtualItem;
 using Content.Shared.Item;
 using Content.Shared.Mobs;
+using Content.Shared.Mobs.Components; // #Cythisiax Added
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Movement.Events;
 using Content.Shared.Movement.Pulling.Components;
@@ -294,6 +297,18 @@ public sealed partial class PullingSystem : EntitySystem
 
     private void OnRefreshMovespeed(EntityUid uid, PullerComponent component, RefreshMovementSpeedModifiersEvent args)
     {
+        // #Cythisiax Fixed - fireman carriers (super mutants, or the trait) are not slowed when dragging another mob
+        if (component.Pulling is { } pulledMob && HasComp<CanFiremanCarryComponent>(uid) && HasComp<MobStateComponent>(pulledMob))
+            return;
+
+        // #Cythisiax Fixed - Strength changes drag speed again
+        if (component.Pulling != null)
+        {
+            var specialEv = new SpecialCarryPullSpeedModifierEvent(uid);
+            RaiseLocalEvent(uid, ref specialEv, true);
+            args.ModifySpeed(specialEv.Multiplier);
+        }
+
         if (TryComp<HeldSpeedModifierComponent>(component.Pulling, out var heldMoveSpeed) && component.Pulling.HasValue)
         {
             var (walkMod, sprintMod) =
@@ -309,6 +324,10 @@ public sealed partial class PullingSystem : EntitySystem
     {
         // If someone moves then break their pulling.
         if (!component.BeingPulled)
+            return;
+
+        // #Cythisiax Added - crit crawlers can move now, but must not break out of a pull, as in the old fork
+        if (TryComp<MobStateComponent>(uid, out var mobState) && mobState.CurrentState == MobState.Critical)
             return;
 
         var entity = args.Entity;

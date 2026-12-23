@@ -20,7 +20,7 @@
     NCRDoctor: 3
     NCRVertibirdPilot: 3
   defaultFrames: # #Cythisiax Added - the frame these jobs spawn in when the player picks no armour, they used to spawn wearing the suit
-    NCRHeavyTrooper: PowerArmorFrameT45NCRSalvagedCore
+    NCRHeavyTrooper: PowerArmorFrameNCRHeavyTrooperSalvagedPowerArmorT45Core # #Cythisiax Fixed - their own salvaged T-45, the suit they used to spawn in
     NCRHeavyTrooperLead: PowerArmorFrameNCRHeavyTrooperLeadPowerArmorT51Core
   parent: Default # #Cythisiax Edited - slots come from the Default kit
   sections:
@@ -185,6 +185,7 @@
     - { id: N14WeaponLMGAutoRifle, slot: Primary, tier: 2, jobs: [NCRHeavyTrooper, NCRHeavyTrooperLead] }
     - { id: N14WeaponMinigun, slot: Primary, tier: 2, jobs: [NCRHeavyTrooperLead] }
     # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21): - { id: N14ClothingOuterPowerArmorT45NCRSalvaged, slot: Armor, tier: 1, jobs: [NCRHeavyTrooper, NCRHeavyTrooperLead] } # #Cythisiax Added - the plain salvaged T-45 look, same armor as their own
+    - { id: PowerArmorFrameNCRHeavyTrooperSalvagedPowerArmorT45Core, slot: Armor, tier: 1, jobs: [NCRHeavyTrooper] } # #Cythisiax Fixed - the default heavy trooper frame was missing from the sheet
     - { id: PowerArmorFrameT45NCRSalvagedCore, slot: Armor, tier: 1, jobs: [NCRHeavyTrooper, NCRHeavyTrooperLead] } # #Cythisiax Added - PA frame, replaced the old suit (2026-12-21)
     # #Cythisiax Commented - old PA suit retired for the PA frame (user, 2026-12-21): - { id: MisfitsNCRHeavyTrooperT60PowerArmor, slot: Armor, tier: 1, jobs: [NCRHeavyTrooper], tracker: NCRHeavyTrooper, hours: 20 } # #Cythisiax Added - plain T-60 look unlocks after 20 hours as a heavy trooper so veterans have something to show, suggestion 85
     - { id: PowerArmorFrameNCRHeavyTrooperT60PowerArmorCore, slot: Armor, tier: 1, jobs: [NCRHeavyTrooper], tracker: NCRHeavyTrooper, hours: 20 } # #Cythisiax Added - PA frame, replaced the old suit (2026-12-21)

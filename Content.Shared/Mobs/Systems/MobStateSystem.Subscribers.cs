@@ -1,3 +1,4 @@
+using Content.Shared._ft14.Mobs; // #Cythisiax Added - crit crawling
 using Content.Shared.Actions.Events;
 using Content.Shared.Bed.Sleep;
 using Content.Shared.Buckle.Components;
@@ -38,7 +39,7 @@ public partial class MobStateSystem
         SubscribeLocalEvent<MobStateComponent, DropAttemptEvent>(CheckAct);
         SubscribeLocalEvent<MobStateComponent, PickupAttemptEvent>(CheckAct);
         SubscribeLocalEvent<MobStateComponent, StartPullAttemptEvent>(CheckAct);
-        SubscribeLocalEvent<MobStateComponent, UpdateCanMoveEvent>(CheckAct);
+        SubscribeLocalEvent<MobStateComponent, UpdateCanMoveEvent>(OnUpdateCanMove); // #Cythisiax Fixed - crit crawling
         SubscribeLocalEvent<MobStateComponent, StandAttemptEvent>(CheckAct);
         SubscribeLocalEvent<MobStateComponent, PointAttemptEvent>(OnPointAttempt);
     }
@@ -183,6 +184,15 @@ public partial class MobStateSystem
                 args.Cancel();
                 break;
         }
+    }
+
+    // #Cythisiax Added - mobs with F14CritCrawl can still move while critical, as in the old fork
+    private void OnUpdateCanMove(EntityUid target, MobStateComponent component, UpdateCanMoveEvent args)
+    {
+        if (component.CurrentState is MobState.Critical && HasComp<F14CritCrawlComponent>(target))
+            return;
+
+        CheckAct(target, component, args);
     }
 
     private void OnPointAttempt(Entity<MobStateComponent> ent, ref PointAttemptEvent args)

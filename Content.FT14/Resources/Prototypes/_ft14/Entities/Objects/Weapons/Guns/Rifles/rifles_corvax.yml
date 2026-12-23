@@ -1,21 +1,23 @@
 # #Cythisiax Added - extracted from fallout14 Resources/Prototypes/Corvax/Entities/Objects/Weapons/Guns/Rifles/rifles.yml
 # (shared EE-layer folder) by Tools/f14port/extract.py; fork prototypes need these ids.
 
+# The built-in optic below is on N14WeaponRifleM7Spear, so that one gets the scoped name and art,
+# and the id ending in Scope is the one without an optic.
 - type: entity
-  name: M7 Spear Rifle Scope
+  name: M7 Spear Rifle
   parent: N14WeaponRifleBase
   id: N14WeaponRifleM7SpearScope
   description: A experimental next generation rifle developed by the gun runners and currently undergoing field testing by NCR special forces such as Rangers and Army irregulars. A rare weapon with even rarer ammunition, integral suppressor, and optics based off of pre-war counterparts.
   suffix: DO NOT SPAWN
   components:
   - type: Clothing
-    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spearscope_corvax.rsi
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spear_corvax.rsi
     quickEquip: false
     slots:
     - Back
     - suitStorage
   - type: Sprite
-    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spearscope_corvax.rsi
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spear_corvax.rsi
     layers:
       - state: base
         map: ["enum.GunVisualLayers.Base"]
@@ -56,20 +58,20 @@
     price: 100
 
 - type: entity
-  name: M7 Spear Rifle
+  name: M7 Spear Rifle Scope
   parent: N14WeaponRifleM7SpearScope
   id: N14WeaponRifleM7Spear
   description: A experimental next generation rifle developed by the gun runners and currently undergoing field testing by NCR special forces such as Rangers and Army irregulars. A rare weapon with even rarer ammunition, integral suppressor, and optics based off of pre-war counterparts.
   suffix: DO NOT SPAWN
   components:
   - type: Clothing
-    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spear_corvax.rsi
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spearscope_corvax.rsi
     quickEquip: false
     slots:
     - Back
     - suitStorage
   - type: Sprite
-    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spear_corvax.rsi
+    sprite: _ft14/Objects/Weapons/Guns/Rifles/m7spearscope_corvax.rsi
     layers:
       - state: base
         map: ["enum.GunVisualLayers.Base"]

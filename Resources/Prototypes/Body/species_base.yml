@@ -292,3 +292,4 @@
   save: false
   components:
   - type: Crawler
+  - type: F14CritCrawl # #Cythisiax Added - organic species can crawl while critical, as in the old fork

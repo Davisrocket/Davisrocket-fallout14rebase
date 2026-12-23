@@ -257,13 +257,15 @@ public abstract partial class MicrowaveSystem
         var stacksToSpend = ingredientsToSpend.Stacks;
         var reagentsToSpend = ingredientsToSpend.Reagents;
         var microwave = ent.Comp;
-        var microwaveItems = GetMicrowaveContents(ent.AsNullable()).ToArray();
+        // #Cythisiax Fixed - exact ingredients are spent before meats standing in for a parent meat
+        var microwaveItems = GetMicrowaveContents(ent.AsNullable())
+            .OrderByDescending(item => TryGetSolidId(item, out var id) && solidsToSpend.ContainsKey(id.Value))
+            .ToArray();
 
         foreach (var item in microwaveItems)
         {
             if (solidsToSpend.Count > 0
-                && TryGetSolidId(item, out var solidId)
-                && solidsToSpend.ContainsKey(solidId.Value))
+                && F14TryGetSpendId(item, solidsToSpend, out var solidId)) // #Cythisiax Fixed - a parent meat in the recipe is spent too
             {
                 SubtractSolidContents(item, solidId.Value, microwave.Storage, ingredientsToSpend);
                 continue;

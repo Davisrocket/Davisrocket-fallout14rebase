@@ -57,5 +57,5 @@
     visuals:
       enum.TelescopicBatonVisuals.State:
         enum.TelescopicBatonVisuals.Layer:
-          true: {state: icon}
-          false: {state: icon-off}
+          True: {state: icon}
+          False: {state: icon-off}

@@ -7,6 +7,7 @@
   components:
   - type: Item
     size: Tiny
+  - type: ClothingPin # #Cythisiax Fixed - pins could not be pinned onto uniforms or armor
   - type: Sprite
     sprite: Clothing/Neck/Misc/pins.rsi
   - type: Clothing

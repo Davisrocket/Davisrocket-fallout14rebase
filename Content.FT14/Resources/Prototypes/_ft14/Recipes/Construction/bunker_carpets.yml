@@ -1,0 +1,141 @@
+# Carpets made from cloth in the crafting menu
+
+- type: construction
+  id: F14CarpetRed
+  name: f14-construction-carpet-red
+  description: f14-construction-carpet-red-desc
+  graph: F14CarpetRed
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-red
+  objectType: Item
+
+- type: construction
+  id: F14CarpetBlack
+  name: f14-construction-carpet-black
+  description: f14-construction-carpet-black-desc
+  graph: F14CarpetBlack
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-black
+  objectType: Item
+
+- type: construction
+  id: F14CarpetBlue
+  name: f14-construction-carpet-blue
+  description: f14-construction-carpet-blue-desc
+  graph: F14CarpetBlue
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-blue
+  objectType: Item
+
+- type: construction
+  id: F14CarpetGreen
+  name: f14-construction-carpet-green
+  description: f14-construction-carpet-green-desc
+  graph: F14CarpetGreen
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-green
+  objectType: Item
+
+- type: construction
+  id: F14CarpetOrange
+  name: f14-construction-carpet-orange
+  description: f14-construction-carpet-orange-desc
+  graph: F14CarpetOrange
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-orange
+  objectType: Item
+
+- type: construction
+  id: F14CarpetSkyBlue
+  name: f14-construction-carpet-skyblue
+  description: f14-construction-carpet-skyblue-desc
+  graph: F14CarpetSkyBlue
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-skyblue
+  objectType: Item
+
+- type: construction
+  id: F14CarpetPurple
+  name: f14-construction-carpet-purple
+  description: f14-construction-carpet-purple-desc
+  graph: F14CarpetPurple
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-purple
+  objectType: Item
+
+- type: construction
+  id: F14CarpetPink
+  name: f14-construction-carpet-pink
+  description: f14-construction-carpet-pink-desc
+  graph: F14CarpetPink
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-pink
+  objectType: Item
+
+- type: construction
+  id: F14CarpetCyan
+  name: f14-construction-carpet-cyan
+  description: f14-construction-carpet-cyan-desc
+  graph: F14CarpetCyan
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-cyan
+  objectType: Item
+
+- type: construction
+  id: F14CarpetWhite
+  name: f14-construction-carpet-white
+  description: f14-construction-carpet-white-desc
+  graph: F14CarpetWhite
+  startNode: start
+  targetNode: finished
+  category: construction-category-furniture
+  hide: false
+  icon:
+    sprite: Objects/Tiles/tile.rsi
+    state: carpet-white
+  objectType: Item

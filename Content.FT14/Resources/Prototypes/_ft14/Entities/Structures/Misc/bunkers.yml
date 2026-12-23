@@ -33,8 +33,8 @@
     visuals:
       enum.CryostorageVisuals.Full:
         base:
-          true: {state: dasbunker}
-          false: {state: dasbunker_open}
+          True: {state: dasbunker}
+          False: {state: dasbunker_open}
 
 - type: entity
   parent: N14CryoBunkerLadder
@@ -53,8 +53,8 @@
     visuals:
       enum.CryostorageVisuals.Full:
         base:
-          true: {state: enclave}
-          false: {state: enclave_open}
+          True: {state: enclave}
+          False: {state: enclave_open}
 - type: entity
   parent: BaseStructure
   id: F14PersonalBunkerExit

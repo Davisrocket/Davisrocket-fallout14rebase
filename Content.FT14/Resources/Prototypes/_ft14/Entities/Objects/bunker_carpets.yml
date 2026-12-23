@@ -1,89 +1,79 @@
 - type: entity
   id: F14CarpetRed
   parent: FloorCarpetItemRed
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetRed
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetRed
+    node: finished
 
 - type: entity
   id: F14CarpetBlack
   parent: FloorCarpetItemBlack
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetBlack
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetBlack
+    node: finished
 
 - type: entity
   id: F14CarpetBlue
   parent: FloorCarpetItemBlue
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetBlue
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetBlue
+    node: finished
 
 - type: entity
   id: F14CarpetGreen
   parent: FloorCarpetItemGreen
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetGreen
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetGreen
+    node: finished
 
 - type: entity
   id: F14CarpetOrange
   parent: FloorCarpetItemOrange
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetOrange
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetOrange
+    node: finished
 
 - type: entity
   id: F14CarpetSkyBlue
   parent: FloorCarpetItemSkyBlue
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetSkyBlue
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetSkyBlue
+    node: finished
 
 - type: entity
   id: F14CarpetPurple
   parent: FloorCarpetItemPurple
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetPurple
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetPurple
+    node: finished
 
 - type: entity
   id: F14CarpetPink
   parent: FloorCarpetItemPink
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetPink
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetPink
+    node: finished
 
 - type: entity
   id: F14CarpetCyan
   parent: FloorCarpetItemCyan
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetCyan
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetCyan
+    node: finished
 
 - type: entity
   id: F14CarpetWhite
   parent: FloorCarpetItemWhite
-# pending-ref:   components:
-  components: [] # pending-ref-new
-# pending-ref:   - type: Construction
-# pending-ref:     graph: F14CarpetWhite
-# pending-ref:     node: finished
+  components:
+  - type: Construction
+    graph: F14CarpetWhite
+    node: finished

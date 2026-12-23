@@ -110,6 +110,7 @@ namespace Content.Shared._ft14.Weather
         public float Carry;
         public bool LeftFoot;
         public float Snowy;
+        public float Speed = 1f;
     }
 
     [RegisterComponent, NetworkedComponent, AutoGenerateComponentState(true)]
@@ -151,7 +152,8 @@ namespace Content.Shared._ft14.Weather
 
         public void SetModifier(Entity<SnowSlowedComponent> ent, float modifier)
         {
-            if (MathF.Abs(ent.Comp.Modifier - modifier) < 0.01f)
+            // small steps only cost the walker a correction, but always let them get back to full speed
+            if (MathF.Abs(ent.Comp.Modifier - modifier) < 0.05f && (modifier < 1f || ent.Comp.Modifier >= 1f))
                 return;
 
             ent.Comp.Modifier = modifier;

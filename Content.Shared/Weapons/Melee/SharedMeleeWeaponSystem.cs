@@ -1,5 +1,6 @@
 using Content.Shared._ft14.PowerArmor.Frame; // #Cythisiax Added - a power armour pilot's own frame is not a target
 using Content.Shared._ft14.Vehicles; // #Cythisiax Added - riders don't hit their own mount
+using Content.Shared._ft14.Weapons.Melee; // #Cythisiax Added - logs can be hit by wide swings
 using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
@@ -54,6 +55,7 @@ public abstract partial class SharedMeleeWeaponSystem : EntitySystem
 {
     [Dependency] protected PowerArmorFrameSystem _paFrame = default!; // #Cythisiax Added - own frame lookup for pilots
     [Dependency] private LandVehicleSystem _landVehicle = default!; // #Cythisiax Added - own mount lookup for riders
+    [Dependency] private EntityLookupSystem _lookup = default!; // #Cythisiax Added - finds logs in a wide swing
     [Dependency] protected IGameTiming Timing = default!;
     [Dependency] private INetManager _netMan = default!;
     [Dependency] private IRobustRandom _random = default!;
@@ -858,6 +860,17 @@ public abstract partial class SharedMeleeWeaponSystem : EntitySystem
                         resSet.Add(r.HitEntity);
                 }
             }
+        }
+
+        // #Cythisiax Added - timber on the ground blocks nothing, so the rays above pass over it
+        foreach (var log in _lookup.GetEntitiesInRange<WideSwingTargetComponent>(new MapCoordinates(position, mapId), range, LookupFlags.Uncontained))
+        {
+            var delta = TransformSystem.GetWorldPosition(log.Owner) - position;
+            if (log.Owner == ignore || Math.Abs(Angle.ShortestDistance(angle, delta.ToWorldAngle()).Theta) > widthRad.Theta / 2)
+                continue;
+
+            if (Interaction.InRangeUnobstructed(ignore, log.Owner, range + 0.1f, overlapCheck: false))
+                resSet.Add(log.Owner);
         }
 
         return resSet;

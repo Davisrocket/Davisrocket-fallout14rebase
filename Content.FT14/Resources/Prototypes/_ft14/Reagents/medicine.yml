@@ -70,7 +70,7 @@
       - !type:GenericStatusEffect
         key: RadiationProtection
         component: RadiationProtection
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 12
       - !type:HealthChange
         conditions:
@@ -264,7 +264,7 @@
       - !type:GenericStatusEffect
         key: MedXProtection
         component: MedXProtection
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 3
       - !type:HealthChange
         conditions:
@@ -515,7 +515,7 @@
       - !type:GenericStatusEffect
         key: RadiationProtection
         component: RadiationProtection
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 7
 
 - type: reagent
@@ -884,7 +884,7 @@
       - !type:GenericStatusEffect
         key: MedXProtection
         component: MedXProtection
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 12
       - !type:Addicting
         reagent: Fury
@@ -1181,12 +1181,12 @@
       - !type:GenericStatusEffect
         key: SeeingRainbows
         component: SeeingRainbows
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 12
       - !type:GenericStatusEffect
         key: Drowsiness
         component: Drowsiness
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 2
         conditions:
         - !type:ReagentCondition
@@ -1201,7 +1201,7 @@
           min: 10
       - !type:GenericStatusEffect
         key: KnockedDown
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 1
         probability: 0.12
         conditions:
@@ -1262,7 +1262,7 @@
       - !type:GenericStatusEffect
         key: Drowsiness
         component: Drowsiness
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 3
         conditions:
         - !type:ReagentCondition
@@ -1270,7 +1270,7 @@
           min: 12
       - !type:GenericStatusEffect
         key: KnockedDown
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 0.75
         probability: 0.08
         conditions:
@@ -1329,7 +1329,7 @@
           min: 10
       - !type:GenericStatusEffect
         key: KnockedDown
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 1
         probability: 0.10
         conditions:
@@ -1383,7 +1383,7 @@
         sprintSpeedModifier: 0.90
       - !type:GenericStatusEffect
         key: KnockedDown
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 0.75
         probability: 0.10
         conditions:

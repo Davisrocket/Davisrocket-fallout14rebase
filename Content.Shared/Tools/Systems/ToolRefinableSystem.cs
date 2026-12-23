@@ -214,6 +214,10 @@ public sealed partial class ToolRefinableSystem : EntitySystem
             }
         }
 
+        // #Cythisiax Added - results come out as stacks, not as loose single pieces
+        var stacks = new HashSet<EntityUid>(spawned);
+        _stack.MergeStacks(ref stacks);
+
         if (!TryComp<ToolRefinableSolutionComponent>(source, out var comp))
             return;
 

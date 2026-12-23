@@ -26,6 +26,7 @@
     damageModifierSet: Wood
   - type: Injurable
     damageContainer: Inorganic
+  - type: WideSwingTarget # #Cythisiax Added - wide swings chop logs, as on the old server
   - type: MeleeSound
     soundGroups:
       Brute:

@@ -1,5 +1,6 @@
 // #Cythisiax Added - Power armour pilots act with their own hands, not through the frame.
 using Content.Shared._ft14.WastelandMap;
+using Content.Shared.DragDrop;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Components;
 using Content.Shared.Inventory.VirtualItem;
@@ -9,8 +10,10 @@ using Content.Shared.Movement.Pulling.Components;
 using Content.Shared.NPC.Systems;
 using Content.Shared.Projectiles;
 using Content.Shared.StatusEffectNew;
+using Content.Shared.Strip.Components;
 using Content.Shared.Stunnable;
 using Content.Shared.Throwing;
+using Content.Shared.Vehicle.Systems;
 using Content.Shared.Weapons.Melee;
 using Robust.Shared.Physics.Events;
 
@@ -32,6 +35,8 @@ public sealed partial class PowerArmorFrameSystem
         SubscribeLocalEvent<PowerArmorFrameComponent, PreventCollideEvent>(OnFramePreventCollide);
         SubscribeLocalEvent<PowerArmorPilotComponent, BeforeStatusEffectAddedEvent>(OnPilotStatusEffect);
         SubscribeLocalEvent<PowerArmorPilotComponent, KnockDownAttemptEvent>(OnPilotKnockDown);
+        // Before VehicleSystem, which only lets people be dragged onto a frame to get in.
+        SubscribeLocalEvent<PowerArmorFrameComponent, CanDropTargetEvent>(OnFrameCanDropTarget, before: new[] { typeof(VehicleSystem) });
         // MechSystem always answers with the mech body. Run after it and put the held weapon back.
         SubscribeLocalEvent<PowerArmorPilotComponent, GetMeleeWeaponEvent>(OnPilotGetMeleeWeapon, after: new[] { typeof(MechSystem) });
     }
@@ -73,6 +78,17 @@ public sealed partial class PowerArmorFrameSystem
     {
         if (args.Effect == SharedStunSystem.StunId)
             args.Cancelled = true;
+    }
+
+    /// <summary>Dragging someone onto your own frame searches them, same as dragging them onto yourself on foot.</summary>
+    private void OnFrameCanDropTarget(Entity<PowerArmorFrameComponent> ent, ref CanDropTargetEvent args)
+    {
+        if (args.Handled || !IsOwnFrame(args.User, ent.Owner) ||
+            !HasComp<StrippableComponent>(args.Dragged) || !HasComp<StrippingComponent>(args.User))
+            return;
+
+        args.Handled = true;
+        args.CanDrop = true;
     }
 
     /// <summary>The frame holds its pilot upright.</summary>

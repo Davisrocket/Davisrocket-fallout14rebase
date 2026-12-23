@@ -6,6 +6,7 @@ using Content.Client._ft14.UI;
 using System.Numerics;
 using Content.Client.UserInterface.Controls;
 using Content.Shared._ft14.Bunkers;
+using Content.Shared.GameTicking;
 using Content.Shared.Interaction;
 using Robust.Client.Graphics;
 using Robust.Client.Input;
@@ -14,6 +15,7 @@ using Robust.Shared.Enums;
 using Robust.Shared.Input;
 using Robust.Shared.Input.Binding;
 using Robust.Shared.Map;
+using Robust.Shared.Player;
 using Robust.Shared.Utility;
 
 namespace Content.Client._ft14.Bunkers;
@@ -45,6 +47,9 @@ public sealed partial class BunkerPlannerSystem : EntitySystem
     {
         base.Initialize();
         SubscribeNetworkEvent<BunkerPlannerStateEvent>(OnState);
+        // the window used to stay up after ghosting or a new round
+        SubscribeLocalEvent<LocalPlayerDetachedEvent>(_ => Close());
+        SubscribeNetworkEvent<RoundRestartCleanupEvent>(_ => Close());
 
         // ahead of normal clicking, so picking a spot doesn't also try to use whatever is under the mouse
         CommandBinds.Builder

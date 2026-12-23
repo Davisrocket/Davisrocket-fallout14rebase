@@ -1,4 +1,5 @@
 // #Cythisiax Added - Power armour frame part fitting, removal, breakage and examine.
+using Content.Shared._ft14.OfferItem;
 using Content.Shared._ft14.Vertibird;
 using Content.Shared.Buckle.Components;
 using Content.Shared.Damage.Components;
@@ -18,6 +19,8 @@ namespace Content.Shared._ft14.PowerArmor.Frame;
 
 public sealed partial class PowerArmorFrameSystem
 {
+    [Dependency] private OfferItemSystem _offer = default!;
+
     // The helmet being taken off right now, so its container lets it go while the pilot is inside.
     private EntityUid? _helmetComingOff;
 
@@ -168,6 +171,15 @@ public sealed partial class PowerArmorFrameSystem
     {
         if (args.Handled)
             return;
+
+        // An item being offered goes to the pilot, who cannot be clicked inside the frame.
+        if (_vehicle.GetOperatorOrNull(ent.Owner) is { } pilot &&
+            TryComp<OfferItemComponent>(pilot, out var receiver) &&
+            _offer.TryOffer((pilot, receiver), args.User, args.Used))
+        {
+            args.Handled = true;
+            return;
+        }
 
         if (TryComp<PowerArmorPartComponent>(args.Used, out var part))
         {

@@ -86844,7 +86844,7 @@ entities:
     - type: Transform
       parent: 2
       pos: 29.524845,42.604946
-- proto: MaterialReclaimer
+- proto: FT14MaterialReclaimer
   entities:
   - uid: 11435
     components:

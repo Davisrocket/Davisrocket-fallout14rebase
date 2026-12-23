@@ -778727,6 +778727,21 @@ entities:
     - type: Transform
       parent: 1
       pos: -43.5,197.5
+  - uid: 330001
+    components:
+    - type: Transform
+      parent: 1
+      pos: -122.5,-188.5
+  - uid: 330002
+    components:
+    - type: Transform
+      parent: 1
+      pos: -93.5,-68.5
+  - uid: 330003
+    components:
+    - type: Transform
+      parent: 1
+      pos: -39.5,-259.5
 - proto: FenceMetalBroken
   entities:
   - uid: 12802

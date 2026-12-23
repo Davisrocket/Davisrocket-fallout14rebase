@@ -3,6 +3,7 @@ using Content.Shared.Mining;
 using Content.Shared.Mining.Components;
 using Content.Shared.Random;
 using Content.Shared.Random.Helpers;
+using Content.Shared.Stacks; // #Cythisiax Added
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 
@@ -34,7 +35,13 @@ public sealed partial class MiningSystem : EntitySystem
             return;
 
         var coords = Transform(uid).Coordinates;
-        var toSpawn = _random.Next(proto.MinOreYield, proto.MaxOreYield+1);
+        // #Cythisiax Fixed - a stack of timber gives planks for every log in it, not for one
+        var toSpawn = 0;
+        for (var item = CompOrNull<StackComponent>(uid)?.Count ?? 1; item > 0; item--)
+        {
+            toSpawn += _random.Next(proto.MinOreYield, proto.MaxOreYield + 1);
+        }
+
         for (var i = 0; i < toSpawn; i++)
         {
             Spawn(proto.OreEntity, coords.Offset(_random.NextVector2(0.2f)));

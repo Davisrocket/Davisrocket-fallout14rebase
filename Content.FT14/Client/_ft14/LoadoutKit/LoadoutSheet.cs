@@ -638,6 +638,7 @@ public sealed class LoadoutSheet : BoxContainer
             var role = RoleFor(others);
             var view = _profile.WithLoadout(role);
             var remaining = role.Points ?? 0;
+            var points = role.Points;
 
             // #Cythisiax Added - gear the faction list already has isn't shown again down here
             var factionItems = new HashSet<string>();
@@ -662,16 +663,21 @@ public sealed class LoadoutSheet : BoxContainer
                 if (filter.Length > 0 && !name.Contains(filter, StringComparison.OrdinalIgnoreCase))
                     continue;
 
+                // #Cythisiax Fixed - gear that only costs too much shows greyed out instead of vanishing, so the check pretends there are enough points
+                var cost = LoadoutCost(proto.ID);
+                if (points != null)
+                    role.Points = Math.Max(remaining, cost);
+
                 var usable = role.IsValid(view, _players.LocalSession, proto.ID, IoCManager.Instance!, out _); // #Cythisiax Fixed - without the session hour requirements always passed, then the server dropped the pick on save
 
                 // same as the old tab, gear this role and character can't take isn't shown, other factions' stuff and so on
                 // #Cythisiax Edited - except gear that only needs more hours, that shows red with what it needs
                 var picked = current?.Loadout?.Prototype.Id == proto.ID;
                 var timeLock = usable ? null : TimeLock(proto, role, view);
+                role.Points = points;
                 if (!usable && !picked && timeLock == null)
                     continue;
 
-                var cost = LoadoutCost(proto.ID);
                 var affordable = cost <= remaining;
                 var tooltip = timeLock != null ? $"{name}\n{timeLock}"
                     : affordable ? name : Loc.GetString("loadout-sheet-no-points");

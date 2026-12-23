@@ -33379,7 +33379,7 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 9.762918,81.41458
-- proto: MaterialReclaimer
+- proto: FT14MaterialReclaimer
   entities:
   - uid: 3537
     components:

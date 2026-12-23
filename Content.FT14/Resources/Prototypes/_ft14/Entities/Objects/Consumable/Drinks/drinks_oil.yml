@@ -17,8 +17,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         drinkCanIcon:
-          true: {state: "icon_open"}
-          false: {state: "icon"}
+          True: {state: "icon_open"}
+          False: {state: "icon"}
 
 - type: entity
   parent: BaseOilJar

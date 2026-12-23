@@ -24,8 +24,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "icon_open"}
-          false: {state: "icon"}
+          True: {state: "icon_open"}
+          False: {state: "icon"}
   - type: Sprite
     layers:
     - state: icon

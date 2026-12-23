@@ -16,6 +16,7 @@ using Content.Shared.Whitelist;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Containers;
 using Robust.Shared.Map;
+using Robust.Shared.Network;
 using Robust.Shared.Physics.Events;
 using Robust.Shared.Timing;
 
@@ -28,6 +29,7 @@ namespace Content.Shared.Materials;
 public abstract partial class SharedMaterialReclaimerSystem : EntitySystem
 {
     [Dependency] private EmagSystem _emag = default!;
+    [Dependency] private INetManager _net = default!; // #Cythisiax Added - looping sounds are server only
     [Dependency] private EntityWhitelistSystem _whitelist = default!;
     [Dependency] private ISharedAdminLogManager _adminLog = default!;
     [Dependency] private OpenableSystem _openable = default!;
@@ -144,7 +146,17 @@ public abstract partial class SharedMaterialReclaimerSystem : EntitySystem
 
         if (Timing.CurTime > component.NextSound)
         {
-            component.Stream = _audio.PlayPredicted(component.Sound, uid, user)?.Entity;
+            // #Cythisiax Fixed - only the server stops the sound, so a looping one the client predicted never ended for the user
+            if (component.Sound is not { Params.Loop: true })
+            {
+                component.Stream = _audio.PlayPredicted(component.Sound, uid, user)?.Entity;
+            }
+            else if (_net.IsServer)
+            {
+                _audio.Stop(component.Stream);
+                component.Stream = _audio.PlayPvs(component.Sound, uid)?.Entity;
+            }
+
             component.NextSound = Timing.CurTime + component.SoundCooldown;
         }
 
@@ -178,6 +190,10 @@ public abstract partial class SharedMaterialReclaimerSystem : EntitySystem
     {
         if (!Resolve(uid, ref component, ref active, false))
             return false;
+
+        // #Cythisiax Fixed - the item can be gone by now, which skipped the stop in Reclaim
+        if (_net.IsServer && component.CutOffSound)
+            _audio.Stop(component.Stream);
 
         RemCompDeferred(uid, active);
         return true;

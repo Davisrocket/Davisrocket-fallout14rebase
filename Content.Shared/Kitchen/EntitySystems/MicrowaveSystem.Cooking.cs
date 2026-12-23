@@ -106,6 +106,7 @@ public abstract partial class MicrowaveSystem
         var ingredients = GetTotalIngredients(ingredientContents);
         var cookTime = microwave.Comp.CurrentCookTimerTime;
         var recipe = GetRecipe(microwave, ingredients, cookTime);
+        recipe = F14GetParentMeatRecipe(microwave, ingredientContents, ingredients, cookTime, recipe); // #Cythisiax Fixed - raw meat variants count as their parent meat
 
         ActivateMicrowave(microwave, recipe, malfunctioning, user);
     }

@@ -1,4 +1,5 @@
 # #Cythisiax Edited - each rank pin carries its own rank, whoever wears it gets the prefix in chat
+# Rank pins are not tagged SuperMutantWearable, human slots refuse that tag so a pin taken off could not go back on
 # #Misfits Add - Enclave rank pin entities for the expanded role hierarchy.
 # Uses NCR pin sprites as placeholders until custom Enclave art is created.
 
@@ -18,11 +19,6 @@
     clothingVisuals:
       neck:
       - state: gold-equipped
-  # #Misfits Add - the supermutant neck slot only accepts SuperMutantWearable, and every
-  # other Enclave pin inherits from this one, so tagging the base covers the whole set.
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Private
     prefix: PVT

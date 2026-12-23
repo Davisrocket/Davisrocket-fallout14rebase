@@ -35,28 +35,28 @@
     visuals:
       enum.WashingMachineVisualState.Broken:
         enum.WashingMachineVisualLayers.Normal:
-          true: {visible: false}
-          false: {visible: true}
+          True: {visible: false}
+          False: {visible: true}
         enum.WashingMachineVisualLayers.NormalDoor:
-          true: {visible: false}
-          false: {visible: true}
+          True: {visible: false}
+          False: {visible: true}
         enum.WashingMachineVisualLayers.Broken:
-          true: {visible: true}
-          false: {visible: false}
+          True: {visible: true}
+          False: {visible: false}
         enum.WashingMachineVisualLayers.BrokenDoor:
-          true: {visible: true}
-          false: {visible: false}
+          True: {visible: true}
+          False: {visible: false}
       enum.StorageVisuals.HasContents:
         enum.WashingMachineVisualLayers.Contents:
-          true: {visible: true}
-          false: {visible: false}
+          True: {visible: true}
+          False: {visible: false}
       enum.StorageVisuals.Open:
         enum.WashingMachineVisualLayers.NormalDoor:
-          true: {state: "normal-open"}
-          false: {state: "normal-closed"}
+          True: {state: "normal-open"}
+          False: {state: "normal-closed"}
         enum.WashingMachineVisualLayers.BrokenDoor:
-          true: {state: "broken-open"}
-          false: {state: "broken-closed"}
+          True: {state: "broken-open"}
+          False: {state: "broken-closed"}
   - type: WashingMachine
   - type: InteractionOutline
   - type: Physics
@@ -151,12 +151,12 @@
     visuals:
       enum.StorageVisuals.HasContents:
         enum.WashingMachineVisualLayers.Contents:
-          true: {visible: true}
-          false: {visible: false}
+          True: {visible: true}
+          False: {visible: false}
       enum.StorageVisuals.Open:
         enum.WashingMachineVisualLayers.BrokenDoor:
-          true: {state: "broken-open"}
-          false: {state: "broken-closed"}
+          True: {state: "broken-open"}
+          False: {state: "broken-closed"}
   - type: Destructible
     f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
     - trigger: !type:DamageTrigger

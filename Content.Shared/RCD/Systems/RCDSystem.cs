@@ -1,3 +1,4 @@
+using Content.Shared._ft14.Silicon; // #Cythisiax Added
 using Content.Shared.Administration.Logs;
 using Content.Shared.Charges.Systems;
 using Content.Shared.Construction;
@@ -9,6 +10,7 @@ using Content.Shared.Interaction;
 using Content.Shared.Maps;
 using Content.Shared.Physics;
 using Content.Shared.Popups;
+using Content.Shared.Power.Components; // #Cythisiax Added
 using Content.Shared.RCD.Components;
 using Content.Shared.Tag;
 using Content.Shared.Tiles;
@@ -73,6 +75,9 @@ public sealed partial class RCDSystem : EntitySystem
     {
         if (prototype.SetName != null)
             return Loc.GetString(prototype.SetName);
+        // #Cythisiax Added - fork tile entries have no name, a tile id is not an entity prototype
+        else if (prototype.Mode == RcdMode.ConstructTile && prototype.Prototype != null && _tileDefMan.TryGetDefinition(prototype.Prototype, out var tileDef))
+            return Loc.GetString(tileDef.Name);
         else if (prototype.Prototype != null)
             return ProtoMan.Index(prototype.Prototype).Name; // already localized
         else
@@ -474,8 +479,15 @@ public sealed partial class RCDSystem : EntitySystem
         _intersectingEntities.Clear();
         _lookup.GetLocalEntitiesIntersecting(gridUid, position, _intersectingEntities, -0.05f, LookupFlags.Uncontained);
 
+        // #Cythisiax Added - builder robot RCDs can build over cables, as in the fork
+        var ignoreCableCollision = HasComp<RCDIgnoreCableCollisionComponent>(uid);
+
         foreach (var ent in _intersectingEntities)
         {
+            // #Cythisiax Added
+            if (ignoreCableCollision && HasComp<CableComponent>(ent))
+                continue;
+
             // If the entity is the exact same prototype as what we are trying to build, then block it.
             // This is to prevent spamming objects on the same tile (e.g. lights)
             if (prototype.Prototype != null && MetaData(ent).EntityPrototype?.ID == prototype.Prototype)

@@ -5,6 +5,7 @@
 // Mass contests are inlined as a plain mass ratio because Wizden has no ContestsSystem.
 using System.Numerics;
 using Content.Shared._ft14.Carrying;
+using Content.Shared._ft14.SuperMutant;
 using Content.Shared._ft14.SpecialStats;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Buckle.Components;
@@ -347,6 +348,8 @@ public sealed partial class CarryingSystem : EntitySystem
             || !HasComp<Robust.Shared.Map.Components.MapGridComponent>(Transform(carrier).ParentUid)
             || HasComp<BeingCarriedComponent>(carrier)
             || HasComp<BeingCarriedComponent>(carried)
+            // Super mutants and nightkin are too big to be picked up, as in the fork.
+            || HasComp<MutantPhysiologyComponent>(carried)
             || !TryComp<HandsComponent>(carrier, out var hands)
             || _hands.CountFreeHands((carrier, hands)) < carriedComp.FreeHandsRequired)
             return false;

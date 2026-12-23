@@ -54,8 +54,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "chocoBarOpen"}
-          false: {state: "chocoBar"}
+          True: {state: "chocoBarOpen"}
+          False: {state: "chocoBar"}
   - type: Openable
   - type: Solution
     id: food

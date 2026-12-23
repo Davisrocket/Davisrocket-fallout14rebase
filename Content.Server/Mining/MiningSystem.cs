@@ -15,6 +15,7 @@ namespace Content.Server.Mining;
 public sealed partial class MiningSystem : EntitySystem
 {
     [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private SharedStackSystem _stack = default!; // #Cythisiax Added
 
     /// <inheritdoc/>
     public override void Initialize()
@@ -42,10 +43,14 @@ public sealed partial class MiningSystem : EntitySystem
             toSpawn += _random.Next(proto.MinOreYield, proto.MaxOreYield + 1);
         }
 
+        // #Cythisiax Edited - drops come out as stacks, not as loose single pieces
+        var drops = new HashSet<EntityUid>();
         for (var i = 0; i < toSpawn; i++)
         {
-            Spawn(proto.OreEntity, coords.Offset(_random.NextVector2(0.2f)));
+            drops.Add(Spawn(proto.OreEntity, coords.Offset(_random.NextVector2(0.2f))));
         }
+
+        _stack.MergeStacks(ref drops);
     }
 
     private void OnMapInit(EntityUid uid, OreVeinComponent component, MapInitEvent args)

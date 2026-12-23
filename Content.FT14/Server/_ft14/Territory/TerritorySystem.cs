@@ -54,7 +54,7 @@ public sealed partial class TerritorySystem : EntitySystem // #Cythisiax Changed
 
     public const int MinForce = 3;
     public const float ScanInterval = 60f;
-    public static readonly TimeSpan CaptureTime = TimeSpan.FromMinutes(5);
+    public static readonly TimeSpan CaptureTime = TimeSpan.FromSeconds(90); // #Cythisiax Edited - was 5 minutes
 
     // #Cythisiax Added - a placed banner draws a circle this many tiles out. Your faction holds it with 3 or more
     // inside for the full capture time. Dropping below 3 starts the timer over, enemies matching you pause it
@@ -659,7 +659,7 @@ public sealed partial class TerritorySystem : EntitySystem // #Cythisiax Changed
 
         var areaName = config.Regions[index].Name;
         _popup.PopupEntity(Loc.GetString("territory-capture-started", ("needed", MinForce), ("faction", FactionName(faction)),
-            ("minutes", (int) CaptureTime.TotalMinutes)), ent, PopupType.Medium);
+            ("time", CaptureTime.ToString(@"m\:ss"))), ent, PopupType.Medium);
         TellFaction(faction, Loc.GetString("territory-radio-started", ("faction", FactionName(faction)), ("area", areaName)));
         return null;
     }

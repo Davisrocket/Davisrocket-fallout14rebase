@@ -1123,11 +1123,13 @@
     shape:
     - 0,0,1,1
   - type: Solution
+    id: food # #Cythisiax Fixed - Edible looks for this name
     solution:
         maxVol: 5
         reagents:
         - ReagentId: TraumaPowder
           Quantity: 5
+  - type: Edible # #Cythisiax Fixed - one use as in the fork, was not usable at all
   - type: Destructible
     f14Thresholds: # #Cythisiax Edited - replaces inherited thresholds, as in the fork
     - trigger: !type:DamageTrigger

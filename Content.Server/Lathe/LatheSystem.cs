@@ -185,6 +185,8 @@ namespace Content.Server.Lathe
             if (attempt.Cancelled)
                 return false;
 
+            F14RememberCrafter(uid, recipe, actor); // #Cythisiax Added - their INT sets the production time
+
             foreach (var (mat, amount) in GetAdjustedAmount(component, recipe))
                 _materialStorage.TryChangeMaterialAmount(uid, mat, -amount * quantity);
 
@@ -210,6 +212,7 @@ namespace Content.Server.Lathe
             var recipe = ProtoMan.Index(batch.Recipe);
 
             var time = _reagentSpeed.ApplySpeed(uid, recipe.CompleteTime) * component.TimeMultiplier;
+            time = F14GetCrafterTime(uid, recipe, time); // #Cythisiax Fixed - high INT speeds up production again
 
             var lathe = EnsureComp<LatheProducingComponent>(uid);
             lathe.StartTime = _timing.CurTime;

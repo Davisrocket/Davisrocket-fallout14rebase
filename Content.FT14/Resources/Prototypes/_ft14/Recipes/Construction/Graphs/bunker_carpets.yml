@@ -1,0 +1,141 @@
+# Carpets made from cloth in the crafting menu
+
+- type: constructionGraph
+  id: F14CarpetRed
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetRed
+
+- type: constructionGraph
+  id: F14CarpetBlack
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetBlack
+
+- type: constructionGraph
+  id: F14CarpetBlue
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetBlue
+
+- type: constructionGraph
+  id: F14CarpetGreen
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetGreen
+
+- type: constructionGraph
+  id: F14CarpetOrange
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetOrange
+
+- type: constructionGraph
+  id: F14CarpetSkyBlue
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetSkyBlue
+
+- type: constructionGraph
+  id: F14CarpetPurple
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetPurple
+
+- type: constructionGraph
+  id: F14CarpetPink
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetPink
+
+- type: constructionGraph
+  id: F14CarpetCyan
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetCyan
+
+- type: constructionGraph
+  id: F14CarpetWhite
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: finished
+      steps:
+      - material: Cloth
+        amount: 2
+        doAfter: 2
+  - node: finished
+    entity: F14CarpetWhite

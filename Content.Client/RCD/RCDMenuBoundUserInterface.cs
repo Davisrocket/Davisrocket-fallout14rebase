@@ -3,9 +3,12 @@ using Content.Client.UserInterface.Controls;
 using Content.Shared.RCD;
 using Content.Shared.RCD.Components;
 using Content.Shared.RCD.Systems;
+using Content.Shared.Maps; // #Cythisiax Added
 using JetBrains.Annotations;
+using Robust.Client.GameObjects; // #Cythisiax Added
 using Robust.Client.UserInterface;
 using Robust.Shared.Collections;
+using Robust.Shared.Map; // #Cythisiax Added
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
@@ -19,6 +22,7 @@ public sealed partial class RCDMenuBoundUserInterface(EntityUid owner, Enum uiKe
     [Dependency] private ISharedPlayerManager _playerManager = default!;
     [Dependency] private PopupSystem _popup = default!;
     [Dependency] private RCDSystem _rcd = default!;
+    [Dependency] private ITileDefinitionManager _tileDefs = default!; // #Cythisiax Added
 
     private const string TopLevelActionCategory = "Main";
 
@@ -30,6 +34,13 @@ public sealed partial class RCDMenuBoundUserInterface(EntityUid owner, Enum uiKe
             ["Airlocks"] = ("rcd-component-airlocks", 2, new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/Radial/RCD/airlocks.png"))),
             ["Electrical"] = ("rcd-component-electrical", 3, new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/Radial/RCD/multicoil.png"))),
             ["Lighting"] = ("rcd-component-lighting", 4, new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/Radial/RCD/lighting.png"))),
+            // #Cythisiax Added - fork categories, entries in a category missing here never showed in the menu
+            ["TribalShelter"] = ("rcd-component-tribal-shelter", 5, new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/Radial/RCD/walls_and_flooring.png"))),
+            ["TribalFurnishings"] = ("rcd-component-tribal-furnishings", 6, new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/Radial/RCD/computers_and_frames.png"))),
+            ["TribalAgriculture"] = ("rcd-component-tribal-agriculture", 7, new SpriteSpecifier.Texture(new ResPath("/Textures/_ft14/Structures/Hydroponics/planterbox.rsi/icon.png"))),
+            ["TribalLighting"] = ("rcd-component-tribal-lighting", 8, new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/Radial/RCD/lighting.png"))),
+            ["WastelandDoors"] = ("rcd-component-wasteland-doors", 9, new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/Radial/RCD/airlocks.png"))),
+            ["WastelandWallsAndFlooring"] = ("rcd-component-wasteland-walls-and-flooring", 10, new SpriteSpecifier.Texture(new ResPath("/Textures/Interface/Radial/RCD/walls_and_flooring.png"))),
         };
 
     private SimpleRadialMenu? _menu;
@@ -84,7 +95,7 @@ public sealed partial class RCDMenuBoundUserInterface(EntityUid owner, Enum uiKe
             var isSelected = selectedId == prototype.ID;
             var actionOption = new RadialMenuActionOption<RCDPrototype>(HandleMenuOptionClick, prototype)
             {
-                IconSpecifier = RadialMenuIconSpecifier.With(prototype.Sprite),
+                IconSpecifier = GetIcon(prototype), // #Cythisiax Edited
                 ToolTip = GetTooltip(prototype),
                 Order = prototype.MenuOrder,
                 IsDisabled = isSelected,
@@ -114,6 +125,27 @@ public sealed partial class RCDMenuBoundUserInterface(EntityUid owner, Enum uiKe
         }
 
         return models;
+    }
+
+    // #Cythisiax Added - the many wasteland entries share a few icons, so show what each one builds
+    private RadialMenuIconSpecifier? GetIcon(RCDPrototype proto)
+    {
+        if (proto.Category is "WastelandDoors" or "WastelandWallsAndFlooring" && proto.Prototype != null)
+        {
+            if (proto.Mode == RcdMode.ConstructObject && _prototypeManager.HasIndex(new EntProtoId(proto.Prototype)))
+                return RadialMenuIconSpecifier.With(new EntProtoId(proto.Prototype));
+
+            // Tile textures with several variants are wide strips, those keep the generic icon
+            if (proto.Mode == RcdMode.ConstructTile
+                && _tileDefs.TryGetDefinition(proto.Prototype, out var tileDef)
+                && tileDef is ContentTileDefinition { Sprite: { } tileSprite }
+                && EntMan.System<SpriteSystem>().Frame0(new SpriteSpecifier.Texture(tileSprite)).Width <= 32)
+            {
+                return RadialMenuIconSpecifier.With(new SpriteSpecifier.Texture(tileSprite));
+            }
+        }
+
+        return RadialMenuIconSpecifier.With(proto.Sprite);
     }
 
     private void HandleMenuOptionClick(RCDPrototype proto)

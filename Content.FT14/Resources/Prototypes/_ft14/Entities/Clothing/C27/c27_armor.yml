@@ -231,7 +231,7 @@
   parent: BaseC27ArmorMedium
   id: ClothingC27ArmorMediumEnclave
   name: c-27 medium armor plating (enclave issue)
-  description: Enclave reinforced plates for C-27 drones. Adapted APA Mark I for the C-27 chassis.
+  description: Enclave reinforced plates for C-27 drones. Adapted from Hellfire PA, made to specifically fit the chassis.
   components:
   - type: Sprite
     sprite: _ft14/Clothing/OuterClothing/Armor/c27_medium_enclave.rsi
@@ -277,7 +277,7 @@
   parent: BaseC27ArmorHeavy
   id: ClothingC27ArmorHeavyEnclave
   name: c-27 heavy armor plating (enclave issue)
-  description: Enclave heavy composite plates for C-27 drones. Custom made Hellfire Armor designed for the C-27 chassis.
+  description: Enclave heavy composite plates for C-27 drones. Reworked Enclave APA Mark I to fit the C-27 drones.
   components:
   - type: Sprite
     sprite: _ft14/Clothing/OuterClothing/Armor/c27_heavy_enclave.rsi

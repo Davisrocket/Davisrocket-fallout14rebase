@@ -313,3 +313,22 @@ Entries:
   id: 8
   time: '2026-12-23T17:45:19.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/218
+- author: TytosB
+  changes:
+    - type: Add
+      message: supermutant ncr trooper
+    - type: Remove
+      message: supermutant ncr ranger
+    - type: Add
+      message: atms to front of faction bases
+    - type: Tweak
+      message: removed raiders noob camping
+    - type: Tweak
+      message: removed fire ants of spite in 1x1 rooms.
+    - type: Tweak
+      message: second legion sm slot
+    - type: Fix
+      message: legion had no pa harness
+  id: 9
+  time: '2026-12-24T02:55:17.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/255

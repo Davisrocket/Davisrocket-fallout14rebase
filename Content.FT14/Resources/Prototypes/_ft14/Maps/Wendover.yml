@@ -39,9 +39,9 @@
           WasterTrader: [ 1, 1 ]
           SuperMutant: [ 5, 5 ] # #Misfits Change /Fix/: make the FEV Mutant role available for mid-round joins.
           Nightkin: [ 0, 1 ] # #Misfits Add - Nightkin variant, whitelist gated.
-          SuperMutantGladiator: [ 0, 1 ] # #Misfits Add: Gladiator variant.
-          SuperMutantNCRRanger: [ 0, 1 ] # #Misfits Add: NCR Ranger variant.
-          # SuperMutantNCRTrooper: [ 0, 0 ] # #Misfits Add: NCR Trooper variant.
+          SuperMutantGladiator: [ 0, 2 ] # #Misfits Add: Gladiator variant.
+          # SuperMutantNCRRanger: [ 0, 0 ] # #Misfits Add: NCR Ranger variant.
+          SuperMutantNCRTrooper: [ 0, 1 ] # #Misfits Add: NCR Trooper variant.
           SuperMutantTribal: [ 1, 1 ] # #Misfits Add: Tribal variant.
           SentientDeathclawRegular: [ 0, 0 ] # Two ordinary sentient Deathclaw slots; administrators open them manually when appropriate.
           SentientDeathclaw: [ 0, 0 ] # #Cythisiax Add - sentient deathclaw whitelist boss slot (admin-only; no map spawner placed yet).

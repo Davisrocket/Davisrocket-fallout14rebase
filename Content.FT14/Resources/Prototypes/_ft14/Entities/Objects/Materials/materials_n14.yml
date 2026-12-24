@@ -139,6 +139,12 @@
     - paper
     - paper
   - type: Material
+  - type: Tag # #Cythisiax Fixed - Paper overrides the Sheet tag, so benches refused it
+    tags:
+    - Document
+    - Paper
+    - Sheet
+    - Trash
   - type: Sprite
     sprite: /Textures/_ft14/Objects/Misc/clutter.rsi
     state: paper

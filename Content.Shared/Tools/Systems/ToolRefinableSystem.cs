@@ -11,6 +11,7 @@ using Content.Shared.Gibbing;
 using Content.Shared.Interaction;
 using Content.Shared.Popups;
 using Content.Shared.Random.Helpers;
+using Content.Shared.Stacks; // #Cythisiax Added
 using Content.Shared.Storage;
 using Content.Shared.Tools.Components;
 using Content.Shared.Verbs;
@@ -35,6 +36,7 @@ public sealed partial class ToolRefinableSystem : EntitySystem
     [Dependency] private SharedSolutionContainerSystem _solutionContainer = default!;
     [Dependency] private SharedDestructibleSystem _destructible = default!;
     [Dependency] private IGameTiming _gameTiming = default!;
+    [Dependency] private SharedStackSystem _stack = default!; // #Cythisiax Added
 
     #region Subscriptions
 
@@ -187,6 +189,14 @@ public sealed partial class ToolRefinableSystem : EntitySystem
     private void SpawnRefinement(List<EntitySpawnEntry> spawnList, EntityUid source, IRobustRandom rng)
     {
         var spawns = EntitySpawnCollection.GetSpawns(spawnList, rng);
+
+        // #Cythisiax Fixed - the whole stack is used up, so every item in it gives its results
+        var count = Math.Max(1, _stack.GetCount(source));
+        for (var item = 1; item < count; item++)
+        {
+            spawns.AddRange(EntitySpawnCollection.GetSpawns(spawnList, rng));
+        }
+
         var spawned = new List<EntityUid>(spawns.Count);
 
         if (_container.TryGetContainingContainer(source, out var container))
@@ -204,6 +214,10 @@ public sealed partial class ToolRefinableSystem : EntitySystem
             }
         }
 
+        // #Cythisiax Added - results come out as stacks, not as loose single pieces
+        var stacks = new HashSet<EntityUid>(spawned);
+        _stack.MergeStacks(ref stacks);
+
         if (!TryComp<ToolRefinableSolutionComponent>(source, out var comp))
             return;
 
@@ -212,11 +226,16 @@ public sealed partial class ToolRefinableSystem : EntitySystem
 
         var (sourceSoln, sourceSolution) = solutionInfo.Value;
 
+        // #Cythisiax Edited - share out a copy that holds what the whole stack is worth
+        var pool = sourceSolution.Clone();
+        pool.ScaleSolution(count);
+        _solutionContainer.RemoveAllSolution(sourceSoln);
+
         for (var i = spawned.Count; i > 0; i--)
         {
             var spawnedUid = spawned[i - 1];
-            var refineResultVolume = sourceSolution.Volume / FixedPoint2.New(i);
-            var lostSolution = _solutionContainer.SplitSolution(sourceSoln, refineResultVolume);
+            var refineResultVolume = pool.Volume / FixedPoint2.New(i); // #Cythisiax Edited - from the copy
+            var lostSolution = pool.SplitSolution(refineResultVolume); // #Cythisiax Edited - from the copy
             FillResult(spawnedUid, comp.SolutionToSet, lostSolution);
         }
     }

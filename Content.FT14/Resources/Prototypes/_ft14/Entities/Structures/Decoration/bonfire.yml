@@ -18,8 +18,8 @@
     visuals:
       enum.FireVisuals.OnFire:
         base:
-          true: {color: "#FFFFFF"}
-          false: {color: "#666666"}
+          True: {color: "#FFFFFF"}
+          False: {color: "#666666"}
   - type: Appearance
   - type: Reactive
     groups:

@@ -95,8 +95,14 @@ public sealed partial class MetabolizerSystem : EntitySystem
                 continue;
 
             comp.NextUpdate += comp.AdjustedUpdateInterval;
-            TryMetabolize((uid, comp));
-            Dirty(uid, comp);
+
+            // #Cythisiax Added - idle organs aren't sent any more, so a client can hold an old time. Don't replay the gap.
+            if (comp.NextUpdate < _gameTiming.CurTime)
+                comp.NextUpdate = _gameTiming.CurTime + comp.AdjustedUpdateInterval;
+
+            // #Cythisiax Fixed - every organ was sent to everyone nearby each second, even with nothing in it
+            if (TryMetabolize((uid, comp)))
+                Dirty(uid, comp);
         }
     }
 
@@ -151,29 +157,44 @@ public sealed partial class MetabolizerSystem : EntitySystem
         return true;
     }
 
-    private void TryMetabolizeStage(Entity<MetabolizerComponent, OrganComponent?, SolutionManagerComponent?> ent, ProtoId<MetabolismStagePrototype> stage, ref int reagentsProcessed)
+    // #Cythisiax Edited - returns whether there was anything to process
+    private bool TryMetabolizeStage(Entity<MetabolizerComponent, OrganComponent?, SolutionManagerComponent?> ent, ProtoId<MetabolismStagePrototype> stage, ref int reagentsProcessed)
     {
         // Have we already processed all the reagents this organ can handle?
         if (reagentsProcessed >= ent.Comp1.MaxReagentsProcessable)
-            return;
+            return false;
 
         if (!ent.Comp1.Solutions.TryGetValue(stage, out var solutionData))
-            return;
+            return false;
 
         if (!LookupSolution(ent, solutionData, false, out var solution, out var solutionEntity, out var solutionOwner))
-            return;
+            return false;
 
         if (solution.Contents.Count == 0)
-            return;
+            return false;
+
+        // Collecting blood reagent for filtering
+        // #Cythisiax Edited - moved up, so a bloodstream with only blood in it stops here
+        var ev = new MetabolismExclusionEvent();
+        RaiseLocalEvent(solutionOwner.Value, ref ev);
+
+        var onlyExcluded = true;
+        foreach (var content in solution.Contents)
+        {
+            if (ev.Reagents.Contains(content.Reagent))
+                continue;
+
+            onlyExcluded = false;
+            break;
+        }
+
+        if (onlyExcluded)
+            return false;
 
         LookupSolution(ent, solutionData, true, out var transferSolution, out var transferSolutionEntity, out _);
 
         // Copy the solution do not edit the original solution list
         var list = solution.Contents.ToList();
-
-        // Collecting blood reagent for filtering
-        var ev = new MetabolismExclusionEvent();
-        RaiseLocalEvent(solutionOwner.Value, ref ev);
 
         // randomize the reagent list so we don't have any weird quirks
         // like alphabetical order or insertion order mattering for processing
@@ -300,18 +321,23 @@ public sealed partial class MetabolizerSystem : EntitySystem
 
         if (transferChanged && transferSolutionEntity is not null)
             _solutionContainerSystem.UpdateChemicals(transferSolutionEntity.Value);
+
+        return true;
     }
 
-    private void TryMetabolize(Entity<MetabolizerComponent, OrganComponent?, SolutionManagerComponent?> ent)
+    private bool TryMetabolize(Entity<MetabolizerComponent, OrganComponent?, SolutionManagerComponent?> ent)
     {
         _organQuery.Resolve(ent, ref ent.Comp2, logMissing: false);
         _solutionQuery.Resolve(ent, ref ent.Comp3, logMissing: false);
 
         var reagents = 0;
+        var worked = false; // #Cythisiax Added
         foreach (var stage in ent.Comp1.Stages)
         {
-            TryMetabolizeStage(ent, stage, ref reagents);
+            worked |= TryMetabolizeStage(ent, stage, ref reagents);
         }
+
+        return worked;
     }
 
     /// <summary>

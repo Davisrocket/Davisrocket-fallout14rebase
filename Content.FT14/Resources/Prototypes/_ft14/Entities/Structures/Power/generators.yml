@@ -243,8 +243,8 @@
     visuals:
       enum.GeneratorVisuals.Running:
         enum.GeneratorVisualLayers.Body:
-          true: {state: generator_on}
-          false: {state: generator_off}
+          True: {state: generator_on}
+          False: {state: generator_off}
   - type: Fixtures
     fixtures:
       fix1:
@@ -287,8 +287,8 @@
     visuals:
       enum.GeneratorVisuals.Running:
         enum.GeneratorVisualLayers.Body:
-          true: {state: generator_uranium}
-          false: {state: generator_off}
+          True: {state: generator_uranium}
+          False: {state: generator_off}
   - type: NodeContainer
     examinable: true
     nodes:
@@ -522,8 +522,8 @@
     visuals:
       enum.GeneratorVisuals.Running:
         enum.GeneratorVisualLayers.Body:
-          true: {state: diesel-on}
-          false: {state: diesel-off}
+          True: {state: diesel-on}
+          False: {state: diesel-off}
 
   - type: Machine
     board: N14PortableGeneratorWeldingFuelMachineParts

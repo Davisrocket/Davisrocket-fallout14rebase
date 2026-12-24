@@ -243,7 +243,7 @@
           min: 25
         key: KnockedDown
         time: 2
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
       - !type:HealthChange
         conditions:
         - !type:ReagentCondition
@@ -632,7 +632,7 @@
           min: 15
         key: KnockedDown
         time: 3
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
       - !type:HealthChange
         conditions:
         - !type:ReagentCondition

@@ -19,6 +19,8 @@
   - type: Paint
     consumptionUnit: 10
     blacklist:
+      components: # #Cythisiax Added - guns lose their paint when aimed, so they cannot be painted
+        - Gun
       tags:
         - NoPaint
   - type: Item
@@ -71,8 +73,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "spray_colors"}
-          false: {state: "spray_cap_colors"}
+          True: {state: "spray_colors"}
+          False: {state: "spray_cap_colors"}
 
 #Red
 - type: entity
@@ -94,8 +96,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "spray_colors"}
-          false: {state: "spray_cap_colors"}
+          True: {state: "spray_colors"}
+          False: {state: "spray_cap_colors"}
 
 #Green
 - type: entity
@@ -117,8 +119,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "spray_colors"}
-          false: {state: "spray_cap_colors"}
+          True: {state: "spray_colors"}
+          False: {state: "spray_cap_colors"}
 
 #Black
 - type: entity
@@ -140,8 +142,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "spray_colors"}
-          false: {state: "spray_cap_colors"}
+          True: {state: "spray_colors"}
+          False: {state: "spray_cap_colors"}
 
 #Orange
 - type: entity
@@ -163,8 +165,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "spray_colors"}
-          false: {state: "spray_cap_colors"}
+          True: {state: "spray_colors"}
+          False: {state: "spray_cap_colors"}
 
 #Purple
 - type: entity
@@ -186,8 +188,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "spray_colors"}
-          false: {state: "spray_cap_colors"}
+          True: {state: "spray_colors"}
+          False: {state: "spray_cap_colors"}
 
 #White
 - type: entity
@@ -209,8 +211,8 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "spray_colors"}
-          false: {state: "spray_cap_colors"}
+          True: {state: "spray_colors"}
+          False: {state: "spray_cap_colors"}
 
 #DesertTan
 - type: entity
@@ -232,5 +234,5 @@
     visuals:
       enum.OpenableVisuals.Opened:
         enum.OpenableVisuals.Layer:
-          true: {state: "spray_colors"}
-          false: {state: "spray_cap_colors"}
+          True: {state: "spray_colors"}
+          False: {state: "spray_cap_colors"}

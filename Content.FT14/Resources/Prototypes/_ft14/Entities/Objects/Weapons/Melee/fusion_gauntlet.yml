@@ -1,4 +1,4 @@
-# #Cythisiax Added - fusion gauntlet community sprite by Screechlord. Handed out as a lobby Loadout pick (F14LoadoutFusionGauntlet), not a spawner or kit.
+# #Cythisiax Added - fusion gauntlet community sprite by Screechlord. Admin spawn only, it was too strong as a Loadout pick.
 # It runs off a fusion core in its cell slot. Switched off, or with no core or a dead one, it hits for nothing.
 # While it's switched on it slowly eats the core, and it shuts itself off when the core runs dry.
 - type: entity

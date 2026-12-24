@@ -5,7 +5,7 @@ meta:
   forkId: ""
   forkVersion: ""
   time: 11/29/2026 06:31:29
-  entityCount: 315804
+  entityCount: 315920
 maps:
 - 1
 grids:
@@ -696486,6 +696486,11 @@ entities:
       containers:
         solution@drink: !type:ContainerSlot
           ent: 318105
+  - uid: 318428
+    components:
+    - type: Transform
+      parent: 1
+      pos: 230.49721,-65.34286
 - proto: MisfitsAltarNewCanaan
   entities:
   - uid: 318270
@@ -696496,17 +696501,10 @@ entities:
       pos: 221.5,-55.5
 - proto: MisfitsBlueprintNewCanaan
   entities:
-  - uid: 317437
+  - uid: 318443
     components:
     - type: Transform
-      parent: 1
-      pos: 243.65384,-82.75623
-    - type: EmitSoundOnCollide
-      nextSound: -5578.072892
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
+      parent: 318441
 - proto: MisfitsBlueprintNewCanaanBlessings
   entities:
   - uid: 317562
@@ -696528,17 +696526,10 @@ entities:
       dNAs: []
 - proto: MisfitsBlueprintNewCanaanReligious
   entities:
-  - uid: 317591
+  - uid: 318442
     components:
     - type: Transform
-      parent: 1
-      pos: 243.48404,-82.68072
-    - type: EmitSoundOnCollide
-      nextSound: -5578.072892
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
+      parent: 318441
 - proto: MisfitsComputerIDAccessNewCanaan
   entities:
   - uid: 317565
@@ -696818,213 +696809,50 @@ entities:
       dNAs: []
 - proto: MisfitsNewCanaanitePassportCitizen
   entities:
-  - uid: 317677
+  - uid: 318592
     components:
     - type: MetaData
       name: ID card (New Canaanite Citizen)
     - type: Transform
-      parent: 317676
-    - type: Access
-      tags:
-      - NewCanaanite
-      - NewCanaanFarm
-      - NewCanaanChapelBackrooms
-      - NewCanaanStorage
-      - NewCanaanCraftingArea
-    - type: IdCard
-      jobPrototype: NewCanaaniteCitizen
-      jobIcon: JobIconNewCanaaniteCitizen
-      jobDepartments:
-      - department-NewCanaan
-    - type: EmitSoundOnCollide
-      nextSound: -1202.8817214
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: PipBoyNetwork
-      sosAlerts: []
-      groups: {}
-      contacts: {}
-    - type: InsideEntityStorage
-  - uid: 317678
+      parent: 318591
+  - uid: 318593
     components:
     - type: MetaData
       name: ID card (New Canaanite Citizen)
     - type: Transform
-      parent: 317676
-    - type: Access
-      tags:
-      - NewCanaanite
-      - NewCanaanFarm
-      - NewCanaanChapelBackrooms
-      - NewCanaanStorage
-      - NewCanaanCraftingArea
-    - type: IdCard
-      jobPrototype: NewCanaaniteCitizen
-      jobIcon: JobIconNewCanaaniteCitizen
-      jobDepartments:
-      - department-NewCanaan
-    - type: EmitSoundOnCollide
-      nextSound: -1202.8817214
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: PipBoyNetwork
-      sosAlerts: []
-      groups: {}
-      contacts: {}
-    - type: InsideEntityStorage
-  - uid: 317679
+      parent: 318591
+  - uid: 318594
     components:
     - type: MetaData
       name: ID card (New Canaanite Citizen)
     - type: Transform
-      parent: 317676
-    - type: Access
-      tags:
-      - NewCanaanite
-      - NewCanaanFarm
-      - NewCanaanChapelBackrooms
-      - NewCanaanStorage
-      - NewCanaanCraftingArea
-    - type: IdCard
-      jobPrototype: NewCanaaniteCitizen
-      jobIcon: JobIconNewCanaaniteCitizen
-      jobDepartments:
-      - department-NewCanaan
-    - type: EmitSoundOnCollide
-      nextSound: -1202.8817214
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: PipBoyNetwork
-      sosAlerts: []
-      groups: {}
-      contacts: {}
-    - type: InsideEntityStorage
+      parent: 318591
 - proto: MisfitsNewCanaanitePassportConvert
   entities:
-  - uid: 317680
+  - uid: 318595
     components:
     - type: MetaData
       name: ID card (New Canaanite Convert)
     - type: Transform
-      parent: 317676
-    - type: Access
-      tags:
-      - NewCanaanite
-      - NewCanaanFarm
-      - NewCanaanStorage
-      - NewCanaanCraftingArea
-    - type: IdCard
-      jobPrototype: NewCanaaniteConvert
-      jobIcon: JobIconNewCanaaniteConvert
-      jobDepartments:
-      - department-NewCanaan
-    - type: EmitSoundOnCollide
-      nextSound: -1202.8817214
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: PipBoyNetwork
-      sosAlerts: []
-      groups: {}
-      contacts: {}
-    - type: Forensics
-      residues: []
-      fingerprints:
-      - 6B363063562A0FA89BADBE861C21D42E
-      fibers: []
-      dNAs: []
-    - type: InsideEntityStorage
-  - uid: 317681
+      parent: 318591
+  - uid: 318596
     components:
     - type: MetaData
       name: ID card (New Canaanite Convert)
     - type: Transform
-      parent: 317676
-    - type: Access
-      tags:
-      - NewCanaanite
-      - NewCanaanFarm
-      - NewCanaanStorage
-      - NewCanaanCraftingArea
-    - type: IdCard
-      jobPrototype: NewCanaaniteConvert
-      jobIcon: JobIconNewCanaaniteConvert
-      jobDepartments:
-      - department-NewCanaan
-    - type: EmitSoundOnCollide
-      nextSound: -1202.8817214
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: PipBoyNetwork
-      sosAlerts: []
-      groups: {}
-      contacts: {}
-    - type: InsideEntityStorage
-  - uid: 317682
+      parent: 318591
+  - uid: 318597
     components:
     - type: MetaData
       name: ID card (New Canaanite Convert)
     - type: Transform
-      parent: 317676
-    - type: Access
-      tags:
-      - NewCanaanite
-      - NewCanaanFarm
-      - NewCanaanStorage
-      - NewCanaanCraftingArea
-    - type: IdCard
-      jobPrototype: NewCanaaniteConvert
-      jobIcon: JobIconNewCanaaniteConvert
-      jobDepartments:
-      - department-NewCanaan
-    - type: EmitSoundOnCollide
-      nextSound: -1202.8817214
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: PipBoyNetwork
-      sosAlerts: []
-      groups: {}
-      contacts: {}
-    - type: InsideEntityStorage
-  - uid: 317683
+      parent: 318591
+  - uid: 318598
     components:
     - type: MetaData
       name: ID card (New Canaanite Convert)
     - type: Transform
-      parent: 317676
-    - type: Access
-      tags:
-      - NewCanaanite
-      - NewCanaanFarm
-      - NewCanaanStorage
-      - NewCanaanCraftingArea
-    - type: IdCard
-      jobPrototype: NewCanaaniteConvert
-      jobIcon: JobIconNewCanaaniteConvert
-      jobDepartments:
-      - department-NewCanaan
-    - type: EmitSoundOnCollide
-      nextSound: -1202.8817214
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: PipBoyNetwork
-      sosAlerts: []
-      groups: {}
-      contacts: {}
-    - type: InsideEntityStorage
+      parent: 318591
 - proto: MisfitsSpawnPointNewCanaaniteCitizen
   entities:
   - uid: 317854
@@ -697066,21 +696894,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 233.5,-56.5
-- proto: N14AmmoBoxGlock45
-  entities:
-  - uid: 316924
-    components:
-    - type: Transform
-      parent: 316923
-    - type: BallisticAmmoProvider
-      unspawnedCount: 30
-    - type: EmitSoundOnCollide
-      nextSound: -5578.072892
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
 - proto: N14BerserkerPowder
   entities:
   - uid: 317786
@@ -697133,6 +696946,48 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 318429
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 212.64476,-66.41277
+  - uid: 318430
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 212.42601,-66.35027
+  - uid: 318431
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 212.61351,-66.25652
+  - uid: 318513
+    components:
+    - type: Transform
+      parent: 318511
+  - uid: 318533
+    components:
+    - type: Transform
+      parent: 318531
+  - uid: 318540
+    components:
+    - type: Transform
+      parent: 318538
+  - uid: 318543
+    components:
+    - type: Transform
+      parent: 318541
+  - uid: 318546
+    components:
+    - type: Transform
+      parent: 318544
+  - uid: 318549
+    components:
+    - type: Transform
+      parent: 318547
 - proto: N14CleansingPowder
   entities:
   - uid: 317790
@@ -697275,6 +697130,62 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 318538
+    components:
+    - type: Transform
+      parent: 318537
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 318539
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 318540
+          showEnts: False
+          occludes: True
+  - uid: 318541
+    components:
+    - type: Transform
+      parent: 318537
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 318542
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 318543
+          showEnts: False
+          occludes: True
+  - uid: 318544
+    components:
+    - type: Transform
+      parent: 318537
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 318545
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 318546
+          showEnts: False
+          occludes: True
+  - uid: 318547
+    components:
+    - type: Transform
+      parent: 318537
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 318548
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 318549
+          showEnts: False
+          occludes: True
 - proto: SpawnDungeonLootArmoryClutter
   entities:
   - uid: 317058
@@ -700761,16 +700672,26 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 227.25882,-57.09668
-  - uid: 317581
-    components:
-    - type: Transform
-      parent: 1
-      pos: 222.51501,-63.519966
   - uid: 317921
     components:
     - type: Transform
       parent: 1
       pos: 222.71814,-63.176216
+  - uid: 318377
+    components:
+    - type: Transform
+      parent: 1
+      pos: 220.4466,-55.3759
+  - uid: 318378
+    components:
+    - type: Transform
+      parent: 1
+      pos: 222.73976,-63.57292
+  - uid: 318468
+    components:
+    - type: Transform
+      parent: 1
+      pos: 222.33351,-63.588547
 - proto: BioSynthHeart
   entities:
   - uid: 262201
@@ -702268,11 +702189,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 321.5,-24.5
-  - uid: 316794
-    components:
-    - type: Transform
-      parent: 1
-      pos: 229.5,-56.5
   - uid: 317115
     components:
     - type: Transform
@@ -702293,6 +702209,35 @@ entities:
     - type: Transform
       parent: 1
       pos: 231.5,-52.5
+  - uid: 318469
+    components:
+    - type: Transform
+      parent: 1
+      pos: 229.5,-56.5
+    - type: Storage
+      storedItems:
+        318473:
+          position: 1,2
+          _rotation: South
+        318470:
+          position: 0,2
+          _rotation: South
+        318472:
+          position: 0,3
+          _rotation: South
+        318471:
+          position: 1,3
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318470
+          - 318472
+          - 318473
+          - 318471
+          showEnts: False
+          occludes: True
 - proto: BookWatched
   entities:
   - uid: 1687
@@ -702635,19 +702580,150 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
-  - uid: 317982
+  - uid: 318475
     components:
     - type: Transform
-      parent: 1
-      pos: 227.77454,-58.1375
-    - type: Physics
-      linearDamping: 0
-      angularDamping: 0
-  - uid: 318314
+      parent: 318474
+    - type: Storage
+      storedItems:
+        318478:
+          position: 0,0
+          _rotation: South
+        318477:
+          position: 1,0
+          _rotation: South
+        318476:
+          position: 2,0
+          _rotation: South
+        318490:
+          position: 3,0
+          _rotation: South
+        318489:
+          position: 4,0
+          _rotation: South
+        318488:
+          position: 5,0
+          _rotation: South
+        318484:
+          position: 6,0
+          _rotation: South
+        318483:
+          position: 7,0
+          _rotation: South
+        318482:
+          position: 8,0
+          _rotation: South
+        318481:
+          position: 9,0
+          _rotation: South
+        318480:
+          position: 0,2
+          _rotation: East
+        318479:
+          position: 2,2
+          _rotation: East
+        318487:
+          position: 4,2
+          _rotation: East
+        318486:
+          position: 6,2
+          _rotation: East
+        318485:
+          position: 8,2
+          _rotation: East
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318478
+          - 318477
+          - 318476
+          - 318490
+          - 318489
+          - 318488
+          - 318484
+          - 318483
+          - 318482
+          - 318481
+          - 318480
+          - 318479
+          - 318487
+          - 318486
+          - 318485
+          showEnts: False
+          occludes: True
+  - uid: 318491
     components:
     - type: Transform
-      parent: 1
-      pos: 227.24095,-58.087955
+      parent: 318474
+    - type: Storage
+      storedItems:
+        318494:
+          position: 0,0
+          _rotation: South
+        318493:
+          position: 1,0
+          _rotation: South
+        318492:
+          position: 2,0
+          _rotation: South
+        318506:
+          position: 3,0
+          _rotation: South
+        318505:
+          position: 4,0
+          _rotation: South
+        318504:
+          position: 5,0
+          _rotation: South
+        318500:
+          position: 6,0
+          _rotation: South
+        318499:
+          position: 7,0
+          _rotation: South
+        318498:
+          position: 8,0
+          _rotation: South
+        318497:
+          position: 9,0
+          _rotation: South
+        318496:
+          position: 0,2
+          _rotation: East
+        318495:
+          position: 2,2
+          _rotation: East
+        318503:
+          position: 4,2
+          _rotation: East
+        318502:
+          position: 6,2
+          _rotation: East
+        318501:
+          position: 8,2
+          _rotation: East
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318494
+          - 318493
+          - 318492
+          - 318506
+          - 318505
+          - 318504
+          - 318500
+          - 318499
+          - 318498
+          - 318497
+          - 318496
+          - 318495
+          - 318503
+          - 318502
+          - 318501
+          showEnts: False
+          occludes: True
 - proto: BoxCandleSmall
   entities:
   - uid: 1889
@@ -735463,6 +735539,12 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 10.396413,-150.53163
+  - uid: 318388
+    components:
+    - type: Transform
+      parent: 318387
+    - type: Stack
+      count: 5
 - proto: CableApcStack10
   entities:
   - uid: 6518
@@ -747495,6 +747577,30 @@ entities:
       parent: 1
       rot: 4.7124 rad
       pos: -489.547,38.801
+  - uid: 318476
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318477
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318478
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318492
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318493
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318494
+    components:
+    - type: Transform
+      parent: 318491
 - proto: CandleBlackInfinite
   entities:
   - uid: 8281
@@ -747745,17 +747851,11 @@ entities:
     - type: Transform
       parent: 1
       pos: -34.423893,209.87035
-  - uid: 318228
+  - uid: 318467
     components:
     - type: Transform
       parent: 1
-      rot: 0.3909093141555786 rad
-      pos: 208.04178,-66.25888
-    - type: EmitSoundOnCollide
-      nextSound: -5578.072892
-    - type: Physics
-      linearDamping: 0
-      angularDamping: 0
+      pos: 209.26808,-65.50838
 - proto: CandleBlueSmallInfinite
   entities:
   - uid: 8325
@@ -747790,6 +747890,30 @@ entities:
     - type: Transform
       parent: 1
       pos: -138.87679,-138.21587
+  - uid: 318479
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318480
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318481
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318495
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318496
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318497
+    components:
+    - type: Transform
+      parent: 318491
 - proto: CandleGreenInfinite
   entities:
   - uid: 8330
@@ -748030,17 +748154,11 @@ entities:
       parent: 1
       rot: 4.7124 rad
       pos: -486.514,-209.623
-  - uid: 316980
+  - uid: 318466
     components:
     - type: Transform
       parent: 1
-      pos: 208.34169,-66.36063
-    - type: EmitSoundOnCollide
-      nextSound: -5578.072892
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
+      pos: 209.48683,-65.78963
 - proto: CandleInfinite
   entities:
   - uid: 8355
@@ -748148,11 +748266,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 230.19623,-67.34299
-  - uid: 318138
-    components:
-    - type: Transform
-      parent: 1
-      pos: 227.81908,-56.16608
   - uid: 318191
     components:
     - type: Transform
@@ -748169,22 +748282,22 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
-  - uid: 318267
-    components:
-    - type: Transform
-      parent: 1
-      pos: 207.81044,-69.51688
-    - type: EmitSoundOnCollide
-      nextSound: -5578.072892
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
   - uid: 318353
     components:
     - type: Transform
       parent: 1
       pos: 219.4874,-52.51125
+  - uid: 318464
+    components:
+    - type: Transform
+      parent: 1
+      pos: 209.14308,-69.72327
+  - uid: 318465
+    components:
+    - type: Transform
+      parent: 1
+      rot: 0.033071015030145645 rad
+      pos: 227.76674,-56.271072
 - proto: CandlePurpleSmallInfinite
   entities:
   - uid: 8374
@@ -748341,6 +748454,30 @@ entities:
       parent: 1
       rot: 4.7124 rad
       pos: -493.486,40.702
+  - uid: 318482
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318483
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318484
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318498
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318499
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318500
+    components:
+    - type: Transform
+      parent: 318491
 - proto: CandleRedInfinite
   entities:
   - uid: 8379
@@ -748805,17 +748942,6 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
-  - uid: 317047
-    components:
-    - type: Transform
-      parent: 1
-      pos: 208.02919,-69.31375
-    - type: EmitSoundOnCollide
-      nextSound: -5578.072892
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
   - uid: 317117
     components:
     - type: Transform
@@ -748893,6 +749019,11 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 318463
+    components:
+    - type: Transform
+      parent: 1
+      pos: 209.43996,-69.28577
 - proto: CandleSmall
   entities:
   - uid: 8390
@@ -749470,6 +749601,22 @@ entities:
     - type: Physics
       linearDamping: 0
       angularDamping: 0
+  - uid: 318389
+    components:
+    - type: Transform
+      parent: 318387
+  - uid: 318390
+    components:
+    - type: Transform
+      parent: 318387
+  - uid: 318391
+    components:
+    - type: Transform
+      parent: 318387
+  - uid: 318392
+    components:
+    - type: Transform
+      parent: 318387
 - proto: CardDeckBlack
   entities:
   - uid: 8525
@@ -754076,6 +754223,16 @@ entities:
       parent: 1
       rot: 7.854 rad
       pos: -491.5,34.5
+  - uid: 318379
+    components:
+    - type: Transform
+      parent: 1
+      pos: 218.5,-65.5
+  - uid: 318380
+    components:
+    - type: Transform
+      parent: 1
+      pos: 224.5,-65.5
 - proto: ChurchOrganInstrument
   entities:
   - uid: 9373
@@ -754114,6 +754271,13 @@ entities:
       parent: 1
       rot: 6.2832 rad
       pos: -490.5,32.5
+  - uid: 318381
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 224.5,-53.5
+      anchored: True
 - proto: Cigar
   entities:
   - uid: 9376
@@ -759708,16 +759872,53 @@ entities:
     - type: Transform
       parent: 1
       pos: -322.5,12.5
-  - uid: 317034
+  - uid: 318474
     components:
     - type: Transform
       parent: 1
       pos: 231.5,-56.5
-  - uid: 317044
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 318508
+          - 318511
+          - 318491
+          - 318509
+          - 318475
+          - 318515
+          - 318514
+          - 318510
+          - 318507
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
+  - uid: 318516
     components:
     - type: Transform
       parent: 1
       pos: 254.5,-55.5
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 318523
+          - 318521
+          - 318524
+          - 318517
+          - 318522
+          - 318520
+          - 318518
+          - 318519
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
 - proto: ClosetDouble
   entities:
   - uid: 1884
@@ -759948,16 +760149,48 @@ entities:
     - type: Transform
       parent: 1
       pos: -503.5,-1.5
-  - uid: 318232
+  - uid: 318525
     components:
     - type: Transform
       parent: 1
       pos: 244.5,-82.5
-  - uid: 318320
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 318535
+          - 318528
+          - 318534
+          - 318526
+          - 318536
+          - 318531
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
+  - uid: 318537
     components:
     - type: Transform
       parent: 1
       pos: 245.5,-82.5
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 318544
+          - 318547
+          - 318541
+          - 318538
+          - 318550
+          - 318551
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
 - proto: ClosetL3Virology
   entities:
   - uid: 255986
@@ -764258,12 +764491,10 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
-  - uid: 318174
+  - uid: 318507
     components:
     - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 227.41507,-56.28418
+      parent: 318474
 - proto: ClothingNeckCrucifixColor
   entities:
   - uid: 11105
@@ -765171,6 +765402,10 @@ entities:
       containers:
         solution@food: !type:ContainerSlot
           ent: 318032
+  - uid: 318508
+    components:
+    - type: Transform
+      parent: 318474
 - proto: ClothingNeckScarfStripedBlack
   entities:
   - uid: 11169
@@ -765217,6 +765452,10 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 318509
+    components:
+    - type: Transform
+      parent: 318474
 - proto: ClothingNeckTieBlack
   entities:
   - uid: 2084
@@ -766560,6 +766799,10 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 318517
+    components:
+    - type: Transform
+      parent: 318516
 - proto: ClothingUniformJumpskirtDressVictorianBlack
   entities:
   - uid: 89
@@ -769837,31 +770080,76 @@ entities:
     - type: Transform
       parent: 1
       pos: -155.5,101.5
-  - uid: 316805
+  - uid: 318552
     components:
     - type: Transform
       parent: 1
       pos: 229.5,-83.5
-  - uid: 316861
+      anchored: True
+    - type: Storage
+      storedItems:
+        318553:
+          position: 0,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318553
+          showEnts: False
+          occludes: True
+  - uid: 318554
     components:
     - type: Transform
       parent: 1
       pos: 231.5,-82.5
-  - uid: 317478
+      anchored: True
+    - type: Storage
+      storedItems:
+        318555:
+          position: 1,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318555
+          showEnts: False
+          occludes: True
+  - uid: 318556
     components:
     - type: Transform
       parent: 1
       pos: 234.5,-79.5
-  - uid: 317987
+      anchored: True
+    - type: Storage
+      storedItems:
+        318558:
+          position: 1,0
+          _rotation: South
+        318557:
+          position: 3,1
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318558
+          - 318557
+          showEnts: False
+          occludes: True
+  - uid: 318559
     components:
     - type: Transform
       parent: 1
       pos: 228.5,-79.5
-  - uid: 318263
+      anchored: True
+  - uid: 318560
     components:
     - type: Transform
       parent: 1
       pos: 233.5,-83.5
+      anchored: True
 - proto: CrateFootlocker
   entities:
   - uid: 11752
@@ -775822,6 +776110,14 @@ entities:
       parent: 1
       rot: 3.1416 rad
       pos: -481.997,142.394
+  - uid: 318645
+    components:
+    - type: Transform
+      parent: 318644
+  - uid: 318646
+    components:
+    - type: Transform
+      parent: 318644
 - proto: DrinkGinBottleFull
   entities:
   - uid: 12301
@@ -776534,6 +776830,10 @@ entities:
     - type: Transform
       parent: 1
       pos: -39.47237,-269.2799
+  - uid: 318641
+    components:
+    - type: Transform
+      parent: 318640
 - proto: DrinkMug
   entities:
   - uid: 12501
@@ -778219,6 +778519,10 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 318393
+    components:
+    - type: Transform
+      parent: 318387
 - proto: ElectricGuitarInstrument
   entities:
   - uid: 12764
@@ -778720,6 +779024,28 @@ entities:
       pos: -39.5,-260.5
     - type: FaxMachine
       name: NCR Rangers
+- proto: FT14MaterialReclaimer
+  entities:
+  - uid: 330000
+    components:
+    - type: Transform
+      parent: 1
+      pos: -43.5,197.5
+  - uid: 330001
+    components:
+    - type: Transform
+      parent: 1
+      pos: -122.5,-188.5
+  - uid: 330002
+    components:
+    - type: Transform
+      parent: 1
+      pos: -93.5,-68.5
+  - uid: 330003
+    components:
+    - type: Transform
+      parent: 1
+      pos: -39.5,-259.5
 - proto: FenceMetalBroken
   entities:
   - uid: 12802
@@ -784694,6 +785020,30 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 253.5,-62.5
+  - uid: 318382
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 208.5,-69.5
+  - uid: 318383
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 207.5,-65.5
+  - uid: 318384
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 208.5,-65.5
+  - uid: 318385
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 207.5,-69.5
 - proto: FenceWoodHighTJunction
   entities:
   - uid: 9931
@@ -797174,6 +797524,10 @@ entities:
     - type: Transform
       parent: 1
       pos: 171.46547,241.48383
+  - uid: 318456
+    components:
+    - type: Transform
+      parent: 318455
 - proto: FoodSoupChiliHot
   entities:
   - uid: 15673
@@ -803527,6 +803881,36 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 318532
+    components:
+    - type: Transform
+      parent: 318531
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
+  - uid: 318608
+    components:
+    - type: Transform
+      parent: 318607
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
+  - uid: 318620
+    components:
+    - type: Transform
+      parent: 318619
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
+  - uid: 318627
+    components:
+    - type: Transform
+      parent: 318626
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
+  - uid: 318632
+    components:
+    - type: Transform
+      parent: 318631
+    - type: BallisticAmmoProvider
+      unspawnedCount: 25
 - proto: Magazine556Rifle
   entities:
   - uid: 9439
@@ -804467,6 +804851,18 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 318604
+    components:
+    - type: Transform
+      parent: 318603
+    - type: BallisticAmmoProvider
+      unspawnedCount: 32
+  - uid: 318621
+    components:
+    - type: Transform
+      parent: 318619
+    - type: BallisticAmmoProvider
+      unspawnedCount: 32
 - proto: MagazineBox45
   entities:
   - uid: 16366
@@ -1475100,6 +1475496,14 @@ entities:
     - type: Transform
       parent: 1
       pos: -18.734518,-263.35886
+  - uid: 318628
+    components:
+    - type: Transform
+      parent: 318626
+  - uid: 318637
+    components:
+    - type: Transform
+      parent: 318636
 - proto: ModularReceiver
   entities:
   - uid: 78450
@@ -1475397,6 +1475801,12 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 318553
+    components:
+    - type: Transform
+      parent: 318552
+    - type: BallisticAmmoProvider
+      unspawnedCount: 80
 - proto: N14AmmoBox12gauge
   entities:
   - uid: 10352
@@ -1475432,6 +1475842,18 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 318438
+    components:
+    - type: Transform
+      parent: 318437
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+  - uid: 318629
+    components:
+    - type: Transform
+      parent: 318626
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
 - proto: N14AmmoBox45-70
   entities:
   - uid: 10354
@@ -1493699,21 +1494121,23 @@ entities:
       parent: 1
       rot: 1.5708 rad
       pos: -507.581,136.551
-  - uid: 317085
-    components:
-    - type: Transform
-      parent: 1
-      pos: 233.5,-56.5
-  - uid: 317842
-    components:
-    - type: Transform
-      parent: 1
-      pos: 256.5,-55.5
   - uid: 317878
     components:
     - type: Transform
       parent: 1
       pos: 253.5,-55.5
+  - uid: 318561
+    components:
+    - type: Transform
+      parent: 1
+      pos: 233.5,-56.5
+      anchored: True
+  - uid: 318562
+    components:
+    - type: Transform
+      parent: 1
+      pos: 256.5,-55.5
+      anchored: True
 - proto: N14BedWoodBunk
   entities:
   - uid: 81158
@@ -1493859,18 +1494283,19 @@ entities:
       parent: 1
       rot: 1.5708 rad
       pos: -322.5,-22.5
-  - uid: 317428
-    components:
-    - type: Transform
-      parent: 1
-      rot: 3.141592653589793 rad
-      pos: 253.5,-55.5
   - uid: 317856
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
       pos: 256.5,-55.5
+  - uid: 318563
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 253.5,-55.5
+      anchored: True
 - proto: N14Binoculars
   entities:
   - uid: 81184
@@ -1493945,6 +1494370,10 @@ entities:
         actions: !type:Container
           ents:
           - 161700
+  - uid: 318622
+    components:
+    - type: Transform
+      parent: 318619
 - proto: N14BioMedGel
   entities:
   - uid: 81185
@@ -1497250,6 +1497679,10 @@ entities:
     - type: Transform
       parent: 1
       pos: -54.75506,-140.61711
+  - uid: 318529
+    components:
+    - type: Transform
+      parent: 318528
 - proto: N14CartridgePistol127
   entities:
   - uid: 81626
@@ -1498752,12 +1499185,6 @@ entities:
       parent: 1
       rot: 1.5708 rad
       pos: -438.2891,59.444
-  - uid: 316943
-    components:
-    - type: Transform
-      parent: 1
-      rot: 3.141592653589793 rad
-      pos: 230.01022,-58.496876
   - uid: 317003
     components:
     - type: Transform
@@ -1498770,18 +1499197,26 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 232.24362,-54.523335
-  - uid: 318055
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 256.59833,-57.047916
   - uid: 318330
     components:
     - type: Transform
       parent: 1
       rot: 3.141592653589793 rad
       pos: 231.26721,-54.505527
+  - uid: 318461
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 256.5,-57.5
+      anchored: True
+  - uid: 318462
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 230.5,-58.5
+      anchored: True
 - proto: N14ChairBarRetro
   entities:
   - uid: 81842
@@ -1513847,14 +1514282,26 @@ entities:
     - type: Transform
       parent: 1
       pos: -416.5,-9.5
-  - uid: 317324
+  - uid: 318455
     components:
     - type: Transform
       parent: 1
-      pos: 247.636,-55.447876
-      anchored: False
-    - type: Physics
-      bodyType: Dynamic
+      pos: 247.5,-55.5
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 318459
+          - 318460
+          - 318457
+          - 318458
+          - 318456
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
 - proto: N14ClosetGeneric
   entities:
   - uid: 83533
@@ -1515696,11 +1516143,11 @@ entities:
       parent: 1
       rot: 3.1416 rad
       pos: -478.261,-195.895
-  - uid: 318135
+  - uid: 318386
     components:
     - type: Transform
       parent: 1
-      pos: 240.50237,-82.305
+      pos: 236.60991,-81.345825
 - proto: N14ClothingBootsBlack
   entities:
   - uid: 10692
@@ -1523044,6 +1523491,14 @@ entities:
       parent: 1
       rot: 1.5708 rad
       pos: -473.667,-122.399
+  - uid: 318518
+    components:
+    - type: Transform
+      parent: 318516
+  - uid: 318519
+    components:
+    - type: Transform
+      parent: 318516
 - proto: N14ClothingUniformJumpsuitCowboyGrey
   entities:
   - uid: 10840
@@ -1527834,6 +1528289,28 @@ entities:
     - type: Transform
       parent: 1
       pos: -386.5,-55.5
+  - uid: 318387
+    components:
+    - type: Transform
+      parent: 1
+      pos: 248.5,-54.5
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 318393
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 318389
+          - 318390
+          - 318391
+          - 318392
+          - 318394
+          - 318388
+          showEnts: False
+          occludes: True
 - proto: N14CopperOre1
   entities:
   - uid: 84567
@@ -1528488,7 +1528965,7 @@ entities:
     - type: Transform
       parent: 1
       pos: -388.5,-6.5
-  - uid: 317174
+  - uid: 318564
     components:
     - type: Transform
       parent: 1
@@ -1528497,28 +1528974,30 @@ entities:
       containers:
         entity_storage: !type:Container
           ents:
-          - 317194
-          - 317187
-          - 317177
-          - 317176
-          - 317175
-          - 317178
-          - 317179
-          - 317180
-          - 317185
-          - 317186
-          - 317189
-          - 317190
-          - 317183
-          - 317184
-          - 317191
-          - 317192
-          - 317188
-          - 317181
-          - 317195
-          - 317196
-          - 317193
-          - 317182
+          - 318587
+          - 318570
+          - 318579
+          - 318585
+          - 318567
+          - 318568
+          - 318569
+          - 318571
+          - 318572
+          - 318577
+          - 318578
+          - 318582
+          - 318581
+          - 318575
+          - 318576
+          - 318584
+          - 318583
+          - 318580
+          - 318574
+          - 318588
+          - 318586
+          - 318573
+          - 318565
+          - 318566
           showEnts: False
           occludes: True
         paper_label: !type:ContainerSlot
@@ -1536931,25 +1537410,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -152.60484,99.88117
-  - uid: 316923
-    components:
-    - type: Transform
-      parent: 1
-      pos: 212.5,-69.5
-    - type: Physics
-      linearDamping: 0
-      angularDamping: 0
-    - type: ContainerContainer
-      containers:
-        entity_storage: !type:Container
-          ents:
-          - 316924
-          showEnts: False
-          occludes: True
-        paper_label: !type:ContainerSlot
-          ent: null
-          showEnts: False
-          occludes: True
   - uid: 317293
     components:
     - type: Transform
@@ -1536995,37 +1537455,6 @@ entities:
           ent: null
           showEnts: False
           occludes: True
-  - uid: 317676
-    components:
-    - type: Transform
-      parent: 1
-      pos: 231.5,-58.5
-    - type: Physics
-      linearDamping: 0
-      angularDamping: 0
-    - type: ContainerContainer
-      containers:
-        entity_storage: !type:Container
-          ents:
-          - 317680
-          - 317677
-          - 317678
-          - 317681
-          - 317682
-          - 317679
-          - 317683
-          showEnts: False
-          occludes: True
-        paper_label: !type:ContainerSlot
-          ent: null
-          showEnts: False
-          occludes: True
-    - type: Forensics
-      residues: []
-      fingerprints:
-      - 6B363063562A0FA89BADBE861C21D42E
-      fibers: []
-      dNAs: []
   - uid: 317763
     components:
     - type: Transform
@@ -1537080,6 +1537509,48 @@ entities:
           - 318011
           - 318017
           - 318014
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
+  - uid: 318589
+    components:
+    - type: Transform
+      parent: 1
+      pos: 212.5,-69.5
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 318590
+          showEnts: False
+          occludes: True
+        paper_label: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
+  - uid: 318591
+    components:
+    - type: Transform
+      parent: 1
+      pos: 231.5,-58.5
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 318598
+          - 318602
+          - 318601
+          - 318600
+          - 318599
+          - 318595
+          - 318594
+          - 318597
+          - 318593
+          - 318592
+          - 318596
           showEnts: False
           occludes: True
         paper_label: !type:ContainerSlot
@@ -1813907,6 +1814378,14 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 318565
+    components:
+    - type: Transform
+      parent: 318564
+  - uid: 318566
+    components:
+    - type: Transform
+      parent: 318564
 - proto: N14FloraWildBananaYuccaClippingSeed
   entities:
   - uid: 16020
@@ -1814158,42 +1814637,22 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: -111.43184,-20.616974
-  - uid: 317175
+  - uid: 318567
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317176
+      parent: 318564
+  - uid: 318568
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317177
+      parent: 318564
+  - uid: 318569
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317178
+      parent: 318564
+  - uid: 318570
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FloraWildBuffaloGourdClippingSeed
   entities:
   - uid: 84673
@@ -1814214,24 +1814673,14 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
-  - uid: 317179
+  - uid: 318571
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317180
+      parent: 318564
+  - uid: 318572
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FloraWildCabbageClippingSeed
   entities:
   - uid: 84675
@@ -1814270,24 +1814719,14 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
-  - uid: 317181
+  - uid: 318573
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317182
+      parent: 318564
+  - uid: 318574
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FloraWildCarrotClippingSeed
   entities:
   - uid: 16026
@@ -1814363,24 +1814802,14 @@ entities:
     - type: Transform
       parent: 1
       pos: 265.45294,38.421364
-  - uid: 317183
+  - uid: 318575
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317184
+      parent: 318564
+  - uid: 318576
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FloraWildCoyoteTobaccoClippingSeed
   entities:
   - uid: 16029
@@ -1814481,24 +1814910,14 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: -15.103523,-252.41116
-  - uid: 317185
+  - uid: 318577
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317186
+      parent: 318564
+  - uid: 318578
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FloraWildGlowpepperClippingSeed
   entities:
   - uid: 84681
@@ -1814546,24 +1814965,14 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
-  - uid: 317187
+  - uid: 318579
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317188
+      parent: 318564
+  - uid: 318580
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FloraWildMaizeClippingSeed
   entities:
   - uid: 16032
@@ -1814620,24 +1815029,14 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
-  - uid: 317189
+  - uid: 318581
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317190
+      parent: 318564
+  - uid: 318582
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FloraWildMutfruitClippingSeed
   entities:
   - uid: 85481
@@ -1814724,24 +1815123,14 @@ entities:
     - type: Transform
       parent: 1
       pos: 266.05994,38.630672
-  - uid: 317191
+  - uid: 318583
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317192
+      parent: 318564
+  - uid: 318584
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FloraWildRazorgrainClippingSeed
   entities:
   - uid: 84687
@@ -1814820,24 +1815209,14 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
-  - uid: 317193
+  - uid: 318585
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317194
+      parent: 318564
+  - uid: 318586
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FloraWildXanderRootClippingSeed
   entities:
   - uid: 16051
@@ -1814961,24 +1815340,14 @@ entities:
     - type: Transform
       parent: 1
       pos: 290.3731,92.75782
-  - uid: 317195
+  - uid: 318587
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
-  - uid: 317196
+      parent: 318564
+  - uid: 318588
     components:
     - type: Transform
-      parent: 317174
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: InsideEntityStorage
+      parent: 318564
 - proto: N14FoodBadRecipe
   entities:
   - uid: 83513
@@ -1825594,6 +1825963,18 @@ entities:
         solution@food: !type:ContainerSlot
           ent: 317785
     - type: InsideEntityStorage
+  - uid: 318605
+    components:
+    - type: Transform
+      parent: 318603
+  - uid: 318609
+    components:
+    - type: Transform
+      parent: 318607
+  - uid: 318623
+    components:
+    - type: Transform
+      parent: 318619
 - proto: N14HemostatRusted
   entities:
   - uid: 261918
@@ -1831132,6 +1831513,22 @@ entities:
     - type: Transform
       parent: 1
       pos: -39.179256,-269.44278
+  - uid: 318642
+    components:
+    - type: Transform
+      parent: 318640
+  - uid: 318643
+    components:
+    - type: Transform
+      parent: 318640
+  - uid: 318647
+    components:
+    - type: Transform
+      parent: 318644
+  - uid: 318648
+    components:
+    - type: Transform
+      parent: 318644
 - proto: N14JunkClock
   entities:
   - uid: 131065
@@ -1836401,17 +1836798,11 @@ entities:
     - type: Transform
       parent: 1
       pos: 550.2777,-128.42082
-  - uid: 317219
+  - uid: 318454
     components:
     - type: Transform
       parent: 1
-      pos: 239.03235,-82.44917
-    - type: EmitSoundOnCollide
-      nextSound: -5578.072892
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
+      pos: 239.40105,-82.34882
 - proto: N14JunkGunpartsBarrel
   entities:
   - uid: 11007
@@ -1836650,6 +1837041,11 @@ entities:
     - type: Transform
       parent: 1
       pos: 16.960176,2.0443654
+  - uid: 318395
+    components:
+    - type: Transform
+      parent: 1
+      pos: 238.63542,-82.61445
 - proto: N14JunkGunpartsReceiver
   entities:
   - uid: 11009
@@ -1836687,6 +1837083,11 @@ entities:
     - type: Transform
       parent: 1
       pos: 24.940828,5.489318
+  - uid: 318396
+    components:
+    - type: Transform
+      parent: 1
+      pos: 239.52121,-79.34056
 - proto: N14JunkGunpartsRecoilComp
   entities:
   - uid: 11903
@@ -1865814,6 +1866215,80 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 318397
+    components:
+    - type: Transform
+      parent: 1
+      pos: 212.47693,-68.36532
+    - type: BallisticAmmoProvider
+      unspawnedCount: 6
+  - uid: 318398
+    components:
+    - type: Transform
+      parent: 1
+      pos: 212.8049,-68.286514
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318439
+    components:
+    - type: Transform
+      parent: 318437
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318512
+    components:
+    - type: Transform
+      parent: 318511
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318539
+    components:
+    - type: Transform
+      parent: 318538
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318542
+    components:
+    - type: Transform
+      parent: 318541
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318545
+    components:
+    - type: Transform
+      parent: 318544
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318548
+    components:
+    - type: Transform
+      parent: 318547
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318610
+    components:
+    - type: Transform
+      parent: 318607
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318611
+    components:
+    - type: Transform
+      parent: 318607
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318615
+    components:
+    - type: Transform
+      parent: 318614
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318633
+    components:
+    - type: Transform
+      parent: 318631
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
 - proto: N14MagazinePistol9mm
   entities:
   - uid: 2198
@@ -1866340,6 +1866815,24 @@ entities:
       pos: -77.38699,-146.37611
     - type: BallisticAmmoProvider
       unspawnedCount: 8
+  - uid: 318450
+    components:
+    - type: Transform
+      parent: 318449
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318527
+    components:
+    - type: Transform
+      parent: 318526
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+  - uid: 318606
+    components:
+    - type: Transform
+      parent: 318603
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
 - proto: N14MagazineShotgun20
   entities:
   - uid: 2311
@@ -1866510,6 +1867003,30 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: -64.69869,-146.64174
+    - type: BallisticAmmoProvider
+      unspawnedCount: 35
+  - uid: 318530
+    components:
+    - type: Transform
+      parent: 318528
+    - type: BallisticAmmoProvider
+      unspawnedCount: 35
+  - uid: 318555
+    components:
+    - type: Transform
+      parent: 318554
+    - type: BallisticAmmoProvider
+      unspawnedCount: 35
+  - uid: 318557
+    components:
+    - type: Transform
+      parent: 318556
+    - type: BallisticAmmoProvider
+      unspawnedCount: 35
+  - uid: 318558
+    components:
+    - type: Transform
+      parent: 318556
     - type: BallisticAmmoProvider
       unspawnedCount: 35
 - proto: N14MagazineSMG12mm
@@ -1868622,6 +1869139,20 @@ entities:
     - type: Transform
       parent: 1
       pos: -69.1934,150.6668
+  - uid: 318399
+    components:
+    - type: Transform
+      parent: 1
+      pos: 238.65596,-79.43441
+    - type: Paper
+      content: >-
+        Blueprints are in the shelf to your left, materials are in the far right corner of the room, in a wooden box.
+
+
+        Medicine's placed within the farmhouse up north, and the Blessings are placed within the Priest's quarters.
+
+
+        Make good use of these things, my kin, so we may carry the light of God and spread it throughout these dark wastes.
 - proto: N14Paper10
   entities:
   - uid: 98634
@@ -1894524,72 +1895055,320 @@ entities:
       parent: 1
       rot: 6.2832 rad
       pos: -489.5,-20.5
-  - uid: 316797
+  - uid: 318437
     components:
     - type: Transform
       parent: 1
-      pos: 232.36235,-77.12113
-      anchored: False
-    - type: Physics
-      bodyType: Dynamic
-  - uid: 317411
+      pos: 229.5,-77.5
+    - type: Storage
+      storedItems:
+        318439:
+          position: 2,1
+          _rotation: South
+        318438:
+          position: 7,0
+          _rotation: South
+        318440:
+          position: 4,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318439
+          - 318438
+          - 318440
+          showEnts: False
+          occludes: True
+  - uid: 318441
     components:
     - type: Transform
       parent: 1
-      pos: 236.79608,-79.0776
+      pos: 236.79608,-79.21498
       anchored: False
-    - type: Physics
-      bodyType: Dynamic
-  - uid: 317485
+    - type: Storage
+      storedItems:
+        318443:
+          position: 0,0
+          _rotation: South
+        318442:
+          position: 2,0
+          _rotation: South
+        318444:
+          position: 4,0
+          _rotation: South
+        318445:
+          position: 6,0
+          _rotation: South
+        318446:
+          position: 8,0
+          _rotation: South
+        318448:
+          position: 0,1
+          _rotation: South
+        318447:
+          position: 2,1
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318443
+          - 318442
+          - 318444
+          - 318445
+          - 318446
+          - 318448
+          - 318447
+          showEnts: False
+          occludes: True
+  - uid: 318449
     components:
     - type: Transform
       parent: 1
-      pos: 229.54985,-77.05863
-      anchored: False
-    - type: Physics
-      bodyType: Dynamic
-  - uid: 317518
+      pos: 232.5,-77.5
+    - type: Storage
+      storedItems:
+        318452:
+          position: 3,1
+          _rotation: South
+        318450:
+          position: 7,2
+          _rotation: South
+        318453:
+          position: 1,2
+          _rotation: South
+        318451:
+          position: 5,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318452
+          - 318450
+          - 318453
+          - 318451
+          showEnts: False
+          occludes: True
+  - uid: 318603
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 231.5,-81.5
-  - uid: 317810
+    - type: Storage
+      storedItems:
+        318606:
+          position: 1,1
+          _rotation: South
+        318604:
+          position: 4,1
+          _rotation: South
+        318605:
+          position: 6,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318604
+          - 318606
+          - 318605
+          showEnts: False
+          occludes: True
+  - uid: 318607
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 234.5,-77.5
-  - uid: 317832
+    - type: Storage
+      storedItems:
+        318611:
+          position: 0,0
+          _rotation: South
+        318610:
+          position: 8,0
+          _rotation: South
+        318608:
+          position: 5,2
+          _rotation: South
+        318612:
+          position: 6,1
+          _rotation: South
+        318609:
+          position: 2,2
+          _rotation: South
+        318613:
+          position: 8,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318611
+          - 318608
+          - 318610
+          - 318612
+          - 318609
+          - 318613
+          showEnts: False
+          occludes: True
+  - uid: 318614
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 229.5,-81.5
-  - uid: 317868
+    - type: Storage
+      storedItems:
+        318617:
+          position: 2,2
+          _rotation: South
+        318615:
+          position: 4,0
+          _rotation: South
+        318616:
+          position: 9,2
+          _rotation: South
+        318618:
+          position: 5,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318617
+          - 318615
+          - 318616
+          - 318618
+          showEnts: False
+          occludes: True
+  - uid: 318619
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 228.5,-77.5
-  - uid: 318037
+    - type: Storage
+      storedItems:
+        318620:
+          position: 1,0
+          _rotation: South
+        318625:
+          position: 9,2
+          _rotation: South
+        318621:
+          position: 4,1
+          _rotation: South
+        318622:
+          position: 7,0
+          _rotation: South
+        318623:
+          position: 0,1
+          _rotation: South
+        318624:
+          position: 5,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318620
+          - 318621
+          - 318622
+          - 318623
+          - 318624
+          - 318625
+          showEnts: False
+          occludes: True
+  - uid: 318626
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 233.5,-81.5
-  - uid: 318206
+    - type: Storage
+      storedItems:
+        318629:
+          position: 0,0
+          _rotation: South
+        318627:
+          position: 6,2
+          _rotation: South
+        318628:
+          position: 3,1
+          _rotation: South
+        318630:
+          position: 7,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318629
+          - 318627
+          - 318630
+          - 318628
+          showEnts: False
+          occludes: True
+  - uid: 318631
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 231.5,-79.5
-  - uid: 318289
+    - type: Storage
+      storedItems:
+        318635:
+          position: 0,0
+          _rotation: South
+        318634:
+          position: 5,2
+          _rotation: South
+        318633:
+          position: 2,2
+          _rotation: South
+        318632:
+          position: 8,0
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318632
+          - 318633
+          - 318634
+          - 318635
+          showEnts: False
+          occludes: True
+  - uid: 318636
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 231.5,-80.5
+    - type: Storage
+      storedItems:
+        318639:
+          position: 3,1
+          _rotation: South
+        318638:
+          position: 6,0
+          _rotation: South
+        318637:
+          position: 2,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318639
+          - 318638
+          - 318637
+          showEnts: False
+          occludes: True
 - proto: N14ShelfWood1
   entities:
   - uid: 249
@@ -1895446,26 +1896225,11 @@ entities:
     - type: Transform
       parent: 1
       pos: -386.5,-67.5
-  - uid: 317416
-    components:
-    - type: Transform
-      parent: 1
-      pos: 249.5,-54.5
-  - uid: 317417
-    components:
-    - type: Transform
-      parent: 1
-      pos: 249.5,-54.5
   - uid: 317652
     components:
     - type: Transform
       parent: 1
       pos: 218.5,-54.5
-  - uid: 318028
-    components:
-    - type: Transform
-      parent: 1
-      pos: 250.5,-54.5
   - uid: 318141
     components:
     - type: Transform
@@ -1895476,11 +1896240,60 @@ entities:
     - type: Transform
       parent: 1
       pos: 218.5,-53.5
-  - uid: 318349
+  - uid: 318640
     components:
     - type: Transform
       parent: 1
-      pos: 248.5,-54.5
+      pos: 249.5,-54.5
+    - type: Storage
+      storedItems:
+        318642:
+          position: 4,0
+          _rotation: South
+        318641:
+          position: 6,1
+          _rotation: South
+        318643:
+          position: 2,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318641
+          - 318643
+          - 318642
+          showEnts: False
+          occludes: True
+  - uid: 318644
+    components:
+    - type: Transform
+      parent: 1
+      pos: 250.5,-54.5
+    - type: Storage
+      storedItems:
+        318647:
+          position: 6,0
+          _rotation: South
+        318645:
+          position: 2,2
+          _rotation: South
+        318648:
+          position: 4,2
+          _rotation: North
+        318646:
+          position: 8,2
+          _rotation: South
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 318647
+          - 318645
+          - 318648
+          - 318646
+          showEnts: False
+          occludes: True
 - proto: N14ShelfWoodAlt
   entities:
   - uid: 238
@@ -1950552,14 +1951365,6 @@ entities:
       pos: 250.5,-54.5
     - type: Fixtures
       fixtures: {}
-  - uid: 317330
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 224.5,-52.5
-    - type: Fixtures
-      fixtures: {}
   - uid: 317378
     components:
     - type: Transform
@@ -1950733,22 +1951538,6 @@ entities:
       pos: 218.5,-55.5
     - type: Fixtures
       fixtures: {}
-  - uid: 318170
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 218.5,-52.5
-    - type: Fixtures
-      fixtures: {}
-  - uid: 318178
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 248.5,-54.5
-    - type: Fixtures
-      fixtures: {}
   - uid: 318264
     components:
     - type: Transform
@@ -1950788,6 +1951577,30 @@ entities:
       pos: 233.5,-57.5
     - type: Fixtures
       fixtures: {}
+  - uid: 318400
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 224.5,-53.5
+  - uid: 318401
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 218.5,-53.5
+  - uid: 318435
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 219.5,-52.5
+  - uid: 318436
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 223.5,-52.5
 - proto: N14TrainingSword
   entities:
   - uid: 73239
@@ -2262124,6 +2262937,142 @@ entities:
     - type: Transform
       parent: 1
       pos: 257.5,-54.5
+  - uid: 318402
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 224.5,-52.5
+  - uid: 318403
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 218.5,-52.5
+  - uid: 318404
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 234.5,-52.5
+  - uid: 318405
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 225.5,-55.5
+  - uid: 318406
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 218.5,-63.5
+  - uid: 318407
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 225.5,-59.5
+  - uid: 318408
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 224.5,-63.5
+  - uid: 318409
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 217.5,-55.5
+  - uid: 318410
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 234.5,-55.5
+  - uid: 318411
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 233.5,-58.5
+  - uid: 318412
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 252.5,-62.5
+  - uid: 318413
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 252.5,-56.5
+  - uid: 318414
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 257.5,-58.5
+  - uid: 318415
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 252.5,-58.5
+  - uid: 318416
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 239.5,-53.5
+  - uid: 318417
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 246.5,-84.5
+  - uid: 318418
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 227.5,-84.5
+  - uid: 318419
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 235.5,-84.5
+  - uid: 318420
+    components:
+    - type: Transform
+      parent: 1
+      pos: 245.5,-79.5
+  - uid: 318421
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 251.5,-54.5
+  - uid: 318422
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 242.5,-54.5
+  - uid: 318423
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 247.5,-54.5
+  - uid: 318424
+    components:
+    - type: Transform
+      parent: 1
+      pos: 225.5,-51.5
 - proto: N14WallWoodSlanted
   entities:
   - uid: 17649
@@ -2269807,12 +2270756,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 206.5,-63.5
-  - uid: 316836
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 252.5,-58.5
   - uid: 316839
     components:
     - type: Transform
@@ -2269945,12 +2270888,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 242.5,-53.5
-  - uid: 316983
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 224.5,-63.5
   - uid: 317006
     components:
     - type: Transform
@@ -2270125,12 +2271062,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 236.5,-78.5
-  - uid: 317204
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 247.5,-54.5
   - uid: 317208
     components:
     - type: Transform
@@ -2270173,12 +2271104,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 230.5,-59.5
-  - uid: 317278
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 234.5,-52.5
   - uid: 317284
     components:
     - type: Transform
@@ -2270197,12 +2271122,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 248.5,-62.5
-  - uid: 317341
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 225.5,-51.5
   - uid: 317342
     components:
     - type: Transform
@@ -2270257,12 +2271176,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 252.5,-60.5
-  - uid: 317373
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 252.5,-62.5
   - uid: 317374
     components:
     - type: Transform
@@ -2270323,12 +2271236,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 222.5,-51.5
-  - uid: 317449
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 225.5,-55.5
   - uid: 317451
     components:
     - type: Transform
@@ -2270383,12 +2271290,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 232.5,-51.5
-  - uid: 317512
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 242.5,-54.5
   - uid: 317516
     components:
     - type: Transform
@@ -2270425,12 +2271326,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 254.5,-54.5
-  - uid: 317566
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 257.5,-58.5
   - uid: 317574
     components:
     - type: Transform
@@ -2270569,12 +2271464,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 224.5,-51.5
-  - uid: 317669
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 225.5,-59.5
   - uid: 317671
     components:
     - type: Transform
@@ -2270617,12 +2271506,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 257.5,-76.5
-  - uid: 317707
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 217.5,-55.5
   - uid: 317710
     components:
     - type: Transform
@@ -2270743,18 +2271626,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 246.5,-58.5
-  - uid: 317877
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 227.5,-84.5
-  - uid: 317884
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 251.5,-54.5
   - uid: 317886
     components:
     - type: Transform
@@ -2270815,12 +2271686,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 230.5,-55.5
-  - uid: 317937
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 239.5,-53.5
   - uid: 317938
     components:
     - type: Transform
@@ -2270886,18 +2271751,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 206.5,-57.5
-  - uid: 317997
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 233.5,-58.5
-  - uid: 318003
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 225.5,-53.5
   - uid: 318006
     components:
     - type: Transform
@@ -2270909,12 +2271762,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 215.5,-55.5
-  - uid: 318029
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 235.5,-84.5
   - uid: 318036
     components:
     - type: Transform
@@ -2270927,18 +2271774,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 241.5,-84.5
-  - uid: 318040
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 252.5,-56.5
-  - uid: 318048
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 246.5,-84.5
   - uid: 318053
     components:
     - type: Transform
@@ -2271070,12 +2271905,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 217.5,-84.5
-  - uid: 318177
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 218.5,-63.5
   - uid: 318179
     components:
     - type: Transform
@@ -2271106,12 +2271935,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 206.5,-62.5
-  - uid: 318219
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 234.5,-55.5
   - uid: 318221
     components:
     - type: Transform
@@ -2271160,12 +2271983,6 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 206.5,-56.5
-  - uid: 318297
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 245.5,-79.5
   - uid: 318301
     components:
     - type: Transform
@@ -2283706,6 +2284523,12 @@ entities:
     - type: Physics
       linearDamping: 0
       angularDamping: 0
+  - uid: 318510
+    components:
+    - type: Transform
+      parent: 318474
+    - type: BallisticAmmoProvider
+      unspawnedCount: 6
 - proto: N14WeaponShotgunAuto
   entities:
   - uid: 189650
@@ -2283724,6 +2284547,20 @@ entities:
     - type: Transform
       parent: 1
       pos: 274.44296,148.30034
+  - uid: 318526
+    components:
+    - type: Transform
+      parent: 318525
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 318527
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
 - proto: N14WeaponShotgunBoomstick
   entities:
   - uid: 189651
@@ -2284066,6 +2284903,20 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 278.20184,-259.02667
+  - uid: 318528
+    components:
+    - type: Transform
+      parent: 318525
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 318530
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 318529
+          showEnts: False
+          occludes: True
 - proto: N14WeaponSMG10mmChinese
   entities:
   - uid: 83565
@@ -2284272,6 +2285123,20 @@ entities:
     - type: Transform
       parent: 1
       pos: 97.68765,161.67119
+  - uid: 318531
+    components:
+    - type: Transform
+      parent: 318525
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 318532
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 318533
+          showEnts: False
+          occludes: True
 - proto: N14WeaponSMG9mm
   entities:
   - uid: 172874
@@ -2284466,6 +2285331,12 @@ entities:
       canCollide: False
       angularDamping: 0
     - type: InsideEntityStorage
+  - uid: 318534
+    components:
+    - type: Transform
+      parent: 318525
+    - type: BallisticAmmoProvider
+      unspawnedCount: 12
 - proto: N14WeaponSniper45-70BrushGun
   entities:
   - uid: 2189
@@ -2293317,6 +2294188,21 @@ entities:
     - type: Transform
       parent: 1
       pos: -72.5,-221.5
+  - uid: 318425
+    components:
+    - type: Transform
+      parent: 1
+      pos: 236.5,-82.5
+    - type: MaterialStorage
+      materialWhiteList:
+      - Cloth
+      - Leather
+      - Thread
+      - AntChitin
+      - Steel
+      - Wood
+      - Exoskeleton
+      - RawLeather
 - proto: N14WorkbenchChemistryset
   entities:
   - uid: 73485
@@ -2293473,6 +2294359,21 @@ entities:
       parent: 1
       rot: 1.5708 rad
       pos: -509.5,139.5
+  - uid: 318426
+    components:
+    - type: Transform
+      parent: 1
+      pos: 240.5,-82.5
+    - type: ContainerContainer
+      containers:
+        beakerSlot: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
+        outputSlot: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
 - proto: N14WorkbenchForge
   entities:
   - uid: 2626
@@ -2294184,11 +2295085,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 323.5,1.5
-  - uid: 317888
-    components:
-    - type: Transform
-      parent: 1
-      pos: 236.5,-82.5
 - proto: N14WreckCoupe
   entities:
   - uid: 3165
@@ -2327789,6 +2328685,22 @@ entities:
       linearDamping: 0
       canCollide: False
       angularDamping: 0
+  - uid: 318470
+    components:
+    - type: Transform
+      parent: 318469
+  - uid: 318471
+    components:
+    - type: Transform
+      parent: 318469
+  - uid: 318472
+    components:
+    - type: Transform
+      parent: 318469
+  - uid: 318473
+    components:
+    - type: Transform
+      parent: 318469
 - proto: PenCap
   entities:
   - uid: 196119
@@ -2328191,16 +2329103,16 @@ entities:
     - type: Transform
       parent: 1
       pos: -25.410578,-247.43938
-  - uid: 316887
+  - uid: 318433
     components:
     - type: Transform
       parent: 1
-      pos: 241.29936,-79.832306
-  - uid: 318115
+      pos: 241.45747,-79.559235
+  - uid: 318434
     components:
     - type: Transform
       parent: 1
-      pos: 241.15874,-79.78543
+      pos: 241.62935,-79.527985
 - proto: PillBicaridine
   entities:
   - uid: 261526
@@ -2329350,6 +2330262,12 @@ entities:
     - type: Transform
       parent: 1
       pos: -15.163711,-262.12787
+  - uid: 318427
+    components:
+    - type: Transform
+      parent: 1
+      pos: 229.5,-58.5
+      anchored: True
 - proto: PottedPlant18
   entities:
   - uid: 54405
@@ -2445824,6 +2446742,12 @@ entities:
       containers:
         solution@glass: !type:ContainerSlot
           ent: 123
+  - uid: 318394
+    components:
+    - type: Transform
+      parent: 318387
+    - type: Stack
+      count: 2
 - proto: SheetGlass10
   entities:
   - uid: 6529
@@ -2454027,6 +2454951,18 @@ entities:
       parent: 1
       rot: 1.5708 rad
       pos: -478.578,-198.478
+  - uid: 318440
+    components:
+    - type: Transform
+      parent: 318437
+  - uid: 318612
+    components:
+    - type: Transform
+      parent: 318607
+  - uid: 318616
+    components:
+    - type: Transform
+      parent: 318614
 - proto: SyndicateMicrowave
   entities:
   - uid: 121
@@ -2469043,4 +2469979,304 @@ entities:
     - type: Transform
       parent: 1
       pos: -174.5,100.5
+- proto: TorchWall
+  entities:
+  - uid: 318432
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 248.5,-54.5
+- proto: N14BlueprintTownAmmoT1
+  entities:
+  - uid: 318444
+    components:
+    - type: Transform
+      parent: 318441
+- proto: N14BlueprintTownAmmoT2
+  entities:
+  - uid: 318445
+    components:
+    - type: Transform
+      parent: 318441
+- proto: N14BlueprintTownAmmoT3
+  entities:
+  - uid: 318446
+    components:
+    - type: Transform
+      parent: 318441
+- proto: N14BlueprintTownWeaponsT1
+  entities:
+  - uid: 318447
+    components:
+    - type: Transform
+      parent: 318441
+- proto: N14BlueprintTownWeaponsT2
+  entities:
+  - uid: 318448
+    components:
+    - type: Transform
+      parent: 318441
+- proto: MisfitsClothingOuterNewCanaanLeatherVest
+  entities:
+  - uid: 318451
+    components:
+    - type: Transform
+      parent: 318449
+  - uid: 318613
+    components:
+    - type: Transform
+      parent: 318607
+- proto: N14AmmoBox556
+  entities:
+  - uid: 318452
+    components:
+    - type: Transform
+      parent: 318449
+    - type: BallisticAmmoProvider
+      unspawnedCount: 75
+- proto: N14AmmoBox308
+  entities:
+  - uid: 318453
+    components:
+    - type: Transform
+      parent: 318449
+    - type: BallisticAmmoProvider
+      unspawnedCount: 32
+  - uid: 318638
+    components:
+    - type: Transform
+      parent: 318636
+    - type: BallisticAmmoProvider
+      unspawnedCount: 32
+- proto: MisfitsFoodWasterBurrito_super
+  entities:
+  - uid: 318457
+    components:
+    - type: Transform
+      parent: 318455
+  - uid: 318458
+    components:
+    - type: Transform
+      parent: 318455
+- proto: FoodPieApple
+  entities:
+  - uid: 318459
+    components:
+    - type: Transform
+      parent: 318455
+- proto: FoodBreadBanana
+  entities:
+  - uid: 318460
+    components:
+    - type: Transform
+      parent: 318455
+- proto: CandlePurple
+  entities:
+  - uid: 318485
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318486
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318487
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318501
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318502
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318503
+    components:
+    - type: Transform
+      parent: 318491
+- proto: CandleBlue
+  entities:
+  - uid: 318488
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318489
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318490
+    components:
+    - type: Transform
+      parent: 318475
+  - uid: 318504
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318505
+    components:
+    - type: Transform
+      parent: 318491
+  - uid: 318506
+    components:
+    - type: Transform
+      parent: 318491
+- proto: N14WeaponPistolM1911Custom
+  entities:
+  - uid: 318511
+    components:
+    - type: Transform
+      parent: 318474
+    - type: ContainerContainer
+      containers:
+        gun_magazine: !type:ContainerSlot
+          ent: 318512
+          showEnts: False
+          occludes: True
+        gun_chamber: !type:ContainerSlot
+          ent: 318513
+          showEnts: False
+          occludes: True
+- proto: MisfitsClothingOuterNewCanaanPriestRobes
+  entities:
+  - uid: 318514
+    components:
+    - type: Transform
+      parent: 318474
+- proto: ClothingOuterNunRobe
+  entities:
+  - uid: 318515
+    components:
+    - type: Transform
+      parent: 318474
+- proto: N14ClothingUniformJumpsuitPreWarManager
+  entities:
+  - uid: 318520
+    components:
+    - type: Transform
+      parent: 318516
+- proto: N14ClothingUniformJumpsuitDetectiveAlt
+  entities:
+  - uid: 318521
+    components:
+    - type: Transform
+      parent: 318516
+- proto: ClothingUniformJumpsuitCowboyGrey
+  entities:
+  - uid: 318522
+    components:
+    - type: Transform
+      parent: 318516
+- proto: ClothingUniformJumpskirtDetective
+  entities:
+  - uid: 318523
+    components:
+    - type: Transform
+      parent: 318516
+  - uid: 318524
+    components:
+    - type: Transform
+      parent: 318516
+- proto: N14WeaponSniperCowboyRepeater
+  entities:
+  - uid: 318535
+    components:
+    - type: Transform
+      parent: 318525
+    - type: BallisticAmmoProvider
+      unspawnedCount: 12
+- proto: N14WeaponSniper308LeverRifle
+  entities:
+  - uid: 318536
+    components:
+    - type: Transform
+      parent: 318525
+    - type: BallisticAmmoProvider
+      unspawnedCount: 8
+- proto: MisfitsClothingBeltNewCanaanHolster
+  entities:
+  - uid: 318550
+    components:
+    - type: Transform
+      parent: 318537
+  - uid: 318551
+    components:
+    - type: Transform
+      parent: 318537
+- proto: N14AmmoBox45
+  entities:
+  - uid: 318590
+    components:
+    - type: Transform
+      parent: 318589
+    - type: BallisticAmmoProvider
+      unspawnedCount: 75
+  - uid: 318625
+    components:
+    - type: Transform
+      parent: 318619
+    - type: BallisticAmmoProvider
+      unspawnedCount: 75
+  - uid: 318634
+    components:
+    - type: Transform
+      parent: 318631
+    - type: BallisticAmmoProvider
+      unspawnedCount: 75
+  - uid: 318635
+    components:
+    - type: Transform
+      parent: 318631
+    - type: BallisticAmmoProvider
+      unspawnedCount: 75
+- proto: MisfitsEncryptionKeyNewCanaan
+  entities:
+  - uid: 318599
+    components:
+    - type: Transform
+      parent: 318591
+  - uid: 318600
+    components:
+    - type: Transform
+      parent: 318591
+  - uid: 318601
+    components:
+    - type: Transform
+      parent: 318591
+  - uid: 318602
+    components:
+    - type: Transform
+      parent: 318591
+- proto: N14AmmoBox357
+  entities:
+  - uid: 318617
+    components:
+    - type: Transform
+      parent: 318614
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+  - uid: 318639
+    components:
+    - type: Transform
+      parent: 318636
+    - type: BallisticAmmoProvider
+      unspawnedCount: 30
+- proto: MisfitsClothingOuterNewCanaanPoliceVest
+  entities:
+  - uid: 318618
+    components:
+    - type: Transform
+      parent: 318614
+- proto: MisfitsClothingNeckNewCanaanShemagh
+  entities:
+  - uid: 318624
+    components:
+    - type: Transform
+      parent: 318619
+  - uid: 318630
+    components:
+    - type: Transform
+      parent: 318626
 ...

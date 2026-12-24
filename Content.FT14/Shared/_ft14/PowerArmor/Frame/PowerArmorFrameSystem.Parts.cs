@@ -1,4 +1,7 @@
 // #Cythisiax Added - Power armour frame part fitting, removal, breakage and examine.
+using Content.Shared._ft14.OfferItem;
+using Content.Shared._ft14.Vertibird;
+using Content.Shared.Buckle.Components;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.DoAfter;
@@ -8,6 +11,7 @@ using Content.Shared.Ghost.Components;
 using Content.Shared.Interaction;
 using Content.Shared.Popups;
 using Content.Shared.Repairable;
+using Content.Shared.Vehicle.Components;
 using Content.Shared.Verbs;
 using Robust.Shared.Containers;
 
@@ -15,6 +19,8 @@ namespace Content.Shared._ft14.PowerArmor.Frame;
 
 public sealed partial class PowerArmorFrameSystem
 {
+    [Dependency] private OfferItemSystem _offer = default!;
+
     // The helmet being taken off right now, so its container lets it go while the pilot is inside.
     private EntityUid? _helmetComingOff;
 
@@ -29,6 +35,7 @@ public sealed partial class PowerArmorFrameSystem
         SubscribeLocalEvent<PowerArmorFrameComponent, ExaminedEvent>(OnFrameExamined);
         SubscribeLocalEvent<PowerArmorFrameComponent, PowerArmorFitPartDoAfterEvent>(OnFitDoAfter);
         SubscribeLocalEvent<PowerArmorFrameComponent, PowerArmorRemovePartDoAfterEvent>(OnRemoveDoAfter);
+        SubscribeLocalEvent<PowerArmorFrameComponent, PowerArmorWeldDoAfterEvent>(OnWeldDoAfter);
 
         SubscribeLocalEvent<PowerArmorPartComponent, ComponentStartup>(OnPartStartup);
         SubscribeLocalEvent<PowerArmorPartComponent, DamageChangedEvent>(OnPartDamageChanged);
@@ -115,12 +122,32 @@ public sealed partial class PowerArmorFrameSystem
 
     private void OnPartRemoveAttempt(Entity<PowerArmorFrameComponent> ent, ref ContainerIsRemovingAttemptEvent args)
     {
-        if (!TryGetSlot(args.Container.ID, out _) || TerminatingOrDeleted(ent.Owner))
+        if (TerminatingOrDeleted(ent.Owner))
+            return;
+
+        // #Cythisiax Added - no climbing out while the frame is strapped into a vertibird seat
+        if (IsPilotHeldInSeat(ent.Owner, args.Container.ID))
+        {
+            args.Cancel();
+            _popup.PopupClient(Loc.GetString("vertibird-frame-unstrap-first"), ent.Owner, args.EntityUid);
+            return;
+        }
+
+        if (!TryGetSlot(args.Container.ID, out _))
             return;
 
         // No pulling pieces off a suit someone is wearing, except the pilot taking off their own helmet.
         if (_vehicle.HasOperator(ent.Owner) && _helmetComingOff != args.EntityUid)
             args.Cancel();
+    }
+
+    private bool IsPilotHeldInSeat(EntityUid frame, string containerId)
+    {
+        return !_timing.ApplyingState &&
+               TryComp<ContainerVehicleComponent>(frame, out var vehicle) &&
+               vehicle.ContainerId == containerId &&
+               TryComp<BuckleComponent>(frame, out var buckle) &&
+               HasComp<VertibirdComponent>(buckle.BuckledTo);
     }
 
     /// <summary>
@@ -145,6 +172,15 @@ public sealed partial class PowerArmorFrameSystem
         if (args.Handled)
             return;
 
+        // An item being offered goes to the pilot, who cannot be clicked inside the frame.
+        if (_vehicle.GetOperatorOrNull(ent.Owner) is { } pilot &&
+            TryComp<OfferItemComponent>(pilot, out var receiver) &&
+            _offer.TryOffer((pilot, receiver), args.User, args.Used))
+        {
+            args.Handled = true;
+            return;
+        }
+
         if (TryComp<PowerArmorPartComponent>(args.Used, out var part))
         {
             args.Handled = true;
@@ -161,7 +197,24 @@ public sealed partial class PowerArmorFrameSystem
             !_tools.HasQuality(args.Used, repairable.QualityNeeded))
             return;
 
-        RaiseLocalEvent(damaged.Value.Owner, args);
+        // The do-after has to target the frame: a part sits in a container, where a do-after cannot reach it.
+        args.Handled = _tools.UseTool(args.Used, args.User, ent.Owner, repairable.DoAfterDelay,
+            repairable.QualityNeeded, new PowerArmorWeldDoAfterEvent(), repairable.FuelCost);
+    }
+
+    private void OnWeldDoAfter(Entity<PowerArmorFrameComponent> ent, ref PowerArmorWeldDoAfterEvent args)
+    {
+        if (args.Cancelled || args.Handled || !TryGetMostDamagedPart(ent.Owner, out var damaged))
+            return;
+
+        args.Handled = true;
+        _damageable.ClearAllDamage(damaged.Value.Owner);
+
+        if (args.Used is { } tool)
+        {
+            _popup.PopupClient(Loc.GetString("comp-repairable-repair", ("target", damaged.Value.Owner), ("tool", tool)),
+                ent.Owner, args.User);
+        }
     }
 
     private bool TryGetMostDamagedPart(EntityUid frame, [System.Diagnostics.CodeAnalysis.NotNullWhen(true)] out Entity<PowerArmorPartComponent>? result)

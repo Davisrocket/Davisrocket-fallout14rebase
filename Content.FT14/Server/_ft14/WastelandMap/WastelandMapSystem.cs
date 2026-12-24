@@ -1,7 +1,7 @@
 using Content.Shared.NPC.Prototypes; // #Cythisiax Added
 // #Misfits Change - Wasteland Map server system
 // #Cythisiax Added - ported from fork Content.Server/_Misfits/WastelandMap/WastelandMapSystem.cs
-// #Cythisiax Edited - area ownership, group, tree of life, tribal hunt, water plant, expedition and radio tower blips removed: those features are not ported yet (the material extractor blip is back, see AppendMaterialExtractorBlips) (area ownership lives in TerritorySystem, faction scout reports were restored)
+// #Cythisiax Edited - area ownership lives in TerritorySystem, faction scout reports were restored, landmark markers are in WastelandMapSystem.Landmarks.cs
 // Only shows up for factions that are actually at war with each other, nobody is an enemy by default
 using System;
 using System.Collections.Generic;
@@ -937,8 +937,13 @@ public sealed partial class WastelandMapSystem : EntitySystem
             _blipScratch.Clear();
             AppendFactionBlips(_blipScratch, feed, mapId, bounds);
             AppendMaterialExtractorBlips(_blipScratch, mapId, bounds); // #Cythisiax Added - seismic extractor landmark is ported again
+            // #Cythisiax Fixed - these markers were left out of the port
+            AppendExpeditionEntranceBlips(_blipScratch, mapId, bounds);
+            AppendRadioTowerBlips(_blipScratch, mapId, bounds);
+            AppendWaterPlantBlips(_blipScratch, mapId, bounds);
             AppendGlobalMapPins(_blipScratch, mapId, bounds);
-            // #Cythisiax Removed - the shared-overlay blips this guarded wait on unported features
+            if (AllowsSharedOverlays(feed))
+                AppendTribalHuntTargetBlips(_blipScratch, mapId, bounds);
             nonActorBlips = _blipScratch.ToArray();
             if (_inUpdateSweep)
                 _nonActorCache[cacheKey] = nonActorBlips;
@@ -1385,6 +1390,7 @@ public sealed partial class WastelandMapSystem : EntitySystem
                 break;
             case WastelandMapTacticalFeedKind.Tribe:
                 AppendIdCardBlips(buffer, mapId, bounds, "IdCardTribe"); // #Misfits Add - Willower pendant feed
+                AppendTribeCriticalBlips(buffer, mapId, bounds); // #Cythisiax Fixed - left out of the port
                 break;
             // #Misfits Add - Followers feed shows dead player humanoids
             case WastelandMapTacticalFeedKind.Followers:

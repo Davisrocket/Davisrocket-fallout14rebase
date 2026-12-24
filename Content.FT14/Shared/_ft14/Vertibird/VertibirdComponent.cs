@@ -33,6 +33,12 @@ public sealed partial class VertibirdComponent : Component
     public EntityUid?[] SeatOccupants = [];
 
     /// <summary>
+    /// Server side. Seated power armour frames and the pilot inside each, who holds the seat's role.
+    /// </summary>
+    [ViewVariables]
+    public Dictionary<EntityUid, EntityUid> FrameRiders = new();
+
+    /// <summary>
     /// How many crates the cargo bay holds. Crates are dragged aboard and travel
     /// with everything still packed inside them.
     /// </summary>

@@ -2,17 +2,21 @@
 // Manages group directory, contact logic, location tracking, password validation,
 // SOS beacons, waypoints, dead drops, encrypted channels, and status.
 // #Cythisiax Edited - ported onto Wizden. Replaces the stub that stood here.
-//  - NanoChat is not ported: the Pip-Boy number and the direct message log live on PipBoyNetworkComponent now
+//  - There is no NanoChat: the Pip-Boy number and the direct message log live on PipBoyNetworkComponent now
 //    (FindCardByNumber, SetNumber, SendDirectMessage and friends take over what NanoChatCardComponent did).
 //  - The old "PdaUid" that NanoChat tracked is worked out from the container the ID card sits in (TryGetPipBoy).
 //  - ID cards get PipBoyNetworkComponent on startup here, as the old shared NanoChatCard hook did.
+using Content.Server.Administration.Logs;
 using Content.Server.Power.Components;
 using Content.Shared._ft14.PipBoy;
 using Content.Shared.Access.Components;
 using Content.Shared.CartridgeLoader;
+using Content.Shared.Database;
+using Content.Shared.GameTicking;
 using Content.Shared.PDA;
 using Content.Shared.Radio.Components;
 using Robust.Shared.Containers;
+using Robust.Shared.Map;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
 
@@ -30,13 +34,14 @@ public sealed partial class PipBoyNetworkSystem : SharedPipBoyNetworkSystem
     [Dependency] private SharedContainerSystem _container = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private CartridgeLoaderSystem _cartridgeLoader = default!;
+    [Dependency] private IAdminLogManager _adminLogger = default!;
 
     // Global group registry (ephemeral, lives for the round).
     private readonly Dictionary<uint, PipBoyGroupData> _groups = new();
     private uint _nextGroupId = 1;
 
-    // Global dead drop registry.
-    private readonly Dictionary<uint, PipBoyDeadDrop> _deadDrops = new();
+    // Global dead drop registry, with the map each drop was left on.
+    private readonly Dictionary<uint, (PipBoyDeadDrop Drop, MapId Map)> _deadDrops = new();
     private uint _nextDeadDropId = 1;
 
     // #Cythisiax Added - number -> ID card entity. Kept up to date by EnsureNumber/SetNumber and ComponentShutdown.
@@ -45,6 +50,10 @@ public sealed partial class PipBoyNetworkSystem : SharedPipBoyNetworkSystem
     private const uint MinNumber = 1000;
     private const uint MaxNumber = 9999;
 
+    private const int MaxPasswordLength = 32;
+
+    private readonly Dictionary<(EntityUid Card, PipBoyCooldown Kind), TimeSpan> _cooldowns = new();
+
     public override void Initialize()
     {
         base.Initialize();
@@ -52,6 +61,43 @@ public sealed partial class PipBoyNetworkSystem : SharedPipBoyNetworkSystem
         // #Cythisiax Edited - ID card prototypes declare PipBoyNetwork in YAML; adding it at startup broke Wizden's PrototypeSaveTest.
         SubscribeLocalEvent<PipBoyNetworkComponent, MapInitEvent>(OnNetworkMapInit);
         SubscribeLocalEvent<PipBoyNetworkComponent, ComponentShutdown>(OnNetworkShutdown);
+        SubscribeLocalEvent<RoundRestartCleanupEvent>(OnRoundCleanup);
+    }
+
+    private void OnRoundCleanup(RoundRestartCleanupEvent args)
+    {
+        _groups.Clear();
+        _deadDrops.Clear();
+        _cooldowns.Clear();
+        _nextGroupId = 1;
+        _nextDeadDropId = 1;
+    }
+
+    /// <summary>True if the card may do this again now, and starts the wait for the next time.</summary>
+    public bool TryCooldown(EntityUid card, PipBoyCooldown kind)
+    {
+        var now = _timing.CurTime;
+        if (_cooldowns.TryGetValue((card, kind), out var ready) && now < ready)
+            return false;
+
+        var wait = kind switch
+        {
+            PipBoyCooldown.Sos => TimeSpan.FromSeconds(10),
+            PipBoyCooldown.ContactRequest => TimeSpan.FromSeconds(2),
+            _ => TimeSpan.FromSeconds(0.5),
+        };
+        _cooldowns[(card, kind)] = now + wait;
+        return true;
+    }
+
+    /// <summary>Passwords are trimmed and cut the same way when they are set and when they are typed in.</summary>
+    public static string? NormalizePassword(string? password)
+    {
+        password = password?.Trim();
+        if (string.IsNullOrEmpty(password))
+            return null;
+
+        return password.Length > MaxPasswordLength ? password[..MaxPasswordLength] : password;
     }
 
     #region Numbers
@@ -205,12 +251,14 @@ public sealed partial class PipBoyNetworkSystem : SharedPipBoyNetworkSystem
     }
 
     /// <summary>Add a message to a group chat.</summary>
-    public void AddGroupMessage(uint groupId, PipBoyGroupMessage message)
+    public void AddGroupMessage(uint groupId, PipBoyGroupMessage message, EntityUid actor)
     {
         if (!_groups.TryGetValue(groupId, out var group))
             return;
 
         group.Messages.Add(message);
+        _adminLogger.Add(LogType.Chat, LogImpact.Low,
+            $"{ToPrettyString(actor):user} sent a Pip-Boy message to group {groupId} from #{message.SenderId}: {message.Content}");
 
         // Cap history at 200 messages
         if (group.Messages.Count > 200)
@@ -221,6 +269,11 @@ public sealed partial class PipBoyNetworkSystem : SharedPipBoyNetworkSystem
     public PipBoyGroupData? GetGroup(uint groupId)
     {
         return _groups.GetValueOrDefault(groupId);
+    }
+
+    public bool IsGroupMember(uint groupId, uint number)
+    {
+        return _groups.TryGetValue(groupId, out var group) && group.Members.Contains(number);
     }
 
     /// <summary>Get all groups a member belongs to.</summary>
@@ -367,7 +420,7 @@ public sealed partial class PipBoyNetworkSystem : SharedPipBoyNetworkSystem
     /// Sends a direct message between two Pip-Boy numbers. Both sides keep a copy in their message log.
     /// Returns false if either number does not belong to a card.
     /// </summary>
-    public bool SendDirectMessage(uint senderNumber, uint targetNumber, string content)
+    public bool SendDirectMessage(uint senderNumber, uint targetNumber, string content, EntityUid? actor = null)
     {
         if (senderNumber == targetNumber || string.IsNullOrWhiteSpace(content))
             return false;
@@ -390,7 +443,124 @@ public sealed partial class PipBoyNetworkSystem : SharedPipBoyNetworkSystem
 
         AddStoredMessage(senderNet, new PipBoyDirectMessage(now, content, targetNumber, targetInfo.Name, true));
         AddStoredMessage(targetNet, new PipBoyDirectMessage(now, content, senderNumber, senderInfo.Name, false));
+
+        NoteChat(senderNet, targetNumber, targetInfo, false);
+        NoteChat(targetNet, senderNumber, senderInfo, true);
+
+        _adminLogger.Add(LogType.Chat, LogImpact.Low,
+            $"{ToPrettyString(actor ?? senderCard.Value):user} sent a Pip-Boy message from #{senderNumber} to {ToPrettyString(targetCard.Value):target} #{targetNumber}: {content}");
+
+        var ev = new PipBoyDirectMessageSentEvent(targetCard.Value, senderNumber, targetNumber, senderInfo.Name, content);
+        RaiseLocalEvent(ref ev);
         return true;
+    }
+
+    /// <summary>Remembers a conversation, keeping the name the owner may have given it.</summary>
+    private void NoteChat(PipBoyNetworkComponent net, uint peer, (string Name, string? JobTitle) info, bool unread)
+    {
+        if (!net.Chats.TryGetValue(peer, out var chat))
+            chat = new PipBoyChat(info.Name, info.JobTitle);
+
+        chat.Unread |= unread;
+        net.Chats[peer] = chat;
+        TrimChats(net, peer);
+    }
+
+    /// <summary>Forgets the longest quiet conversations once there are too many.</summary>
+    public void TrimChats(PipBoyNetworkComponent net, uint keep)
+    {
+        while (net.Chats.Count > PipBoyChat.MaxChats)
+        {
+            uint? oldest = null;
+            var oldestTime = TimeSpan.MaxValue;
+            foreach (var peer in net.Chats.Keys)
+            {
+                if (peer == keep)
+                    continue;
+
+                var last = TimeSpan.Zero;
+                foreach (var message in net.Messages)
+                {
+                    if (message.PeerNumber == peer)
+                        last = message.Timestamp;
+                }
+
+                if (oldest != null && last >= oldestTime)
+                    continue;
+
+                oldest = peer;
+                oldestTime = last;
+            }
+
+            if (oldest == null)
+                return;
+
+            net.Chats.Remove(oldest.Value);
+        }
+    }
+
+    public bool HasChat(PipBoyNetworkComponent net, uint peer)
+    {
+        if (net.Chats.ContainsKey(peer))
+            return true;
+
+        foreach (var message in net.Messages)
+        {
+            if (message.PeerNumber == peer)
+                return true;
+        }
+
+        return false;
+    }
+
+    public void MarkChatRead(PipBoyNetworkComponent net, uint peer)
+    {
+        if (!net.Chats.TryGetValue(peer, out var chat) || !chat.Unread)
+            return;
+
+        chat.Unread = false;
+        net.Chats[peer] = chat;
+    }
+
+    /// <summary>Removes this Pip-Boy's copy of a conversation. The other side keeps theirs.</summary>
+    public void DeleteChat(PipBoyNetworkComponent net, uint peer)
+    {
+        net.Chats.Remove(peer);
+        net.Messages.RemoveAll(message => message.PeerNumber == peer);
+    }
+
+    /// <summary>Every conversation on this Pip-Boy, including ones known only from the message log.</summary>
+    public Dictionary<uint, PipBoyChat> GetChats(PipBoyNetworkComponent net)
+    {
+        var chats = new Dictionary<uint, PipBoyChat>(net.Chats);
+        foreach (var message in net.Messages)
+        {
+            if (!chats.ContainsKey(message.PeerNumber))
+                chats[message.PeerNumber] = new PipBoyChat(message.PeerName);
+        }
+
+        return chats;
+    }
+
+    /// <summary>
+    /// The name now on a number, if it is not the one the newest message in that chat was exchanged with.
+    /// Numbers are handed out again, and message logs are kept with the card.
+    /// </summary>
+    public string? GetNewHolderName(PipBoyNetworkComponent net, uint peer)
+    {
+        if (FindCardByNumber(peer) is not { } card)
+            return null;
+
+        for (var i = net.Messages.Count - 1; i >= 0; i--)
+        {
+            if (net.Messages[i].PeerNumber != peer)
+                continue;
+
+            var name = GetCardDisplayInfo(card).Name;
+            return name == net.Messages[i].PeerName ? null : name;
+        }
+
+        return null;
     }
 
     private static void AddStoredMessage(PipBoyNetworkComponent net, PipBoyDirectMessage message)
@@ -699,52 +869,56 @@ public sealed partial class PipBoyNetworkSystem : SharedPipBoyNetworkSystem
 
     /// <summary>Create a dead drop at a world position.</summary>
     public uint CreateDeadDrop(uint senderNumber, string senderName, string content,
-        float x, float y, uint? targetNumber = null)
+        MapId map, float x, float y, uint? targetNumber = null)
     {
         var id = _nextDeadDropId++;
         var drop = new PipBoyDeadDrop(id, senderNumber, senderName, content, x, y,
             _timing.CurTime, targetNumber);
-        _deadDrops[id] = drop;
+        _deadDrops[id] = (drop, map);
         return id;
     }
 
-    /// <summary>Collect (read and remove) a dead drop.</summary>
-    public PipBoyDeadDrop? CollectDeadDrop(uint dropId, uint collectorNumber)
+    /// <summary>Collect (read and remove) a dead drop. It must be in reach and visible to the collector.</summary>
+    public PipBoyDeadDrop? CollectDeadDrop(uint dropId, uint collectorNumber, MapId map, float x, float y)
     {
-        if (!_deadDrops.TryGetValue(dropId, out var drop))
-            return null;
-
-        // If targeted, only the target can collect
-        if (drop.TargetNumber.HasValue && drop.TargetNumber.Value != collectorNumber)
+        if (!_deadDrops.TryGetValue(dropId, out var entry) || !CanSeeDrop(entry, collectorNumber, map, x, y))
             return null;
 
         _deadDrops.Remove(dropId);
-        return drop;
+        return entry.Drop;
     }
 
     /// <summary>Get all dead drops near a world position that are visible to a specific PipBoy number.</summary>
-    public List<PipBoyDeadDrop> GetNearbyDeadDrops(float x, float y, uint viewerNumber)
+    public List<PipBoyDeadDrop> GetNearbyDeadDrops(MapId map, float x, float y, uint viewerNumber)
     {
         var result = new List<PipBoyDeadDrop>();
-        foreach (var drop in _deadDrops.Values)
+        foreach (var entry in _deadDrops.Values)
         {
-            // Must be within pickup range
-            var dx = drop.X - x;
-            var dy = drop.Y - y;
-            if (dx * dx + dy * dy > PipBoyDeadDrop.PickupRange * PipBoyDeadDrop.PickupRange)
-                continue;
-
-            // Must be visible to this viewer (public or targeted at them)
-            if (drop.TargetNumber.HasValue && drop.TargetNumber.Value != viewerNumber)
-                continue;
-
-            // Don't show your own drops
-            if (drop.SenderNumber == viewerNumber)
-                continue;
-
-            result.Add(drop);
+            if (CanSeeDrop(entry, viewerNumber, map, x, y))
+                result.Add(entry.Drop);
         }
         return result;
+    }
+
+    private static bool CanSeeDrop((PipBoyDeadDrop Drop, MapId Map) entry, uint viewerNumber, MapId map, float x, float y)
+    {
+        var drop = entry.Drop;
+
+        if (entry.Map != map)
+            return false;
+
+        // Must be within pickup range
+        var dx = drop.X - x;
+        var dy = drop.Y - y;
+        if (dx * dx + dy * dy > PipBoyDeadDrop.PickupRange * PipBoyDeadDrop.PickupRange)
+            return false;
+
+        // Must be visible to this viewer (public or targeted at them)
+        if (drop.TargetNumber.HasValue && drop.TargetNumber.Value != viewerNumber)
+            return false;
+
+        // Don't show your own drops
+        return drop.SenderNumber != viewerNumber;
     }
 
     #endregion
@@ -818,3 +992,19 @@ public sealed partial class PipBoyNetworkSystem : SharedPipBoyNetworkSystem
 
     #endregion
 }
+
+public enum PipBoyCooldown : byte
+{
+    Message,
+    ContactRequest,
+    Sos,
+}
+
+/// <summary>Raised (broadcast) after a direct message is stored on both Pip-Boys.</summary>
+[ByRefEvent]
+public readonly record struct PipBoyDirectMessageSentEvent(
+    EntityUid TargetCard,
+    uint SenderNumber,
+    uint TargetNumber,
+    string SenderName,
+    string Content);

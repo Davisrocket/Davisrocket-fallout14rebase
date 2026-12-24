@@ -1,3 +1,4 @@
+using Content.Server.Storage.EntitySystems; // #Cythisiax Added
 using Content.Shared._ft14.Clothing.Pins;
 using Content.Shared.Clothing.Components;
 using Content.Shared.Hands.EntitySystems;
@@ -28,7 +29,8 @@ public sealed partial class ClothingPinSystem : EntitySystem
 
     public override void Initialize()
     {
-        SubscribeLocalEvent<ClothingComponent, InteractUsingEvent>(OnClothingInteractUsing);
+        // #Cythisiax Fixed - armour with pockets took the pin into them before it could be pinned on
+        SubscribeLocalEvent<ClothingComponent, InteractUsingEvent>(OnClothingInteractUsing, before: new[] { typeof(StorageSystem) });
         SubscribeLocalEvent<ClothingPinHolderComponent, GetVerbsEvent<EquipmentVerb>>(OnGetEquipmentVerbs);
         SubscribeLocalEvent<ClothingPinHolderComponent, ComponentInit>(OnHolderInit);
     }
@@ -41,6 +43,10 @@ public sealed partial class ClothingPinSystem : EntitySystem
     private void OnClothingInteractUsing(Entity<ClothingComponent> ent, ref InteractUsingEvent args)
     {
         if (args.Handled || !TryComp<ClothingPinComponent>(args.Used, out var pin))
+            return;
+
+        // #Cythisiax Added - using a pin on a bag or belt just stores it
+        if ((ent.Comp.Slots & PinSlots) == SlotFlags.NONE)
             return;
 
         args.Handled = TryAttachPin(args.Used, pin, ent, args.User);

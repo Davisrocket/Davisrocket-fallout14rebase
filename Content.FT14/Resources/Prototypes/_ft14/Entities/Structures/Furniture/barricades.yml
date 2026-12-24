@@ -128,6 +128,7 @@
     intersectRatio: 0.2
     requiredTriggeredSpeed: 0
   - type: TriggerOnStepTrigger
+  - type: F14AlwaysStepTrigger # #Cythisiax Fixed - without it the step never fired, so the wire did not hurt
   - type: DamageOnTrigger
     targetUser: true
     damage:

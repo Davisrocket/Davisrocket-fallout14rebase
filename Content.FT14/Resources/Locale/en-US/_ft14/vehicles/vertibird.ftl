@@ -11,6 +11,7 @@ vertibird-pilot-required = You need the Vertibird Pilot perk to fly this.
 vertibird-unbuckle-blocked = You cannot pull someone out of the vertibird while it is flying.
 vertibird-fall-landed = You hit the ground hard.
 vertibird-use-seat-manifest = Use the vertibird seat manifest to board.
+vertibird-frame-unstrap-first = Unstrap from your seat before climbing out of the frame.
 vertibird-seat-pilot = Pilot
 vertibird-seat-crew-chief = Crew Chief
 vertibird-seat-passenger = Passenger seat {$number}

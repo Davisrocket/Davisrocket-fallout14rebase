@@ -1,6 +1,8 @@
 # Picks a random location for the NPC to move to and idle.
 - type: htnCompound
   id: IdleCompound
+  # #Cythisiax Added - lets a charismatic player order this mob to follow
+  followerFollow: IdleFollowCompound
   branches:
     - tasks:
         - !type:HTNPrimitiveTask

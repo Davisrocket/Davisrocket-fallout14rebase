@@ -117,11 +117,11 @@
 - type: Tag
   id: N14CryoCell
 
-# pending-ref: - type: Tag
-# pending-ref:   id: N14EnrichedFlamerFuel
+- type: Tag
+  id: N14EnrichedFlamerFuel
 
-# pending-ref: - type: Tag
-# pending-ref:   id: N14FlamerFuel
+- type: Tag
+  id: N14FlamerFuel
 
 - type: Tag
   id: N14SuperCooledCryoCell

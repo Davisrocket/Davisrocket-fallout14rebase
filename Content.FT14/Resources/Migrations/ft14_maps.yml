@@ -11,9 +11,10 @@ N14SpawnMobJackal: N14MobJackal
 # surgery is dropped in the port
 Autodoc:
 
+NanoChatCartridge: PipBoyMessengerCartridge # DeltaV NanoChat, now the Pip-Boy messenger
+
 # Placed once or twice on the live maps, with no port yet: deleted on load. Take the line out when the thing is ported,
 # or the migration keeps deleting it.
-NanoChatCartridge:              # DeltaV NanoChat
 TeachLessonRandomPersonObjective: # an objective entity saved on Wendover by accident
 UnknownShuttleDisasterEvacPod:  # game-rule shuttle, needs the DisasterEvacPod map
 KitchenDeepFryer:               # fork DeepFryer (~1,400 lines) not ported

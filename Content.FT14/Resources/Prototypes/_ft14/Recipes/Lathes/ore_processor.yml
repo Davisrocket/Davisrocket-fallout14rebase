@@ -84,3 +84,17 @@
   completetime: 0
   materials:
     Charcoal: 100
+
+# Both Wizden ore processors load this pack
+- type: latheRecipePack
+  id: F14OreSmelting
+  recipes:
+  - N14OreProcessorIngotLead
+  - N14OreProcessorIngotCopper
+  - N14OreProcessorIngotGold
+  - N14OreProcessorIngotIron
+  - N14OreProcessorIngotSilver
+  - N14OreProcessorSheetSteel
+  - N14OreProcessorSulfurPowder
+  - N14OreProcessorCharcoal
+  - N14OreProcessorCharcoalToCoal

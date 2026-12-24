@@ -77,9 +77,9 @@ public sealed partial class BloodstreamSystem : EntitySystem
                     _damageableSystem.TryChangeDamage(uid, amt, ignoreResistances: false, interruptsDoAfters: false);
 
                     // Apply dizziness as a symptom of bloodloss.
-                    // The effect is applied in a way that it will never be cleared without being healthy.
-                    // Multiplying by 2 is arbitrary but works for this case, it just prevents the time from running out
-                    _status.TrySetStatusEffectDuration(uid, Bloodloss);
+                    // #Cythisiax Fixed - build the effect up like the old fork, so the blur only shows after a long while
+                    // under the threshold instead of at full strength at once. Healthy blood still removes it below.
+                    _status.TryAddStatusEffectDuration(uid, Bloodloss, bloodstream.AdjustedUpdateInterval * 1.5);
                 }
                 else
                 {

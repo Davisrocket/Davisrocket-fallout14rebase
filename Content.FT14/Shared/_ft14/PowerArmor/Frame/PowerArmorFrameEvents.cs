@@ -43,6 +43,10 @@ public sealed partial class PowerArmorRemovePartDoAfterEvent : DoAfterEvent
     }
 }
 
+/// <summary>DoAfter for welding the most damaged part fitted to the frame.</summary>
+[Serializable, NetSerializable]
+public sealed partial class PowerArmorWeldDoAfterEvent : SimpleDoAfterEvent;
+
 /// <summary>DoAfter for docking the target frame at the used station (or undocking, when <see cref="Undock"/> is set).</summary>
 [Serializable, NetSerializable]
 public sealed partial class PowerArmorDockDoAfterEvent : DoAfterEvent

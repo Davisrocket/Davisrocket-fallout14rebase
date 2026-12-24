@@ -57,6 +57,10 @@ public sealed partial class SnowCoverSystem : EntitySystem
 
     private const float DeepSnowSpeed = 0.65f;
 
+    // the walker's own game only learns about a new speed a moment later, so jumps in it show up as rubberbanding.
+    // Ease towards the new speed instead, about a second to get most of the way
+    private const float SlowEase = 0.2f;
+
     private const float TrackPickup = 0.3f;
     private const float TrackTiles = 2f;
     private const float TrackStep = 0.32f;
@@ -365,8 +369,9 @@ public sealed partial class SnowCoverSystem : EntitySystem
         foreach (var key in _pruneScratch)
             _heats.Remove(key);
 
-        var query = EntityQueryEnumerator<InputMoverComponent, TransformComponent>();
-        while (query.MoveNext(out var uid, out _, out var xform))
+        // #Cythisiax Fixed - active movers only, so sleeping NPCs are left alone until they wake
+        var query = EntityQueryEnumerator<ActiveInputMoverComponent, InputMoverComponent, TransformComponent>();
+        while (query.MoveNext(out var uid, out _, out _, out var xform))
         {
             if (xform.MapUid is not { } mapUid ||
                 !TryComp<SnowCoverComponent>(mapUid, out var cover) ||
@@ -443,7 +448,12 @@ public sealed partial class SnowCoverSystem : EntitySystem
 
             var packed = coverage > 0f ? SnowCoverMath.Sample(trample, position, 0.15f) : 1f;
             var snow = coverage * (1f - MathF.Min(1f, packed * 1.5f));
-            _slowed.SetModifier((uid, slowed), 1f - (1f - DeepSnowSpeed) * snow);
+            var target = 1f - (1f - DeepSnowSpeed) * snow;
+            state.Speed += (target - state.Speed) * SlowEase;
+            if (MathF.Abs(target - state.Speed) < 0.02f)
+                state.Speed = target;
+
+            _slowed.SetModifier((uid, slowed), state.Speed);
         }
     }
 

@@ -621,7 +621,7 @@
       - !type:GenericStatusEffect
         key: MedXProtection
         component: MedXProtection
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 7
       - !type:HealthChange #Misfits Change /Add:/ Overdose — suffocates the player when stacking too much Med-X
         conditions:
@@ -671,7 +671,7 @@
       - !type:GenericStatusEffect
         key: MedXProtection
         component: MedXProtection
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 7
       - !type:Addicting #Misfits Change
         reagent: Hydra

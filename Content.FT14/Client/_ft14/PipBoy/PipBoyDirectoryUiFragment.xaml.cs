@@ -134,12 +134,9 @@ public sealed partial class PipBoyDirectoryUiFragment : BoxContainer
             };
 
             var targetText = drop.TargetNumber.HasValue ? $" [→ #{drop.TargetNumber.Value:D4}]" : "";
-            row.AddChild(new Label
-            {
-                Text = $"📦 {drop.SenderName}: {drop.Content}{targetText}",
-                HorizontalExpand = true,
-                ClipText = true,
-            });
+            var text = new RichTextLabel { HorizontalExpand = true };
+            text.SetMessage($"📦 {drop.SenderName}: {drop.Content}{targetText}");
+            row.AddChild(text);
 
             var collectBtn = new Button
             {

@@ -40,17 +40,19 @@ comp-pda-ui-eject-pen-button = Eject Pen
 
 comp-pda-ui-ringtone-button = Ringtone
 
-comp-pda-ui-ringtone-button-description = Change your PDA's ringtone
+# #Cythisiax Fixed - these called the Pip-Boy a PDA
+comp-pda-ui-ringtone-button-description = Change your Pip-Boy's ringtone
 
 comp-pda-ui-toggle-flashlight-button = Toggle Flashlight
 
 pda-bound-user-interface-music-button = Music Instrument
 
-pda-bound-user-interface-music-button-description = Play music on your PDA
+pda-bound-user-interface-music-button-description = Play music on your Pip-Boy
 
 comp-pda-ui-unknown = Unknown
 
 comp-pda-ui-unassigned = Unassigned
 
-pda-notification-message = [font size=12][bold]PDA[/bold] { $header }: [/font]
+# #Cythisiax Fixed - notifications were headed PDA instead of Pip-Boy
+pda-notification-message = [font size=12][bold]Pip-Boy[/bold] { $header }: [/font]
     "{ $message }"

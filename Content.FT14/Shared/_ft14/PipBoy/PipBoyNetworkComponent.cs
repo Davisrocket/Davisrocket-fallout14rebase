@@ -13,7 +13,7 @@ namespace Content.Shared._ft14.PipBoy;
 [AutoGenerateComponentState]
 public sealed partial class PipBoyNetworkComponent : Component
 {
-    // #Cythisiax Added - NanoChat is not ported, so the Pip-Boy number lives here. The server hands it out on MapInit.
+    // #Cythisiax Added - there is no NanoChat card, so the Pip-Boy number lives here. The server hands it out on MapInit.
     /// <summary>The Pip-Boy number other users type in to add this one as a contact. Null until the server assigns it.</summary>
     [DataField]
     public uint? Number;
@@ -22,6 +22,14 @@ public sealed partial class PipBoyNetworkComponent : Component
     /// <summary>Direct messages sent and received through contacts and the directory.</summary>
     [DataField]
     public List<PipBoyDirectMessage> Messages = new();
+
+    /// <summary>Messenger conversations: names, job titles and unread marks, keyed by the other number.</summary>
+    [DataField]
+    public Dictionary<uint, PipBoyChat> Chats = new();
+
+    /// <summary>Whether direct message pop-ups are muted.</summary>
+    [DataField]
+    public bool MessagesMuted;
 
     /// <summary>Whether this PipBoy appears in the directory/masterlist to other PipBoys.</summary>
     [DataField, AutoNetworkedField]

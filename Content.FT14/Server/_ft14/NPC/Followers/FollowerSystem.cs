@@ -646,7 +646,8 @@ public sealed partial class FollowerSystem : EntitySystem
 
     private void OnFactionMemberDamaged(Entity<NpcFactionMemberComponent> ent, ref DamageChangedEvent args)
     {
-        if (!args.DamageIncreased || args.Origin is not { } origin)
+        // the attacker can be gone before their shot lands
+        if (!args.DamageIncreased || args.Origin is not { } origin || TerminatingOrDeleted(origin))
             return;
 
         // Hitscan damage names the gun as its origin; walk up to whoever is holding it.

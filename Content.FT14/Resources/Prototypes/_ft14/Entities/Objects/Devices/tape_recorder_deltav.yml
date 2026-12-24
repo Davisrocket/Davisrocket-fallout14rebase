@@ -47,8 +47,8 @@
           Rewinding: { state: "rewinding" }
       enum.TapeRecorderVisuals.TapeInserted:
         tape:
-          true: {visible: true}
-          false: {visible: false}
+          True: {visible: true}
+          False: {visible: false}
   - type: ActivatableUI
     key: enum.TapeRecorderUIKey.Key
     inHandsOnly: true
@@ -97,8 +97,8 @@
     visuals:
       enum.ToggleableVisuals.Enabled:
         enum.ToggleableVisuals.Layer:
-          true: {visible: true}
-          false: {visible: false}
+          True: {visible: true}
+          False: {visible: false}
   - type: RandomSprite
     available:
     - enum.DamageStateVisualLayers.Base:

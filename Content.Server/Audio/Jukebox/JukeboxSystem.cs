@@ -82,6 +82,13 @@ public sealed partial class JukeboxSystem : SharedJukeboxSystem
         var query = EntityQueryEnumerator<JukeboxComponent>();
         while (query.MoveNext(out var uid, out var comp))
         {
+            // #Cythisiax Fixed - a finished song deletes itself, forget it so the state does not point at nothing
+            if (comp.AudioStream is { } stream && TerminatingOrDeleted(stream))
+            {
+                comp.AudioStream = null;
+                Dirty(uid, comp);
+            }
+
             if (comp.Selecting)
             {
                 comp.SelectAccumulator += frameTime;

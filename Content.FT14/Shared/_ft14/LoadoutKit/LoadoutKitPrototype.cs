@@ -135,6 +135,13 @@ public sealed partial class LoadoutKitPrototype : IPrototype, IInheritingPrototy
             }
         }
 
+        // #Cythisiax Added - the slot's own list for roles whose kit has nothing for it
+        if (result.Count == 0 && slotDef != null)
+        {
+            foreach (var id in slotDef.Fallback)
+                result.Add((id, 1, true, 0, null));
+        }
+
         return result;
     }
 
@@ -257,6 +264,10 @@ public sealed partial class LoadoutKitSlot
     // #Cythisiax Added - the slot whose gear list this one shares, the extra bag offers the same bags as the backpack
     [DataField]
     public string? ItemsFrom;
+
+    // #Cythisiax Added - offered here when the role's own kit lists nothing, so the extra bag works for every faction role
+    [DataField]
+    public List<EntProtoId> Fallback = new();
 }
 
 public enum LoadoutKitWeapon : byte

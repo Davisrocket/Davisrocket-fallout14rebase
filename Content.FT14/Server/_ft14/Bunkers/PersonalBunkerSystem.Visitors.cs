@@ -1,6 +1,7 @@
 using Content.Server.EUI;
 using Content.Shared._ft14.Bunkers;
 using Content.Shared.Ghost.Components;
+using Content.Shared.Movement.Pulling.Systems;
 using Robust.Shared.Enums;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
@@ -15,6 +16,7 @@ public sealed partial class PersonalBunkerSystem
 {
     [Dependency] private EuiManager _eui = default!;
     [Dependency] private SharedPhysicsSystem _visitorPhysics = default!;
+    [Dependency] private PullingSystem _visitorPulling = default!;
 
     private sealed record VisitRequest(Room Room, EntityUid Hatch, EntityUid Visitor, EntityUid Owner,
         TimeSpan Expires, BunkerVisitPromptEui Prompt);
@@ -28,7 +30,7 @@ public sealed partial class PersonalBunkerSystem
         && !_mobState.IsIncapacitated(uid);
 
     private bool CanRequestVisit(EntityUid hatch, EntityUid visitor) =>
-        CanUse(hatch, visitor) && IsVisitPlayer(visitor) && !_containers.IsEntityInContainer(visitor)
+        CanUse(hatch, visitor) && IsVisitPlayer(visitor) && !_containers.IsEntityInContainer(_visitorPulling.GetPullBody(visitor))
         && _ui.IsUiOpen(hatch, PersonalBunkerUiKey.Key, visitor);
 
     private void OnListVisits(Entity<PersonalBunkerEntranceComponent> ent, ref ListBunkerVisitorsMessage args)
@@ -107,6 +109,10 @@ public sealed partial class PersonalBunkerSystem
             Notice(visitor, Loc.GetString("bunker-visit-unavailable"));
             return;
         }
+
+        // Power armour stays outside, the visitor climbs out of it first.
+        if (_visitorPulling.GetPullBody(visitor) != visitor)
+            _containers.TryRemoveFromContainer(visitor, force: true);
 
         // An invitation is for the requester alone, not pulled entities or followers.
         _xforms.SetCoordinates(visitor, new EntityCoordinates(room.Grid, BunkerEntryOffset));

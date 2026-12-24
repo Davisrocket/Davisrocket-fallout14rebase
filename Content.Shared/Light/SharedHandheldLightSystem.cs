@@ -18,6 +18,7 @@ public abstract partial class SharedHandheldLightSystem : EntitySystem
     [Dependency] private SharedActionsSystem _actionSystem = default!;
     [Dependency] private SharedAppearanceSystem _appearance = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private SharedPointLightSystem _pointLights = default!; // #Cythisiax Added
 
     public override void Initialize()
     {
@@ -61,6 +62,10 @@ public abstract partial class SharedHandheldLightSystem : EntitySystem
             return;
 
         component.Activated = activated;
+
+        // #Cythisiax Fixed - a light with netsync off never heard from the server, so worn and robot lights stayed dark
+        if (_pointLights.TryGetLight(uid, out var light) && !light.NetSyncEnabled)
+            _pointLights.SetEnabled(uid, activated, light);
 
         if (makeNoise)
         {

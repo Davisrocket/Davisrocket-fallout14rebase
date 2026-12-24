@@ -1,4 +1,5 @@
 # #Cythisiax Edited - each rank pin carries its own rank, whoever wears it gets the prefix in chat
+# #Cythisiax Fixed - rank pins are not tagged SuperMutantWearable, human slots refuse that tag so a pin taken off could not go back on
 - type: entity
   parent: ClothingNeckPinBase
   id: ClothingNeckPinNCRRecruit
@@ -14,9 +15,6 @@
     clothingVisuals:
       neck:
       - state: empty-equipped
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Recruit
     prefix: RCT
@@ -38,9 +36,6 @@
     clothingVisuals:
       neck:
       - state: gold-equipped
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Private
     prefix: PV2
@@ -56,9 +51,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: private1st
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Private First Class
     prefix: PFC
@@ -74,9 +66,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: corporal
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Corporal
     prefix: CPL
@@ -92,9 +81,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: specialist
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Specialist
     prefix: SPC
@@ -110,9 +96,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: sergeant
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Sergeant
     prefix: SGT
@@ -128,9 +111,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: mastersergeant
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Staff Sergeant
     prefix: SSG
@@ -146,9 +126,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: sergeant1st
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Sergeant First Class
     prefix: SFC
@@ -164,9 +141,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: sergeant1st
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Master Sergeant
     prefix: MSG
@@ -182,9 +156,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: sergeantmajor
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: First Sergeant
     prefix: 1SG
@@ -201,9 +172,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: sergeantmajor
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Sergeant Major
     prefix: SGM
@@ -220,9 +188,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: sergeantmajor
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Command Sergeant Major
     prefix: CSM
@@ -239,9 +204,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: secondlieutenant
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Warrant Officer
     prefix: WO1
@@ -265,9 +227,6 @@
     clothingVisuals:
       neck:
       - state: silver-equipped
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Chief Warrant Officer 2
     prefix: CW2
@@ -288,9 +247,6 @@
     clothingVisuals:
       neck:
       - state: silver-equipped
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Chief Warrant Officer 3
     prefix: CW3
@@ -306,9 +262,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: secondlieutenant
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Second Lieutenant
     prefix: 2LT
@@ -329,9 +282,6 @@
     clothingVisuals:
       neck:
       - state: silver-equipped
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: First Lieutenant
     prefix: 1LT
@@ -352,9 +302,6 @@
     clothingVisuals:
       neck:
       - state: silver-equipped
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Captain
     prefix: CPT
@@ -371,9 +318,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: major
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Major
     prefix: MAJ
@@ -390,9 +334,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: major
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Lieutenant Colonel
     prefix: LTC
@@ -414,9 +355,6 @@
     clothingVisuals:
       neck:
       - state: red-equipped
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Corpsman
     prefix: Doc
@@ -432,9 +370,6 @@
     sprite: _ft14/Clothing/Neck/Misc/pins.rsi
     layers:
     - state: chiefphysician
-  - type: Tag
-    tags:
-    - SuperMutantWearable
   - type: FactionRank
     name: Chief Physician
     prefix: Dr.

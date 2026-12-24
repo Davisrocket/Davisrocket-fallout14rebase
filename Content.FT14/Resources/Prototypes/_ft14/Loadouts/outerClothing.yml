@@ -525,7 +525,6 @@
         - Rangers
         - Eighties
         - MilitaryPolice
-        - Tribe
       inverted: true
     - !type:F14JobLoadoutEffect
       jobs:

@@ -36,8 +36,6 @@ public sealed partial class BunkerComputerSystem : EntitySystem // #Cythisiax Ed
     [Dependency] private SharedTransformSystem _transform=default!;
     [Dependency] private WastelandMapSystem _maps=default!;
     [Dependency] private HolotapeSystem _holotapes=default!;
-    // #Cythisiax Added - used to pop up computer messages on the pip-boy
-    [Dependency] private PipBoyHubCartridgeSystem _pipBoyHub=default!;
     public sealed class SavedProfile
     {
         public string Description {get;set;}="";
@@ -102,7 +100,7 @@ public sealed partial class BunkerComputerSystem : EntitySystem // #Cythisiax Ed
         var text=(msg.Text??"").Trim();
         switch(msg.Action)
         {
-            case ComputerAction.Unlock:_network.TryUnlock((uid,security),text);break;
+            case ComputerAction.Unlock:_network.TryUnlock((uid,security),PipBoyNetworkSystem.NormalizePassword(text)??"");break;
             // #Cythisiax Fixed - anyone at the computer used to be able to set a password or lock it, so a visitor
             // could lock the owner out of their own computer for good. Now only the owner can
             case ComputerAction.Lock:
@@ -130,7 +128,7 @@ public sealed partial class BunkerComputerSystem : EntitySystem // #Cythisiax Ed
                 if(text.Length==0 || _time.CurTime-profile.LastSend<TimeSpan.FromSeconds(.5))return;
                 profile.LastSend=_time.CurTime;text=text[..Math.Min(PipBoyDirectMessage.MaxContentLength,text.Length)];
                 if(msg.Action==ComputerAction.PublicSend)
-                    _network.AddGroupMessage(PublicGroup(),new PipBoyGroupMessage(_time.CurTime,text,profile.Number,Name(msg.Actor)));
+                    _network.AddGroupMessage(PublicGroup(),new PipBoyGroupMessage(_time.CurTime,text,profile.Number,Name(msg.Actor)),msg.Actor);
                 else SendDirect(uid,msg.Actor,profile,msg.Number,text);
                 break;
         }
@@ -148,12 +146,10 @@ public sealed partial class BunkerComputerSystem : EntitySystem // #Cythisiax Ed
     }
     private void SendDirect(EntityUid computer,EntityUid actor,Profile source,uint number,string text)
     {
-        var target=_network.FindCardByNumber(number);if(target==null||number==source.Number)return;
-        // #Cythisiax Changed - the direct message log now lives on PipBoyNetworkComponent, both sides keep a copy
-        if(!_network.SendDirectMessage(source.Number,number,text))return;
-        // #Cythisiax Fixed - computer messages never popped up on the pip-boy, now they buzz it and show the pop-up like pip-boy messages do
-        var body=text.Length<=64?text:text[..64]+" [...]";
-        _pipBoyHub.NotifyCardHolder(target.Value,Loc.GetString("pipboy-notif-message-title",("sender",source.Name)),body);
+        if(number==source.Number)return;
+        // #Cythisiax Changed - the direct message log now lives on PipBoyNetworkComponent, both sides keep a copy.
+        // The Pip-Boy pop-up and screen refresh come from the message event this raises
+        if(!_network.SendDirectMessage(source.Number,number,text,actor))return;
         _selected[(computer,actor)]=number;
     }
     public ComputerDesktopState BuildState(EntityUid uid,EntityUid actor)

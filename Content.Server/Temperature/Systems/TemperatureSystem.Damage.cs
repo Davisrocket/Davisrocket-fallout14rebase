@@ -177,6 +177,10 @@ public sealed partial class TemperatureSystem
 
     private void EnqueueDamage(Entity<TemperatureDamageComponent> ent, ref TemperatureChangedEvent args)
     {
+        // #Cythisiax Added - most of our mobs take no temperature damage, so there is nothing to work out for them
+        if (!ent.Comp.TakingDamage && !ent.Comp.HeatDamage.AnyPositive() && !ent.Comp.ColdDamage.AnyPositive())
+            return;
+
         if (ShouldUpdateDamage.Add(ent) && !ent.Comp.TakingDamage)
             ent.Comp.LastUpdate = _gameTiming.CurTime;
     }

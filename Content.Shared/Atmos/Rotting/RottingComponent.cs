@@ -16,7 +16,7 @@ public sealed partial class RottingComponent : Component
     /// Whether or not the rotting should deal damage
     /// </summary>
     [DataField]
-    public bool DealDamage = true;
+    public bool DealDamage = false; // #Cythisiax Fixed - old fork: rot does no damage (was piling up genetic damage)
 
     /// <summary>
     /// When the next check will happen for rot progression + effects like damage and ammonia

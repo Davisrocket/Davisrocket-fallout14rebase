@@ -10,6 +10,7 @@
 - type: construction
   parent: BaseMaterial
   id: MetalRod
+  hide: false # #Cythisiax Fixed - shown on the old server, needed for rods and reinforced windows
   graph: MetalRod
   targetNode: MetalRod
 
@@ -24,51 +25,61 @@
 - type: construction
   parent: BaseMaterial
   id: SheetRGlass
+  hide: false # #Cythisiax Fixed - shown on the old server, needed for rods and reinforced windows
   graph: Glass
   targetNode: SheetRGlass
 
 - type: construction
   parent: SheetRGlass
   id: SheetClockworkGlass
+  hide: true # #Cythisiax Added - keeps SheetRGlass above from showing these
   targetNode: SheetClockworkGlass
 
 - type: construction
   parent: SheetRGlass
   id: SheetPGlass
+  hide: true # #Cythisiax Added - keeps SheetRGlass above from showing these
   targetNode: SheetPGlass
 
 - type: construction
   parent: SheetRGlass
   id: SheetRPGlass
+  hide: true # #Cythisiax Added - keeps SheetRGlass above from showing these
   targetNode: SheetRPGlass
 
 - type: construction
   parent: SheetRGlass
   id: SheetRPGlass0
+  hide: true # #Cythisiax Added - keeps SheetRGlass above from showing these
   targetNode: SheetRPGlass0
 
 - type: construction
   parent: SheetRGlass
   id: SheetRPGlass1
+  hide: true # #Cythisiax Added - keeps SheetRGlass above from showing these
   targetNode: SheetRPGlass1
 
 - type: construction
   parent: SheetRGlass
   id: SheetUGlass
+  hide: true # #Cythisiax Added - keeps SheetRGlass above from showing these
   targetNode: SheetUGlass
 
 - type: construction
   parent: SheetRGlass
   id: SheetRUGlass
+  hide: true # #Cythisiax Added - keeps SheetRGlass above from showing these
   targetNode: SheetRUGlass
 
 - type: construction
   parent: SheetRGlass
   id: SheetRUGlass0
+  hide: true # #Cythisiax Added - keeps SheetRGlass above from showing these
   targetNode: SheetRUGlass0
 
 - type: construction
   parent: SheetRGlass
   id: SheetRUGlass1
+  hide: true # #Cythisiax Added - keeps SheetRGlass above from showing these
   targetNode: SheetRUGlass1
 # endregion Glass

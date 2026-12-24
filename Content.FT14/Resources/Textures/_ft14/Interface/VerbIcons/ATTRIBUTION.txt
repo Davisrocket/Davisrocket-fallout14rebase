@@ -1,0 +1,2 @@
+bell.svg.png and bell_muted.png: taken from https://coreui.io/icons/ (via the DeltaV NanoChat app)
+Licensed under CC BY 4.0

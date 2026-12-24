@@ -1706,6 +1706,16 @@
     N14FoodOnionRedSlice: 2 #N14 change I DID IT
 
 
+# #Cythisiax Added - the stock croissant recipe only takes stock butter, not butter from brahmin milk
+- type: microwaveMealRecipe
+  id: N14RecipeCroissant
+  result: FoodBakedCroissant
+  time: 5
+  group: Dessert
+  solids:
+    FoodCroissantRaw: 1
+    N14FoodButterSlice: 1
+
 # Not actual food, but that's how vanilla handles it
 - type: microwaveMealRecipe
   id: N14RecipeDriedTobacco

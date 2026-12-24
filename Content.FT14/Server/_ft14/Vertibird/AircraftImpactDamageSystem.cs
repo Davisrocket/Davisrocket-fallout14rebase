@@ -144,8 +144,10 @@ public sealed partial class AircraftImpactDamageSystem : EntitySystem
 
             foreach (var occupant in occupants)
             {
-                if (TryComp<MobStateComponent>(occupant, out var mobState))
-                    _mobState.ChangeMobState(occupant, MobState.Dead, mobState, ent.Owner);
+                // a seated power armour frame has its pilot inside, they die the same as anyone else aboard
+                var person = aircraft.FrameRiders.GetValueOrDefault(occupant, occupant);
+                if (TryComp<MobStateComponent>(person, out var mobState))
+                    _mobState.ChangeMobState(person, MobState.Dead, mobState, ent.Owner);
 
                 _buckle.Unbuckle(occupant, null);
             }

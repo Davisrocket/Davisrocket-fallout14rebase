@@ -124,6 +124,7 @@ public sealed partial class VertibirdSystem : EntitySystem
         var query = EntityQueryEnumerator<VertibirdComponent, CMUZPhysicsComponent, PhysicsComponent, TransformComponent>();
         while (query.MoveNext(out var uid, out var vertibird, out var mzPhysics, out var physics, out var xform))
         {
+            ReleaseAbandonedFrames((uid, vertibird));
             UpdateFuelUi((uid, vertibird));
             UpdateFuelWarnings((uid, vertibird));
 
@@ -165,12 +166,14 @@ public sealed partial class VertibirdSystem : EntitySystem
 
     private void OnStrapAttempt(Entity<VertibirdComponent> ent, ref StrapAttemptEvent args)
     {
+        // A power armour frame takes the seat, the person in it is the one who is asked and told things
         var occupant = args.Buckle.Owner;
+        var person = Person(ent.Comp, occupant);
 
         if (!_pendingSeatSelections.TryGetValue(occupant, out var seatIndex))
         {
             args.Cancelled = true;
-            _popup.PopupEntity(Loc.GetString("vertibird-use-seat-manifest"), ent, occupant);
+            _popup.PopupEntity(Loc.GetString("vertibird-use-seat-manifest"), ent, person);
             return;
         }
 
@@ -180,10 +183,10 @@ public sealed partial class VertibirdSystem : EntitySystem
             return;
         }
 
-        if (seatIndex == 0 && !HasComp<VertibirdPilotPerkComponent>(occupant))
+        if (seatIndex == 0 && !HasComp<VertibirdPilotPerkComponent>(person))
         {
             args.Cancelled = true;
-            _popup.PopupEntity(Loc.GetString("vertibird-pilot-required"), ent, occupant);
+            _popup.PopupEntity(Loc.GetString("vertibird-pilot-required"), ent, person);
         }
     }
 
@@ -193,17 +196,21 @@ public sealed partial class VertibirdSystem : EntitySystem
         if (!_pendingSeatSelections.Remove(occupant, out var seatIndex) || !IsValidSeat(ent.Comp, seatIndex))
             return;
 
+        var person = Person(ent.Comp, occupant);
         ent.Comp.SeatOccupants[seatIndex] = occupant;
         HideOccupant(occupant);
 
+        if (person != occupant)
+            SeatFramePilot(ent, occupant, person, args.Strap);
+
         if (seatIndex == 0)
         {
-            ent.Comp.Pilot = occupant;
-            AddPilotActions(occupant, ent);
+            ent.Comp.Pilot = person;
+            AddPilotActions(person, ent);
         }
 
-        RefreshTurretSeat(ent, seatIndex, occupant);
-        RefreshCombatDropSeat(ent, occupant, boarding: true);
+        RefreshTurretSeat(ent, seatIndex, person);
+        RefreshCombatDropSeat(ent, person, boarding: true);
 
         Dirty(ent);
         UpdateUi(ent);
@@ -224,7 +231,7 @@ public sealed partial class VertibirdSystem : EntitySystem
         // #Misfits Add - stepping out under your own power is allowed at any altitude;
         // the fall in OnUnstrapped is the price. Being thrown out by someone else is not,
         // so a passenger cannot be murdered by whoever is sitting next to them.
-        if (args.User == args.Buckle.Owner)
+        if (args.User == Person(ent.Comp, args.Buckle.Owner))
             return;
 
         args.Cancelled = true;
@@ -235,41 +242,35 @@ public sealed partial class VertibirdSystem : EntitySystem
 
     private void OnUnstrapped(Entity<VertibirdComponent> ent, ref UnstrappedEvent args)
     {
-        if (ent.Comp.Pilot != args.Buckle.Owner)
-        {
-            var seat = GetSeatIndex(ent.Comp, args.Buckle.Owner);
-            if (seat != null)
-            {
-                ent.Comp.SeatOccupants[seat.Value] = null;
-                RefreshTurretSeat(ent, seat.Value, null);
-            }
+        var occupant = args.Buckle.Owner;
+        var person = Person(ent.Comp, occupant);
+        var seat = GetSeatIndex(ent.Comp, occupant);
+        var wasPilot = ent.Comp.Pilot == person;
 
-            RefreshCombatDropSeat(ent, args.Buckle.Owner, boarding: false);
-            UnhideOccupant(args.Buckle.Owner);
-            DropUnbuckledOccupant(ent, args.Buckle.Owner);
-            Dirty(ent);
-            UpdateUi(ent);
-            return;
+        if (wasPilot)
+        {
+            RemovePilotAction(person, ent.Comp);
+            RemovePilotRelay(person, ent.Owner);
+            ent.Comp.Pilot = null;
         }
 
-        RemovePilotAction(args.Buckle.Owner, ent.Comp);
-        RemovePilotRelay(args.Buckle.Owner, ent.Owner);
-        ent.Comp.Pilot = null;
-
-        var pilotSeat = GetSeatIndex(ent.Comp, args.Buckle.Owner);
-        if (pilotSeat != null)
+        if (seat != null)
         {
-            ent.Comp.SeatOccupants[pilotSeat.Value] = null;
-            RefreshTurretSeat(ent, pilotSeat.Value, null);
+            ent.Comp.SeatOccupants[seat.Value] = null;
+            RefreshTurretSeat(ent, seat.Value, null);
         }
 
-        RefreshCombatDropSeat(ent, args.Buckle.Owner, boarding: false);
-        UnhideOccupant(args.Buckle.Owner);
-        DropUnbuckledOccupant(ent, args.Buckle.Owner);
+        RefreshCombatDropSeat(ent, person, boarding: false);
+        UnhideOccupant(occupant);
+
+        if (person != occupant)
+            UnseatFramePilot(ent, occupant, person);
+
+        DropUnbuckledOccupant(ent, occupant, person);
 
         // The pilot just stepped out of a flying craft. Same outcome as losing them
         // to a disconnect, so route it through the same automatic descent.
-        if (TryComp(ent.Owner, out TransformComponent? craftXform))
+        if (wasPilot && TryComp(ent.Owner, out TransformComponent? craftXform))
             HandlePilotLost(ent.Owner, ent.Comp, craftXform);
 
         Dirty(ent);
@@ -281,12 +282,12 @@ public sealed partial class VertibirdSystem : EntitySystem
     /// to how far they fell. Depth drives both, so a craft hovering at ground level or
     /// parked on an upper level drops nobody.
     /// </summary>
-    private void DropUnbuckledOccupant(Entity<VertibirdComponent> ent, EntityUid occupant)
+    private void DropUnbuckledOccupant(Entity<VertibirdComponent> ent, EntityUid occupant, EntityUid person)
     {
         // The combat drop unbuckles as part of its own controlled descent: one level,
         // no damage. Letting this run as well would slam them to ground level first
         // and then drop them a further level below that.
-        if (occupant == _combatDropUnbuckling)
+        if (occupant == _combatDropUnbuckling || TerminatingOrDeleted(occupant))
             return;
 
         if (!IsAirborne(ent.Comp.State))
@@ -316,7 +317,7 @@ public sealed partial class VertibirdSystem : EntitySystem
                 origin: ent.Owner);
         }
 
-        _popup.PopupEntity(Loc.GetString("vertibird-fall-landed"), occupant, occupant);
+        _popup.PopupEntity(Loc.GetString("vertibird-fall-landed"), occupant, person);
         SendVertibirdEmote(ent.Owner, "vertibird-rp-occupant-fell");
     }
 
@@ -754,11 +755,12 @@ public sealed partial class VertibirdSystem : EntitySystem
         var pilotRefreshed = false;
         foreach (var occupant in vertibird.SeatOccupants)
         {
-            if (occupant is not { } uid ||
-                !HasComp<ActorComponent>(uid))
-            {
+            if (occupant is not { } seated)
                 continue;
-            }
+
+            var uid = Person(vertibird, seated);
+            if (!HasComp<ActorComponent>(uid))
+                continue;
 
             _zLevels.RefreshZLevelViewer(uid);
             pilotRefreshed |= uid == vertibird.Pilot;
@@ -1075,6 +1077,11 @@ public sealed partial class VertibirdSystem : EntitySystem
             if (occupant != null)
                 UnhideOccupant(occupant.Value);
         }
+
+        foreach (var rider in ent.Comp.FrameRiders.Values)
+        {
+            UnhideOccupant(rider);
+        }
     }
 
     private void OnAfterUiOpen(Entity<VertibirdComponent> ent, ref AfterActivatableUIOpenEvent args)
@@ -1102,11 +1109,12 @@ public sealed partial class VertibirdSystem : EntitySystem
             return;
         }
 
-        var currentSeat = GetSeatIndex(ent.Comp, user);
+        var seated = Seated(user);
+        var currentSeat = GetSeatIndex(ent.Comp, seated);
         if (currentSeat != null)
         {
             ent.Comp.SeatOccupants[currentSeat.Value] = null;
-            ent.Comp.SeatOccupants[seatIndex] = user;
+            ent.Comp.SeatOccupants[seatIndex] = seated;
 
             if (currentSeat.Value == 0)
             {
@@ -1157,18 +1165,19 @@ public sealed partial class VertibirdSystem : EntitySystem
         var user = args.User;
         var seatIndex = args.SeatIndex;
 
+        var seated = Seated(user);
         if (!IsValidSeat(ent.Comp, seatIndex) ||
             ent.Comp.SeatOccupants[seatIndex] != null ||
-            GetSeatIndex(ent.Comp, user) != null ||
+            GetSeatIndex(ent.Comp, seated) != null ||
             seatIndex == 0 && !HasComp<VertibirdPilotPerkComponent>(user))
         {
             UpdateUi(ent);
             return;
         }
 
-        _pendingSeatSelections[user] = seatIndex;
-        if (!_buckle.TryBuckle(user, user, ent.Owner))
-            _pendingSeatSelections.Remove(user);
+        _pendingSeatSelections[seated] = seatIndex;
+        if (!_buckle.TryBuckle(seated, user, ent.Owner))
+            _pendingSeatSelections.Remove(seated);
 
         UpdateUi(ent);
     }
@@ -1244,7 +1253,7 @@ public sealed partial class VertibirdSystem : EntitySystem
             seats[i] = new VertibirdSeatUiState(
                 i,
                 seatName,
-                occupant == null ? null : Identity.Name(occupant.Value, EntityManager),
+                occupant == null ? null : Identity.Name(Person(vertibird, occupant.Value), EntityManager),
                 i == 0);
         }
 

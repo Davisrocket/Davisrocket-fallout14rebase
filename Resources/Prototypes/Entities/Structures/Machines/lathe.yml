@@ -629,6 +629,7 @@
       staticPacks:
       - OreSmelting
       - RGlassSmelting
+      - F14OreSmelting # #Cythisiax Added - fork ores smelt here
 
 - type: entity
   parent: OreProcessor
@@ -647,6 +648,7 @@
     - OreSmelting
     - RGlassSmelting
     - AdvancedSmelting
+    - F14OreSmelting # #Cythisiax Added - fork ores smelt here
 
 - type: entity
   parent: BaseLathe

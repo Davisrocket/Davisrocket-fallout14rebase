@@ -66,7 +66,7 @@
       - !type:GenericStatusEffect # Misfits Add: mark entity as having an active recovery drug — enables 2s crit stand-up
         key: RecoveryDrugActive
         component: RecoveryDrugActiveComponent
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 3
       - !type:HealthChange
         damage:
@@ -137,7 +137,7 @@
       - !type:GenericStatusEffect
         key: HealingPowderHaze
         component: HealingPowderHaze
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 14
       - !type:HealthChange
         damage: # Healing Powder is quite cheap to produce, and thus should not be as effective as it was, especially with more alternatives now in the game.
@@ -593,7 +593,7 @@
       - !type:GenericStatusEffect # Misfits Add: mark entity as having an active recovery drug — enables 2s crit stand-up
         key: RecoveryDrugActive
         component: RecoveryDrugActiveComponent
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 3
       - !type:HealthChange
         damage:
@@ -694,7 +694,7 @@
       - !type:GenericStatusEffect # Misfits Add: mark entity as having an active recovery drug — enables 2s crit stand-up
         key: RecoveryDrugActive
         component: RecoveryDrugActiveComponent
-        type: Add
+        type: Update # #Cythisiax Fixed - Add stacks the time without end here
         time: 3
       - !type:HealthChange
         damage:

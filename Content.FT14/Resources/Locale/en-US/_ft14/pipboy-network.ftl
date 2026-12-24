@@ -22,6 +22,7 @@ pipboy-hub-tab-settings = Settings
 pipboy-hub-locked-title = Pip-Boy Locked
 pipboy-hub-password-placeholder = Enter password...
 pipboy-hub-unlock = Unlock
+pipboy-hub-wrong-password = Wrong password.
 
 # ── SOS Beacon ──
 pipboy-hub-sos-beacon = ⚠ SOS BEACON ⚠

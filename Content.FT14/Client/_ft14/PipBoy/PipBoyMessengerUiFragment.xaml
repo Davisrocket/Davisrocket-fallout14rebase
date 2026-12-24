@@ -1,0 +1,137 @@
+<!-- Pip-Boy messenger program: conversation list on the left, message bubbles on the right. -->
+<BoxContainer
+    x:Class="Content.Client._ft14.PipBoy.PipBoyMessengerUiFragment"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns="https://spacestation14.io"
+    xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+    Orientation="Vertical"
+    HorizontalExpand="True"
+    VerticalExpand="True"
+    Margin="5">
+
+    <Label Name="LockedLabel"
+           Text="{Loc pipboy-hub-locked-title}"
+           StyleClasses="LabelHeading"
+           HorizontalAlignment="Center"
+           VerticalAlignment="Center"
+           Visible="False" />
+
+    <BoxContainer Name="MainPanel"
+                  Orientation="Vertical"
+                  HorizontalExpand="True"
+                  VerticalExpand="True">
+
+        <controls:StripeBack MinSize="48 48" VerticalExpand="False">
+            <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                <Label Text="{Loc pipboy-messenger-title}"
+                       StyleClasses="LabelHeading"
+                       HorizontalExpand="True"
+                       Margin="8 0"
+                       VerticalAlignment="Center" />
+                <Label Name="OwnNumberLabel"
+                       Text="#0000"
+                       StyleClasses="LabelSubText"
+                       VerticalAlignment="Center"
+                       Margin="0 0 8 0" />
+                <Button Name="EditChatButton"
+                        Text="✎"
+                        MinSize="32 32"
+                        Visible="False"
+                        StyleClasses="OpenBoth"
+                        Margin="0 0 4 0"
+                        ToolTip="{Loc pipboy-messenger-edit}" />
+                <Button Name="DeleteChatButton"
+                        MaxSize="32 32"
+                        Visible="False"
+                        StyleClasses="OpenBoth"
+                        Margin="0 0 4 0"
+                        ToolTip="{Loc pipboy-messenger-delete}">
+                    <TextureRect TexturePath="/Textures/Interface/VerbIcons/delete_transparent.svg.192dpi.png"
+                                 Stretch="KeepAspectCentered"
+                                 MinSize="18 18" />
+                </Button>
+                <Button Name="MuteButton"
+                        MaxSize="32 32"
+                        StyleClasses="OpenBoth"
+                        Margin="0 0 4 0"
+                        ToolTip="{Loc pipboy-messenger-toggle-mute}">
+                    <Control HorizontalExpand="True" VerticalExpand="True">
+                        <TextureRect Name="BellIcon"
+                                     TexturePath="/Textures/_ft14/Interface/VerbIcons/bell.svg.png"
+                                     Stretch="KeepAspectCentered"
+                                     MinSize="18 18" />
+                        <TextureRect Name="BellMutedIcon"
+                                     TexturePath="/Textures/_ft14/Interface/VerbIcons/bell_muted.png"
+                                     Stretch="KeepAspectCentered"
+                                     Visible="False"
+                                     MinSize="18 18" />
+                    </Control>
+                </Button>
+                <Button Name="NewChatButton"
+                        Text="+"
+                        MinSize="32 32"
+                        MaxSize="32 32"
+                        Margin="0 0 4 0"
+                        StyleClasses="OpenBoth" />
+            </BoxContainer>
+        </controls:StripeBack>
+
+        <BoxContainer Orientation="Horizontal"
+                      VerticalExpand="True"
+                      HorizontalExpand="True"
+                      Margin="0 5 0 0">
+            <PanelContainer StyleClasses="BackgroundPanel" VerticalExpand="True" MaxWidth="150">
+                <ScrollContainer VerticalExpand="True" MinWidth="145" HScrollEnabled="False">
+                    <BoxContainer Name="ChatList"
+                                  Orientation="Vertical"
+                                  HorizontalExpand="True"
+                                  Margin="4" />
+                </ScrollContainer>
+            </PanelContainer>
+
+            <PanelContainer StyleClasses="BackgroundPanel"
+                            VerticalExpand="True"
+                            HorizontalExpand="True"
+                            Margin="6 0 0 0">
+                <BoxContainer Orientation="Vertical"
+                              VerticalExpand="True"
+                              HorizontalExpand="True"
+                              Margin="4">
+                    <Label Name="CurrentChatName"
+                           Text="{Loc pipboy-messenger-select-chat}"
+                           HorizontalAlignment="Center"
+                           ClipText="False" />
+                    <RichTextLabel Name="WarningLabel" Visible="False" HorizontalExpand="True" />
+                    <ScrollContainer Name="MessagesScroll"
+                                     VerticalExpand="True"
+                                     HorizontalExpand="True"
+                                     HScrollEnabled="False">
+                        <BoxContainer Name="MessageList"
+                                      Orientation="Vertical"
+                                      HorizontalExpand="True" />
+                    </ScrollContainer>
+                    <Label Name="CharacterCount" HorizontalAlignment="Right" StyleClasses="negative" Visible="False" />
+                    <BoxContainer Name="MessageInputContainer"
+                                  Orientation="Horizontal"
+                                  HorizontalExpand="True"
+                                  Margin="0 4 0 0"
+                                  Visible="False">
+                        <LineEdit Name="MessageInput"
+                                  PlaceHolder="{Loc pipboy-hub-message-placeholder}"
+                                  HorizontalExpand="True"
+                                  StyleClasses="OpenRight" />
+                        <Button Name="SendButton"
+                                MinSize="32 32"
+                                Disabled="True"
+                                StyleClasses="OpenLeft"
+                                Margin="4 0 0 0"
+                                ToolTip="{Loc pipboy-hub-send}">
+                            <TextureRect TexturePath="/Textures/Interface/Nano/triangle_right.png"
+                                         Stretch="KeepAspectCentered" />
+                        </Button>
+                    </BoxContainer>
+                </BoxContainer>
+            </PanelContainer>
+        </BoxContainer>
+    </BoxContainer>
+</BoxContainer>

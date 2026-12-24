@@ -108,7 +108,7 @@
             </BoxContainer>
         </PanelContainer>
 
-        <!-- #Cythisiax Added - direct message log. NanoChat is not ported, so messages are read here. -->
+        <!-- #Cythisiax Added - direct message log, the same one the messenger program shows. -->
         <PanelContainer Name="MessagesPanel"
                         StyleClasses="BackgroundPanel"
                         MaxHeight="140"

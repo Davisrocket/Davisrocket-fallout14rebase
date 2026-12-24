@@ -25,20 +25,29 @@ public sealed partial class SatiationDamageSystem :
         var satiationDamageQuery = EntityQueryEnumerator<SatiationDamageComponent>();
         while (satiationDamageQuery.MoveNext(out var ent, out var comp))
         {
-            if (_timing.CurTime < comp.NextDamageTime ||
-                _mobState.IsDead(ent))
+            if (_timing.CurTime < comp.NextDamageTime)
                 continue;
 
             comp.NextDamageTime = _timing.CurTime + comp.Frequency;
-            DirtyField(ent, comp, nameof(SatiationDamageComponent.NextDamageTime));
 
+            // #Cythisiax Edited - checked once per interval, not every tick
+            if (_mobState.IsDead(ent))
+                continue;
+
+            var applied = false; // #Cythisiax Added
             foreach (var (_, thresholds) in comp.Satiations)
             {
-                if (thresholds.Current is not { } damage)
+                // #Cythisiax Edited - don't heal somebody who isn't hurt
+                if (thresholds.Current is not { } damage || _damageable.CanSkipHeal(ent, damage))
                     continue;
 
+                applied = true;
                 _damageable.TryChangeDamage(ent, damage, interruptsDoAfters: false);
             }
+
+            // #Cythisiax Edited - only send it when something happened
+            if (applied)
+                DirtyField(ent, comp, nameof(SatiationDamageComponent.NextDamageTime));
         }
     }
 

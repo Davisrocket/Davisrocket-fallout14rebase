@@ -5,7 +5,7 @@ meta:
   forkId: ""
   forkVersion: ""
   time: 11/23/2026 09:18:57
-  entityCount: 37755
+  entityCount: 37756
 maps:
 - 1
 grids:
@@ -23146,18 +23146,18 @@ entities:
       pos: -26.234274,74.99491
     - type: Storage
       storedItems:
-        52:
-          position: 1,1
-          _rotation: South
         49:
           position: 4,0
+          _rotation: South
+        51:
+          position: 0,0
+          _rotation: South
+        52:
+          position: 1,1
           _rotation: South
         53:
           position: 3,2
           _rotation: East
-        51:
-          position: 0,0
-          _rotation: South
         54:
           position: 1,0
           _rotation: East
@@ -23172,6 +23172,8 @@ entities:
           - 54
           showEnts: False
           occludes: True
+        entity_storage:
+          ents: []
     - type: Physics
       linearDamping: 0
       angularDamping: 0
@@ -89915,32 +89917,6 @@ entities:
     - type: Transform
       parent: 2
       pos: -223.40958,-13.316987
-- proto: N14CardAccessEnclaveVault
-  entities:
-  - uid: 52
-    components:
-    - type: Transform
-      parent: 48
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: PipBoyNetwork
-      sosAlerts: []
-      groups: {}
-      contacts: {}
-  - uid: 6115
-    components:
-    - type: Transform
-      parent: 6111
-    - type: Physics
-      linearDamping: 0
-      canCollide: False
-      angularDamping: 0
-    - type: PipBoyNetwork
-      sosAlerts: []
-      groups: {}
-      contacts: {}
 - proto: N14CargoElevatorVault
   entities:
   - uid: 11820
@@ -111429,29 +111405,29 @@ entities:
         6112:
           position: 5,0
           _rotation: East
-        6115:
-          position: 2,1
+        6113:
+          position: 2,3
           _rotation: East
         6114:
           position: 1,3
           _rotation: South
+        6115:
+          position: 2,1
+          _rotation: East
         6116:
           position: 0,3
           _rotation: South
-        6120:
-          position: 4,2
-          _rotation: North
-        6113:
-          position: 2,3
-          _rotation: East
-        6118:
-          position: 1,1
-          _rotation: West
         6117:
           position: 0,1
           _rotation: South
+        6118:
+          position: 1,1
+          _rotation: West
         6119:
           position: 6,1
+          _rotation: North
+        6120:
+          position: 4,2
           _rotation: North
     - type: ContainerContainer
       containers:
@@ -111468,6 +111444,8 @@ entities:
           - 6120
           showEnts: False
           occludes: True
+        entity_storage:
+          ents: []
   - uid: 6166
     components:
     - type: Transform
@@ -245583,5 +245561,26 @@ entities:
     components:
     - type: Transform
       pos: 12.5,9.5
+      parent: 2
+- proto: MisfitsATMVault
+  entities:
+  - uid: 37757
+    components:
+    - type: Transform
+      pos: -0.5,19.5
+      parent: 2
+- proto: VendingMachineNutri
+  entities:
+  - uid: 37758
+    components:
+    - type: Transform
+      pos: 5.5,11.5
+      parent: 2
+- proto: N14CardAccessEnclaveVault
+  entities:
+  - uid: 37761
+    components:
+    - type: Transform
+      pos: -27.5,55.5
       parent: 2
 ...

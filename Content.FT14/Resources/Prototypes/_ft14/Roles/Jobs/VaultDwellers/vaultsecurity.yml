@@ -12,9 +12,9 @@
   - !type:SpeciesRequirement
     species:
     - Human
-  #- !type:CharacterDepartmentTimeRequirement # TEMP REMOVED
-  #  department: Vault
-  #  min: 36000 # 10 hours
+  - !type:DepartmentTimeRequirement # #FO14 tweaks - Added time lock to role to avoid abuse potential
+    department: Vault
+    time: 10h
   setPreference: true
   overrideConsoleVisibility: true
   canBeAntag: false

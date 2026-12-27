@@ -13,6 +13,12 @@
   - !type:SpeciesRequirement
     species:
     - Human
+  - !type:DepartmentTimeRequirement # #FO14 tweak - Added time lock to role to avoid abuse potential
+    department: Vault
+    time: 10h
+  - !type:RoleTimeRequirement # #FO14 tweak - Researcher should have doc training
+    role: VaultDoctor
+    time: 10h
   setPreference: true
   overrideConsoleVisibility: true
   canBeAntag: false

@@ -399,6 +399,8 @@
       entity_storage: !type:AllSelector
         children:
         - id: N14RadXCanisterFilled
+        - id: N14FixerCanisterFilled
+        - id: N14Antidote
 - type: entity
   parent: N14CrateRequisitions
   id: N14CrateRequisitionsVaultSurgical

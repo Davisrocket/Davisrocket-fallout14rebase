@@ -87324,18 +87324,6 @@ entities:
       canCrush: False
     missingComponents:
     - Destructible
-- proto: MisfitsDoorVaultExteriorButton
-  entities:
-  - uid: 37755
-    components:
-    - type: Transform
-      parent: 2
-      pos: 25.5,-9.5
-    - type: DeviceLinkSource
-      linkedPorts:
-        14334:
-        - - Pressed
-          - Toggle
 - proto: MisfitsDoorVaultExteriorControls
   entities:
   - uid: 11483
@@ -91178,6 +91166,12 @@ entities:
     - type: Transform
       parent: 2
       pos: 28.5,30.5
+  - uid: 37762
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 23.5,-10.5
 - proto: N14ChairStoolBarTan
   entities:
   - uid: 12018

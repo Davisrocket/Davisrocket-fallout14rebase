@@ -678,9 +678,6 @@
 - type: loadout
   id: LoadoutItemMisfitsWendoverMap
   dummyEntity: MisfitsWendoverMap
-  effects:
-    - !type:PointsCostLoadoutEffect
-      cost: 0
 - type: f14LoadoutGear
   id: LoadoutItemMisfitsWendoverMap
   items:

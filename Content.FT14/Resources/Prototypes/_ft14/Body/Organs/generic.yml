@@ -48,7 +48,7 @@
   id: BioSynthRightHand
   name: bio-synthetic right hand
   description: This hand can be transplanted into any living organism and it will adapt to its recipient.
-  
+
 - type: entity
   parent: OrganHumanLegLeft
   id: BioSynthLeftLeg

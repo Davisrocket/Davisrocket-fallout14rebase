@@ -363,3 +363,10 @@ Entries:
   id: 12
   time: '2026-12-29T02:26:11.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/353
+- author: Enkidienne
+  changes:
+    - type: Add
+      message: Mortars to the NCR and legion
+  id: 13
+  time: '2026-12-29T02:35:24.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/307

@@ -332,3 +332,12 @@ Entries:
   id: 9
   time: '2026-12-24T02:55:17.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/255
+- author: hobolyra
+  changes:
+    - type: Fix
+      message: Vault cryogenics added back to the game and fixed
+    - type: Add
+      message: Readded Cryonex, Cryzine, Traumazine, and Toxazine
+  id: 10
+  time: '2026-12-29T01:40:18.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/269

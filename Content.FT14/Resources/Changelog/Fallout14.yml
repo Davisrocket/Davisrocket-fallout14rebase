@@ -348,3 +348,18 @@ Entries:
   id: 11
   time: '2026-12-29T01:41:11.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/297
+- author: UselessAndNeedy
+  changes:
+    - type: Tweak
+      message: >-
+        Replaced Station Map in loadout with Wendover map. Reduced its cost to
+        zero for new players.
+    - type: Tweak
+      message: Replaced Emergency Medipen in loadout with Antidote Syringe.
+    - type: Remove
+      message: Removed Space Medipen from loadouts.
+    - type: Remove
+      message: Removed pAIs from loadouts.
+  id: 12
+  time: '2026-12-29T02:26:11.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/353

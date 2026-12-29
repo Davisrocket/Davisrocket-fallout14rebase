@@ -381,3 +381,24 @@ Entries:
   id: 14
   time: '2026-12-29T02:36:00.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/253
+- author: hobolyra
+  changes:
+    - type: Add
+      message: Nutrivend now in vault hydroponics bay
+    - type: Add
+      message: ATM to vault
+    - type: Remove
+      message: Enclave IDs from vault salvage dungeon
+    - type: Remove
+      message: External access panel to vault gate
+    - type: Add
+      message: 10h timelocks to vault security, courier, and researcher rolls.
+    - type: Tweak
+      message: >-
+        Vault chem crate restored to three chems after medical update broke this
+        a while ago
+    - type: Add
+      message: A lonely bar stool outside vault for waiting
+  id: 15
+  time: '2026-12-29T02:37:50.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/334

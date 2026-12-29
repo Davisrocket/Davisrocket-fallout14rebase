@@ -409,3 +409,12 @@ Entries:
   id: 16
   time: '2026-12-29T02:40:24.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/315
+- author: Davisrocket
+  changes:
+    - type: Add
+      message: >-
+        Adds 3 Enclave C-27 Armors (Heavy, Medium, Light) and ASRS Availability
+        to them
+  id: 17
+  time: '2026-12-29T02:41:05.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/262

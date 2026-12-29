@@ -968,7 +968,7 @@
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
   - type: AccessReader
     # #Cythisiax Edited - match fork: Fallout faction access (Enclave/Vault) on top of Wizden station access
-    access: [["Hydroponics"], ["Enclave"]]
+    access: [["Hydroponics"], ["Enclave"], ["VaultDweller"]]
   - type: PointLight
     radius: 1.5
     energy: 3.0

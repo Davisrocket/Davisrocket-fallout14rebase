@@ -363,28 +363,6 @@
     - Flare
 # #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
 - type: loadout
-  id: LoadoutEmergencyMedipen
-  dummyEntity: EmergencyMedipen
-  effects:
-    - !type:PointsCostLoadoutEffect
-      cost: 1
-- type: f14LoadoutGear
-  id: LoadoutEmergencyMedipen
-  items:
-    - EmergencyMedipen
-# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
-- type: loadout
-  id: LoadoutSpaceMedipen
-  dummyEntity: SpaceMedipen
-  effects:
-    - !type:PointsCostLoadoutEffect
-      cost: 1
-- type: f14LoadoutGear
-  id: LoadoutSpaceMedipen
-  items:
-    - SpaceMedipen
-# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
-- type: loadout
   id: LoadoutItemPapers
   dummyEntity: Paper
 - type: f14LoadoutGear
@@ -676,18 +654,6 @@
     - Flash
 # #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
 - type: loadout
-  id: LoadoutItemPAI
-  dummyEntity: PersonalAI
-  effects:
-    - !type:PointsCostLoadoutEffect
-      cost: 3
-- type: f14LoadoutGear
-  id: LoadoutItemPAI
-  items:
-    - PersonalAI
-  canBeHeirloom: true
-# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
-- type: loadout
   id: LoadoutItemCrayonBox
   dummyEntity: CrayonBox
   effects:
@@ -710,15 +676,23 @@
     - HandLabeler
 # #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
 - type: loadout
-  id: LoadoutItemHandheldStationMap
-  dummyEntity: HandheldStationMap
+  id: LoadoutItemMisfitsWendoverMap
+  dummyEntity: MisfitsWendoverMap
+- type: f14LoadoutGear
+  id: LoadoutItemMisfitsWendoverMap
+  items:
+    - MisfitsWendoverMap
+# #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
+- type: loadout
+  id: LoadoutItemN14ChemicalSyringeAntidote
+  dummyEntity: N14ChemicalSyringeAntidote
   effects:
     - !type:PointsCostLoadoutEffect
-      cost: 2
+      cost: 1
 - type: f14LoadoutGear
-  id: LoadoutItemHandheldStationMap
+  id: LoadoutItemN14ChemicalSyringeAntidote
   items:
-    - HandheldStationMap
+    - N14ChemicalSyringeAntidote
 # #Cythisiax Edited - loadouts.py: EE loadout converted to Wizden loadout + f14LoadoutGear
 - type: loadout
   id: LoadoutItemLantern

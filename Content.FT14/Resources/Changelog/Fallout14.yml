@@ -370,3 +370,14 @@ Entries:
   id: 13
   time: '2026-12-29T02:35:24.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/307
+- author: Davisrocket
+  changes:
+    - type: Tweak
+      message: Fertilizer Now 0.6 chance per 1u to increase growth cycle
+    - type: Tweak
+      message: >-
+        Plant Cycles drastically reduced to produce/grow F14 crops, while also
+        keeping re-harvestable plant cycles low
+  id: 14
+  time: '2026-12-29T02:36:00.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/253

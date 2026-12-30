@@ -418,3 +418,12 @@ Entries:
   id: 17
   time: '2026-12-29T02:41:05.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/262
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        PERM DELETE on faction terminal databases works again, and a few other
+        things abt it. https://github.com/fallout14/fallout14rebase/issues/370
+  id: 18
+  time: '2026-12-30T00:30:38.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/371

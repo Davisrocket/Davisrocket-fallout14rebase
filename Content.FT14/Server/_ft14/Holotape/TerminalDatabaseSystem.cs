@@ -669,7 +669,7 @@ public sealed partial class TerminalDatabaseSystem : EntitySystem
                 return;
             if (folder.FolderId == targetFolder.FolderId)
                 return; // no-op: already lives in the target
-            if (IsFolderAdminProtected(proto.ID, folder.FolderId))
+            if (!perms.admin && IsFolderAdminProtected(proto.ID, folder.FolderId))
                 return;
             if (folder.Subfolders.Count > 0)
                 return; // cannot flatten a folder that contains subfolders
@@ -688,7 +688,7 @@ public sealed partial class TerminalDatabaseSystem : EntitySystem
                 return;
             if (srcFolder.FolderId == targetFolder.FolderId)
                 return; // no-op: already lives in the target
-            if (IsSubfolderAdminProtected(proto.ID, srcFolder.FolderId, sub.SubfolderId))
+            if (!perms.admin && IsSubfolderAdminProtected(proto.ID, srcFolder.FolderId, sub.SubfolderId))
                 return;
             changed = _dataStore.MoveSubfolder(proto.ID, sub.SubfolderId, targetFolder.FolderId);
         }
@@ -698,7 +698,7 @@ public sealed partial class TerminalDatabaseSystem : EntitySystem
             var doc = _dataStore.FindDocument(proto.ID, msg.DocumentId.Value);
             if (doc == null || doc.Deleted)
                 return;
-            if (IsDocumentInAdminFolder(proto.ID, doc.DocumentId))
+            if (!perms.admin && IsDocumentInAdminFolder(proto.ID, doc.DocumentId))
                 return;
             changed = _dataStore.MoveDocument(proto.ID, doc.DocumentId, targetFolder.FolderId, targetSub?.SubfolderId);
         }

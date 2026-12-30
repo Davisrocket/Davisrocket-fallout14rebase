@@ -112,7 +112,8 @@ public sealed partial class DialogWindow : FancyWindow
         base.Opened();
         
         // Grab keyboard focus for the first dialog entry
-        _promptLines[0].Item2.GrabKeyboardFocus();
+        if (_promptLines.Count > 0)
+            _promptLines[0].Item2.GrabKeyboardFocus();
     }
 
     private void Confirm()

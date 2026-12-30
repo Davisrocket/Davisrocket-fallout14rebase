@@ -733,6 +733,8 @@ public sealed partial class HolotapeWindow : DefaultWindow
             {
                 Text = deleted ? $"{adminBadge}[ {capName} ] [DELETED]" : $"{adminBadge}[ {capName} ]",
                 HorizontalExpand = true,
+                ClipText = true,
+                ToolTip = capName,
                 Disabled = deleted,
                 StyleClasses = { "ButtonTerminalFolder" },
             };
@@ -759,7 +761,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
             }
             // #Misfits Add - Leadership "move" (tidying): relocate this folder into another
             // folder. Admin-marked folders cannot be moved by leadership (server enforces same).
-            if (!deleted && _databaseState!.CanLeadership && !isAdmin)
+            if (!deleted && _databaseState!.CanLeadership && (!isAdmin || _databaseState.CanAdmin))
             {
                 var move = new Button
                 {
@@ -845,6 +847,8 @@ public sealed partial class HolotapeWindow : DefaultWindow
             {
                 Text = deleted ? $"[ {s.Name} ] [DELETED]" : $"[ {s.Name} ]",
                 HorizontalExpand = true,
+                ClipText = true,
+                ToolTip = s.Name,
                 Disabled = deleted,
                 StyleClasses = { "ButtonTerminalFolder" },
             };
@@ -869,7 +873,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
             }
             // #Misfits Add - Leadership "move" (tidying): relocate this subfolder into another
             // root folder. Subfolders under an Admin-marked parent cannot be moved by leadership.
-            if (!deleted && _databaseState!.CanLeadership && !folder.IsAdmin)
+            if (!deleted && _databaseState!.CanLeadership && (!folder.IsAdmin || _databaseState.CanAdmin))
             {
                 var move = new Button
                 {
@@ -974,6 +978,8 @@ public sealed partial class HolotapeWindow : DefaultWindow
                 ? $"{docAdminBadge}> {d.Title} [DELETED]"
                 : $"{docAdminBadge}> {d.Title}  (rev {d.RevisionCount})",
             HorizontalExpand = true,
+            ClipText = true,
+            ToolTip = d.Title,
             Disabled = deleted,
             StyleClasses = { "ButtonTerminalFolder" },
         };
@@ -993,7 +999,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
         }
         // #Misfits Add - Leadership "move" (tidying): relocate this document into another folder
         // or subfolder. Admin-protected docs (own flag OR inside an Admin folder) cannot be moved.
-        if (!deleted && _databaseState!.CanLeadership && !d.IsAdmin && !parentIsAdmin)
+        if (!deleted && _databaseState!.CanLeadership && (!d.IsAdmin && !parentIsAdmin || _databaseState.CanAdmin))
         {
             var move = new Button
             {
@@ -1101,7 +1107,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
 
             var capFolderId = f.FolderId;
             var row = new BoxContainer { Orientation = BoxContainer.LayoutOrientation.Horizontal, SeparationOverride = 6, HorizontalExpand = true };
-            var btn = new Button { Text = $"[ {f.Name} ]", HorizontalExpand = true };
+            var btn = new Button { Text = $"[ {f.Name} ]", HorizontalExpand = true, ClipText = true, ToolTip = f.Name };
             btn.OnPressed += _ => SendMove(capFolderId, null);
             row.AddChild(btn);
             DatabaseList.AddChild(row);
@@ -1118,7 +1124,7 @@ public sealed partial class HolotapeWindow : DefaultWindow
                     var capSubFolderId = f.FolderId;
                     var capSubId = s.SubfolderId;
                     var subRow = new BoxContainer { Orientation = BoxContainer.LayoutOrientation.Horizontal, SeparationOverride = 6, HorizontalExpand = true };
-                    var subBtn = new Button { Text = $"[ {f.Name} / {s.Name} ]", HorizontalExpand = true };
+                    var subBtn = new Button { Text = $"[ {f.Name} / {s.Name} ]", HorizontalExpand = true, ClipText = true, ToolTip = $"{f.Name} / {s.Name}" };
                     subBtn.OnPressed += _ => SendMove(capSubFolderId, capSubId);
                     subRow.AddChild(subBtn);
                     DatabaseList.AddChild(subRow);

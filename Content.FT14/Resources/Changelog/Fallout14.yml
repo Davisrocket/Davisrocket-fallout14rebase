@@ -427,3 +427,12 @@ Entries:
   id: 18
   time: '2026-12-30T00:30:38.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/371
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Corrected the license on 44 of enchantedcrocolisk's sprite sets to All
+        Rights Reserved.
+  id: 19
+  time: '2026-12-31T17:04:50.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/394

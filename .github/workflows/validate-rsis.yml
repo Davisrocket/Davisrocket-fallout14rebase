@@ -33,6 +33,11 @@ jobs:
         run: |
           pip3 install --ignore-installed --user pillow jsonschema
 
+      # #Cythisiax Added - some artists keep all rights to their sprites, the stock list has no name for that
+      - name: Allow All Rights Reserved sprites
+        run: |
+          sed -i 's/"Custom"/"Custom", "All Rights Reserved"/' RobustToolbox/Schemas/rsi.json
+
       - name: Validate RSIs
         run: |
           python3 RobustToolbox/Schemas/validate_rsis.py Resources/ Content.FT14/Resources/ # #Cythisiax Edited - fork sprites too

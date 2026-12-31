@@ -4,8 +4,8 @@
     "x": 32,
     "y": 32
   },
-  "license": "All Rights Reserved",
-  "copyright": "Misfits Nuclear Wasteland, sprites by Enchanted (Spoon/Avis)/enchantedcrocolisk",
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Misfits Nuclear Wasteland, sprites by Enchanted (Spoon/Avis)/enchantedcrocolisk. Edited from the tgstation cat, https://github.com/tgstation/tgstation/commit/53d1f1477d22a11a99c6c6924977cd431075761b.",
   "states": [
     {
       "name": "black",

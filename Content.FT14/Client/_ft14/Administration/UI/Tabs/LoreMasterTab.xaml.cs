@@ -2,7 +2,6 @@
 // Exposes faction objective state to admins and allows issuing new objectives to the highest-ranking
 // online faction member. Objective display mirrors the style of the C character menu.
 using System.Numerics;
-using System.IO;
 using Content.Client._ft14.Administration;
 using Content.Client._ft14.UI; // #Cythisiax Added - shared theme colours
 using Content.Shared._ft14.Administration;
@@ -46,7 +45,7 @@ public sealed partial class LoreMasterTab : Control
     // ── IoC refs ───────────────────────────────────────────────────────────
 
     private LoreMasterClientSystem _loreMaster = default!;
-    private LoreMasterAudioClientSystem _audioClient = default!;
+    // #Cythisiax Removed - staff audio uploads, the engine sandbox blocks AddRoot and clients crashed on launch
 
     // #Misfits Tweak - cache of last-refreshed faction member list used to resolve TargetSelector index → player name.
     private List<LoreMasterMemberInfo> _currentMembers = new();
@@ -57,7 +56,6 @@ public sealed partial class LoreMasterTab : Control
     {
         RobustXamlLoader.Load(this);
         _loreMaster = IoCManager.Resolve<IEntityManager>().System<LoreMasterClientSystem>();
-        _audioClient = IoCManager.Resolve<IEntityManager>().System<LoreMasterAudioClientSystem>();
 
         // Populate faction dropdown
         foreach (var (display, _) in Factions)
@@ -70,9 +68,6 @@ public sealed partial class LoreMasterTab : Control
         RefreshButton.OnPressed += _ => RequestRefresh();
         // #Misfits Add - open the admin fax manager panel via the server console command
         FaxManagerButton.OnPressed += _ => IoCManager.Resolve<IConsoleHost>().ExecuteCommand("faxui");
-        UploadLocalAudioButton.OnPressed += _ => UploadLocalAudio();
-        UploadGlobalAudioButton.OnPressed += _ => IoCManager.Resolve<IConsoleHost>().ExecuteCommand("uploadglobalsound"); // #Cythisiax Edited - Wizden playglobalsound has no file picker, new command does
-        RefreshAudioPermission();
         UploadMapButton.OnPressed += _ => UploadMap();
         UploadMapButton.Disabled = !IoCManager.Resolve<IClientAdminManager>().CanCommand("uploadfile");
         // #Misfits Add - open the admin Force War panel (bypasses cooldowns and rank checks)
@@ -81,43 +76,6 @@ public sealed partial class LoreMasterTab : Control
         IssueCustomButton.OnPressed += _ => OnIssueCustomPressed();
 
         OnFactionChanged();
-    }
-
-    /// <summary>
-    /// Sends selected audio to the server for nearby playback.
-    /// </summary>
-    private async void UploadLocalAudio()
-    {
-        await using var file = await IoCManager.Resolve<IFileDialogManager>().OpenFile(
-            new FileDialogFilters(new FileDialogFilters.Group("ogg", "wav", "mp3")), FileAccess.Read);
-        if (file == null)
-            return;
-
-        try
-        {
-            if (file.Length > AdminAudioFormat.MaxBytes)
-                throw new InvalidDataException("Audio exceeds the 20 MB local playback limit."); // #Cythisiax Changed - admin audio uploads can be up to 20 MB now
-
-            using var copy = new MemoryStream();
-            await file.CopyToAsync(copy);
-            var data = copy.ToArray();
-            if (!AdminAudioFormat.TryGetExtension(data, out var extension))
-                throw new InvalidDataException("Choose a valid OGG, PCM WAV, or MP3 file (20 MB max)."); // #Cythisiax Changed - admin audio uploads can be up to 20 MB now
-
-            _loreMaster.UploadLocalAudio(data, extension);
-            ResultLabel.Text = "Audio upload started for nearby playback.";
-        }
-        catch (Exception e) when (e is InvalidDataException or IOException)
-        {
-            ResultLabel.Text = e.Message;
-        }
-    }
-
-    private void RefreshAudioPermission()
-    {
-        var disabled = !IoCManager.Resolve<IClientAdminManager>().CanCommand("uploadglobalsound"); // #Cythisiax Edited - matches the new command
-        UploadLocalAudioButton.Disabled = disabled;
-        UploadGlobalAudioButton.Disabled = disabled;
     }
 
     /// <summary>
@@ -138,9 +96,6 @@ public sealed partial class LoreMasterTab : Control
         // The entity event bus is locked after Initialize(); UI controls must never call SubscribeEvent at runtime.
         _loreMaster.OnFactionInfoReceived += OnFactionInfo;
         _loreMaster.OnObjectiveResultReceived += OnObjectiveResult;
-        _audioClient.GlobalUploadResult += OnGlobalAudioUploadResult;
-        IoCManager.Resolve<IClientAdminManager>().AdminStatusUpdated += RefreshAudioPermission;
-        RefreshAudioPermission();
     }
 
     protected override void ExitedTree()
@@ -148,17 +103,9 @@ public sealed partial class LoreMasterTab : Control
         base.ExitedTree();
         _loreMaster.OnFactionInfoReceived -= OnFactionInfo;
         _loreMaster.OnObjectiveResultReceived -= OnObjectiveResult;
-        _audioClient.GlobalUploadResult -= OnGlobalAudioUploadResult;
-        IoCManager.Resolve<IClientAdminManager>().AdminStatusUpdated -= RefreshAudioPermission;
     }
 
     // ── Helpers ────────────────────────────────────────────────────────────
-
-    private void OnGlobalAudioUploadResult(bool success, string message)
-    {
-        GlobalAudioStatusLabel.Text = message;
-        GlobalAudioStatusLabel.Modulate = success ? UiTheme.Good : UiTheme.Bad; // #Cythisiax Changed - moved to the shared theme colours
-    }
 
     private string CurrentFactionId => Factions[FactionSelector.SelectedId].Id;
 

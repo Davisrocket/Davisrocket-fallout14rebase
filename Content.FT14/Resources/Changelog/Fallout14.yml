@@ -436,3 +436,17 @@ Entries:
   id: 19
   time: '2026-12-31T17:04:50.0000000+00:00'
   url: https://github.com/fallout14/fallout14rebase/pull/394
+- author: Cythisiax
+  changes:
+    - type: Fix
+      message: >-
+        Fixed the game crashing on launch for everyone after the latest SS14
+        engine update.
+    - type: Remove
+      message: >-
+        Removed the staff buttons for uploading and playing custom audio, which
+        caused the crash since new sandbox updates under
+        IResourceManager.AddRoot.
+  id: 20
+  time: '2027-01-01T01:54:26.0000000+00:00'
+  url: https://github.com/fallout14/fallout14rebase/pull/410
